@@ -11,7 +11,7 @@ Este documento reúne evidência que, na leitura dos autores, justifica avançar
 * **Aberta a construir consenso** entre partidos
 * **Firme no autocultivo** — com regulação através de sementes certificadas
 
-Numa sondagem em 8 mercados europeus, **55% dos inquiridos apoiam a venda legal e regulada a maiores de 18 anos** [@hanway2022]; não há sondagem especificamente portuguesa verificada neste documento.
+Numa sondagem em 8 mercados europeus, **55% dos inquiridos apoiam a venda legal e regulada a maiores de 18 anos**; em Portugal, a mesma sondagem dá 59% a favor, 21% contra e 17% sem posição [@hanway2022; @hanway2022pdf]. Não é um dado firme: a sondagem foi encomendada por actores do sector e as outras duas fontes portuguesas dão valores bem mais baixos, com perguntas diferentes. Uma sondagem Aximage de 2018 deu 40,2% a favor e 53,4% contra da legalização da marijuana para fins recreativos [@aximage2018cm]; no inquérito da EUDA de 2026, a imprensa refere 39% dos inquiridos portugueses a favor da legalização da canábis com regulamentação [@publico2026euda; @euda2026survey]; no Eurobarómetro de 2014, entre jovens de 15 a 24 anos, 33% dos portugueses preferiam a regulação da canábis à proibição [@eurobarometer401]. Não há, por isso, uma sondagem portuguesa dedicada e sem interesse comercial; o ponto de situação está em [docs/sondagens.md](../docs/sondagens.md).
 
 ## Síntese das Ações Prioritárias {#síntese-das-ações-prioritárias}
 
