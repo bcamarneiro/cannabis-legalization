@@ -287,7 +287,7 @@ Nota: Rácio pessoal-membros conservador (1:66-111), garantindo atendimento pers
 * **Exemplo consumidor médio (20g/mês):**
   - Quota: €30
   - Cannabis: 20g × €2,10 ≈ €42
-  - **Total: ≈ €72/mês sem IVA** (igual à quota necessária de um clube de 400 membros); com o IVA de 23% sobre a parte paga por grama (cenário base do capítulo 4), até ≈ €82/mês — ainda abaixo do mercado ilegal (20 g a €5,33/g ≈ €107 [@icad2024anexo]); a vantagem do clube está também na qualidade testada e na segurança jurídica
+  - **Total: ≈ €72/mês sem IVA** (igual à quota necessária de um clube de 400 membros); com o IVA de 23% sobre a parte paga por grama (cenário base do capítulo 4), ≈ €82/mês; se a AT tributar também a quota, ≈ €89/mês (leitura dos autores em contrário, salvo parecer da AT) — ainda abaixo do mercado ilegal (20 g a €5,33/g ≈ €107 [@icad2024anexo]); a vantagem do clube está também na qualidade testada e na segurança jurídica
 
 ### Comparação Preços: Clube vs Mercado Negro vs Comercial {#comparação-preços-clube-vs-mercado-negro-vs-comercial}
 
@@ -412,7 +412,7 @@ Para mitigar o risco de "pagar antes de ver", propõe-se modelo em 3 fases:
 **Justificação política:**
 
 * **O subsídio financia infra-estrutura de redução de riscos:** produto testado, monitorização, dados para avaliação e referenciação para tratamento
-* **Comparação:** segundo o pressuposto deste documento (cap. 8), Portugal gasta €40-80M/ano (valor central €60M) em enforcement de cannabis. Custos de licenciamento e supervisão são proporcionais ao número de clubes; o subsídio de arranque (€50-100k por clube, pago uma vez) somaria €2,3-4,6M para os 46 clubes projectados, o equivalente a 3-12% de um ano desse gasto (4-8% do valor central)
+* **Comparação:** segundo a estimativa do capítulo 8, Portugal gasta hoje €30-98M/ano (valor central ~€56M) em enforcement de cannabis. É um custo actual, não uma poupança: a parte que os clubes podem tirar a esse gasto é muito menor (cap. 8). Custos de licenciamento e supervisão crescem com o número de clubes, com uma parte fixa; o subsídio de arranque (€50-100k por clube, pago uma vez) somaria €2,3-4,6M para os 46 clubes projectados, o equivalente a 2-15% de um ano desse gasto (4-8% do valor central)
 * **Contrapartida:** Dados detalhados para avaliação (tracking anonimizado, relatórios ICAD, auditorias)
 
 **Mecanismo proposto:**

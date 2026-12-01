@@ -120,7 +120,7 @@ As medidas seguintes visam mitigar as dificuldades alemãs; a sua eficácia ter�
 
 | Problema Alemanha | Solução proposta Portugal |
 | :---- | :---- |
-| **Sem subsídio estatal** | **Subsídio €50-100k por clube** (despesa de saúde pública assumida; ver balanço negativo abaixo) |
+| **Sem subsídio estatal** | **Subsídio €50-100k por clube** (despesa de saúde pública assumida; acresce ao balanço negativo abaixo) |
 | **Licenciamento descentralizado** | **ICAD centralizado** — regras uniformes nacionais; as câmaras decidem onde ficam os clubes (distância a escolas, zonas, horários), não se existem |
 | **Bloqueio político regional** | Framework **nacional** que limita o bloqueio por via de zonamento (tensão entre prerrogativa central e autonomia local) |
 | **Cultivo indoor** | Clima mediterrânico: outdoor/estufa viável 8-10 meses/ano no Sul (pressuposto dos autores); indoor permitido com **contrato de energia 100% renovável obrigatório** |
@@ -142,8 +142,8 @@ Os parâmetros seguintes são pressupostos dos autores (os mesmos da [análise d
 **Nota:** Mesmo no cenário pessimista, o modelo mantém parte dos objectivos porque:
 
 1. **Autocultivo é canal independente:** 3 plantas/pessoa não depende de clubes funcionarem
-2. **Fim dos processos por posse e cultivo:** decorre da alteração legal em si, não do número de clubes activos; o capítulo 8 não quantifica esta poupança por falta de dados
-3. **Balanço económico:** negativo em todos os cenários — custo líquido operacional de €9,4M a €11,8M por ano e balanço a 10 anos de −€100M a −€119M, sem recuperação do investimento inicial de €20-30M; números e pressupostos na [análise de sensibilidade económica](#sensitivity-roi) do capítulo 8. O modelo é um custo de saúde pública assumido, não uma poupança
+2. **Fim dos processos por posse e cultivo:** decorre da alteração legal em si, não do número de clubes activos. Nos tribunais a poupança é pequena, porque a Lei n.º 55/2023 já a fez quase toda: em 2025 houve 20 condenações por consumo e 6 por cultivo para consumo, contra 1.447 em 2019 [@dgpj2026consumocultivo]. O custo dos processos nas CDT não está separado no orçamento do ICAD [@icad2026resposta]
+3. **Balanço económico:** negativo em todos os cenários — custo líquido operacional de €13,8M a €15,7M por ano e balanço a 10 anos de −€135M a −€151M, com custos regulatórios assumidos e por verificar, sem recuperação do investimento inicial assumido de €20-30M (pressuposto por verificar); números e pressupostos na [análise de sensibilidade económica](#sensitivity-roi) do capítulo 8. O modelo é um custo de saúde pública assumido, não uma poupança
 
 **Diferença estrutural Portugal vs. Alemanha:**
 
