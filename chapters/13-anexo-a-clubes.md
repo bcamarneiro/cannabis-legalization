@@ -395,7 +395,7 @@ Para mitigar o risco de "pagar antes de ver", propõe-se modelo em 3 fases:
 
 | Métrica | Valor |
 | :---- | :---- |
-| Membros necessários para break-even | ≈400 com a quota de €72/mês do clube médio acima; ≈290 com €100/mês |
+| Membros necessários para break-even | depende da escala: ≈200 membros a €83-106/mês (clube pequeno) e ≈400 a €72/mês (clube médio), segundo os custos acima |
 | Quota mensal necessária | €70-100 |
 | Tempo até break-even | 12-18 meses pós-primeira colheita |
 | Churn esperado | 15-25%/ano (necessário recrutar novos membros) |
@@ -517,7 +517,7 @@ Artigo XX — Acesso a Serviços Financeiros
 | Crowdfunding (PPL) | €15.000 | 8% | Campanha comunidade |
 | **TOTAL** | **€200.000** | 100% | — |
 
-**Gap residual:** €0 (mix cobre necessidades totais com o capital de giro da tabela; com seis meses da equipa completa, €208.000-306.000, o mix deixa um gap de €8.000-106.000)
+**Gap residual:** €0 a €52.000 (o mix de €200.000 cobre o mínimo da tabela de arranque, €168.000, e fica €52.000 aquém do máximo, €252.000; com seis meses da equipa completa, €208.000-306.000, o mix deixa um gap de €8.000-106.000)
 
 **Cenário sem subsídio estatal (Alemanha-like):**
 

@@ -41,7 +41,7 @@ Para estabelecer expectativas realistas, é essencial analisar o tempo que legis
 
 ## Estratégia em Três Fases {#estrategia-fases}
 
-A proposta segue uma lógica pragmática: **cada fase abre caminho à seguinte**, começando pelo que reúne mais consenso e avançando gradualmente para o mais controverso. Os ganhos de cada fase são permanentes, mesmo que a seguinte não avance. «Valida» tem aqui sentido político e não estatístico: a Fase 2 só é votada com a Fase 1 aprovada e em execução, sem esperar por resultados medidos (os do piloto de cânhamo só existem a partir de 2029).
+A proposta segue uma lógica pragmática: **cada fase abre caminho à seguinte**, começando pelo que reúne mais consenso e avançando gradualmente para o mais controverso. Os ganhos de cada fase são permanentes, mesmo que a seguinte não avance. «Abre caminho» tem aqui sentido político e não estatístico: a Fase 2 só é votada com a Fase 1 aprovada e em execução (a votação tem em conta os resultados da Fase 1 que já existam; os do piloto de cânhamo só existem a partir de 2029).
 
 > **Princípio fundamental:** Os três **pilares** (Medicinal, Recreativo, Cânhamo) descrevem *o que* propomos. As três **fases** descrevem *quando e em que ordem* implementamos. Um pilar pode abranger múltiplas fases (ex: o Medicinal começa na Fase 1 e continua a evoluir). Uma fase contém elementos de múltiplos pilares.
 
@@ -82,7 +82,7 @@ A proposta segue uma lógica pragmática: **cada fase abre caminho à seguinte**
 
 Os três cenários não têm probabilidades quantificadas: não existe método nem base empírica para as estimar. A designação "realista" para o cenário intermédio é um juízo dos autores, não uma previsão.
 
-**Datas-âncora do documento.** Este capítulo é a referência para todas as datas: aprovação do regime de clubes em **2028**, clubes licenciados a partir de **2029**, avaliação em **2029-2032** e decisão condicional sobre a Fase 3 a partir de **2033**. Os outros capítulos remetem para aqui em vez de repetir datas. As datas da Fase 1 (Q4 2026–2027) contam a partir da adopção da proposta por um grupo parlamentar e deslocam-se se a adopção atrasar. A data de licenciamento (2029) pressupõe aprovação até meados de 2028 e regulamentação no prazo mais curto (12 meses); com 18-24 meses, o licenciamento passa para 2030. Coincide, além disso, com o ano das eleições legislativas previstas (2029).
+**Datas-âncora do documento.** Este capítulo é a referência para todas as datas: aprovação do regime de clubes em **2028**, clubes licenciados a partir de **2029**, avaliação em **2029-2032** e decisão condicional sobre a Fase 3 a partir de **2033**. Os outros capítulos remetem para aqui em vez de repetir datas. As datas da Fase 1 (Q4 2026–2027) contam a partir da adopção da proposta por um grupo parlamentar e deslocam-se se a adopção atrasar. A data de licenciamento (2029) pressupõe aprovação até meados de 2028 e regulamentação no prazo mais curto (12 meses); com 18 meses ou mais, o licenciamento pode passar para 2030. Coincide, além disso, com o ano das eleições legislativas previstas (2029).
 
 ### Cenário Optimista (Fase 1: 6-9 meses; Fase 2: 18-24 meses; Fase 3: horizonte 2033+) {#cenário-optimista-fase-1-6-9-meses-fase-2-18-24-meses-fase-3-horizonte-2033-probabilidade-20-30}
 
@@ -157,7 +157,7 @@ Os três cenários não têm probabilidades quantificadas: não existe método n
 | **Q3-Q4 2027** | **Proposta legislativa clubes sociais + autocultivo** (a apresentar aos partidos com posição favorável documentada no anexo E) — apresentada na sequência da aprovação da Fase 1 | Se sem apoio: consolidar ganhos Fase 1, reagendar |
 | **2027-2028** | **Negociações parlamentares, consultas públicas, emendas** | Preparar versões alternativas (mais/menos restritivas) |
 | **Q2-Q4 2028** | **Aprovação parlamentar regime de clubes sociais + autocultivo** | Se prolongado: solicitar comissão técnica independente |
-| **2028-2029** | **Regulamentação secundária** (ICAD, INFARMED) — 12-18 meses | Antecipar trabalho técnico durante debate parlamentar |
+| **2028-2029** | **Regulamentação secundária** (ICAD, INFARMED) — 12-18 meses (18 já empurra o licenciamento para o fim de 2029 ou 2030) | Antecipar trabalho técnico durante debate parlamentar |
 | **Q3-Q4 2029** | **Licenciamento nacional clubes sociais cannabis recreativa** — abertura a qualquer município | Se atrasos: iniciar apenas com autocultivo |
 | **2029-2032** | **Período de avaliação** — do arranque do licenciamento à avaliação formal; recolha de dados, relatórios públicos anuais | Monitorização rigorosa: mercado negro, consumo juvenil, saúde pública |
 
