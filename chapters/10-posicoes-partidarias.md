@@ -153,7 +153,7 @@ Os horizontes abaixo são juízos dos autores, sem probabilidades.
 * Fim das condenações por cultivo para consumo próprio, que continua a ser crime (art. 40.º do DL 15/93) [@icad2024anexo]; a detenção para consumo já é contra-ordenação, independentemente da quantidade, desde a Lei n.º 55/2023 [@tc2025acordao347]. Em 2021, antes dessa lei, houve 747 condenados na categoria «consumo» (todas as substâncias; inclui cultivo) e, em 2025, 26 [@dgpj2026estupefacientes]; ver capítulo 3
 
 **Fase 3 adiciona mas não é essencial:**
-* Quota legal superior: no Canadá, modelo comercial, cerca de 78% das despesas com cannabis eram legais em 2022 [@hammond2025]
+* Quota legal superior: no Canadá, modelo comercial, cerca de 78% das despesas com cannabis eram legais nos 12 meses até Setembro de 2022 [@hammond2025]
 * Receitas fiscais: a estimativa, especulativa e condicional, está no capítulo 8 (secção [*Análise de sensibilidade*](#sensitivity-roi)) e não se repete aqui
 * **MAS os objectivos principais de redução de danos são os da Fase 2**
 

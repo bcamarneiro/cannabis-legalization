@@ -396,7 +396,7 @@ Para mitigar o risco de "pagar antes de ver", propõe-se modelo em 3 fases:
 | Métrica | Valor |
 | :---- | :---- |
 | Membros necessários para break-even | depende da escala: ≈200 membros a €83-106/mês (clube pequeno) e ≈400 a €72/mês (clube médio), segundo os custos acima |
-| Quota mensal necessária | €70-100 |
+| Quota mensal necessária | €70-106 (€72 no clube médio; €83-106 no pequeno) |
 | Tempo até break-even | 12-18 meses pós-primeira colheita |
 | Churn esperado | 15-25%/ano (necessário recrutar novos membros) |
 

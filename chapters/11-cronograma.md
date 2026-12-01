@@ -65,7 +65,7 @@ A proposta segue uma lógica pragmática: **cada fase abre caminho à seguinte**
 
 ### Fase 3 (condicional, se dados da Fase 2 forem positivos): Venda Comercial Regulada {#fase-3-condicional-se-dados-da-fase-2-forem-positivos-venda-comercial-regulada}
 
-**Esta é um horizonte, não um compromisso — decisão puramente baseada em dados:**
+**Esta é um horizonte, não um compromisso — decisão que depende dos dados da Fase 2, da coordenação europeia e de nova votação parlamentar:**
 - **O que inclui:** Venda comercial licenciada (dispensários ou modelo similar), se o modelo de clubes provar eficácia
 - **Condições cumulativas para avançar** (os limiares numéricos são fixados por uma comissão técnica independente antes do arranque da Fase 2, e não depois de conhecidos os dados):
   1. Sem aumento do consumo no último ano entre os jovens (inquéritos nacionais ao consumo e em meio escolar), face à linha de base medida antes do licenciamento
@@ -169,7 +169,7 @@ Os três cenários não têm probabilidades quantificadas: não existe método n
 | **2033+** | **Decisão sobre venda comercial regulada** — nova votação parlamentar | Depende de: (1) dados positivos, (2) parecer jurídico e coordenação europeia sobre o art. 71 CAAS |
 | **2034+** | **Regulamentação e licenciamento comercial** (se aprovado) | Pode nunca acontecer — os objectivos de redução de danos são os da Fase 2 |
 
-**Nota:** A Fase 3 é um **horizonte**, não um compromisso. A decisão é puramente baseada em dados. Se a Fase 2 demonstrar que clubes são suficientes para atingir os objectivos de saúde pública, não há necessidade de avançar para modelo comercial. Se os dados mostrarem que venda regulada capturaria mais mercado negro sem efeitos adversos, a opção existe. Cada fase valida a seguinte — e os ganhos de cada fase são permanentes.
+**Nota:** A Fase 3 é um **horizonte**, não um compromisso. A decisão depende dos dados da Fase 2, da coordenação europeia e de nova votação parlamentar. Se a Fase 2 demonstrar que clubes são suficientes para atingir os objectivos de saúde pública, não há necessidade de avançar para modelo comercial. Se os dados mostrarem que venda regulada capturaria mais mercado negro sem efeitos adversos, a opção existe. Cada fase abre a seguinte — e os ganhos de cada fase são permanentes.
 
 ## Bottlenecks Identificados e Contingências {#bottlenecks}
 
