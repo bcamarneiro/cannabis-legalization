@@ -22,4 +22,4 @@ Resposta ao [#65](https://github.com/bcamarneiro/cannabis-legalization/issues/65
 
 ## Como se usa no documento
 
-O capítulo 12 cita o valor europeu da Hanway, o valor português da mesma sondagem e as duas fontes portuguesas mais baixas, e diz que não há sondagem portuguesa dedicada sem interesse comercial. Se a EUDA publicar o quadro por país, o valor de 39% deve ser confirmado nele e substituir o da imprensa.
+O capítulo 12 cita o valor europeu da Hanway, o valor português da mesma sondagem e as três fontes portuguesas mais baixas (Aximage, EUDA e Eurobarómetro), e diz que não há sondagem portuguesa dedicada sem interesse comercial. Se a EUDA publicar o quadro por país, o valor de 39% deve ser confirmado nele e substituir o da imprensa.
