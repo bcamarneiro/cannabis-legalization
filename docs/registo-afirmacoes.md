@@ -42,7 +42,8 @@ Este registo reúne as **afirmações em que o argumento assenta** — não toda
 | ACM de preparações e substâncias | 16 (2025); 1 (2023) | confirmado | [@infarmed2026atividade] |
 | Nota de fonte (Infarmed) | 2023: 11.973 kg (Quadro 3) vs 11.737 kg (total do Quadro 4) | nota | diferença de 236 kg no próprio relatório; usa-se o Quadro 3. Uma edição anterior referia 757 embalagens até ao 3.º trimestre de 2024; as posteriores dão 4.143 para o ano |
 | "2.º maior exportador mundial" | — | secundária | Imprensa sectorial, sem ranking oficial [@eco2024; @cannareporter2024] |
-| Rendimento de fibra de cânhamo | ~1,2 t/ha | pressuposto | Assunção dos autores; falta fonte (InterChanvre/FranceAgriMer) |
+| Rendimento de fibra de cânhamo | ~1,2 t/ha (usado); ~1,7 t/ha realizado em França | pressuposto (conservador) | Verificado em 2026-11-30: a FranceAgriMer [@franceagrimer2026chanvre] dá «rendement en paille [...] de 6 à 8 tonnes/ha avec une teneur en fibres avoisinant 25 %» (6–8 × 25 % = 1,5–2,0 t/ha de fibras na palha) e, em França, 140 000 t de palha desfibrada em 22 600 ha (2024), com 28 % de fibra na primeira transformação: ~1,7 t/ha de fibra já transformada. O 1,2 t/ha dos autores fica cerca de 30 % abaixo, por prudência; não é um valor publicado |
+| THC ≤ 0,3 % no cânhamo elegível para a PAC | art. 4.º, n.º 4, 2.º parágrafo, Reg. (UE) 2021/2115 | confirmado | Verificado em 2026-11-30 no texto PT do EUR-Lex (CELEX 32021R2115): «As superfícies utilizadas para a produção de cânhamo só são hectares elegíveis se o teor de tetra-hidrocanabinol das variedades utilizadas não for superior a 0,3 %.» O n.º 4 do art. 4.º define «hectare elegível»; o n.º 8 habilita a Comissão a regular sementes certificadas e verificação do THC [@eurlex2021reg2115] |
 
 ## Enquadramento legal
 
