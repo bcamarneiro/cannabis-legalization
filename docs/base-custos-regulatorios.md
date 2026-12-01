@@ -181,5 +181,5 @@ arranque=[2*custo(46,k)+reg_build[k]+pre[k] for k in range(3)]  # 1,97 / 3,66 / 
 # 10 anos (captura plena) = 8*balanço - arranque[1] - subsidio(n)
 # captura gradual: f = sum(range(1,9))/8/8 = 0,5625 (1/8 em 2031 ... 8/8 em 2038); taxas e custos inteiros
 # 10 anos (gradual) = 8*(f*(poupança+IVA) + taxas - custo(n,1)) - arranque[1] - subsidio(n)
-#   -> -8,5 / -3,8 / +4,3 com as poupanças; -11,7 / -9,6 / -6,5 só em caixa (-9 / -4 / +4 e -12 / -10 / -7)
+#   -> -8,5 / -3,7 / +4,3 com as poupanças; -11,7 / -9,6 / -6,5 só em caixa (-9 / -4 / +4 e -12 / -10 / -7)
 ```

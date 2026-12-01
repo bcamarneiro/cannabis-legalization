@@ -148,7 +148,7 @@ Números de linha em `origin/main` a 30-11-2026.
 - `docs/registo-afirmacoes.md`, linha 20: o estado e o texto. A frase «a DGRSP ainda não respondeu» perde peso, porque os dados publicados chegam. Também as linhas 23, 25 e 26.
 - `assets/diagrams/balanco-fiscal.mmd`, linha 4: €3,2-15,5M; −€4,5 a −€11,8M. O PNG tem de ser regenerado.
 
-A conclusão do capítulo não muda de sentido: o modelo de clubes é uma política de saúde pública. Com os custos regulatórios de baixo para cima (`docs/base-custos-regulatorios.md`), fica perto do equilíbrio orçamental: balanço operacional de +€0,1 a +€3,2M/ano na base c central (só em caixa, de −€0,6 a +€0,8M/ano), sem a dotação de prevenção, e depende, em caixa, da equipa fixa de regulação, em parte pressuposto, e, com as poupanças, da base c.
+A conclusão do capítulo não muda de sentido: o modelo de clubes é uma política de saúde pública. Com os custos regulatórios de baixo para cima (`docs/base-custos-regulatorios.md`), fica perto do equilíbrio orçamental: balanço operacional de +€0,1 a +€3,2M/ano na base c central (só em caixa, de −€0,6 a +€0,8M/ano), sem a dotação de prevenção, e depende, em caixa, da equipa fixa de regulação, em parte pressuposto, e do IVA, e, com as poupanças, da base c.
 
 ## Lacunas
 
