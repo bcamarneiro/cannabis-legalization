@@ -1,16 +1,16 @@
 # Custos regulatórios da Fase 2: estimativa de baixo para cima
 
-Nota de trabalho para a bead hal-k0gy (custos regulatórios de €15-20M/ano sem fonte). Refaz, a partir de actividades, pessoal e preços com fonte, o que o Estado gasta para licenciar, fiscalizar e acompanhar os clubes da Fase 2. Ainda não foi adoptada nos capítulos. Data: 01-12-2026. Revista cinco vezes na mesma data por um revisor adversarial; esta versão incorpora as cinco revisões.
+Nota de trabalho para a bead hal-k0gy (custos regulatórios de €15-20M/ano sem fonte). Refaz, a partir de actividades, pessoal e preços com fonte, o que o Estado gasta para licenciar, fiscalizar e acompanhar os clubes da Fase 2. Adoptada nos capítulos a 01-12-2026. Data: 01-12-2026. Revista cinco vezes na mesma data por um revisor adversarial; esta versão incorpora as cinco revisões.
 
 ## Resumo
 
-- **Custos regulatórios em regime permanente: €0,7-1,9M/ano, central ~€1,2M**, com 18 a 37 clubes a funcionar. Os €15-20M/ano do capítulo 8 são 13 a 17 vezes o valor central.
+- **Custos regulatórios em regime permanente: €0,7-1,9M/ano, central ~€1,2M**, com 18 a 37 clubes a funcionar. Os €15-20M/ano do capítulo 8 anterior eram 13 a 17 vezes o valor central.
 - **Quase todo o custo é fixo**: a equipa (8 a 12 pessoas a tempo inteiro, cerca de metade), a base de dados nacional e a avaliação. O trabalho por clube pesa pouco. O governo alemão estimou ~12 horas de fiscalização por clube e por ano, mas o Bundesrat contestou: só o pessoal da inspecção anual fica «provavelmente bem acima» do que o governo conta. Em Portugal, os directores de licenciamento e de inspecção do Infarmed admitiram que o instituto não tinha meios humanos para responder aos pedidos de licença da canábis medicinal; a directora de inspecção confirmou que não tinha meios para fiscalizar as quintas de forma regular.
-- **Arranque (2028 de preparação, 2029-2030 de licenciamento): €2,0-6,4M, central ~€3,7M**, contra os €20-30M actuais. A isto soma-se o subsídio de arranque aos clubes licenciados (Anexo A): €1,35 / 2,1 / 2,8M nos três cenários.
+- **Arranque (2028 de preparação, 2029-2030 de licenciamento): €2,0-6,4M, central ~€3,7M**, contra os €20-30M anteriores. A isto soma-se o subsídio de arranque aos clubes licenciados (Anexo A): €1,35 / 2,1 / 2,8M nos três cenários.
 - **Balanço operacional** (poupanças de enforcement + IVA das entregas + taxas − custos regulatórios), central: **+€0,1 / +€1,3 / +€3,2M/ano** (pessimista / realista / optimista).
   - **Só em caixa: −€0,6 / €0,0 / +€0,8M/ano.** As poupanças de enforcement (base c) são custo económico marginal, e não se sabe quanto delas sai do Orçamento do Estado. Em caixa, a poupança fica entre zero e a base c, e esta linha mostra o extremo de zero.
   - **No pior caso plausível** (custos altos, IVA zero, sem poupança em caixa): cerca de **−€1,9M/ano**.
-- **A 10 anos, em caixa e com o subsídio aos clubes: −€10 / −€6 / €0M no centro, e até ~−€25M no pior caso**, contra −€135 a −€151M no capítulo 8 de hoje. Os clubes passam a ser um custo orçamental líquido pequeno, que no balanço anual em caixa fica perto do equilíbrio.
+- **A 10 anos, em caixa e com o subsídio aos clubes: −€12 / −€10 / −€7M com captura gradual e −€10 / −€6 / €0M com captura plena, no centro, e até ~−€25M no pior caso**, contra −€135 a −€151M no capítulo 8 anterior. Com as poupanças de enforcement: −€9 / −€4 / +€4M e −€4 / +€5 / +€19M. A captura gradual sobe em linha recta até ao valor do cenário em 2038 (pressuposto); a plena tem-no desde 2031. No balanço anual, os clubes ficam perto do equilíbrio orçamental.
 - **A dotação de prevenção e tratamento não muda:** €10-15M/ano nos anos 1-2 e €20-40M/ano depois. É uma escolha de política, paga pelo Orçamento do Estado, e continua a ser o que torna a Fase 2 um gasto líquido grande. Também não tem conta de baixo para cima (bead hal-bw5q).
 
 ## Porque é que os €15-20M não aguentam
@@ -37,7 +37,7 @@ Legenda: **[P]** fonte primária aberta a 01-12-2026; **[imprensa]** só imprens
 | epd (12-03-2024), sobre a conferência de imprensa do mesmo dia | Baviera, repartição | €4,7M de montagem, uma vez, e €1,2M/ano de funcionamento | [imprensa] |
 | Nordkurier (29-09-2024), a citar uma resposta parlamentar | Brandemburgo: 3 postos | €641.000/ano, com 10 pedidos | [imprensa] |
 | MaltaToday (06-11-2025, Orçamento de 2026) | Autoridade maltesa (ARUC), toda a autoridade | Dotação do Orçamento de €1,1M em 2026, sem a educação (€0,4M, à parte) | [imprensa] |
-| MaltaToday (18-11-2026), contas da ARUC de 2023 e 2024 | Receita da ARUC | €1.561.316 em 2024 e €1.502.358 em 2023; €345.470 pagos por 8 clubes a operar no fim de 2024 (~€43 mil por clube; o artigo não diz se são taxas de licença, de pedido ou por membro); as contribuições do Estado desceram €280.512; 25 clubes hoje | [imprensa] |
+| MaltaToday (18-11-2026, https://www.maltatoday.com.mt/news/national/145809/), contas da ARUC de 2023 e 2024 | Receita da ARUC | €1.561.316 em 2024 e €1.502.358 em 2023; €345.470 recebidos das associações em 2024, quando 8 estavam a operar no fim do ano (~€43 mil por associação; o artigo não diz que taxas são); as contribuições do Estado desceram €280.512; 25 clubes hoje | [imprensa] |
 | GrowerIQ | Associações licenciadas em Malta | 19 em Abril de 2025 e 22 em Fevereiro de 2026 | [imprensa] |
 | Observador (2026), caso da rede de falsa canábis medicinal | Capacidade do Infarmed | Os directores de licenciamento e de inspecção do Infarmed admitiram em depoimento que a instituição «não estava dotada dos meios humanos — técnicos e inspetores — necessários para responder à avalanche de pedidos» | [imprensa] |
 | Executive Digest (14-08-2026), a citar o Expresso | Capacidade de inspecção do Infarmed | A directora de inspecção confirmou ao MP que o Infarmed «não tinha meios humanos suficientes para fiscalizar de forma regular as quintas de produção» | [imprensa] |
@@ -62,11 +62,11 @@ O script está no fim. Cada linha tem três pontos: baixo, central e alto.
 
 Âncoras:
 - **Baden-Württemberg** previu 7 postos só para licenciar e fiscalizar [P]. O regime português pede mais. O caso do Infarmed mostra o que acontece quando a equipa fica curta.
-- **Malta**: a dotação do Orçamento à autoridade inteira é €1,1M em 2026, com 19 a 25 associações (19 licenciadas em Abril de 2025, 22 em Fevereiro de 2026, 25 em Novembro de 2026) [imprensa]. A ARUC recebeu ainda €345 mil dos clubes em 2024, e a receita total foi €1,56M em 2024, com 8 clubes a abrir durante o ano, e €1,50M em 2023, sem nenhum clube [imprensa]. A receita não é despesa, e a ARUC faz mais do que regular clubes (educação, redução de danos e investigação, por exemplo), mas isto põe Malta no ponto alto desta nota e confirma que a parte fixa é grande. Escalar só a dotação a 37 clubes dá €1,6-2,1M, conforme o número de clubes de Malta (25 a 19); com as taxas dos clubes, que em 2024 foram ~€43 mil por clube (345 mil / 8), o total de 2026 é maior e não se conhece.
+- **Malta**: a dotação do Orçamento à autoridade inteira é €1,1M em 2026, com 19 a 25 associações (19 licenciadas em Abril de 2025, 22 em Fevereiro de 2026, 25 em Novembro de 2026) [imprensa]. A ARUC recebeu ainda €345 mil das associações em 2024, quando 8 estavam a operar no fim do ano (~€43 mil por associação; o artigo não diz que taxas são), e a receita total foi €1,56M em 2024 e €1,50M em 2023, sem nenhum clube [imprensa]. A receita não é despesa, e a ARUC faz mais do que regular clubes (educação, redução de danos e investigação, por exemplo), mas isto põe Malta no ponto alto desta nota e confirma que a parte fixa é grande. Escalar só a dotação a 37 clubes dá €1,6-2,1M, conforme o número de clubes de Malta (25 a 19); com as taxas dos clubes, que em 2024 foram ~€43 mil por clube (345 mil / 8), o total de 2026 é maior e não se conhece.
 - **Baviera**: €1,2M/ano de funcionamento [imprensa], para uma unidade que no «Endausbau» terá 20 postos (comunicado). Se todos estiverem cheios, ~€60 mil por posto, o centro desta nota.
 - **Trabalho por clube.** São as ~12 horas por ano do governo alemão, mais as inspecções-surpresa do Anexo A (10% dos clubes por trimestre, ou seja, 0,4 por clube × 207 min) e as auditorias trimestrais de preços (4 × 60 min, **pressuposto**): ~17 horas (707 + 83 + 240 min). Para 46 clubes, isto dá menos de uma pessoa. Mesmo a quadruplicar, cabe nesta equipa.
 
-**2. Base de dados nacional de membros.** Impede a dupla filiação e controla o limite mensal (Anexo A). É um sistema transaccional. Na leitura dos autores, e sem parecer da CNPD, trata dados de categoria especial do RGPD (exige avaliação de impacto e consulta prévia) e o art. 35.º da Constituição limita-a.
+**2. Base de dados nacional de membros.** Impede a dupla filiação e controla o limite mensal (Anexo A). É um sistema transaccional. Na leitura dos autores, e sem parecer da CNPD, trata dados sensíveis, a proteger como os de categoria especial do RGPD, embora a filiação não seja por si um deles (exige avaliação de impacto e consulta prévia) e o art. 35.º da Constituição limita-a.
 - **Construção: €0,5 / 1,0 / 2,0M, uma vez** (pressuposto).
 - **Funcionamento: €0,10 / 0,20 / 0,35M/ano** (pressuposto).
 - Não se encontrou o custo de um sistema estatal destes em nenhum mercado pequeno.
@@ -96,7 +96,7 @@ O script está no fim. Cada linha tem três pontos: baixo, central e alto.
 | Taxas de licença (Anexo A, €2-3 mil por clube) | 0,04-0,05 | 0,06-0,08 | 0,07-0,11 |
 | Taxa por clube que cobriria o custo central | €65 mil | €42 mil | €32 mil |
 
-A última linha mostra porque é que as taxas não recuperam o custo com €2-3 mil por clube (Anexo A, pressuposto): um clube médio custa ~€280-410 mil por ano (Anexo A). Malta cobrou ~€43 mil por clube em 2024, dentro dos €32-65 mil desta linha; se Portugal cobrasse isso, o balanço melhoraria.
+A última linha mostra porque é que as taxas não recuperam o custo com €2-3 mil por clube (Anexo A, pressuposto): um clube médio custa ~€280-410 mil por ano (Anexo A). Em Malta, a ARUC recebeu €345 mil das associações em 2024, quando 8 estavam a operar no fim do ano: ~€43 mil por associação, dentro dos €32-65 mil desta linha (o artigo não diz que taxas são); se Portugal cobrasse isso, o balanço melhoraria.
 
 ### Balanço operacional (M€/ano)
 
@@ -104,7 +104,7 @@ As poupanças de enforcement e o IVA das entregas são os do capítulo 8 (€0,7
 
 | | Pessimista | Realista | Optimista |
 | :---- | :---- | :---- | :---- |
-| Capítulo 8 hoje | −13,8 | −14,6 | −15,7 |
+| Capítulo 8 anterior | −13,8 | −14,6 | −15,7 |
 | **Com os custos desta nota (centrais) e as taxas** | **+0,1** | **+1,3** | **+3,2** |
 | **Só em caixa** (poupança de enforcement a zero: limite inferior) | **−0,6** | **0,0** | **+0,8** |
 | Pior caso: custos altos, IVA zero (a AT trata as entregas como isentas), sem poupança em caixa, taxas baixas | −1,9 | −1,9 | −1,9 |
@@ -115,21 +115,23 @@ As poupanças de enforcement e o IVA das entregas são os do capítulo 8 (€0,7
 
 ### 10 anos (2029-2038, mais a preparação de 2028)
 
-Balanço operacional × 8 − arranque − subsídio de arranque do cenário:
+Captura plena (cada cenário com a sua captura desde 2031): balanço operacional × 8 − arranque − subsídio de arranque do cenário. Captura gradual (pressuposto: a poupança, o IVA e as taxas sobem em linha recta de 1/8 do valor do cenário em 2031 até ao valor inteiro em 2038, em média 36/64 = 0,5625; os custos regulatórios contam inteiros): 8 × (0,5625 × (poupança + IVA + taxas) − custos) − arranque − subsídio. O capítulo 8 diz que a captura sobe devagar (análise do gap de mercado), e por isso a leitura gradual vem primeiro.
 
 | | Pessimista | Realista | Optimista |
 | :---- | :---- | :---- | :---- |
-| Capítulo 8 hoje | −135 | −142 | −151 |
-| Com as poupanças de enforcement (arranque e subsídio centrais) | −4 | +5 | +19 |
-| **Só em caixa** (arranque e subsídio centrais) | **−10** | **−6** | **0** |
+| Capítulo 8 anterior | −135 | −142 | −151 |
+| Com as poupanças de enforcement, captura gradual (arranque e subsídio centrais) | −9 | −4 | +4 |
+| **Só em caixa, captura gradual** (arranque e subsídio centrais) | **−12** | **−10** | **−7** |
+| Com as poupanças de enforcement, captura plena (arranque e subsídio centrais) | −4 | +5 | +19 |
+| **Só em caixa, captura plena** (arranque e subsídio centrais) | **−10** | **−6** | **0** |
 | Pior caso (custos altos, IVA zero, sem poupança, taxas baixas; arranque e subsídio centrais a altos) | −20 a −23 | −21 a −24 | −21 a −25 |
 
-Sem a dotação de prevenção.
+Sem a dotação de prevenção. O pior caso não tem poupança nem IVA, e a subida gradual só lhe mexe nas taxas (€0,13-0,26M em 10 anos): arredondado, fica igual.
 
 ## O que muda nos capítulos
 
 **O que se diz:**
-- «A regulação é um custo orçamental líquido» passa a «custo orçamental líquido pequeno»: em caixa e a 10 anos, já com o subsídio de arranque, de ~0 a −€10M no centro e até ~−€25M no pior caso, contra −€135 a −€151M (que não o incluem). No balanço anual em caixa, fica perto do equilíbrio (−€0,6 a +€0,8M). Com a dotação de prevenção, a Fase 2 continua a ser um gasto líquido grande, e isso é uma escolha de política, não um custo do modelo.
+- «A regulação é um custo orçamental líquido» passa a «perto do equilíbrio orçamental», sempre com os números: no balanço anual, +€0,1 a +€3,2M com as poupanças de enforcement e −€0,6 a +€0,8M só em caixa; em caixa e a 10 anos, já com o subsídio de arranque, de −€12 a −€7M com captura gradual e de −€10M a 0 com captura plena, no centro, e até ~−€25M no pior caso, contra −€135 a −€151M (que não o incluem). No balanço anual em caixa, fica perto do equilíbrio (−€0,6 a +€0,8M). Com a dotação de prevenção, a Fase 2 continua a ser um gasto líquido grande, e isso é uma escolha de política, não um custo do modelo.
 - Mantém-se a conclusão «a justificação do modelo de clubes não é fiscal».
 - O cenário optimista deixa de ser o mais caro por utilizador e passa a ter o melhor balanço.
 - O subsídio de arranque é para os clubes licenciados de cada cenário: €1,35 / 2,1 / 2,8M (€0,9-3,7M), e não €2,3-4,6M para 46. Onde o balanço a 10 anos já o inclui, não se soma outra vez.
@@ -176,5 +178,8 @@ arranque=[2*custo(46,k)+reg_build[k]+pre[k] for k in range(3)]  # 1,97 / 3,66 / 
 # n = 18 / 28 / 37 clubes; poupança 0.7/1.3/2.4; IVA 0.5/1.1/1.9; taxas n*2500
 # subsidio(n) = n*0.075 (central; 0.05 a 0.10 por clube)
 # balanço = poupança + IVA + taxas - custo(n,1); caixa = IVA + taxas - custo(n,1)
-# 10 anos = 8*balanço - arranque[1] - subsidio(n)
+# 10 anos (captura plena) = 8*balanço - arranque[1] - subsidio(n)
+# captura gradual: f = sum(range(1,9))/8/8 = 0,5625 (1/8 em 2031 ... 8/8 em 2038)
+# 10 anos (gradual) = 8*(f*(poupança+IVA+taxas) - custo(n,1)) - arranque[1] - subsidio(n)
+#   -> -8,7 / -4,0 / +3,9 com as poupanças; -11,9 / -9,8 / -6,9 só em caixa (-9 / -4 / +4 e -12 / -10 / -7)
 ```

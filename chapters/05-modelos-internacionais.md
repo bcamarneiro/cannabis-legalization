@@ -121,7 +121,7 @@ As medidas seguintes visam mitigar as dificuldades alemãs; a sua eficácia ter�
 
 | Problema Alemanha | Solução proposta Portugal |
 | :---- | :---- |
-| **Sem subsídio estatal** | **Subsídio €50-100k por clube** (despesa de saúde pública assumida; acresce ao balanço negativo abaixo) |
+| **Sem subsídio estatal** | **Subsídio €50-100k por clube** (despesa de saúde pública assumida; €1,35 / 2,1 / 2,8M nos três cenários, já incluído no balanço a 10 anos abaixo) |
 | **Licenciamento descentralizado** | **ICAD centralizado** — regras uniformes nacionais; as câmaras decidem onde ficam os clubes (distância a escolas, zonas, horários), não se existem |
 | **Bloqueio político regional** | Framework **nacional** que limita o bloqueio por via de zonamento (tensão entre prerrogativa central e autonomia local) |
 | **Cultivo indoor** | Clima mediterrânico: outdoor/estufa viável 8-10 meses/ano no Sul (pressuposto dos autores); indoor permitido com **contrato de energia 100% renovável obrigatório** |
@@ -144,7 +144,7 @@ Os parâmetros seguintes são pressupostos dos autores (os mesmos da [análise d
 
 1. **Autocultivo é canal independente:** 3 plantas/pessoa não depende de clubes funcionarem
 2. **Fim dos processos por posse e cultivo:** decorre da alteração legal em si, não do número de clubes activos. Nos tribunais a poupança é pequena, porque a Lei n.º 55/2023 já a fez quase toda: em 2025 houve 20 condenações por consumo e 6 por cultivo para consumo, contra 1.447 em 2019 [@dgpj2026consumocultivo]. O custo dos processos nas CDT não está separado no orçamento do ICAD [@icad2026resposta]
-3. **Balanço económico:** perto do equilíbrio em caixa — balanço operacional de +€0,1 a +€3,2M por ano (−€0,6 a +€0,8M só em caixa) e, a 10 anos, já com o arranque e o subsídio de arranque aos clubes, de −€10M a 0 só em caixa (−€4M a +€19M com as poupanças de enforcement), com custos regulatórios estimados de baixo para cima (€0,7-1,9M/ano; ver [docs/base-custos-regulatorios.md](../docs/base-custos-regulatorios.md)) e sem a dotação de prevenção (€10-15M/ano nos anos 1-2, €20-40M/ano depois); números e pressupostos na [análise de sensibilidade económica](#sensitivity-roi) do capítulo 8. O modelo é um custo de saúde pública pequeno, não uma poupança
+3. **Balanço económico:** perto do equilíbrio em caixa — balanço operacional de +€0,1 a +€3,2M por ano (−€0,6 a +€0,8M só em caixa) e, a 10 anos, já com o arranque e o subsídio de arranque aos clubes, só em caixa, de −€12M a −€7M com captura gradual e de −€10M a 0 com captura plena (com as poupanças de enforcement, −€9M a +€4M e −€4M a +€19M), com custos regulatórios estimados de baixo para cima (€0,7-1,9M/ano; ver [docs/base-custos-regulatorios.md](../docs/base-custos-regulatorios.md)) e sem a dotação de prevenção (€10-15M/ano nos anos 1-2, €20-40M/ano depois); números e pressupostos na [análise de sensibilidade económica](#sensitivity-roi) do capítulo 8. O modelo é um custo de saúde pública pequeno, não uma poupança
 
 **Diferença estrutural Portugal vs. Alemanha:**
 
