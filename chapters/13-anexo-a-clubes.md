@@ -413,7 +413,7 @@ Para mitigar o risco de "pagar antes de ver", propõe-se modelo em 3 fases:
 **Justificação política:**
 
 * **O subsídio financia infra-estrutura de redução de riscos:** produto testado, monitorização, dados para avaliação e referenciação para tratamento
-* **Comparação:** segundo a estimativa do capítulo 8, Portugal gasta hoje €30-98M/ano (valor central ~€56M) em enforcement de cannabis. É um custo actual, não uma poupança: a parte que os clubes podem tirar a esse gasto é muito menor (cap. 8). Custos de licenciamento e supervisão crescem com o número de clubes, com uma parte fixa; o subsídio de arranque (€50-100k por clube, pago uma vez) somaria €2,3-4,6M para os 46 clubes projectados, o equivalente a 2-15% de um ano desse gasto (4-8% do valor central)
+* **Comparação:** segundo a estimativa do capítulo 8, Portugal gasta hoje €30-98M/ano (valor central ~€56M) em enforcement de cannabis. É um custo actual, não uma poupança: a parte que os clubes podem tirar a esse gasto é muito menor (cap. 8). Custos de licenciamento e supervisão são quase todos fixos (ver [docs/base-custos-regulatorios.md](../docs/base-custos-regulatorios.md)); o subsídio de arranque (€50-100k por clube, pago uma vez) é só para os clubes licenciados de cada cenário: €1,35 / 2,1 / 2,8M (€0,9-3,7M)
 * **Contrapartida:** Dados detalhados para avaliação (tracking anonimizado, relatórios ICAD, auditorias)
 
 **Mecanismo proposto:**

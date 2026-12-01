@@ -7,7 +7,7 @@ Nota de trabalho para a issue #64. Diz o que as fontes publicadas permitem estim
 - **Base b, o que o Estado gasta hoje com a canábis na polícia, tribunais, prisões e laboratório: €30-98M/ano, central ~€56M.** Os €40-80M sobrevivem como ordem de grandeza, mas as prisões pesam mais e os tribunais menos do que o assumido.
 - **Base c, a parte que a captura pelos clubes pode deslocar: €2-48M/ano, central ~€14M.** A Lei n.º 55/2023 já tirou o consumo dos tribunais (26 condenações em 2025). O resto é sobretudo tráfico, e os clubes não o eliminam.
 - **Recomendação:** na fórmula «captura × base» do capítulo 8, substituir o €60M por ~€14M, com sensibilidade de €2-48M. Os €40-80M ficam só para descrever o gasto actual.
-- **Efeito:** as poupanças caem para €0,7-2,4M/ano e o balanço a 10 anos para −€139 a −€166M (−€135 a −€151M depois de o capítulo 8 passar a contar o IVA das entregas, €0,5-1,9M/ano). A justificação dos clubes não é fiscal, e esta base reforça essa leitura.
+- **Efeito:** as poupanças caem para €0,7-2,4M/ano e o balanço a 10 anos, com os custos regulatórios antigos (€15-20M/ano), para −€139 a −€166M (−€135 a −€151M com o IVA das entregas, €0,5-1,9M/ano). Com os custos regulatórios de baixo para cima (`docs/base-custos-regulatorios.md`), o capítulo 8 dá hoje −€4M a +€19M a 10 anos (−€10M a 0 só em caixa), sem a dotação de prevenção. A justificação dos clubes não é fiscal, e esta base reforça essa leitura.
 
 ## Fontes abertas
 
@@ -93,7 +93,7 @@ Os extremos põem todos os parâmetros do mesmo lado, pelo que são pouco prová
 Os números derivados recalculam-se com a aritmética do capítulo:
 
 - poupança = captura × base;
-- balanço = poupança − custos regulatórios (€15 / 17 / 20M);
+- balanço = poupança + IVA + taxas − custos regulatórios (a tabela abaixo foi feita com os custos antigos, €15 / 17 / 20M, hoje substituídos pelos de `docs/base-custos-regulatorios.md`);
 - 10 anos = balanço × 8 − €25M.
 
 | Grandeza | Agora (base €60M) | Com a base c €13,6M | Com a base c alta €47,5M |
@@ -105,9 +105,9 @@ Os números derivados recalculam-se com a aritmética do capítulo:
 | Hipótese alta de autocultivo (25,9%) | €15,5M; −€4,5M/ano; −€61M | €3,5M; −€16,5M/ano; −€157M | €12,3M; −€7,7M/ano; −€87M |
 | Fase 2 + Fase 3 (combinado) | +€26 a +€51M/ano | +€19 a +€46M/ano | +€25 a +€48M/ano |
 
-Com a base c central, a ordem dos cenários inverte-se: o «optimista» passa a ser o mais caro, porque os custos regulatórios crescem com o número de clubes mais depressa do que as poupanças. A perda «sem qualquer poupança» (−€145M a 10 anos, no cenário pessimista) passa a ficar perto dos resultados e deixa de ser um caso extremo.
+As linhas de balanço desta tabela usam os custos regulatórios antigos (€15 / 17 / 20M) e ficam só como registo da sensibilidade à base; não foram recalculadas com os custos de baixo para cima de `docs/base-custos-regulatorios.md`, que não os dá para a base c alta e baixa. Com os custos antigos, a ordem dos cenários invertia-se (o «optimista» era o mais caro); com os novos, quase fixos, o optimista tem o melhor balanço.
 
-A tabela não conta o IVA das entregas, que o capítulo 8 passou a incluir no balanço a 01-12-2026 (€0,5 / 1,1 / 1,9M/ano). Com ele e a base c central, o balanço fica em −€13,8 / −14,6 / −15,7M/ano e −€135 / −142 / −151M a 10 anos. O resultado depende quase todo dos custos regulatórios (€15-20M/ano), que são um pressuposto sem fonte, por verificar. O ponto de equilíbrio em captura saiu da tabela e do capítulo: dependia por inteiro desse pressuposto.
+A tabela não conta o IVA das entregas, que o capítulo 8 passou a incluir no balanço a 01-12-2026 (€0,5 / 1,1 / 1,9M/ano). Com ele, a base c central e os custos regulatórios de baixo para cima (€0,7-1,9M/ano, central ~€1,2M; ver `docs/base-custos-regulatorios.md`), o balanço operacional é de +€0,1 / +€1,3 / +€3,2M/ano (só em caixa: −€0,6 / 0,0 / +€0,8M) e, a 10 anos, de −€4 / +€5 / +€19M (só em caixa: −€10 / −€6 / 0M), já com o arranque e o subsídio de arranque e sem a dotação de prevenção. O resultado depende da equipa fixa de regulação, em parte pressuposto. O ponto de equilíbrio em captura saiu da tabela e do capítulo: dependia por inteiro dos custos antigos.
 
 ### Locais a alterar
 
@@ -148,7 +148,7 @@ Números de linha em `origin/main` a 30-11-2026.
 - `docs/registo-afirmacoes.md`, linha 20: o estado e o texto. A frase «a DGRSP ainda não respondeu» perde peso, porque os dados publicados chegam. Também as linhas 23, 25 e 26.
 - `assets/diagrams/balanco-fiscal.mmd`, linha 4: €3,2-15,5M; −€4,5 a −€11,8M. O PNG tem de ser regenerado.
 
-A conclusão do capítulo não muda de sentido: o modelo de clubes é um custo de política de saúde pública. Fica mais caro, com ≈ €14-18M/ano de custo operacional líquido na base c central (€13,8-15,7M/ano depois de contado o IVA das entregas), e esse custo depende quase todo dos custos regulatórios, que estão por verificar.
+A conclusão do capítulo não muda de sentido: o modelo de clubes é um custo de política de saúde pública. Com os custos regulatórios de baixo para cima (`docs/base-custos-regulatorios.md`), é um custo pequeno: balanço operacional de +€0,1 a +€3,2M/ano na base c central (só em caixa, de −€0,6 a +€0,8M/ano), sem a dotação de prevenção, e depende da equipa fixa de regulação, em parte pressuposto.
 
 ## Lacunas
 

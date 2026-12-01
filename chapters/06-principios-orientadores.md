@@ -106,7 +106,7 @@ O cultivo indoor, dominante em vários mercados legais e presente na produção 
 
 * **Verificação de idade:** o mercado ilegal não pede identificação
 * **Limites de potência:** THC máximo 10% para 18-20 anos (modelo alemão [@bundesgesundheit2024cannabis])
-* **Programas de prevenção financiados:** €20-40M/ano via Orçamento do Estado, como decisão política — não financiados por poupanças de enforcement, que nos cenários do capítulo 8 ficam abaixo dos custos regulatórios ([ver financiamento](#financiamento))
+* **Programas de prevenção financiados:** €20-40M/ano via Orçamento do Estado, como decisão política — não financiados por poupanças de enforcement, que nos cenários do capítulo 8 só chegam para os custos regulatórios (€0,7-1,9M/ano) ([ver financiamento](#financiamento))
 * **Monitorização e investigação:** dados administrativos dos clubes sobre padrões de consumo, complementares aos inquéritos populacionais
 
 **3. Redução de custos sociais:**
