@@ -664,11 +664,11 @@ As poupanças que não dependem da captura já aconteceram em grande parte. Depo
   * Análise custo-benefício com dados orçamentais reais para substituir os pressupostos deste capítulo
 
 * **Anos 3-5 (2031-2033, expansão gradual):**
-  * Captura estimada de 5-18% dos consumidores conforme cenário ([ver análise do gap de mercado](#gap-mercado))
+  * Captura estimada de 5-18% dos consumidores conforme cenário, contada inteira desde 2031 nas tabelas abaixo; o gap de mercado só lá chega mais tarde (~5% em 5 anos no pessimista, ~18% em 10 no optimista; [ver análise do gap de mercado](#gap-mercado))
   * Dotação financiada pelo OE; no centro, os custos regulatórios (~€1,2M/ano; €0,7-1,9M/ano) ficam cobertos pelas poupanças de enforcement, pelo IVA e pelas taxas de licença, na medida em que a poupança chegue à caixa; com os custos altos, e contando as poupanças, o pessimista fica em −€0,6M/ano
   * Ajuste anual com base em dados reais de custos e poupanças
 
-* **Anos 6-10 (2034-2038, regime permanente):**
+* **Anos 6-10 (2034-2038, valores plenos, ver as duas leituras do ROI):**
   * Dotação de €20-40M/ano, dependente da avaliação de 2029-2032
   * As poupanças de enforcement, o IVA e as taxas cobrem, no centro, os custos regulatórios (~€1,2M/ano; com os custos altos, e contando as poupanças, o pessimista fica em −€0,6M/ano); a dotação vem toda do OE
   * **Se os clubes falharem:** o enforcement mantém-se e os seus custos também; o Estado perde o arranque do licenciamento e da supervisão (€2,0-6,4M, central ~€3,7M, em 2028-2030) e o subsídio de arranque aos clubes que tenham sido licenciados (€0,9-3,7M), e continua a gastar como actualmente. O período de avaliação (2029-2032) permite identificar falhas cedo
@@ -794,7 +794,7 @@ A estes valores acresce o subsídio de arranque aos clubes licenciados (€1,35 
 
 - Regulatórios: €0,7-1,9M/ano × 8 anos ≈ €5,4-15,6M (com os custos por arredondar; central ~€9,3-9,4M), quase todos fixos
 
-**BALANÇO 10 ANOS (2029-2038, mais a preparação de 2028), por cenário, em duas leituras (o arranque e o subsídio de arranque do cenário já estão incluídos; sem a dotação de prevenção, €10-15M/ano nos anos 1-2 e €20-40M/ano depois; são os mesmos valores da [análise de sensibilidade](#sensitivity-roi)):** com *captura gradual*, a poupança e o IVA sobem em linha recta de 1/8 do valor do cenário em 2031 até ao valor inteiro em 2038 (em média, 56%), e os custos regulatórios e as taxas de licença, que são anuais e por clube, contam inteiros desde 2031. A rampa é um pressuposto prudente dos autores: é mais lenta do que as tabelas dos Anos 3-5 e 6-10, que contam os valores inteiros desde 2031, e, no pessimista, do que a [análise do gap de mercado](#gap-mercado) (~5% ao fim de 5 anos); só o optimista (~18% em 10 anos) coincide com ela. As duas leituras são os extremos, e o resultado provável fica entre elas; com *captura plena*, cada cenário tem a sua captura desde 2031, o Ano 3 (balanço operacional × 8 anos − arranque − subsídio).
+**BALANÇO 10 ANOS (2029-2038, mais a preparação de 2028), por cenário, em duas leituras (o arranque e o subsídio de arranque do cenário já estão incluídos; sem a dotação de prevenção, €10-15M/ano nos anos 1-2 e €20-40M/ano depois; são os mesmos valores da [análise de sensibilidade](#sensitivity-roi)):** com *captura gradual*, a poupança e o IVA sobem em linha recta de 1/8 do valor do cenário em 2031 até ao valor inteiro em 2038 (em média, 56%), e os custos regulatórios e as taxas de licença, que são anuais e por clube, contam inteiros desde 2031. A rampa é um pressuposto prudente dos autores: é mais lenta do que as tabelas dos Anos 3-5 e 6-10, que contam os valores inteiros desde 2031, e, no pessimista, do que a [análise do gap de mercado](#gap-mercado) (~5% ao fim de 5 anos); só o optimista (~18% em 10 anos) coincide com ela. As duas leituras são os extremos; no pessimista e (sem prazo no gap) no realista o resultado provável fica entre elas, no optimista é a gradual; com *captura plena*, cada cenário tem a sua captura desde 2031, o Ano 3 (balanço operacional × 8 anos − arranque − subsídio).
 
 - **Pessimista:** com as poupanças de enforcement, **−€9M** com captura gradual e **−€4M** com captura plena; só em caixa (poupança de enforcement a zero), **−€12M** e **−€10M**
 - **Realista:** com as poupanças de enforcement, **−€4M** com captura gradual e **+€5M** com captura plena; só em caixa, **−€10M** e **−€6M**
@@ -902,7 +902,7 @@ Esta secção detalha três cenários para que os decisores avaliem o risco. Tod
 | **Balanço operacional/ano** | **+€0,1M** | Poupança + IVA + taxas − custos (só em caixa: −€0,6M) |
 | Arranque (central) | €3,7M | — |
 | Subsídio de arranque | €1,35M | 18 clubes licenciados |
-| **Balanço 10 anos** (8 anos de operação) | **−€9M** com captura gradual, **−€4M** com captura plena (só em caixa: −€12M e −€10M) | Plena: balanço operacional × 8 − arranque − subsídio; gradual: poupança e IVA a subir em linha recta até 2038, taxas inteiras (rampa prudente, mais lenta do que o gap de mercado; o resultado provável fica entre as duas leituras); sem a dotação de prevenção |
+| **Balanço 10 anos** (8 anos de operação) | **−€9M** com captura gradual, **−€4M** com captura plena (só em caixa: −€12M e −€10M) | Plena: balanço operacional × 8 − arranque − subsídio; gradual: poupança e IVA a subir em linha recta até 2038, taxas inteiras (rampa prudente: mais lenta do que as tabelas dos Anos 3-5 e 6-10 e, no pessimista, do que o gap de mercado; no optimista coincide com ele, e aí o resultado provável é a leitura gradual); sem a dotação de prevenção |
 | **ROI** | **negativo** | Arranque e subsídio não recuperados em 10 anos |
 
 **Cenário 2: REALISTA (60% clubes operacionais)**
@@ -944,10 +944,10 @@ Esta secção detalha três cenários para que os decisores avaliem o risco. Tod
 | **Balanço operacional/ano** | **+€3,2M** | Poupança + IVA + taxas − custos (só em caixa: +€0,8M) |
 | Arranque (central) | €3,7M | — |
 | Subsídio de arranque | €2,8M | 37 clubes licenciados |
-| **Balanço 10 anos** | **+€4M** com captura gradual, **+€19M** com captura plena (só em caixa: −€7M e 0) | Como no cenário 1 |
+| **Balanço 10 anos** | **+€4M** com captura gradual, **+€19M** com captura plena (só em caixa: −€7M e 0) | Como no cenário 1; no optimista a rampa coincide com o gap de mercado (~18% em 10 anos) |
 | **ROI** | **positivo** com poupanças nas duas leituras; só em caixa, negativo com captura gradual e nulo com captura plena | — |
 
-**Sensibilidade à base de custos:** Com a base c alta (€47,5M), as poupanças sobem para €2,5 / 4,6 / 8,4M/ano; com a base c baixa (€2,2M), ficam abaixo de €0,4M/ano em todos os cenários. Mesmo que a captura tirasse a fracção proporcional de todo o gasto actual (base b central, €56M), o que os dados não sustentam, as poupanças seriam de €3,0-9,9M/ano. Com a base c alta, o balanço operacional seria de +€1,9 / +4,6 / +9,2M/ano (a 10 anos, −€0,3 / +11 / +31M com captura gradual e +€10 / +31 / +67M com captura plena); com a base c baixa, de −€0,5 / +0,25 / +1,2M/ano (−€11 / −8 / −5M e −€9 / −4 / +3,5M). O limite inferior é o caso sem poupança de enforcement em caixa (−€0,6 / 0,0 / +€0,8M/ano; a 10 anos, −€12 / −10 / −7M com captura gradual e −€10 / −6 / 0M com captura plena): em caixa, o resultado depende sobretudo dos custos regulatórios, quase todos fixos; com as poupanças, depende sobretudo da base c.
+**Sensibilidade à base de custos:** Com a base c alta (€47,5M), as poupanças sobem para €2,5 / 4,6 / 8,4M/ano; com a base c baixa (€2,2M), ficam abaixo de €0,4M/ano em todos os cenários. Mesmo que a captura tirasse a fracção proporcional de todo o gasto actual (base b central, €56M), o que os dados não sustentam, as poupanças seriam de €3,0-9,9M/ano. Com a base c alta, o balanço operacional seria de +€1,9 / +4,6 / +9,2M/ano (a 10 anos, −€0,3 / +11 / +31M com captura gradual e +€10 / +31 / +67M com captura plena); com a base c baixa, de −€0,5 / +0,25 / +1,2M/ano (−€11 / −8 / −5M e −€9 / −4 / +3,5M). O limite inferior é o caso sem poupança de enforcement em caixa (−€0,6 / 0,0 / +€0,8M/ano; a 10 anos, −€12 / −10 / −7M com captura gradual e −€10 / −6 / 0M com captura plena): em caixa, o resultado depende sobretudo dos custos regulatórios, quase todos fixos; com as poupanças, depende sobretudo da base c. Os casos da base c usam a poupança exacta (captura × base c) e os cenários a arredondada (0,7 / 1,3 / 2,4): a diferença é de ±0,1 a ±0,4M nos totais a 10 anos.
 
 **Hipótese alta de autocultivo (fora dos cenários):** com 30.000 autocultivadores, quatro vezes a proporção uruguaia, os utilizadores legais seriam 46.650 (25,9% dos consumidores), a poupança €3,5M/ano e o balanço operacional ~+€4,4M/ano (a 10 anos, ~+€9,5M com captura gradual e +€29M com captura plena); só em caixa, o mesmo do optimista (+€0,8M/ano), porque o autocultivo não paga IVA nem taxas. Não há dados que a sustentem; a Alemanha, onde as sementes se podem importar livremente da UE, é o caso a acompanhar.
 
@@ -961,7 +961,7 @@ Esta secção detalha três cenários para que os decisores avaliem o risco. Tod
 | **Realista** | 9,6% | +€1,3M (só em caixa: €0,0M) | −€4M / +€5M (só em caixa: −€10M / −€6M) |
 | **Optimista** | 17,6% | +€3,2M (só em caixa: +€0,8M) | +€4M / +€19M (só em caixa: −€7M / 0) |
 
-Sem a dotação de prevenção (€10-15M/ano nos anos 1-2, €20-40M/ano depois). O balanço a 10 anos já inclui o arranque e o subsídio de arranque aos clubes licenciados. Com captura gradual, a poupança e o IVA sobem em linha recta até ao valor do cenário em 2038 (rampa prudente, mais lenta do que o gap de mercado; o resultado provável fica entre as duas leituras) e as taxas contam inteiras; com captura plena, cada cenário tem a sua captura desde 2031.
+Sem a dotação de prevenção (€10-15M/ano nos anos 1-2, €20-40M/ano depois). O balanço a 10 anos já inclui o arranque e o subsídio de arranque aos clubes licenciados. Com captura gradual, a poupança e o IVA sobem em linha recta até ao valor do cenário em 2038 (rampa prudente: mais lenta do que as tabelas dos Anos 3-5 e 6-10 e, no pessimista, do que o gap de mercado; no optimista coincide com ele, e aí o resultado provável é a leitura gradual) e as taxas contam inteiras; com captura plena, cada cenário tem a sua captura desde 2031.
 
 Não atribuímos probabilidades aos cenários nem calculamos um valor "esperado": não há base empírica para o fazer.
 
@@ -986,7 +986,7 @@ Todos os valores acima baseiam-se **exclusivamente no modelo de clubes** sem ven
 | **Poupanças enforcement** | €0,7M/ano | €2,4M/ano | Captura × €13,6M (base c) |
 | **Custos regulatórios** | €1,16M/ano | €1,17M/ano | De baixo para cima, em parte com pressupostos (ver nota) |
 | **Receitas fiscais directas** | €0 impostos específicos; IVA €0,5M/ano | €0 impostos específicos; IVA €1,9M/ano | Clubes cost-recovery; IVA: quotas isentas (leitura dos autores, salvo parecer da AT), entregas de cannabis tributadas (ver capítulo 4) |
-| **Balanço 10 anos** (captura gradual / plena) | −€9M / −€4M (só em caixa: −€12M / −€10M) | +€4M / +€19M (só em caixa: −€7M / 0) | Gradual: poupança e IVA a subir em linha recta até 2038, taxas inteiras (rampa prudente; o resultado provável fica entre as duas leituras); plena: balanço operacional × 8 anos − arranque − subsídio de arranque (já incluído); sem a dotação de prevenção |
+| **Balanço 10 anos** (captura gradual / plena) | −€9M / −€4M (só em caixa: −€12M / −€10M) | +€4M / +€19M (só em caixa: −€7M / 0) | Gradual: poupança e IVA a subir em linha recta até 2038, taxas inteiras (rampa prudente; no pessimista e no realista o resultado provável fica entre as duas leituras, no optimista é a gradual); plena: balanço operacional × 8 anos − arranque − subsídio de arranque (já incluído); sem a dotação de prevenção |
 | **Payback** | não ocorre | com as poupanças de enforcement, nas duas leituras; em caixa, só no limite e com captura plena | — |
 
 **Viabilidade standalone:** A Fase 2 visa os objectivos de redução de danos (produto testado, fim do crime de cultivo para consumo, para os membros e autocultivadores registados (o consumo já é contra-ordenação desde a Lei n.º 55/2023), prevenção obrigatória) independentemente de uma Fase 3. A quota de mercado que consegue deslocar é limitada pela escala (46 clubes) e é um pressuposto a validar.

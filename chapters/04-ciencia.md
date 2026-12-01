@@ -151,7 +151,7 @@ Modelos comerciais (Colorado, Washington, Canadá) geram receitas fiscais signif
 
 ([Ver análise detalhada](#financiamento) e [análise de sensibilidade](#sensitivity-roi))
 
-**Conclusão:** Comparações com receitas fiscais do Colorado/Canadá são irrelevantes para avaliar o modelo português. Com os pressupostos actuais, a regulação fica perto do equilíbrio orçamental (balanço operacional de +€0,1 a +€3,2M/ano, só em caixa de −€0,6 a +€0,8M/ano, sem a dotação de prevenção), que depende, em caixa, da equipa fixa de regulação, por verificar, e, com as poupanças, da base c: é uma política de saúde pública, a decidir pelos objectivos de saúde pública, de direitos, de qualidade do produto e de redução do mercado ilegal, e não por uma expectativa de poupança. Uma análise custo-benefício com dados orçamentais oficiais deve preceder a implementação.
+**Conclusão:** Comparações com receitas fiscais do Colorado/Canadá são irrelevantes para avaliar o modelo português. Com os pressupostos actuais, a regulação fica perto do equilíbrio orçamental (balanço operacional de +€0,1 a +€3,2M/ano, só em caixa de −€0,6 a +€0,8M/ano, sem a dotação de prevenção), que depende, em caixa, da equipa fixa de regulação, por verificar, e do IVA, e, com as poupanças, sobretudo da base c: é uma política de saúde pública, a decidir pelos objectivos de saúde pública, de direitos, de qualidade do produto e de redução do mercado ilegal, e não por uma expectativa de poupança. Uma análise custo-benefício com dados orçamentais oficiais deve preceder a implementação.
 
 ## Comparação de riscos (Lancet 2010) {#comparação-de-riscos-lancet-2010}
 O estudo de David Nutt com 20 drogas e 16 critérios de dano [@nutt2010]:

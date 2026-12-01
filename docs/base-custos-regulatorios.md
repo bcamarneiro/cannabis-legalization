@@ -115,7 +115,7 @@ As poupanças de enforcement e o IVA das entregas são os do capítulo 8 (€0,7
 
 ### 10 anos (2029-2038, mais a preparação de 2028)
 
-Captura plena (cada cenário com a sua captura desde 2031): balanço operacional × 8 − arranque − subsídio de arranque do cenário. Captura gradual (pressuposto: a poupança e o IVA sobem em linha recta de 1/8 do valor do cenário em 2031 até ao valor inteiro em 2038, em média 36/64 = 0,5625; os custos regulatórios e as taxas de licença, anuais e por clube, contam inteiros): 8 × (0,5625 × (poupança + IVA) + taxas − custos) − arranque − subsídio. A rampa é um pressuposto prudente: é mais lenta do que as tabelas dos anos 3-10 do capítulo 8 e, no pessimista, do que a análise do gap de mercado (~5% em 5 anos); só o optimista (~18% em 10 anos) coincide com ela. As duas leituras são os extremos e o resultado provável fica entre elas; a gradual vem primeiro por prudência.
+Captura plena (cada cenário com a sua captura desde 2031): balanço operacional × 8 − arranque − subsídio de arranque do cenário. Captura gradual (pressuposto: a poupança e o IVA sobem em linha recta de 1/8 do valor do cenário em 2031 até ao valor inteiro em 2038, em média 36/64 = 0,5625; os custos regulatórios e as taxas de licença, anuais e por clube, contam inteiros): 8 × (0,5625 × (poupança + IVA) + taxas − custos) − arranque − subsídio. A rampa é um pressuposto prudente: é mais lenta do que as tabelas dos anos 3-10 do capítulo 8 e, no pessimista, do que a análise do gap de mercado (~5% em 5 anos); só o optimista (~18% em 10 anos) coincide com ela. As duas leituras são os extremos; no pessimista e (sem prazo no gap) no realista o resultado provável fica entre elas, no optimista é a gradual; a gradual vem primeiro por prudência.
 
 | | Pessimista | Realista | Optimista |
 | :---- | :---- | :---- | :---- |
@@ -181,5 +181,5 @@ arranque=[2*custo(46,k)+reg_build[k]+pre[k] for k in range(3)]  # 1,97 / 3,66 / 
 # 10 anos (captura plena) = 8*balanço - arranque[1] - subsidio(n)
 # captura gradual: f = sum(range(1,9))/8/8 = 0,5625 (1/8 em 2031 ... 8/8 em 2038); taxas e custos inteiros
 # 10 anos (gradual) = 8*(f*(poupança+IVA) + taxas - custo(n,1)) - arranque[1] - subsidio(n)
-#   -> -8,5 / -3,7 / +4,3 com as poupanças; -11,7 / -9,6 / -6,5 só em caixa (-9 / -4 / +4 e -12 / -10 / -7)
+#   -> -8,5 / -3,8 / +4,3 com as poupanças; -11,7 / -9,6 / -6,5 só em caixa (-9 / -4 / +4 e -12 / -10 / -7)
 ```
