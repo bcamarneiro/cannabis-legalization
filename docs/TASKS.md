@@ -381,7 +381,8 @@ Oito auditores reabriram todas as fontes (ronda 1: 77 fontes mal representadas, 
 - chapters/01-sumario-executivo.md:122 — "sem objecção formal da Comissão Europeia" usa facto fixado, sem citação. Falta: fonte (Lancet 2024 ou imprensa) a confirmar no cap. 05.
 - chapters/01-sumario-executivo.md:125 — "Captura estimada 30-45% mercado ilegal" e "ROI positivo" dependem do cap. 08 (grupos D/E); não verificado aqui.
 - chapters/12-conclusao.md:20 — "pode criar emprego em regiões de baixa densidade (estimativa por fazer, ver capítulo sobre impacto económico)" — a estimativa não existe em nenhum capítulo auditado. Falta: cap. 08 produzir o número ou retirar a referência.
-- chapters/12-conclusao.md:14 — sondagem portuguesa sobre regulação continua por encontrar.
+- chapters/12-conclusao.md:14 — sondagens portuguesas encontradas e citadas (30/11/2026, #65; ver [sondagens.md](sondagens.md)). Por confirmar: o quadro por país da EUDA 2026 (39%) e os itens de opinião do INPG 2022 e do ESS.
+- #67 (afiliações dos revisores): a lista nominal dos oito revisores não está neste repositório (o plano só fala em «oito candidatos» e os contactos não nomeiam pessoas singulares), por isso não se pôde confirmar nem corrigir. Quem a tem deve passá-la a quem verifica, fora do repositório.
 - references.bib — correcções de metadados listadas em bib-A.md (dn2020condenacoes, sicad2018condenacoes, camara2015, parlamento2000lei30, sicad2022, unnews2020, statcan2019youth, lei332018, releaf2023 em ch05/ch16).
 - Transversal — a âncora #o-panorama-português-em-números (ch02) é agora referida de ch03; a âncora #3.5-impacto-no-consumo-juvenil (ch05) continua referida de ch01. Verificado com heading_ids.py check.
 
