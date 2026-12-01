@@ -1,6 +1,6 @@
 # Base de custos de repressão da canábis: fontes publicadas e estimativa de baixo para cima
 
-Nota de trabalho para a issue #64. Não altera os capítulos: diz o que as fontes publicadas permitem estimar e o que mudaria no capítulo 8 se a estimativa fosse adoptada. A decisão fica com o mantenedor. Data: 30-11-2026.
+Nota de trabalho para a issue #64. Diz o que as fontes publicadas permitem estimar. A base c foi adoptada no capítulo 8 e nos capítulos que dele derivam a 01-12-2026. Data: 30-11-2026.
 
 ## Resumo
 
