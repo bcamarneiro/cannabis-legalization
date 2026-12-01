@@ -11,7 +11,7 @@ Nota de trabalho para a bead hal-k0gy (custos regulatórios de €15-20M/ano sem
   - **Só em caixa: −€0,6 / €0,0 / +€0,8M/ano.** As poupanças de enforcement (base c) são custo económico marginal, e não se sabe quanto delas sai do Orçamento do Estado. Em caixa, a poupança fica entre zero e a base c, e esta linha mostra o extremo de zero.
   - **No pior caso plausível** (custos altos, IVA zero, sem poupança em caixa): cerca de **−€1,9M/ano**.
 - **A 10 anos, em caixa e com o subsídio aos clubes: −€12 / −€10 / −€7M com captura gradual e −€10 / −€6 / €0M com captura plena, no centro, e até ~−€25M no pior caso**, contra −€135 a −€151M no capítulo 8 anterior. Com as poupanças de enforcement: −€9 / −€4 / +€4M e −€4 / +€5 / +€19M. A captura gradual sobe em linha recta até ao valor do cenário em 2038 (pressuposto); a plena tem-no desde 2031. No balanço anual, os clubes ficam perto do equilíbrio orçamental.
-- **A dotação de prevenção e tratamento não muda:** €10-15M/ano nos anos 1-2 e €20-40M/ano depois. É uma escolha de política, paga pelo Orçamento do Estado, e continua a ser o que torna a Fase 2 um gasto líquido grande. Também não tem conta de baixo para cima (bead hal-bw5q).
+- **A dotação de prevenção e tratamento** era €10-15M/ano nos anos 1-2 e €20-40M/ano depois, sem conta. Foi refeita de baixo para cima a 01-12-2026 (`docs/base-dotacao-prevencao.md`): ~€5M/ano (€2-11M), paga pelo Orçamento do Estado. É o que torna a Fase 2 um gasto líquido, de ~€2 a ~€5M/ano conforme o cenário e a leitura (no realista, ~€3M com as poupanças e ~€5M só em caixa).
 
 ## Porque é que os €15-20M não aguentam
 
@@ -131,11 +131,11 @@ Sem a dotação de prevenção. O pior caso não tem poupança nem IVA, e as tax
 ## O que muda nos capítulos
 
 **O que se diz:**
-- «A regulação é um custo orçamental líquido» passa a «perto do equilíbrio orçamental», sempre com os números: no balanço anual, +€0,1 a +€3,2M com as poupanças de enforcement e −€0,6 a +€0,8M só em caixa; em caixa e a 10 anos, já com o subsídio de arranque, de −€12 a −€7M com captura gradual e de −€10M a 0 com captura plena, no centro, e até ~−€25M no pior caso, contra −€135 a −€151M (que não o incluem). No balanço anual em caixa, fica perto do equilíbrio (−€0,6 a +€0,8M). Com a dotação de prevenção, a Fase 2 continua a ser um gasto líquido grande, e isso é uma escolha de política, não um custo do modelo.
+- «A regulação é um custo orçamental líquido» passa a «perto do equilíbrio orçamental», sempre com os números: no balanço anual, +€0,1 a +€3,2M com as poupanças de enforcement e −€0,6 a +€0,8M só em caixa; em caixa e a 10 anos, já com o subsídio de arranque, de −€12 a −€7M com captura gradual e de −€10M a 0 com captura plena, no centro, e até ~−€25M no pior caso, contra −€135 a −€151M (que não o incluem). No balanço anual em caixa, fica perto do equilíbrio (−€0,6 a +€0,8M). Com a dotação de prevenção e tratamento (~€5M/ano, refeita depois; `docs/base-dotacao-prevencao.md`), a Fase 2 é um gasto líquido de ~€2 a ~€5M/ano conforme o cenário e a leitura (no realista, ~€3M com as poupanças e ~€5M só em caixa).
 - Mantém-se a conclusão «a justificação do modelo de clubes não é fiscal».
 - O cenário optimista deixa de ser o mais caro por utilizador e passa a ter o melhor balanço.
 - O subsídio de arranque é para os clubes licenciados de cada cenário: €1,35 / 2,1 / 2,8M (€0,9-3,7M), e não €2,3-4,6M para 46. Onde o balanço a 10 anos já o inclui, não se soma outra vez.
-- Junto de cada balanço, escrever «sem a dotação de prevenção (€10-15M/ano nos anos 1-2, €20-40M/ano depois)».
+- Junto de cada balanço, escrever «sem a dotação de prevenção (~€5M/ano, €2-11M)» (valor refeito a 01-12-2026 em `docs/base-dotacao-prevencao.md`).
 - Base c, no cap. 8 (l. 633): dizer que é custo marginal, e não necessariamente caixa.
 
 **Onde se muda** (por `git grep` sobre 79f1933):

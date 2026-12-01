@@ -44,7 +44,7 @@ Quando atacado, usa esta estrutura:
 
 **Resposta curta (30s):**
 
-"Não ignoramos nada. O nosso documento cita os riscos de psicose e cita a dependência: cerca de 9% de quem experimenta cannabis desenvolve dependência ao longo da vida, mais entre quem consome com frequência [@anthony1994; @lopezquintero2011; @leung2020]. Levamos a ciência a sério — toda ela. E é por isso que propomos limites de THC, escalonamento por idade (ver capítulo 8) e €20-40M/ano para tratamento ([ver financiamento](#financiamento)). A proibição não oferece nenhuma destas protecções."
+"Não ignoramos nada. O nosso documento cita os riscos de psicose e cita a dependência: cerca de 9% de quem experimenta cannabis desenvolve dependência ao longo da vida, mais entre quem consome com frequência [@anthony1994; @lopezquintero2011; @leung2020]. Levamos a ciência a sério — toda ela. E é por isso que propomos limites de THC, escalonamento por idade (ver capítulo 8) e uma linha dedicada do Orçamento do Estado para prevenção e tratamento, com conta de baixo para cima (~€5M/ano; [ver financiamento](#financiamento)). A proibição não oferece nenhuma destas protecções."
 
 **Resposta desenvolvida (2min):**
 
@@ -58,7 +58,7 @@ Levamos isto tão a sério que a nossa proposta inclui:
 
 * **Escalonamento por idade:** clubes a partir dos 18 anos, com restrições até aos 20; venda comercial, se vier a existir na fase 3, só a partir dos 21 (ver capítulo 8)
 * Limite de THC de **10% (e 30 g/mês) para jovens adultos (18-20 anos)** — modelo alemão dos clubes de cultivo [@bundesministerium2024]
-* **€20-40M/ano** obrigatoriamente para tratamento e prevenção, via Orçamento do Estado ([ver financiamento](#financiamento))
+* **~€5M/ano** (€2-11M) obrigatoriamente para tratamento e prevenção, via Orçamento do Estado, com a conta à vista ([ver financiamento](#financiamento))
 * Rotulagem obrigatória de potência e avisos de saúde
 * Oficial de prevenção em cada clube com encaminhamento proactivo
 
@@ -314,7 +314,7 @@ Na Alemanha, o relatório intercalar oficial encomendado pelo Ministério da Sa�
 
 O que a Alemanha mostra com mais clareza é outra coisa: na Baviera, os crimes relacionados com cannabis caíram cerca de **56%** em 2024, sobretudo porque posse e consumo deixaram de ser crime; a SPIEGEL refere ainda cerca de **100.000 processos penais evitados** (a fonte secundária não indica o âmbito geográfico) [@businesscannabis2025a]. Isto é poupança de recursos policiais e judiciais, não prova de menos tráfico.
 
-Posso concordar que devemos investir mais em prevenção e tratamento — é por isso que propomos **€20-40M/ano** dedicados a esse fim ([ver financiamento](#financiamento)). Mas dizer que não há qualquer prova de que a legalização reduz o mercado ilegal é ignorar o caso canadiano; dizer que a prova é definitiva é ignorar o alemão."
+Posso concordar que devemos investir mais em prevenção e tratamento — é por isso que propomos uma linha orçamental dedicada a esse fim, e dizemos quanto custa: ~€5M/ano para tratamento, informação e um programa escolar ([ver financiamento](#financiamento)). Mas dizer que não há qualquer prova de que a legalização reduz o mercado ilegal é ignorar o caso canadiano; dizer que a prova é definitiva é ignorar o alemão."
 
 **Dados de suporte:**
 
@@ -412,7 +412,7 @@ Há ainda uma diferença jurídica: em Espanha, as comunidades autónomas que te
 
 O que a regulação muda é o mecanismo: um vendedor licenciado perde a licença se vender a menores. Um traficante não se importa com a idade do cliente. Aliás, em Portugal, onde o consumo é descriminalizado mas a oferta continua proibida, o consumo de risco entre jovens de 15-34 anos manteve-se em 1,3% entre 2012 e 2022, embora a dependência entre os consumidores desse grupo tenha passado de 24% para 29% [@carapinha2024icad].
 
-A proibição da oferta não o fez descer. A nossa proposta inclui escalonamento por idade (clubes a partir dos 18 com THC máximo de 10% e 30 g/mês até aos 20; venda comercial, se vier a existir, só a partir dos 21 — ver capítulo 8), e €20-40M/ano obrigatoriamente destinados a prevenção e tratamento ([ver financiamento](#financiamento)). São instrumentos concretos de protecção dos jovens, cujo efeito terá de ser medido — a proibição, por si só, não os oferece."
+A proibição da oferta não o fez descer. A nossa proposta inclui escalonamento por idade (clubes a partir dos 18 com THC máximo de 10% e 30 g/mês até aos 20; venda comercial, se vier a existir, só a partir dos 21 — ver capítulo 8), e uma dotação obrigatória para prevenção e tratamento (~€5M/ano; [ver financiamento](#financiamento)). São instrumentos concretos de protecção dos jovens, cujo efeito terá de ser medido — a proibição, por si só, não os oferece."
 
 **Dados de suporte:**
 
@@ -545,17 +545,18 @@ As iniciativas parlamentares para legalizar o uso adulto existem pelo menos desd
 
 **Resposta curta (30s):**
 
-"Concordo completamente. Por isso propomos **€20-40 milhões/ano** dedicados a prevenção e tratamento, com linha orçamental própria no Orçamento do Estado ([ver faseamento](#financiamento)): €10-15M/ano nos dois primeiros anos, €20-40M/ano depois, condicionados à avaliação. Sejamos claros sobre a origem do dinheiro: vem do OE. Com os nossos pressupostos, as poupanças de enforcement, mesmo somadas ao IVA das entregas, só chegam, no centro, para os custos regulatórios (~€1,2M/ano; €0,7-1,9M/ano; com os custos altos, e contando as poupanças, o pessimista fica em −€0,6M/ano), quanto mais para a prevenção. O que a regulação acrescenta não é dinheiro novo — é a obrigação legal de o gastar em prevenção, que a proibição nunca criou."
+"Concordo completamente. Por isso propomos uma linha orçamental própria no Orçamento do Estado para prevenção e tratamento, com a conta feita de baixo para cima: **~€5 milhões/ano** (entre €2M e €11M): cerca de €2,4M é despesa que a regulação causa (tratamento de quem os clubes encaminham, informação, investigação, formação) e cerca de €2,2M um programa de prevenção dado uma vez a cada aluno do 3.º ciclo, condicionados à avaliação ([ver faseamento](#financiamento)). Quem quiser prevenção todos os anos em todas as escolas, do 7.º ao 12.º ano, tem de somar ~€12M/ano: é política de prevenção geral, que se justifica por si, não custo da regulação. Sejamos claros sobre a origem do dinheiro: vem do OE. Com os nossos pressupostos, as poupanças de enforcement, mesmo somadas ao IVA das entregas, só chegam, no centro, para os custos regulatórios (~€1,2M/ano; €0,7-1,9M/ano; com os custos altos, e contando as poupanças, o pessimista fica em −€0,6M/ano), quanto mais para a prevenção. O que a regulação acrescenta não é dinheiro novo — é a obrigação legal de o gastar em prevenção, que a proibição nunca criou."
 
 **Resposta desenvolvida (2min):**
 
 "Estamos de acordo na importância da prevenção. A questão é como financiá-la de forma sustentável. Actualmente, a prevenção e o tratamento competem com hospitais, escolas e pensões pelo Orçamento de Estado. E os serviços de saúde mental e tratamento de dependências têm historicamente um financiamento limitado face às necessidades.
 
-A nossa proposta não resolve essa concorrência — torna-a explícita: **€20-40 milhões/ano** para prevenção, tratamento e investigação, em linha orçamental dedicada do Orçamento do Estado ([ver detalhes](#financiamento)). Começa com €10-15M/ano (Anos 1-2, licenciamento nacional) e passa a €20-40M/ano a partir do Ano 3, se a avaliação prevista no cronograma (ver capítulo 11) o justificar. Não contamos com poupanças de enforcement para a financiar: com os pressupostos do capítulo 8, essas poupanças (€0,7-2,4M/ano conforme a captura), mesmo somadas ao IVA das entregas (€0,5-1,9M/ano), só cobrem, no centro, os custos regulatórios (~€1,2M/ano; €0,7-1,9M/ano; ver [docs/base-custos-regulatorios.md](../docs/base-custos-regulatorios.md); com os custos altos, e contando as poupanças, o pessimista fica em −€0,6M/ano) e deixam um balanço operacional de +€0,1 a +€3,2M/ano (só em caixa, de −€0,6 a +€0,8M/ano), muito abaixo da dotação; o modelo de clubes fica perto do equilíbrio orçamental, sem a dotação de prevenção. **Crítico:** Se os clubes falharem, o enforcement mantém-se com os custos actuais e o Estado perde o arranque do licenciamento e da supervisão (€2,0-6,4M em 2028-2030) e o subsídio aos clubes licenciados (€0,9-3,7M); o período de avaliação existe para detectar isso cedo e suspender novas licenças.
+A nossa proposta não resolve essa concorrência — torna-a explícita: **~€5 milhões/ano** (entre €2M e €11M) para prevenção, tratamento e investigação, em linha orçamental dedicada do Orçamento do Estado ([ver detalhes](#financiamento)), com a conta à vista: os preços são pressupostos nossos e podem ser trocados linha a linha. A continuação depende da avaliação prevista no cronograma (ver capítulo 11). Não contamos com poupanças de enforcement para a financiar: com os pressupostos do capítulo 8, essas poupanças (€0,7-2,4M/ano conforme a captura), mesmo somadas ao IVA das entregas (€0,5-1,9M/ano), só cobrem, no centro, os custos regulatórios (~€1,2M/ano; €0,7-1,9M/ano; ver [docs/base-custos-regulatorios.md](../docs/base-custos-regulatorios.md); com os custos altos, e contando as poupanças, o pessimista fica em −€0,6M/ano) e deixam um balanço operacional de +€0,1 a +€3,2M/ano (só em caixa, de −€0,6 a +€0,8M/ano), abaixo da dotação no centro; o modelo de clubes fica perto do equilíbrio orçamental, sem a dotação de prevenção. **Crítico:** Se os clubes falharem, o enforcement mantém-se com os custos actuais e o Estado perde o arranque do licenciamento e da supervisão (€2,0-6,4M em 2028-2030) e o subsídio aos clubes licenciados (€0,9-3,7M); o período de avaliação existe para detectar isso cedo e suspender novas licenças.
 
 Propomos afetar estes fundos a:
-* Reforço do ICAD (tratamento de dependências)
-* Programas de prevenção nas escolas
+* Reforço do ICAD (tratamento de quem os clubes encaminham)
+* Um programa de prevenção dado uma vez a cada aluno do 3.º ciclo
+* Informação pública
 * Investigação científica sobre riscos e benefícios
 * Formação de profissionais de saúde
 * (A fiscalização dos clubes e o controlo de qualidade entram nos custos regulatórios do capítulo 8, não nesta dotação)
@@ -565,7 +566,7 @@ Prevenção e regulação não são opostos — são complementares. A regulaç�
 **Dados de suporte:**
 
 * Custos actuais de enforcement estimados em €30-98M/ano (valor central ~€56M), dos quais a captura pelos clubes pode tirar €2-48M (valor central €13,6M); poupanças de €0,7M / €1,3M / €2,4M por ano para capturas de 5,3% / 9,6% / 17,6%, e IVA das entregas de €0,5M / €1,1M / €1,9M, contra custos regulatórios de ~€1,2M por ano nos três cenários (€0,7-1,9M entre o baixo e o alto; ver [docs/base-custos-regulatorios.md](../docs/base-custos-regulatorios.md)) — balanço operacional de +€0,1M / +€1,3M / +€3,2M/ano (só em caixa, −€0,6M / 0,0 / +€0,8M), sem a dotação de prevenção; estimativa própria dos autores, a partir de fontes publicadas mas sem dados orçamentais oficiais por substância ([ver método no capítulo de financiamento](#financiamento))
-* Proposta faseada: €10-15M/ano nos Anos 1-2 → €20-40M/ano a partir do Ano 3, sempre via Orçamento do Estado, condicionada à avaliação
+* Proposta: ~€5M/ano (€2-11M), sempre via Orçamento do Estado, condicionada à avaliação; até 01-12-2026 o documento propunha €10-15M/ano nos anos 1-2 e €20-40M/ano depois, valores que vinham de uma parte das poupanças de enforcement então estimadas e ficaram sem base quando estas foram revistas
 * Risco limitado: a 10 anos, já com o arranque (€2,0-6,4M) e o subsídio de arranque aos clubes licenciados (€1,35 / 2,1 / 2,8M), o balanço vai, com as poupanças de enforcement, de −€9M a +€4M com [captura gradual](#sensitivity-roi) e de −€4M a +€19M com captura plena, e só em caixa de −€12M a −€7M e de −€10M a 0, até ~−€25M no pior caso, sem a dotação de prevenção (ver capítulo 8); em caixa, depende da equipa fixa de regulação, por verificar, e do IVA; com as poupanças, sobretudo da base c; o cenário optimista tem o melhor balanço, porque os custos regulatórios são quase todos fixos; se os clubes falharem, o enforcement mantém-se com os custos actuais
 * Consumo de risco jovens 15-34 anos (consumo descriminalizado, oferta proibida): 1,3%, estável entre 2012 e 2022; dependência entre os consumidores: 24% para 29% [@carapinha2024icad]
 * Modelo actual: prevenção compete com hospitais/escolas/pensões por Orçamento de Estado, sem dotação obrigatória

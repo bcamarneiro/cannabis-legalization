@@ -106,7 +106,7 @@ O cultivo indoor, dominante em vários mercados legais e presente na produção 
 
 * **Verificação de idade:** o mercado ilegal não pede identificação
 * **Limites de potência:** THC máximo 10% para 18-20 anos (modelo alemão [@bundesgesundheit2024cannabis])
-* **Programas de prevenção financiados:** €20-40M/ano via Orçamento do Estado, como decisão política — não financiados por poupanças de enforcement, que, com o IVA das entregas, nos cenários do capítulo 8 chegam, no centro, para os custos regulatórios (~€1,2M/ano; €0,7-1,9M/ano; com os custos altos, e contando as poupanças, o pessimista fica em −€0,6M/ano) ([ver financiamento](#financiamento))
+* **Programas de prevenção financiados:** ~€5M/ano (€2-11M) via Orçamento do Estado, com conta de baixo para cima no capítulo 8 — não financiados por poupanças de enforcement, que, com o IVA das entregas, nos cenários do capítulo 8 chegam, no centro, para os custos regulatórios (~€1,2M/ano; €0,7-1,9M/ano; com os custos altos, e contando as poupanças, o pessimista fica em −€0,6M/ano) ([ver financiamento](#financiamento))
 * **Monitorização e investigação:** dados administrativos dos clubes sobre padrões de consumo, complementares aos inquéritos populacionais
 
 **3. Redução de custos sociais:**
@@ -145,7 +145,7 @@ A política portuguesa de drogas assenta na **redução de danos** (Lei 30/2000)
 - **Reduzir danos:** produtos testados em vez de produtos de composição desconhecida, por vezes adulterados com canabinóides sintéticos potentes [@euda2025nps]
 - **Reduzir processos administrativos:** 75% dos processos CDT envolviam apenas cannabis em 2021 (83% em 2018) [@icad2024anexo; @sicad2021relatorio]
 - **Controlar potência:** THC rotulado vs. produto ilegal não rotulado; a resina apreendida na UE tem em média 24,8% THC (2022) [@euda2024cannabis]
-- **Financiar prevenção e tratamento:** €20-40M/ano do Orçamento do Estado, com linha orçamental dedicada e obrigatória (não financiados por poupanças de enforcement)
+- **Financiar prevenção e tratamento:** ~€5M/ano do Orçamento do Estado, com linha orçamental dedicada e obrigatória (não financiados por poupanças de enforcement)
 - **Retirar rendimento ao crime:** mercado ilegal estimado em 36-58 toneladas/ano [@ribeiro2024economic]
 
 **Princípio central:** A proibição não eliminou o consumo e retira ao Estado o controlo sobre o produto.
