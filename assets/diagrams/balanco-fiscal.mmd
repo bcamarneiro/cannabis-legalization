@@ -1,9 +1,9 @@
 flowchart TB
     subgraph F2["Fase 2 · clubes sem fins lucrativos e autocultivo (valores assumidos)"]
         direction LR
-        S["Poupança de enforcement<br/>€0,7-2,4 M/ano<br/>(5-18 % dos consumidores no circuito legal)"] --> B["Balanço operacional<br/>−€13,8 a −€15,7 M/ano<br/>(custo líquido em todos os cenários)"]
+        S["Poupança de enforcement<br/>€0,7-2,4 M/ano<br/>(5-18 % dos consumidores no circuito legal;<br/>custo evitado, não é caixa)"] --> B["Balanço operacional<br/>+€0,1 a +€3,2 M/ano (só em caixa: −€0,6 a +€0,8 M/ano)<br/>(com as taxas de licença; perto do equilíbrio,<br/>sem a dotação de prevenção)"]
         V["IVA das entregas aos membros<br/>€0,5-1,9 M/ano<br/>(quotas isentas, leitura dos autores)"] --> B
-        C["Custos regulatórios<br/>€15-20 M/ano<br/>(pressuposto por verificar)"] --> B
+        C["Custos regulatórios<br/>€0,7-1,9 M/ano<br/>(estimativa de baixo para cima)"] --> B
         P["Prevenção e tratamento<br/>€20-40 M/ano<br/>pagos pelo Orçamento do Estado"]
     end
     subgraph F3["Fase 3 · venda comercial (condicional e especulativa)"]
@@ -12,8 +12,6 @@ flowchart TB
     F2 -. "só se a Fase 3 avançar" .-> F3
 
     classDef base fill:#e7f0fa,stroke:#1c5d99,color:#10243a
-    classDef neg fill:#fbe9e7,stroke:#a33a2a,color:#3a1009
     classDef cond fill:#fff6dc,stroke:#a07800,color:#3a2e00,stroke-dasharray:5 3
-    class S,V,C,P base
-    class B neg
+    class S,V,C,P,B base
     class T cond

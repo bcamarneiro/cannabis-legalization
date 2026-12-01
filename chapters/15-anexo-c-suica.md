@@ -116,7 +116,7 @@ Os relatórios comparativos do BAG (Dezembro de 2024 e Janeiro de 2026) registam
 
 ### Transição Pilotos → Legalização Nacional {#transição-pilotos-legalização-nacional}
 
-Em **29 de Agosto de 2025**, a Comissão de Segurança Social e Saúde do Conselho Nacional (SGK-N) — não o governo — abriu consulta pública sobre o anteprojecto da **Lei Federal sobre Produtos de Cannabis** (Cannabisproduktegesetz, CanPG), até **1 de Dezembro de 2025** [@parlament2025canpg]. O anteprojecto, aprovado pela comissão em meados de Fevereiro de 2025, concretiza a iniciativa parlamentar Siegenthaler 20.473 ("Regulação do mercado de cannabis para melhor protecção dos jovens e dos consumidores"), apresentada em 2020 e aprovada pelas comissões de ambas as câmaras em 2021 — ou seja, o processo legislativo é anterior aos pilotos e decorreu em paralelo com eles. Os resultados da consulta foram divididos: a maioria dos cantões rejeitou o anteprojecto na forma proposta, enquanto cidades e organizações de prevenção o apoiaram. Na sessão de 6 a 8 de Maio de 2026 (comunicado de 8 de Maio) a comissão decidiu, por 16 votos contra 8, prosseguir os trabalhos e devolver o texto à subcomissão para revisão (protecção de menores, custos de execução para os cantões, venda online), rejeitando a suspensão até ao fim dos pilotos [@parlament2026canpg].
+Em **29 de Agosto de 2025** (data do comunicado), a Comissão de Segurança Social e Saúde do Conselho Nacional (SGK-N) — não o governo — pôs em consulta pública o anteprojecto da **Lei Federal sobre Produtos de Cannabis** (Cannabisproduktegesetz, CanPG), até **1 de Dezembro de 2025** [@parlament2025canpg]. O anteprojecto, aprovado pela comissão em meados de Fevereiro de 2025, concretiza a iniciativa parlamentar Siegenthaler 20.473 ("Regulação do mercado de cannabis para melhor protecção dos jovens e dos consumidores"), apresentada em 2020 — ou seja, o processo legislativo é anterior aos pilotos e decorreu em paralelo com eles. Os resultados da consulta foram divididos: a maioria dos cantões rejeitou o anteprojecto na forma proposta, enquanto cidades e organizações de prevenção o apoiaram. Na sessão de 6 a 8 de Maio de 2026 (comunicado de 8 de Maio) a comissão decidiu prosseguir os trabalhos e devolver o texto à subcomissão para revisão (protecção de menores, custos de execução para os cantões, venda online) [@parlament2026canpg].
 
 ### Proposta Legislativa Principal {#proposta-legislativa-principal}
 
@@ -136,7 +136,7 @@ O anteprojecto não fixa, no comunicado, taxas de imposto nem número de plantas
 
 | Aspecto | Suíça (2023-2025) | Portugal (Proposta 2026) |
 | :---- | :---- | :---- |
-| **Approach inicial** | Pilotos científicos autorizados pelo BAG, em 7 ensaios | Pilotos nacionais + expansão faseada |
+| **Approach inicial** | Pilotos científicos autorizados pelo BAG, em 7 ensaios | Licenciamento nacional de clubes a partir de 2029, com avaliação em 2029-2032 (sem pilotos recreativos; ver cap. 11) |
 | **Participantes** | Residentes no cantão, consumidores prévios (~10.400 em Jun 2025) | Aberto a todos os adultos (18-20 com limite THC 10%) |
 | **Idade mínima** | 18+ (sem restrição de THC por idade) | 18+ (10% THC), 21+ (sem limite) |
 | **Modelos distribuição** | Farmácias, lojas sem fins lucrativos, lojas com fins lucrativos simulados, *social clubs* (só Zurique), DIZ | Clubes sociais não-comerciais como canal primário |
@@ -206,7 +206,7 @@ Comparar resultados no período de avaliação (2029-2032) para informar a expan
 
 **Suíça:** a iniciativa parlamentar 20.473 é de 2020, anterior aos pilotos (2023); o anteprojecto foi aprovado pela comissão em Fevereiro de 2025 e posto em consulta em Agosto de 2025 [@parlament2025canpg]. O processo legislativo avançou em paralelo com os ensaios, não depois deles; os dados dos ensaios alimentam a deliberação.
 
-**Portugal:** a proposta prevê 2029-2032 como período de avaliação (Fase 2: clubes; ver cap. 11) antes de qualquer decisão sobre a Fase 3 (venda comercial). **Importante:** comunicar que o **modelo de clubes é a própria fase de avaliação** — licenciamento nacional desde o primeiro dia, com monitorização durante 2-3 anos antes de qualquer decisão sobre venda comercial, e com possibilidade de reversão se os resultados forem negativos.
+**Portugal:** a proposta prevê 2029-2032 como período de avaliação (Fase 2: clubes; ver cap. 11) antes de qualquer decisão sobre a Fase 3 (venda comercial). **Importante:** comunicar que o **modelo de clubes é a própria fase de avaliação** — licenciamento nacional desde o primeiro dia, com monitorização durante 2-3 anos antes de qualquer decisão sobre venda comercial, e com suspensão de novas licenças se os indicadores de dano ultrapassarem o limiar (regra de recuo, cap. 11).
 
 ## Obstáculos Suíços vs Obstáculos Portugueses {#obstáculos-suíços-vs-obstáculos-portugueses}
 

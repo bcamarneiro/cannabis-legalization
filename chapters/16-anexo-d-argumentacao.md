@@ -10,7 +10,7 @@ Este manual organiza os principais contra-argumentos que enfrentarão em debate,
 2. **Responder com evidência científica e dados internacionais**
 3. **Reforçar que a proposta inclui salvaguardas** (controlo de qualidade, verificação de idade, prevenção)
 
-**Princípio orientador:** A descriminalização portuguesa não produziu aumentos importantes do consumo [@hughes2010portugal] e, nos países que legalizaram, o consumo juvenil não disparou, embora o consumo no último ano entre maiores de 16 anos tenha subido no Canadá (22% em 2018, 26% em 2024 [@healthcanada2024]; ver capítulo 5); a proibição, por seu lado, elimina a possibilidade de controlo de qualidade, de idade e de informação. A regulação permite proteger quem consome e reduzir danos sociais, mas não é isenta de riscos — e este guia deve reconhecê-los.
+**Princípio orientador:** A descriminalização portuguesa não produziu aumentos importantes do consumo segundo a avaliação académica de 2010 [@hughes2010portugal] (a prevalência ao longo da vida, aos 15-64 anos, passou de 7,6% em 2001 para 11,7% em 2007, desceu para 9,4% em 2012 e foi de 12,2% em 2022; ver capítulo 2) e, nos países que legalizaram, o consumo juvenil não disparou, embora o consumo no último ano entre maiores de 16 anos tenha subido no Canadá (22% em 2018, 26% em 2024 [@healthcanada2024]; ver capítulo 5); a proibição, por seu lado, elimina a possibilidade de controlo de qualidade, de idade e de informação. A regulação permite proteger quem consome e reduzir danos sociais, mas não é isenta de riscos — e este guia deve reconhecê-los.
 
 ## Táctica Geral de Debate {#táctica-geral-de-debate}
 
@@ -83,7 +83,7 @@ Sabe o que o mercado negro oferece? Nenhuma destas protecções. Produto de pot�
 
 Evidência indirecta sobre o efeito da legalização: um estudo da Universidade do Colorado com mais de 4.000 gémeos (Colorado e Minnesota) não encontrou mudanças no uso de outras drogas ilícitas após a legalização em adultos e não analisou adolescentes [@colorado2023]; a mesma equipa, num estudo anterior com gémeos adultos (24-47 anos), estimou um consumo de cannabis cerca de 20% mais frequente atribuível à legalização [@zellers2023addiction]. São estudos sobre adultos e não testam a hipótese da 'porta de entrada' em si.
 
-Em Portugal, cerca de 10% da população (15-74 anos) já experimentou cannabis [@sicad2022], e a grande maioria nunca consome drogas mais pesadas. O que a evidência mostra é que o risco depende sobretudo do contexto: problemas familiares, trauma, exclusão social, vulnerabilidade prévia. Proibir cannabis não actua sobre esses factores. A regulação permite intervir neles através de Oficiais de Prevenção, screening e referenciação para apoio."
+Em Portugal, cerca de 10,5% da população (15-74 anos) já experimentou cannabis [@sicad2022], e a grande maioria nunca consome drogas mais pesadas. O que a evidência mostra é que o risco depende sobretudo do contexto: problemas familiares, trauma, exclusão social, vulnerabilidade prévia. Proibir cannabis não actua sobre esses factores. A regulação permite intervir neles através de Oficiais de Prevenção, screening e referenciação para apoio."
 
 **Dados de suporte:**
 
@@ -108,16 +108,16 @@ Em Portugal, cerca de 10% da população (15-74 anos) já experimentou cannabis 
 * **Espasticidade na esclerose múltipla:** O Sativex (THC+CBD 1:1) está aprovado em vários países europeus apenas para esta indicação; no Canadá, com licença condicional, também para dor neuropática da esclerose múltipla e dor oncológica [@nabiximols2024; @jazzpharma2024sativex]; o THC é um dos dois componentes activos
 * **Náuseas e vómitos oncológicos:** Dronabinol (THC sintético) aprovado pela FDA em **1985** [@ncbi2024dronabinol]
 * **Estimulação do apetite (HIV/cancro):** THC é o composto activo, com aprovação FDA posterior para anorexia associada a VIH/SIDA [@ncbi2024dronabinol]
-* **Insónias (evidência limitada e contraditória):** Revisão sistemática de **poucos estudos** (cinco, de baixa qualidade e com amostras pequenas) sugere que canabinóides podem melhorar o sono a curto prazo, mas a evidência é fraca [@bhagavan2020insomnia]. **CONTUDO:** Uma revisão recente (2025) de 102 estudos observacionais associa o **uso recreativo actual de cannabis a PIOR qualidade do sono** e mais sintomas de insónia, embora possa estar afectada por enviesamento e não se observe associação nos 19 estudos experimentais [@sciencedirect2025sleep]. **Risco dependência:** cerca de 33% (IC 22-44%) dos jovens com consumo regular (semanal ou diário) desenvolvem dependência de cannabis [@leung2020], e uso crónico cria tolerância (efeito diminui com o tempo). **Conclusão:** Evidência para uso crónico é fraca; uso a curto prazo pode ajudar, mas risco dependência + tolerância não justificam recomendação generalizada
+* **Insónias (evidência limitada e contraditória):** Revisão sistemática de **poucos estudos** (cinco, de baixa qualidade e com amostras pequenas) sugere que canabinóides podem melhorar o sono a curto prazo, mas a evidência é fraca [@bhagavan2020insomnia]. **CONTUDO:** Uma revisão recente (2025) de 102 estudos observacionais associa o **uso recreativo actual de cannabis a PIOR qualidade do sono** e mais sintomas de insónia, embora possa estar afectada por enviesamento e não se observe associação nos 19 estudos experimentais [@sciencedirect2025sleep]. **Risco dependência:** cerca de 33% (IC 22-44%) dos utilizadores com consumo regular (semanal ou diário) desenvolvem dependência de cannabis [@leung2020], e uso crónico cria tolerância (efeito diminui com o tempo). **Conclusão:** Evidência para uso crónico é fraca; uso a curto prazo pode ajudar, mas risco dependência + tolerância não justificam recomendação generalizada
 
-**Umbrella review BMJ (2023):** Revisão abrangente de benefícios e danos. Encontra eficácia de medicamentos à base de canábis na dor crónica, na espasticidade da esclerose múltipla, na doença inflamatória intestinal e em cuidados paliativos, e do CBD na epilepsia, mas com má tolerabilidade e eventos adversos. A mesma revisão reúne evidência convincente de danos — psicose (OR 1,71), acidentes de viação (OR 1,27), baixo peso à nascença — e recomenda evitar o consumo na adolescência e no início da idade adulta, em pessoas com ou propensas a perturbação mental, na gravidez e antes de conduzir [@solmi2023bmj]. Meta-análise BMC Medicine (2022): CBD eficaz na epilepsia e (moderada) no parkinsonismo; dronabinol com evidência moderada em dor crónica, apetite e Tourette; nabiximols em dor, espasticidade e sono; para a maioria dos restantes efeitos a evidência é de qualidade baixa ou muito baixa [@hauser2022bmc].
+**Umbrella review BMJ (2023):** Revisão abrangente de benefícios e danos. Encontra eficácia de medicamentos à base de canábis na dor crónica, na espasticidade da esclerose múltipla, na doença inflamatória intestinal e em cuidados paliativos, e do CBD na epilepsia, mas com má tolerabilidade e eventos adversos. A mesma revisão reúne evidência de danos — baixo peso à nascença (convincente só com estimativas não ajustadas), psicose em adolescentes (OR 1,71, muito sugestiva na análise principal, convincente só nas coortes), acidentes de viação (OR 1,27, convincente só em análises de sensibilidade) — e recomenda evitar o consumo na adolescência e no início da idade adulta, em pessoas com ou propensas a perturbação mental, na gravidez e antes de conduzir [@solmi2023bmj]. Meta-análise BMC Medicine (2022): CBD eficaz na epilepsia e (moderada) no parkinsonismo; dronabinol com evidência moderada em dor crónica, apetite e Tourette; nabiximols em dor, espasticidade e sono; para a maioria dos restantes efeitos a evidência é de qualidade baixa ou muito baixa [@hauser2022bmc].
 
 **O problema português — acesso interno limitado:**
 
 * Em 2023, Portugal **exportou 99,85% das quantidades vendidas**: 11.973 kg exportados vs. apenas **17 kg vendidos localmente** [@cannabislaw2024export; @cannabisesaude2024portugal; @infarmed2024]
-* **79.883 kg exportados em 2025** (31.188 kg em 2024; 66.305 kg só no 1.º semestre de 2026) [@infarmed2026atividade] — um dos maiores exportadores mundiais, apontado pela imprensa especializada, a partir dos dados de exportação publicados pelo Infarmed, como 2.º a seguir ao Canadá; não existe um ranking internacional oficial [@eco2024; @cannareporter2024]
+* **79.883 kg exportados em 2025** (31.188 kg em 2024; 66.305 kg só no 1.º semestre de 2026) [@infarmed2026atividade] — um dos maiores exportadores mundiais, apontado pela imprensa especializada, em 2024 e a partir dos dados de exportação publicados pelo Infarmed, como 2.º a seguir ao Canadá; não existe um ranking internacional oficial [@eco2024; @cannareporter2024]
 * **7.023 embalagens de produtos autorizados prescritas em 2025** (1.157 em 2023; 4.143 em 2024; 5.413 no 1.º semestre de 2026): o acesso cresce, mas a par das exportações; o Infarmed não publica o número de doentes [@infarmed2026atividade]
-* **Custo elevado:** ~€150 por 15 g de flor, **em regra sem comparticipação** (159 embalagens comparticipadas nas farmácias em 2025, 7 delas de flor) [@euronews2024; @infarmed2026dispensasns]
+* **Custo elevado:** ~€150 por 15 g de flor (preço reportado em 2024), **em regra sem comparticipação** (159 embalagens comparticipadas nas farmácias em 2025, 7 delas de flor) [@euronews2024; @infarmed2026dispensasns]
 * Prescrição **só após falha de tratamentos convencionais** [@lei332018]
 * Limitado a **7 indicações específicas** (Deliberação n.º 11/CD/2019 do Infarmed) [@publico2019indicacoes]: espasticidade (esclerose múltipla ou lesão medular), náuseas e vómitos, estimulação do apetite em cuidados paliativos, dor crónica (oncológica ou do sistema nervoso), epilepsias graves infantis, glaucoma resistente ao tratamento, Tourette
 
@@ -132,7 +132,7 @@ Em Portugal, cerca de 10% da população (15-74 anos) já experimentou cannabis 
 * Portugal 2025: 79.883 kg exportados (+156% face a 2024) [@infarmed2026atividade]
 * 7.023 embalagens de produtos autorizados prescritas em 2025 (1.157 em 2023) [@infarmed2026atividade]
 * Lei 33/2018: prescrição só após falha de convencionais [@lei332018]; Deliberação 11/CD/2019 do Infarmed: 7 indicações [@publico2019indicacoes]
-* Umbrella review BMJ 2023 + meta-análise BMC Medicine 2022: evidência para canabinóides em indicações específicas (sobretudo CBD na epilepsia; dor crónica e espasticidade com evidência moderada), de qualidade variável e com má tolerabilidade; evidência convincente de danos (psicose, acidentes) e recomendação de evitar o consumo na adolescência [@solmi2023bmj; @hauser2022bmc]
+* Umbrella review BMJ 2023 + meta-análise BMC Medicine 2022: evidência para canabinóides em indicações específicas (sobretudo CBD na epilepsia; dor crónica e espasticidade com evidência moderada), de qualidade variável e com má tolerabilidade; evidência de danos (baixo peso à nascença, psicose em adolescentes, acidentes de viação) e recomendação de evitar o consumo na adolescência [@solmi2023bmj; @hauser2022bmc]
 * **Princípio:** CBD e THC têm aplicações terapêuticas distintas; 'CBD é suficiente' ignora indicações com evidência moderada para o THC
 
 ### "A comparticipação vai custar muito ao SNS" {#a-comparticipação-vai-custar-muito-ao-sns}
@@ -151,7 +151,7 @@ Em Portugal, cerca de 10% da população (15-74 anos) já experimentou cannabis 
 * **Segurança superior:** O risco de morte por toxicidade directa da cannabis é **negligenciável (não nulo)**: um caso em 3.455 mortes com canabinóides detectados em Inglaterra; pode contribuir indirectamente, por exemplo em trauma ou doença cardíaca; a evidência é insuficiente para excluir casos raros [@rock2022deaths; @ncbi2017deaths]. Os opiáceos, pelo contrário, têm toxicidade letal em sobredosagem
 * **Redução de custos com emergências:** Hipótese (não quantificada): risco de overdose fatal negligenciável = potencialmente menos internamentos e custos com reversão de overdoses
 
-**2. Realidade portuguesa que não podemos ignorar (ICAD 2021):**
+**2. Realidade portuguesa que não podemos ignorar (inquérito online do SICAD, 2021):**
 
 * Amostra A (inquérito online, 3.188 consumidores, não representativa): **84%** usam cannabis para **reduzir o stress e relaxar**, cerca de **40%** para **ansiedade/depressão** e **52%** para **melhorar o sono** [@cannareporter2022stress; @publico2022depressao]
 * Amostra B (consumidores de produtos CBD/baixo THC, n=928): 71% stress/relaxar, 38% ansiedade/depressão, 51% sono [@publico2023consumidor; @sicnoticias2023consumidor]
@@ -177,12 +177,12 @@ A comparticipação tem de ser selectiva por uma razão simples de escala:
 **Por isso, a proposta é estratificada:**
 
 * **Comparticipação SNS apenas para indicações com evidência robusta:** Dor oncológica, epilepsia resistente, espasticidade EM, náuseas oncológicas — onde existe um potencial, não quantificado, de substituir medicação mais cara ou reduzir internamentos
-* **Para quem usa cannabis para sintomas menos severos (sono, ansiedade, stress), como reporta a maioria dos consumidores no inquérito online de 2021 [@cannareporter2022stress]:** Acesso legal via autocultivo regulado ou clubes sociais, com acompanhamento médico opcional, **sem custos para o SNS**
-* **Resultado:** Sistema sustentável que protege os casos mais graves com comparticipação, enquanto oferece alternativa legal e segura (autocultivo/clubes) para sintomas terapêuticos menos severos
+* **Para quem usa cannabis para stress e sono, como reporta a maioria dos respondentes de um inquérito online não representativo de 2021 (84% e 52%; 40% referem ansiedade ou depressão) [@cannareporter2022stress]:** Acesso legal via autocultivo regulado ou clubes sociais, com acompanhamento médico opcional (recomendado para ansiedade e depressão), **sem custos para o SNS**
+* **Resultado:** Sistema sustentável que protege os casos mais graves com comparticipação, enquanto oferece alternativa legal e segura (autocultivo/clubes) para quem usa cannabis para stress e sono
 
 A pergunta não é se a comparticipação custa dinheiro — é se custa **mais ou menos** que manter o status quo, onde:
 
-* Os doentes com prescrição de flor pagam ~€150 por 15 g na farmácia, em regra sem comparticipação — mais do que no mercado negro, para onde muitos acabam por recorrer, aí sem controlo de qualidade [@euronews2024]
+* Os doentes com prescrição de flor pagam ~€150 por 15 g (preço reportado em 2024) na farmácia, em regra sem comparticipação — mais do que no mercado negro, para onde muitos acabam por recorrer, aí sem controlo de qualidade [@euronews2024]
 * Não existe acesso legal para o consumo recreativo
 * Perdemos oportunidade de poupar em medicação mais cara
 * Não geramos impostos específicos sobre cannabis (regime de IVA dos clubes: ver capítulo 4)
@@ -192,8 +192,8 @@ Não está quantificado se a comparticipação selectiva seria custo-neutra: a s
 **Dados de suporte:**
 
 * Cannabis e opiáceos: evidência mista — observacional favorável, coorte prospectiva sem efeito poupador [@campbell2018lancet; @nugent2017; @ncbi2024opioids]
-* Overdose fatal cannabis: risco negligenciável, sem causa directa identificada em estudos mas evidência insuficiente (NASEM 2017) [@rock2022deaths; @ncbi2017deaths]
-* ICAD 2021 (amostra A, n=3.188): 84% stress/relaxar, 52% sono, 40% ansiedade/depressão [@cannareporter2022stress; @publico2022depressao]; amostra B (produtos CBD, n=928): 71%, 51%, 38% [@publico2023consumidor; @sicnoticias2023consumidor]
+* Overdose fatal cannabis: risco negligenciável, um caso com toxicidade da cannabis referida em 3.455 mortes com canabinóides detectados em Inglaterra, mas evidência insuficiente (NASEM 2017) [@rock2022deaths; @ncbi2017deaths]
+* Inquérito online do SICAD, 2021 (amostra A, n=3.188): 84% stress/relaxar, 52% sono, 40% ansiedade/depressão [@cannareporter2022stress; @publico2022depressao]; amostra B (produtos CBD, n=928): 71%, 51%, 38% [@publico2023consumidor; @sicnoticias2023consumidor]
 * Apenas 2 inquiridos (0,1%) usaram cannabis prescrita, 95% consumiram cannabis ilegal (amostra online) [@cannareporter2022stress]
 * Proposta: comparticipação selectiva (evidência robusta) + acesso regulado sem custos SNS (autocultivo/clubes)
 * Poupanças potenciais, não quantificadas: substituição de opiáceos (incerta), redução de emergências
@@ -205,7 +205,7 @@ Não está quantificado se a comparticipação selectiva seria custo-neutra: a s
 
 **Resposta curta (30s):**
 
-"Não. A comparticipação é exclusivamente para **doentes com prescrição médica** para condições clínicas específicas (dor oncológica, epilepsia resistente, espasticidade). Não é para uso recreativo. Aliás, Portugal exportou 79,9 toneladas de cannabis medicinal em 2025 [@infarmed2026atividade], mas os doentes a quem é prescrita flor pagam cerca de €150 por 15 g do bolso [@euronews2024] — uma incoerência que a comparticipação selectiva procura corrigir."
+"Não. A comparticipação é exclusivamente para **doentes com prescrição médica** para condições clínicas específicas (dor oncológica, epilepsia resistente, espasticidade). Não é para uso recreativo. Aliás, Portugal exportou 79,9 toneladas de cannabis medicinal em 2025 [@infarmed2026atividade], mas os doentes a quem é prescrita flor pagam cerca de €150 por 15 g do bolso (preço reportado em 2024) [@euronews2024] — uma incoerência que a comparticipação selectiva procura corrigir."
 
 **Resposta desenvolvida (2min):**
 
@@ -216,7 +216,7 @@ Não está quantificado se a comparticipação selectiva seria custo-neutra: a s
 * **Público-alvo:** Doentes com prescrição médica para condições clínicas específicas
 * **Indicações:** Dor oncológica, epilepsia resistente a tratamento, espasticidade em esclerose múltipla, náuseas quimioterapia (4 das 7 indicações da Deliberação n.º 11/CD/2019 do Infarmed [@publico2019indicacoes]; a Lei 33/2018 exige falha de tratamentos convencionais [@lei332018])
 * **Sistema:** Prescrição médica obrigatória, dispensação em farmácia, seguimento clínico
-* **Custo actual:** ~€150 por 15 g de flor, **em regra sem comparticipação** [@euronews2024; @infarmed2026dispensasns]
+* **Custo actual:** ~€150 por 15 g de flor (preço reportado em 2024), **em regra sem comparticipação** [@euronews2024; @infarmed2026dispensasns]
 * **Situação portuguesa:** Portugal exportou **79.883 kg** em 2025 e foram prescritas **7.023 embalagens de produtos autorizados** [@infarmed2026atividade]; em 2023, 99,85% das quantidades vendidas foram exportadas [@cannabislaw2024export] (unidades e anos diferentes, não comparáveis)
 
 **Uso adulto recreativo (proposta regulação, SEM custos para SNS):**
@@ -228,7 +228,7 @@ Não está quantificado se a comparticipação selectiva seria custo-neutra: a s
 **O que a evidência mostra sobre consumo juvenil após regulação:**
 
 * **Canadá:** A série do Canadian Cannabis Survey (16-19 anos, consumo no último ano) mostra 36% em 2018 e depois 44% (2019), 44% (2020), 37% (2021), 37% (2022), 43% (2023) e 41% (2024): uma subida após a legalização, seguida de oscilação sem declínio claro [@healthcanada2024]. O inquérito NCS (15-17 anos) mostrou uma descida em 2019, mas a Statistics Canada avisa que o desenho transversal não permite inferência causal [@statcan2019youth]
-* **Colorado:** Consumo nos últimos 30 dias entre alunos do secundário **desceu de 19,7% (2013) para 12,8% (2023)** na série HKCS/CDPHE — redução de 35% [@cdphe2024]; o MPP, usando 2011 (22%) como base, calcula -42% [@mpp2024colorado] — **nota:** tendência nacional EUA similar, pelo que a causalidade da legalização não é demonstrável
+* **Colorado:** Consumo nos últimos 30 dias entre alunos do secundário **desceu de 19,7% (2013) para 12,8% (2023)** na série HKCS/CDPHE — redução de 35% (o ponto de 2013 já é posterior à lei de 2012) [@cdphe2024]; o MPP, usando 2011 (22%) como base, calcula -42% [@mpp2024colorado] — **nota:** tendência nacional EUA similar, pelo que a causalidade da legalização não é demonstrável
 * **Meta-análise (Addiction, 2018):** Leis de cannabis medicinal **não se associaram a aumento do consumo juvenil** nos EUA (não abrange legalização recreativa) [@sarvet2018]
 * **Coley et al. (2024, Boston College):** Estudo transversal repetido 2011-2021 encontrou, em 47 estados dos EUA, associações modestas e mistas entre legalização recreativa e consumo juvenil: sem aumento líquido, mas com cerca de 26% mais frequência de consumo entre os adolescentes que já consumiam, nos estados com venda a retalho [@coley2024]
 * **Adultos:** no estudo longitudinal de gémeos de Colorado/Minnesota (24-47 anos), os residentes em estados legais consumiam cannabis cerca de 20% mais frequentemente [@zellers2023addiction]
@@ -240,7 +240,7 @@ Não está quantificado se a comparticipação selectiva seria custo-neutra: a s
 
 * Comparticipação destina-se a **doentes com prescrição**, não uso recreativo
 * Em 2023, 99,85% das quantidades vendidas de cannabis medicinal foram exportadas [@cannabislaw2024export]; em 2025 exportaram-se 79.883 kg [@infarmed2026atividade]
-* Doentes a quem é prescrita flor pagam ~€150 por 15 g, em regra sem comparticipação [@euronews2024; @infarmed2026dispensasns]
+* Doentes a quem é prescrita flor pagam ~€150 por 15 g (preço reportado em 2024), em regra sem comparticipação [@euronews2024; @infarmed2026dispensasns]
 * 7.023 embalagens de produtos autorizados prescritas em 2025, 1.157 em 2023 [@infarmed2026atividade] (não comparável com os kg exportados)
 * Clubes sociais (modelo alemão): sem fins lucrativos, 200 m escolas, oficial de prevenção [@kcang2024], THC limitado [@bundesgesundheit2024cannabis]
 * Canadá 16-19 anos (CCS, último ano): 36% em 2018 → 44/44/37/37/43/41% em 2019-2024; sem declínio claro [@healthcanada2024]; NCS 2019 (15-17) mostrou descida inicial, sem inferência causal [@statcan2019youth]
@@ -266,14 +266,14 @@ Segundo ponto: na Alemanha, onde o autocultivo é permitido, o consumo juvenil c
 
 Terceiro: o limite de 3 plantas é pensado para uso pessoal, não tráfico. O sistema de sementes registadas permite uma rastreabilidade que o mercado negro não tem.
 
-Quarto ponto sobre enforcement: seguimos a lógica da produção doméstica de vinho, em que a fiscalização é reactiva (ver a comparação com o vinho caseiro no capítulo 8). O Código dos Impostos Especiais de Consumo (art. 81.º) trata como 'pequenos produtores de vinho' quem produz em média menos de 1.000 hectolitros por ano e dispensa-os das obrigações de produção, circulação e controlo [@ciec2010]. Propomos enforcement reactivo mediante denúncias, focado em operações de tráfico (grande escala), não em fiscalização porta-a-porta."
+Quarto ponto sobre enforcement: seguimos a lógica da produção doméstica de vinho, em que a fiscalização é reactiva (ver a comparação com o vinho caseiro no capítulo 8). A analogia é apenas de lógica de fiscalização: o Código dos Impostos Especiais de Consumo (art. 81.º) trata como 'pequenos produtores de vinho' quem produz em média menos de 1.000 hectolitros por ano (escala comercial, não doméstica) e dispensa-os das obrigações de produção, circulação e controlo [@ciec2010]. Propomos enforcement reactivo mediante denúncias, focado em operações de tráfico (grande escala), não em fiscalização porta-a-porta."
 
 **Dados de suporte:**
 
 * Proposta: sementes certificadas de genética registada com potencial de THC rotulado (ver Anexo B; sem equivalente na lei alemã); o teor final depende também do cultivo
 * Alemanha: autocultivo permitido, consumo juvenil continuou a descer (dados preliminares) [@marijuanamoment2025]
-* Limite proposto: 3 plantas (a lei alemã prevê 3 plantas para cultivo privado [@wikipedia2025]), pensado como uso pessoal
-* Enforcement reactivo (como no vinho caseiro, ver capítulo 8: pequenos produtores <1.000 hl/ano dispensados de controlo de produção e circulação, CIEC art. 81.º [@ciec2010]): fiscalização mediante denúncias, não porta-a-porta
+* Limite proposto: 3 plantas (a lei alemã prevê 3 plantas para cultivo privado, §9 KCanG [@kcang2024]), pensado como uso pessoal
+* Enforcement reactivo (como no vinho caseiro, ver capítulo 8: pequenos produtores <1.000 hl/ano, escala comercial, dispensados de controlo de produção e circulação, CIEC art. 81.º [@ciec2010]): fiscalização mediante denúncias, não porta-a-porta
 * Sistema de registo permite rastreabilidade que o mercado negro não tem
 * **Princípio:** A regulação oferece mais instrumentos de controlo do que a proibição, sem os garantir por si só
 
@@ -297,22 +297,22 @@ Por fim, há três cenários a comparar, não dois: a proibição actual, em que
 * Genética condiciona o potencial de THC; cultivo, maturação e colheita influenciam o teor final (não conhecemos jurisdição de uso adulto que certifique um "THC máximo" por semente; no cânhamo industrial a UE só certifica semente de variedades com THC ≤0,3%; o Anexo B certifica variedade e potencial)
 * Alemanha: autocultivo permitido, consumo juvenil continuou a descer (dados preliminares) [@marijuanamoment2025]
 * Comparação: sementes certificadas (potencial de THC conhecido) vs. mercado negro (potência desconhecida, possível adulteração)
-* Portugal: pequenos produtores de vinho (<1.000 hl/ano) dispensados de controlo de produção e circulação pelo CIEC, art. 81.º [@ciec2010]; fiscalização reactiva (ver capítulo 8)
+* Portugal: pequenos produtores de vinho (<1.000 hl/ano, escala comercial) dispensados de controlo de produção e circulação pelo CIEC, art. 81.º [@ciec2010]; fiscalização reactiva (ver capítulo 8)
 * **Princípio:** Sementes registadas dão mais informação do que a proibição, não um controlo absoluto
 
 ### "Não existe prova científica de que a legalização diminui o tráfico" {#ataque-1-não-existe-prova-científica-de-que-a-legalização-diminui-o-tráfico}
 
 **Resposta curta (30s):**
 
-"No Canadá, a fonte legal passou de 37% (2019) para 72% (2024) dos consumidores, e os que indicam uma fonte habitual ilegal caíram de 28% (2018) para 3% [@healthcanada2024]; medido em despesa, a parte não licenciada era de cerca de 22% nos 12 meses até Setembro de 2022, numa estimativa do lado da procura [@hammond2025], e de cerca de 30% em 2024 nas contas nacionais, que para 2022 davam ~36% [@statcan2025cannabis]; são métodos diferentes, que não formam uma série. Na Alemanha, o relatório intercalar oficial diz que, aos 18 meses, a lei ainda não deslocou significativamente o mercado negro [@marijuanamoment2025]. A evidência canadiana é consistente; a alemã é preliminar e, para já, não confirma."
+"No Canadá, a fonte legal passou de 37% (2019) para 72% (2024) dos consumidores, e os que indicam uma fonte habitual ilegal caíram de 28% (2018) para 3% [@healthcanada2024]; medido em despesa, a parte não licenciada era de cerca de 22% nos 12 meses até Setembro de 2022, numa estimativa do lado da procura [@hammond2025], e de cerca de 30% em 2024 nas contas nacionais, que para 2022 davam ~36% [@statcan2025cannabis]; são métodos diferentes, que não formam uma série. Na Alemanha, o relatório intercalar oficial diz que, aos 18 meses, a lei ainda não deslocou significativamente o mercado negro [@marijuanamoment2025]; o segundo relatório intercalar (1-4-2026) levou os ministérios federais da Saúde, do Interior e da Família a falar em «necessidade urgente de acção» [@bmg2026evaluation]. A evidência canadiana é consistente; a alemã é preliminar e, para já, não confirma."
 
 **Resposta desenvolvida (2min):**
 
 "Permita-me discordar em parte. A evidência existe, mas é desigual. No Canadá, em 2019 (primeiro ano após a legalização), 37% dos consumidores usavam fontes legais. Segundo o Canadian Cannabis Survey de 2024, **72% dos consumidores compram em canais legais** e só 3% indicam uma fonte habitual ilegal [@healthcanada2024]. Medido em despesa, porém, uma parte relevante do mercado continua não licenciada — cerca de 22% nos 12 meses até Setembro de 2022 na estimativa de Hammond et al. [@hammond2025]; nas contas nacionais, ~36% em 2022 e ~30% em 2024 [@statcan2025cannabis]: a deslocação é grande, não total.
 
-Na Alemanha, o relatório intercalar oficial encomendado pelo Ministério da Saúde (Setembro de 2025) conclui que a lei 'ainda não deu um contributo significativo para a deslocação do mercado negro' pretendida pelo legislador [@marijuanamoment2025]; o Ministério do Interior diz o mesmo [@businesscannabis2025a]. No Uruguai, dez anos depois, cerca de 46% dos consumidores actuais estão registados no sistema legal (Observatório Uruguaio de Drogas, 2024, citado pelo IRCCA) e a maioria continua a comprar fora do circuito legal [@ircca2025resumen; @talkingdrugs2024]. Ou seja: o mercado legal pode absorver uma parte substancial da procura, mas depende do desenho (preço, acesso, oferta) e leva anos.
+Na Alemanha, o relatório intercalar oficial encomendado pelo Ministério da Saúde (Setembro de 2025) conclui que a lei 'ainda não deu um contributo significativo para a deslocação do mercado negro' pretendida pelo legislador [@marijuanamoment2025]; o Ministério do Interior (a fonte não diz se federal ou bávaro) afirma que não há evidência de que a lei tenha travado o mercado ilegal [@businesscannabis2025a]. O segundo relatório intercalar (1-4-2026) levou os ministérios federais da Saúde, do Interior e da Família a falar em «necessidade urgente de acção» [@bmg2026evaluation]; a ministra da Saúde disse que a legalização parcial «foi um erro» e o ministro do Interior que a lei é «jugendgefährdend und kriminalitätsfördernd» (perigosa para os jovens e promotora da criminalidade) [@bmg2026evaluation; @zdf2026zwischenbericht]; o responsável do projecto EKOCAN fala de uma deslocação «parcial» do mercado negro, que o título da notícia descreve como lenta, mas em curso [@zdf2026zwischenbericht]. No Uruguai, dez anos depois, cerca de 46% dos consumidores actuais estão registados no sistema legal (Observatório Uruguaio de Drogas, 2024, citado pelo IRCCA; a TalkingDrugs refere 90.000 registados para cerca de 240.000-250.000 consumidores, ou seja, cerca de 36-38%) e o mercado legal ainda não absorveu todo o mercado ilegal (a TalkingDrugs cita uma estimativa de que os cerca de 25 milhões de dólares desviados do narcotráfico em 2024 equivalem a cerca de metade do mercado, em valor) [@ircca2025resumen; @talkingdrugs2024]. Ou seja: o mercado legal pode absorver uma parte substancial da procura, mas depende do desenho (preço, acesso, oferta) e leva anos.
 
-O que a Alemanha mostra com mais clareza é outra coisa: na Baviera, os crimes relacionados com cannabis caíram cerca de **56%** em 2024, sobretudo porque posse e consumo deixaram de ser crime, com cerca de **100.000 processos evitados** (valor reportado, contestado) [@businesscannabis2025a]. Isto é poupança de recursos policiais e judiciais, não prova de menos tráfico.
+O que a Alemanha mostra com mais clareza é outra coisa: na Baviera, os crimes relacionados com cannabis caíram cerca de **56%** em 2024, sobretudo porque posse e consumo deixaram de ser crime; a SPIEGEL refere ainda cerca de **100.000 processos penais evitados** (a fonte secundária não indica o âmbito geográfico) [@businesscannabis2025a]. Isto é poupança de recursos policiais e judiciais, não prova de menos tráfico.
 
 Posso concordar que devemos investir mais em prevenção e tratamento — é por isso que propomos **€20-40M/ano** dedicados a esse fim ([ver financiamento](#financiamento)). Mas dizer que não há qualquer prova de que a legalização reduz o mercado ilegal é ignorar o caso canadiano; dizer que a prova é definitiva é ignorar o alemão."
 
@@ -320,9 +320,9 @@ Posso concordar que devemos investir mais em prevenção e tratamento — é por
 
 * Canadá fonte legal: 37% (2019) → 72% (2024) (Health Canada) [@healthcanada2024]
 * Canadá, consumidores com fonte habitual ilegal: 28% (2018) → 3% (2024) [@healthcanada2024]; em despesa (métrica diferente), ~22% não licenciado nos 12 meses até Set. 2022 (estimativa do lado da procura) [@hammond2025]; contas nacionais: ~36% (2022) → ~30% (2024) [@statcan2025cannabis]
-* Uruguai: ~46% dos consumidores actuais registados dez anos após a lei; a maioria continua a comprar fora do circuito legal [@ircca2025resumen; @talkingdrugs2024]
-* Alemanha: relatório intercalar oficial — deslocação do mercado negro "ainda não significativa" aos 18 meses [@marijuanamoment2025]; Ministério do Interior sem evidência de redução [@businesscannabis2025a]
-* Alemanha (Baviera): crimes de cannabis -56% em 2024 por descriminalização de condutas de consumo; ~100.000 processos evitados (valor reportado, contestado) — poupança de enforcement, não medida de tráfico [@businesscannabis2025a]
+* Uruguai: ~46% dos consumidores actuais registados dez anos após a lei; o mercado legal ainda não absorveu todo o mercado ilegal (em valor, cerca de metade, segundo uma estimativa citada pela TalkingDrugs) [@ircca2025resumen; @talkingdrugs2024]
+* Alemanha: relatório intercalar oficial — deslocação do mercado negro "ainda não significativa" aos 18 meses (relatório de 2025; ver o de 2026 abaixo) [@marijuanamoment2025]; segundo relatório (1-4-2026): ministérios federais da Saúde, do Interior e da Família falam em «necessidade urgente de acção», e o responsável do EKOCAN fala de deslocação «parcial» do mercado negro [@bmg2026evaluation; @zdf2026zwischenbericht]; Ministério do Interior sem evidência de redução [@businesscannabis2025a]
+* Alemanha (Baviera): crimes de cannabis -56% em 2024 por descriminalização de condutas de consumo; a SPIEGEL refere ~100.000 processos evitados (âmbito geográfico não indicado, contestado) — poupança de enforcement, não medida de tráfico [@businesscannabis2025a]
 * **Conclusão:** Deslocação substancial mas incompleta no Canadá; ainda não significativa na Alemanha; parcial no Uruguai. Depende do desenho e do tempo
 
 ### "E os acidentes de viação?" {#e-os-acidentes-de-viação}
@@ -343,7 +343,7 @@ Posso concordar que devemos investir mais em prevenção e tratamento — é por
 
 A Alemanha enfrentou desafios iniciais com os testes rápidos disponíveis — os dispositivos policiais actuais não funcionam adequadamente com o novo limite de 3,5 ng/ml. Estão actualmente a desenvolver melhores testes. Propomos **aprender com essa experiência** e investir na tecnologia certa **antes** de implementar, não depois.
 
-**Quanto aos dados:** O relatório intercalar oficial alemão não mostra, nos primeiros 12-18 meses (avaliação final prevista para 2028), **alterações significativas nos mortos e feridos em acidentes nem na condução sob influência auto-reportada** [@marijuanamoment2025; @businesscannabis2025traffic]. Um ano de dados agregados não permite concluir que não há efeito. Ao nível individual, a evidência é convincente de que conduzir sob o efeito de cannabis aumenta o risco de acidente (OR 1,27) [@solmi2023bmj] — razão pela qual propomos limite de THC, limiar reduzido para condutores novatos e testagem (detalhes no capítulo 4)."
+**Quanto aos dados:** O relatório intercalar oficial alemão não mostra, nos primeiros 12-18 meses (avaliação final prevista para 2028), **alterações significativas nos mortos e feridos em acidentes nem na condução sob influência auto-reportada** [@marijuanamoment2025; @businesscannabis2025traffic]. Um ano de dados agregados não permite concluir que não há efeito. Ao nível individual, há evidência de que conduzir sob o efeito de cannabis aumenta o risco de acidente (OR 1,27) [@solmi2023bmj] — razão pela qual propomos limite de THC, limiar reduzido para condutores novatos e testagem (detalhes no capítulo 4)."
 
 **Dados de suporte:**
 
@@ -352,7 +352,7 @@ A Alemanha enfrentou desafios iniciais com os testes rápidos disponíveis — o
 * Alemanha: proibição de cannabis ao volante para condutores em período probatório e menores de 21 anos (§24c StVG) [@bundesministerium2024; @stvg2024para24c]; proposta PT: limiar reduzido de 1,0 ng/ml para os mesmos grupos (ver capítulo 4)
 * Proibição: cannabis + álcool [@bundesministerium2024]
 * Dados alemães preliminares 2024-2025: sem alteração significativa em mortos/feridos nem na condução sob influência auto-reportada; monitorização em curso [@marijuanamoment2025; @businesscannabis2025traffic]
-* Risco individual: conduzir sob efeito de cannabis aumenta o risco de acidente (OR 1,27, evidência convincente) [@solmi2023bmj]
+* Risco individual: conduzir sob efeito de cannabis aumenta o risco de acidente (OR 1,27) [@solmi2023bmj]
 * Desafios alemães: testes rápidos policiais inadequados para novo limite
 * Proposta PT: investir em tecnologia de testagem adequada antes da implementação
 * **Objectivo (não resultado demonstrado):** que a regulação, com limite de THC, restrições a condutores novos e testagem, não agrave a sinistralidade; a avaliar com dados portugueses
@@ -367,7 +367,7 @@ A Alemanha enfrentou desafios iniciais com os testes rápidos disponíveis — o
 
 "Essa é uma preocupação muito legítima, e é exactamente por isso que a nossa proposta não replica o modelo espanhol. Espanha não legalizou cannabis — tolera centenas de clubes (pelo menos 500 em 2015; 800-1.000 segundo o levantamento de Pardal et al.) numa 'zona cinzenta legal' sem regulação nacional clara [@tni2018; @pardal2020mapping; @transform2018]. As preocupações apontadas incluem a deriva comercial e o turismo cannábico (Barcelona) [@transform2018]. Barcelona tem ordens de encerramento sobre pelo menos 30 clubes [@hightimes2024].
 
-A Alemanha implementa fiscalização através de documentação obrigatória (§26 KCanG) [@kcang2024], inspecções pelas autoridades regionais, e princípio cost-recovery (§§24-25 KCanG). **Mas Portugal deve ir além**, adicionando safeguards específicos ausentes tanto na Alemanha como em Espanha:
+A Alemanha implementa fiscalização através de documentação obrigatória (§26 KCanG) [@kcang2024], inspecções pelas autoridades regionais, e quotas fixadas nos estatutos e cedência de sementes a preço de custo (§§24-25 KCanG). **Mas Portugal deve ir além**, adicionando safeguards específicos ausentes tanto na Alemanha como em Espanha:
 
 **Safeguards adicionais propostos para Portugal:**
 
@@ -410,9 +410,9 @@ Há ainda uma diferença jurídica: em Espanha, as comunidades autónomas que te
 
 "Compreendo a preocupação com os jovens — nós partilhamos essa preocupação. Mas os dados não confirmam o cenário que esse argumento sugere, nem o seu contrário. No Colorado, onde a cannabis foi legalizada em 2012, o consumo nos últimos 30 dias entre jovens do secundário desceu de 19,7% (2013) para 12,8% (2023) — uma redução de 35%, associação temporal em linha com a descida nacional, não prova causal [@cdphe2024]. Na Alemanha, o consumo juvenil continuou a descer no primeiro ano após a legalização (dados preliminares) [@marijuanamoment2025]. No Canadá, o consumo no último ano aos 16-19 anos passou de 36% em 2018 para 37-44% nos anos seguintes (41% em 2024) [@healthcanada2024]. A evidência é mista: não há explosão, mas também não se pode prometer uma descida.
 
-O que a regulação muda é o mecanismo: um vendedor licenciado perde a licença se vender a menores. Um traficante não se importa com a idade do cliente. Aliás, em Portugal, sob a actual proibição, o consumo de risco entre jovens de 15-34 anos manteve-se em 1,3% entre 2012 e 2022 [@carapinha2024icad].
+O que a regulação muda é o mecanismo: um vendedor licenciado perde a licença se vender a menores. Um traficante não se importa com a idade do cliente. Aliás, em Portugal, onde o consumo é descriminalizado mas a oferta continua proibida, o consumo de risco entre jovens de 15-34 anos manteve-se em 1,3% entre 2012 e 2022, embora a dependência entre os consumidores desse grupo tenha passado de 24% para 29% [@carapinha2024icad].
 
-A proibição não está a reduzir esse consumo de risco. A nossa proposta inclui escalonamento por idade (clubes a partir dos 18 com THC máximo de 10% e 30 g/mês até aos 20; venda comercial, se vier a existir, só a partir dos 21 — ver capítulo 8), e €20-40M/ano obrigatoriamente destinados a prevenção e tratamento ([ver financiamento](#financiamento)). São instrumentos concretos de protecção dos jovens, cujo efeito terá de ser medido — a proibição, por si só, não os oferece."
+A proibição da oferta não o fez descer. A nossa proposta inclui escalonamento por idade (clubes a partir dos 18 com THC máximo de 10% e 30 g/mês até aos 20; venda comercial, se vier a existir, só a partir dos 21 — ver capítulo 8), e €20-40M/ano obrigatoriamente destinados a prevenção e tratamento ([ver financiamento](#financiamento)). São instrumentos concretos de protecção dos jovens, cujo efeito terá de ser medido — a proibição, por si só, não os oferece."
 
 **Dados de suporte:**
 
@@ -420,7 +420,7 @@ A proibição não está a reduzir esse consumo de risco. A nossa proposta inclu
 * Canadá 16-19 anos (CCS, último ano): 36% (2018) → 44/44/37/37/43/41% (2019-2024); sem declínio claro [@healthcanada2024]
 * **Contexto nacional (EUA, Monitoring the Future, consumo no último ano, 2013→2023):** 8.º ano 12,7%→8,3% (-35%), 10.º ano 29,8%→17,8% (-40%), 12.º ano 36,4%→29,0% (-20%) — tendência nacional, não apenas em estados com cannabis legal [@mtf2013overview; @nida2023mtf]
 * Alemanha: consumo juvenil continuou a descer (dados preliminares) [@marijuanamoment2025]
-* Portugal consumo de risco 15-34 anos: 1,3% estável (2012-2022) [@carapinha2024icad]
+* Portugal consumo de risco 15-34 anos: 1,3% estável (2012-2022); dependência entre os consumidores desse grupo: 24% (2012) para 29% (2022) [@carapinha2024icad]
 * MPP (organização de advocacia): consumo juvenil diminuiu em 19 dos 21 estados com dados antes e depois da legalização; associação, não causalidade [@marijuanapolicy2025]
 * Frequência: +26% entre adolescentes consumidores em estados com retalho [@coley2024]; adultos ~20% mais frequente em estados legais [@zellers2023addiction]
 * **Conclusão:** Evidência mista — descida nos EUA (tendência nacional), subida no Canadá aos 16-19, mais frequência entre quem consome; a regulação cria verificação de idade que o mercado negro não tem, mas o efeito no consumo juvenil não está demonstrado em nenhum sentido
@@ -431,14 +431,14 @@ A proibição não está a reduzir esse consumo de risco. A nossa proposta inclu
 
 **Resposta curta (30s):**
 
-"A proposta assenta na evidência. A avaliação académica da descriminalização portuguesa de 2001 (Hughes e Stevens, *British Journal of Criminology*) concluiu que não houve aumentos importantes do consumo e que houve reduções no consumo problemático, nos danos e na sobrecarga do sistema judicial [@hughes2010portugal]. Os novos diagnósticos de HIV em consumidores de drogas injectadas caíram mais de 98% entre 2001 e 2019 [@transform2016pt], e o consumo recente entre jovens adultos (15-34 anos) é de 4,9% contra 15% na UE [@euda2024gps; @euda2024cannabis]. Queremos continuar esse caminho, não voltar atrás."
+"A proposta assenta na evidência. A avaliação académica da descriminalização portuguesa de 2001 (Hughes e Stevens, *British Journal of Criminology*) concluiu que não houve aumentos importantes do consumo nos anos avaliados (a prevalência ao longo da vida, aos 15-64 anos, segundo o INPG, passou de 7,6% em 2001 para 11,7% em 2007, 9,4% em 2012 e 12,2% em 2022, ver capítulo 2) e que houve reduções no consumo problemático, nos danos e na sobrecarga do sistema judicial [@hughes2010portugal]. Os novos diagnósticos de HIV atribuídos ao uso de drogas injectadas caíram mais de 98% entre 2001 e 2019 [@transform2016pt], e o consumo recente entre jovens adultos (15-34 anos) é de 4,9% contra 15% na UE [@euda2024gps; @euda2024cannabis]. Queremos continuar esse caminho, não voltar atrás."
 
 **Resposta desenvolvida (2min):**
 
-"Esse tipo de rótulos não me incomoda. O que me incomodaria seria ignorar a evidência acumulada em 25 anos. Em 2001, quando Portugal descriminalizou, muitos disseram o mesmo — que íamos tornar-nos 'o país da droga'. O que aconteceu?
+"Esse tipo de rótulos não me incomoda. O que me incomodaria seria ignorar a evidência acumulada desde 2001. Em 2001, quando Portugal descriminalizou, muitos disseram o mesmo — que íamos tornar-nos 'o país da droga'. O que aconteceu?
 
-* A mortalidade por overdose era, em 2019, de **6 por milhão (15-64 anos)**, contra 23,7 de média da UE [@transform2016pt]
-* Os novos diagnósticos de HIV em consumidores de drogas injectadas caíram **mais de 98%** — de 1.287 (2001) para 16 (2019) [@transform2016pt]
+* A mortalidade relacionada com drogas era, em 2019, de **6 por milhão (15-64 anos)**, contra 23,7 de média da UE [@transform2016pt]
+* Os novos diagnósticos de HIV atribuídos ao uso de drogas injectadas caíram **mais de 98%** — de 1.287 (2001) para 16 (2019) [@transform2016pt]
 * E o consumo manteve-se baixo — a prevalência de consumo recente de cannabis entre os 15-34 anos é de 4,9% em Portugal (2022) contra cerca de 15% na média UE estimada pela EUDA a partir dos inquéritos nacionais mais recentes [@euda2024gps; @euda2024cannabis]. Não podemos provar que a descriminalização *causou* isso (muitos factores envolvidos), mas certamente **não causou a epidemia** que os críticos previam
 
 A avaliação académica mais citada (Hughes e Stevens, 2010) é cautelosa: resultados globalmente positivos, sem aumentos importantes do consumo e com reduções nos danos, mas com factores de confusão e dados a interpretar com cuidado [@hughes2010portugal]. O white paper do Cato Institute (think tank libertário americano, autor Glenn Greenwald) foi mais longe, falando de 'sucesso retumbante' [@greenwald2009]; preferimos a leitura académica.
@@ -447,10 +447,10 @@ A proposta assenta nos dados disponíveis, com as suas limitações. E esses dad
 
 **Dados de suporte:**
 
-* Descriminalização 2001: overdose 6 por milhão (2019) vs 23,7 UE; HIV em consumidores injectados 1.287→16 (2001-2019) [@transform2016pt]
+* Descriminalização 2001: mortalidade relacionada com drogas 6 por milhão (2019) vs 23,7 UE; HIV atribuído ao uso de drogas injectadas 1.287→16 (2001-2019) [@transform2016pt]
 * Avaliação académica: Hughes e Stevens 2010 — sem aumentos importantes do consumo, reduções nos danos, com cautelas metodológicas [@hughes2010portugal]; Cato Institute (libertário; G. Greenwald, 2009): "sucesso retumbante" [@greenwald2009]
 * Consumo recente de cannabis (15-34 anos, último ano): Portugal 4,9% (2022) vs UE ~15% [@euda2024gps; @euda2024cannabis] — correlação não prova causalidade; a política portuguesa tem também "contradições e ambiguidades" e tornou-se mais punitiva na última década [@springer2021pt]
-* Evidência acumulada em 25 anos vs. rótulos ideológicos
+* Evidência acumulada desde 2001 vs. rótulos ideológicos
 
 ### "Isto vai normalizar o consumo" {#isto-vai-normalizar-o-consumo}
 
@@ -476,7 +476,7 @@ A 'normalização' que preocupa não se traduziu, até agora, numa explosão de 
 **Dados de suporte:**
 
 * Prevalência PT: 10,5% já experimentaram cannabis (15-74 anos) [@sicad2022]
-* A descriminalização PT não produziu aumentos importantes do consumo [@hughes2010portugal]; nos países que legalizaram, a evidência sobre a prevalência é mista (ver capítulo 5); a proibição impede o controlo de qualidade, idade e informação
+* A descriminalização PT não produziu aumentos importantes do consumo segundo a avaliação de 2010 (a prevalência ao longo da vida, aos 15-64 anos, segundo o INPG, passou de 7,6% em 2001 para 11,7% em 2007, 9,4% em 2012 e 12,2% em 2022, ver capítulo 2) [@hughes2010portugal]; nos países que legalizaram, a evidência sobre a prevalência é mista (ver capítulo 5); a proibição impede o controlo de qualidade, idade e informação
 * Colorado: consumo juvenil 19,7% → 12,8% (2013-2023), em linha com a descida nacional [@cdphe2024]
 * Alemanha: consumo juvenil continuou a descer (dados preliminares) [@marijuanamoment2025]
 * Canadá 16-19 anos: 36% (2018) → 37-44% nos anos seguintes, 41% em 2024 [@healthcanada2024]; frequência de consumo mais alta entre consumidores em estados legais [@coley2024; @zellers2023addiction]
@@ -502,15 +502,15 @@ Em Dezembro de 2020, a cannabis foi removida do Anexo IV da Convenção de 1961 
 
 **Resposta desenvolvida (2min):**
 
-"Concordo com essa premissa. É por isso que o nosso documento tem quase 300 referências, cerca de 55 das quais artigos revistos por pares, além de dados oficiais (SICAD/ICAD, Infarmed, Health Canada, Ministério da Saúde alemão). Citamos o estudo do Lancet sobre danos comparativos de drogas [@nutt2010] e estudos europeus (meta-análise e caso-controlo) sobre psicose e cannabis [@marconi2016; @di2019]. Reconhecemos os riscos para a saúde mental. Propomos medidas específicas de mitigação baseadas na evidência.
+"Concordo com essa premissa. É por isso que o nosso documento tem mais de 300 referências, cerca de 60 das quais artigos científicos (o resto são relatórios e dados oficiais como SICAD/ICAD, Infarmed, Health Canada e o Ministério da Saúde alemão, legislação e imprensa). Citamos o estudo do Lancet sobre danos comparativos de drogas [@nutt2010] e estudos europeus (meta-análise e caso-controlo) sobre psicose e cannabis [@marconi2016; @di2019]. Reconhecemos os riscos para a saúde mental. Propomos medidas específicas de mitigação baseadas na evidência.
 
-Mas permita-me ser directo: a decisão de manter a proibição também é uma decisão política. E essa decisão não está a ser informada pela ciência. Os dados disponíveis são consistentes com a descriminalização não ter causado aumento de consumo [@hughes2010portugal; @transform2016pt]. No Canadá, a quota de consumidores que compram em fontes legais subiu para 72% [@healthcanada2024]; na Alemanha o relatório intercalar diz que o mercado negro ainda não foi deslocado de forma significativa [@marijuanamoment2025]. Sobre consumo juvenil a evidência é mista: descida nos EUA e na Alemanha (sem causalidade demonstrada), subida no Canadá aos 16-19 anos [@healthcanada2024; @marijuanamoment2025].
+Mas permita-me ser directo: a decisão de manter a proibição também é uma decisão política. E essa decisão não está a ser informada pela ciência. Os dados disponíveis são consistentes com a descriminalização não ter causado aumento importante de consumo nos anos avaliados em 2010 [@hughes2010portugal; @transform2016pt]. No Canadá, a quota de consumidores que compram em fontes legais subiu para 72% [@healthcanada2024]; na Alemanha o relatório intercalar diz que o mercado negro ainda não foi deslocado de forma significativa [@marijuanamoment2025]. Sobre consumo juvenil a evidência é mista: descida nos EUA e na Alemanha (sem causalidade demonstrada), subida no Canadá aos 16-19 anos [@healthcanada2024; @marijuanamoment2025].
 
 Estamos de acordo que isto deve ser técnico-científico? Então propomos uma comissão científica independente para avaliar os resultados após implementação. Mas olhemos para a ciência e tiremos as conclusões lógicas."
 
 **Dados de suporte:**
 
-* Documento com quase 300 referências, cerca de 55 artigos revistos por pares, mais dados oficiais
+* Documento com mais de 300 referências, cerca de 60 artigos científicos (o resto: relatórios e dados oficiais, legislação, imprensa)
 * Estudos sobre danos: Lancet 2010 [@nutt2010], psicose [@marconi2016; @di2019], umbrella review BMJ [@solmi2023bmj]
 * Riscos reconhecidos com salvaguardas propostas (escalonamento por idade e limites de THC, ver capítulo 8; financiamento da prevenção)
 * Evidência internacional: descriminalização PT [@hughes2010portugal; @transform2016pt], Canadá [@healthcanada2024], Alemanha (dados preliminares, mercado negro ainda não deslocado) [@marijuanamoment2025]
@@ -545,13 +545,13 @@ As iniciativas parlamentares para legalizar o uso adulto existem pelo menos desd
 
 **Resposta curta (30s):**
 
-"Concordo completamente. Por isso propomos **€20-40 milhões/ano** dedicados a prevenção e tratamento, com linha orçamental própria no Orçamento do Estado ([ver faseamento](#financiamento)): €10-15M/ano nos dois primeiros anos, €20-40M/ano depois, condicionados à avaliação. Sejamos claros sobre a origem do dinheiro: vem do OE. Com os nossos pressupostos, as poupanças de enforcement não chegam para cobrir os custos regulatórios, quanto mais a prevenção. O que a regulação acrescenta não é dinheiro novo — é a obrigação legal de o gastar em prevenção, que a proibição nunca criou."
+"Concordo completamente. Por isso propomos **€20-40 milhões/ano** dedicados a prevenção e tratamento, com linha orçamental própria no Orçamento do Estado ([ver faseamento](#financiamento)): €10-15M/ano nos dois primeiros anos, €20-40M/ano depois, condicionados à avaliação. Sejamos claros sobre a origem do dinheiro: vem do OE. Com os nossos pressupostos, as poupanças de enforcement, mesmo somadas ao IVA das entregas, só chegam, no centro, para os custos regulatórios (~€1,2M/ano; €0,7-1,9M/ano; com os custos altos, e contando as poupanças, o pessimista fica em −€0,6M/ano), quanto mais para a prevenção. O que a regulação acrescenta não é dinheiro novo — é a obrigação legal de o gastar em prevenção, que a proibição nunca criou."
 
 **Resposta desenvolvida (2min):**
 
 "Estamos de acordo na importância da prevenção. A questão é como financiá-la de forma sustentável. Actualmente, a prevenção e o tratamento competem com hospitais, escolas e pensões pelo Orçamento de Estado. E os serviços de saúde mental e tratamento de dependências têm historicamente um financiamento limitado face às necessidades.
 
-A nossa proposta não resolve essa concorrência — torna-a explícita: **€20-40 milhões/ano** para prevenção, tratamento e investigação, em linha orçamental dedicada do Orçamento do Estado ([ver detalhes](#financiamento)). Começa com €10-15M/ano (Anos 1-2, licenciamento nacional) e passa a €20-40M/ano a partir do Ano 3, se a avaliação prevista no cronograma (ver capítulo 11) o justificar. Não contamos com poupanças de enforcement para a financiar: com os pressupostos do capítulo 8, essas poupanças (€0,7-2,4M/ano conforme a captura), mesmo somadas ao IVA das entregas (€0,5-1,9M/ano), ficam muito abaixo dos custos regulatórios assumidos (€15-20M/ano, um pressuposto por verificar), e o modelo de clubes tem um custo líquido de cerca de €13,8-15,7M/ano. **Crítico:** Se os clubes falharem, o enforcement mantém-se com os custos actuais e o Estado perde o investimento inicial em licenciamento e supervisão (€20-30M nos Anos 1-2, pressuposto por verificar); o período de avaliação existe para detectar isso cedo e suspender novas licenças.
+A nossa proposta não resolve essa concorrência — torna-a explícita: **€20-40 milhões/ano** para prevenção, tratamento e investigação, em linha orçamental dedicada do Orçamento do Estado ([ver detalhes](#financiamento)). Começa com €10-15M/ano (Anos 1-2, licenciamento nacional) e passa a €20-40M/ano a partir do Ano 3, se a avaliação prevista no cronograma (ver capítulo 11) o justificar. Não contamos com poupanças de enforcement para a financiar: com os pressupostos do capítulo 8, essas poupanças (€0,7-2,4M/ano conforme a captura), mesmo somadas ao IVA das entregas (€0,5-1,9M/ano), só cobrem, no centro, os custos regulatórios (~€1,2M/ano; €0,7-1,9M/ano; ver [docs/base-custos-regulatorios.md](../docs/base-custos-regulatorios.md); com os custos altos, e contando as poupanças, o pessimista fica em −€0,6M/ano) e deixam um balanço operacional de +€0,1 a +€3,2M/ano (só em caixa, de −€0,6 a +€0,8M/ano), muito abaixo da dotação; o modelo de clubes fica perto do equilíbrio orçamental, sem a dotação de prevenção. **Crítico:** Se os clubes falharem, o enforcement mantém-se com os custos actuais e o Estado perde o arranque do licenciamento e da supervisão (€2,0-6,4M em 2028-2030) e o subsídio aos clubes licenciados (€0,9-3,7M); o período de avaliação existe para detectar isso cedo e suspender novas licenças.
 
 Propomos afetar estes fundos a:
 * Reforço do ICAD (tratamento de dependências)
@@ -564,10 +564,10 @@ Prevenção e regulação não são opostos — são complementares. A regulaç�
 
 **Dados de suporte:**
 
-* Custos actuais de enforcement estimados em €30-98M/ano (valor central ~€56M), dos quais a captura pelos clubes pode tirar €2-48M (valor central €13,6M); poupanças de €0,7M / €1,3M / €2,4M por ano para capturas de 5,3% / 9,6% / 17,6%, e IVA das entregas de €0,5M / €1,1M / €1,9M, contra custos regulatórios de €15M / €17M / €20M por ano (pressuposto por verificar) — balanço operacional de −€13,8M a −€15,7M/ano; estimativa própria dos autores, a partir de fontes publicadas mas sem dados orçamentais oficiais por substância ([ver método no capítulo de financiamento](#financiamento))
+* Custos actuais de enforcement estimados em €30-98M/ano (valor central ~€56M), dos quais a captura pelos clubes pode tirar €2-48M (valor central €13,6M); poupanças de €0,7M / €1,3M / €2,4M por ano para capturas de 5,3% / 9,6% / 17,6%, e IVA das entregas de €0,5M / €1,1M / €1,9M, contra custos regulatórios de ~€1,2M por ano nos três cenários (€0,7-1,9M entre o baixo e o alto; ver [docs/base-custos-regulatorios.md](../docs/base-custos-regulatorios.md)) — balanço operacional de +€0,1M / +€1,3M / +€3,2M/ano (só em caixa, −€0,6M / 0,0 / +€0,8M), sem a dotação de prevenção; estimativa própria dos autores, a partir de fontes publicadas mas sem dados orçamentais oficiais por substância ([ver método no capítulo de financiamento](#financiamento))
 * Proposta faseada: €10-15M/ano nos Anos 1-2 → €20-40M/ano a partir do Ano 3, sempre via Orçamento do Estado, condicionada à avaliação
-* Risco limitado, mas a perda de €135-151M em 10 anos, mais o subsídio de arranque aos clubes (€2,3-4,6M), conforme o cenário (€130-156M com o investimento inicial no intervalo de €20-30M; ver capítulo 8) depende quase toda dos custos regulatórios assumidos (€15-20M/ano e o investimento inicial, pressupostos por verificar); é maior no cenário optimista, porque os custos regulatórios assumidos sobem mais com o número de clubes do que as poupanças e o IVA; se os clubes falharem, o enforcement mantém-se com os custos actuais
-* Consumo de risco jovens 15-34 anos (sob proibição): 1,3%, estável entre 2012 e 2022 [@carapinha2024icad]
+* Risco limitado: a 10 anos, já com o arranque (€2,0-6,4M) e o subsídio de arranque aos clubes licenciados (€1,35 / 2,1 / 2,8M), o balanço vai, com as poupanças de enforcement, de −€9M a +€4M com [captura gradual](#sensitivity-roi) e de −€4M a +€19M com captura plena, e só em caixa de −€12M a −€7M e de −€10M a 0, até ~−€25M no pior caso, sem a dotação de prevenção (ver capítulo 8); em caixa, depende da equipa fixa de regulação, por verificar, e do IVA; com as poupanças, sobretudo da base c; o cenário optimista tem o melhor balanço, porque os custos regulatórios são quase todos fixos; se os clubes falharem, o enforcement mantém-se com os custos actuais
+* Consumo de risco jovens 15-34 anos (consumo descriminalizado, oferta proibida): 1,3%, estável entre 2012 e 2022; dependência entre os consumidores: 24% para 29% [@carapinha2024icad]
 * Modelo actual: prevenção compete com hospitais/escolas/pensões por Orçamento de Estado, sem dotação obrigatória
 * Modelo proposto: dotação obrigatória do OE, com oficiais de prevenção nos clubes; possíveis taxas de licenciamento, ainda não estimadas
 * Alemanha: avaliação independente, final prevista c. 2028 [@bundesministerium2024]
@@ -577,11 +577,11 @@ Prevenção e regulação não são opostos — são complementares. A regulaç�
 
 **Resposta curta (30s):**
 
-"Não seremos cobaia — seremos um dos cerca de dez países com alguma forma de regulação do uso adulto. Temos dados de oito anos do Canadá [@healthcanada2024], do Uruguai (lei de 2013, farmácias desde 2017 [@talkingdrugs2024]), de mais de 10 anos de vários estados dos EUA, e agora da Alemanha [@bundesministerium2024]. **Cobaia foi em 2001**, quando descriminalizámos o consumo de todas as drogas, algo inédito. E a avaliação académica foi globalmente favorável [@hughes2010portugal]."
+"Não seremos cobaia — seremos mais um dos países com alguma forma de regulação do uso adulto (Canadá, Uruguai, Malta, Luxemburgo, Alemanha, entre outros). Temos dados de oito anos do Canadá [@healthcanada2024], do Uruguai (lei de 2013, farmácias desde 2017 [@talkingdrugs2024]), de mais de 10 anos de vários estados dos EUA, e agora da Alemanha [@bundesministerium2024]. **Cobaia foi em 2001**, quando descriminalizámos o consumo de todas as drogas, algo inédito. E a avaliação académica foi globalmente favorável [@hughes2010portugal]."
 
 **Resposta desenvolvida (2min):**
 
-"Em 2001, Portugal foi verdadeiramente pioneiro. Descriminalizar **todas as drogas** era inédito. Muitos criticaram, disseram que íamos ser 'cobaia'. Resultado? **Globalmente favorável** — mortalidade por overdose de 6 por milhão em 2019 (média UE 23,7), diagnósticos de HIV em consumidores injectados de 1.287 (2001) para 16 (2019) [@transform2016pt], consumo recente de cannabis aos 15-34 anos de 4,9% contra ~15% na UE [@euda2024gps; @euda2024cannabis], sem aumentos importantes do consumo segundo a avaliação académica [@hughes2010portugal].
+"Em 2001, Portugal foi verdadeiramente pioneiro. Descriminalizar **todas as drogas** era inédito. Muitos criticaram, disseram que íamos ser 'cobaia'. Resultado? **Globalmente favorável** — mortalidade relacionada com drogas de 6 por milhão em 2019 (média UE 23,7), diagnósticos de HIV atribuídos ao uso de drogas injectadas de 1.287 (2001) para 16 (2019) [@transform2016pt], consumo recente de cannabis aos 15-34 anos de 4,9% contra ~15% na UE [@euda2024gps; @euda2024cannabis], sem aumentos importantes do consumo nos anos avaliados pela avaliação académica de 2010 [@hughes2010portugal].
 
 Agora não estamos a ser pioneiros. Estamos a **seguir** países que já têm anos de dados:
 
@@ -592,7 +592,7 @@ Agora não estamos a ser pioneiros. Estamos a **seguir** países que já têm an
 
 Temos **mais evidência disponível hoje** do que tínhamos em 2001 sobre descriminalização. Não é toda num só sentido — o Canadá mostra subida do consumo juvenil, a Alemanha ainda não deslocou o mercado negro — mas a maior parte aponta para que a regulação com salvaguardas é gerível e avaliável.
 
-Portugal é hoje um dos maiores exportadores mundiais de cannabis medicinal — a imprensa especializada, com base nos dados de exportação do Infarmed, aponta-o como o 2.º, a seguir ao Canadá, embora não exista um ranking internacional oficial [@eco2024; @cannareporter2024]. Quando mais países europeus legalizarem, a indústria exportadora terá concorrência directa. Regular o mercado interno poderia dar aos produtores licenciados um mercado doméstico (ver capítulo 8, integração da indústria), mas o efeito na posição exportadora não está estimado."
+Portugal é hoje um dos maiores exportadores mundiais de cannabis medicinal — a imprensa especializada, com base nos dados de exportação do Infarmed, aponta-o (em 2024) como o 2.º, a seguir ao Canadá, embora não exista um ranking internacional oficial [@eco2024; @cannareporter2024]. Quando mais países europeus legalizarem, a indústria exportadora terá concorrência directa. Regular o mercado interno poderia dar aos produtores licenciados um mercado doméstico (ver capítulo 8, integração da indústria), mas o efeito na posição exportadora não está estimado."
 
 **Dados de suporte:**
 
@@ -602,6 +602,6 @@ Portugal é hoje um dos maiores exportadores mundiais de cannabis medicinal — 
 * EUA: vários estados legalizaram, Colorado com mais de 10 anos de dados [@cdphe2024]
 * Europa: Malta, Luxemburgo e Alemanha (legalização parcial) [@bundesministerium2024]
 * Portugal como seguidor, não pioneiro — mais evidência disponível que em 2001, embora mista em pontos relevantes (consumo juvenil no Canadá, mercado negro na Alemanha)
-* Cannabis medicinal: um dos maiores exportadores mundiais (2.º segundo a imprensa especializada, a partir dos dados do Infarmed; sem ranking internacional oficial) [@eco2024; @cannareporter2024]
+* Cannabis medicinal: um dos maiores exportadores mundiais (2.º segundo a imprensa especializada em 2024, a partir dos dados do Infarmed; sem ranking internacional oficial) [@eco2024; @cannareporter2024]
 * Efeito da regulação interna na posição exportadora: não estimado (ver capítulo 8)
 * **Princípio:** Seguir a evidência de vários países, com as suas limitações, e avaliar a nossa própria experiência não é ser cobaia

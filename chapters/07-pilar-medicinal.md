@@ -2,9 +2,9 @@
 
 # PILAR 1: CANNABIS MEDICINAL {#pilar-1-cannabis-medicinal-1}
 
-## Cannabis Medicinal: Acesso Interno Aquém do Previsto {#cannabis-medicinal-uma-promessa-por-cumprir}
+## Cannabis Medicinal: Acesso Interno em Crescimento, Mas Pequeno Face às Exportações {#cannabis-medicinal-uma-promessa-por-cumprir}
 
-A cannabis medicinal é o pilar de maior consenso político e social desta proposta. Já é legal desde 2018, mas na prática o acesso dos doentes continua limitado. Portugal exportou 79,9 toneladas em 2025 [@infarmed2026atividade]; internamente foram prescritas 7.023 embalagens (contagem em embalagens, não comparável com os quilos exportados), contra 1.157 em 2023, ano em que se venderam cerca de 17 kg no mercado interno (dados Infarmed reportados pela Cannabis Law Report) [@infarmed2026atividade; @cannabislaw2024export]. Este capítulo analisa por que razão o acesso ficou aquém e propõe soluções concretas.
+A cannabis medicinal é o pilar com maior precedente de consenso político (votação de 2018) desta proposta. Já é legal desde 2018, mas na prática o acesso dos doentes continua limitado. Portugal exportou 79,9 toneladas em 2025 [@infarmed2026atividade]; internamente foram prescritas 7.023 embalagens de preparações e substâncias com ACM, sem os medicamentos com AIM como o Sativex (contagem em embalagens, não comparável com os quilos exportados), contra 1.157 em 2023, ano em que se venderam cerca de 17 kg no mercado interno (segundo uma notícia da Cannabis Law Report, sem fonte nomeada para este número) [@infarmed2026atividade; @cannabislaw2024export]. Este capítulo analisa por que razão o acesso ficou aquém e propõe soluções concretas.
 
 ## Análise da Lei 33/2018: Porque o Acesso Ficou Aquém {#análise-da-lei-332018-porque-falhou}
 
@@ -12,7 +12,7 @@ A Lei n.º 33/2018, de 18 de julho, legalizou o uso de medicamentos, preparaçõ
 
 **Números que mostram o baixo acesso:**
 
-* Entre 2021 e 2025, as prescrições de cannabis medicinal aumentaram de 460 para 7.023 por ano (contagem em embalagens; 1.157 em 2023 e 4.143 em 2024), e 5.413 só no 1.º semestre de 2026 [@infarmed2026atividade]. O Infarmed não publica o número de doentes
+* Entre 2021 e 2025, as prescrições de preparações e substâncias com ACM aumentaram de 460 para 7.023 por ano (contagem em embalagens; 1.157 em 2023 e 4.143 em 2024), e 5.413 só no 1.º semestre de 2026 [@infarmed2026atividade]. O Infarmed não publica o número de doentes
 * Uma edição anterior do relatório (Novembro de 2024) referia 757 embalagens até ao 3.º trimestre de 2024, valor que versões anteriores deste documento interpretaram como abrandamento; as edições posteriores do Infarmed indicam 4.143 para o ano completo, valor usado aqui [@infarmed2026atividade]
 * Portugal **exportou 79,9 toneladas** de cannabis medicinal em 2025 (31,2 em 2024 e 12,0 em 2023) e 66,3 toneladas só no 1.º semestre de 2026 [@infarmed2026atividade]. As exportações cresceram cerca de 6,7 vezes entre 2023 e 2025 e a prescrição interna cerca de 6 vezes: ambas cresceram a um ritmo semelhante, e o acesso interno não ganhou peso face às exportações
 * Em 2023, apenas cerca de **17 kg** foram vendidos a doentes portugueses — praticamente toda a produção nacional (mais de 99%) foi exportada [@cannabislaw2024export]
@@ -29,10 +29,9 @@ A Lei n.º 33/2018, de 18 de julho, legalizou o uso de medicamentos, preparaçõ
 
 A Alemanha legalizou a cannabis medicinal em 2017, com reembolso pelo seguro público (GKV) sujeito a autorização prévia. O regime mudou várias vezes desde então:
 
-* Em Abril de 2024 a cannabis medicinal deixou de ser classificada como estupefaciente (passou a receita normal). Depois disso o acesso cresceu sobretudo por **receita privada**, fora do seguro: as prescrições privadas passaram de 60% para 80% do total [@cannabishealthnews2024]
+* Em Abril de 2024 a cannabis medicinal deixou de ser classificada como estupefaciente (passou a receita normal). Depois disso o acesso cresceu sobretudo por **receita privada**, fora do seguro: a parte privada passou de cerca de 60% dos doentes para cerca de 80% das prescrições (Prohibition Partners, citada) [@cannabishealthnews2024]
 * Desde Outubro de 2024, médicos de **16 especialidades** (incluindo medicina geral) e 5 qualificações adicionais podem prescrever cannabis com reembolso **sem autorização prévia** das seguradoras — decisão do G-BA que visava alargar o acesso pela via do seguro [@cannabishealthnews2024]
 * A 30 de Julho de 2026, a Lei de Estabilização das Contribuições (GKV-BStabG) alterou o §31(6) SGB V e **retirou a flor de cannabis do catálogo do seguro público**; extractos padronizados, dronabinol e nabilona continuam comparticipados, e a flor só pode ser prescrita em receita privada [@kvn2026bstabg]
-* A Alemanha tem cerca de **4,5 milhões de utilizadores totais** de cannabis (incluindo recreativo), enquanto o seguro público registou 338.500 prescrições de cannabis medicinal em 2022 [@globenewswire2024]
 
 ## Modelo de Comparticipação Proposto {#modelo-de-comparticipação-proposto}
 
@@ -51,7 +50,7 @@ Propomos um modelo de comparticipação faseado:
 | Passo | Prazo | Mecanismo |
 |-------|-------|-----------|
 | Passo 1 | 0–6 meses | Comparticipação a 69% (escalão B) dos medicamentos com autorização de introdução no mercado e ensaios clínicos, nas indicações aprovadas pelo Infarmed |
-| Passo 2 | 6–18 meses | Preparações e substâncias com ACM, incluindo a flor: comparticipação condicionada à inscrição do doente no registo nacional e a avaliação do Infarmed por produto e indicação; 90% (escalão A) para doentes crónicos com baixos rendimentos |
+| Passo 2 | 6–18 meses | Preparações e substâncias com ACM, incluindo a flor: comparticipação condicionada à inscrição do doente no registo nacional e a avaliação do Infarmed por produto e indicação; comparticipação reforçada (proposta: 90%) para doentes crónicos com baixos rendimentos, através de regime especial a definir; os escalões A-D da Portaria n.º 195-D/2015 classificam o medicamento, não o doente |
 | Passo 3 | 18–36 meses | Inclusão no Formulário Nacional de Medicamentos com revisão anual, com base nos dados do registo |
 
 A distinção segue a evidência: os ensaios mais sólidos são de medicamentos autorizados, não de preparações nem de flor. Para estas, o registo permite comparticipar e, ao mesmo tempo, produzir os dados que hoje faltam.
@@ -60,14 +59,14 @@ A distinção segue a evidência: os ensaios mais sólidos são de medicamentos 
 
 * **Alemanha:** O seguro público (*Gesetzliche Krankenversicherung*) comparticipa extractos padronizados, dronabinol e nabilona, com o copagamento geral do SGB V (10% do preço, mín. €5 e máx. €10 por embalagem, §61 SGB V) [@sgbv2026]; desde Outubro de 2024, sem autorização prévia para 16 especialidades [@cannabishealthnews2024]. Desde 30 de Julho de 2026 a flor deixou de ser comparticipada [@kvn2026bstabg]; a maioria das receitas (80%) já era privada antes disso [@cannabishealthnews2024]
 * **Israel:** Desde 1 de Abril de 2024 a maioria das indicações passou a prescrição directa pelos médicos das HMO, mantendo-se a licença da unidade de cannabis medicinal (IMCU) para dor crónica não oncológica e PTSD [@aviram2025israel]; 137.940 doentes licenciados em Dezembro de 2023 [@prohibitionpartners2024israel], 140.483 no pico de Janeiro de 2024 e 129.900 licenças e prescrições activas em Março de 2025 [@aviram2025israel]
-* **Canadá:** A cannabis medicinal **não é coberta pela maioria** dos planos de saúde provinciais, obrigando muitos doentes a pagar do próprio bolso (até $500 CAD/mês) [@pmc2024canadainsurance]. Ainda assim havia 161.267 registos activos de doentes em Março de 2025, em queda desde o pico de 369.268 em Outubro de 2020 [@healthcanada2025medical]
+* **Canadá:** A cannabis medicinal **não é coberta pela maioria** dos planos de saúde provinciais, obrigando muitos doentes a pagar do próprio bolso (até $500 CAD/mês) [@pmc2024canadainsurance]. Ainda assim havia 153.207 registos com titulares de licença federal em Março de 2026 (161.267 em Março de 2025), em queda desde 230.697 em Março de 2023 [@healthcanada2025medical]
 * **Reino Unido:** Praticamente sem cobertura NHS. O acesso é quase só privado (receita média numa clínica: ~£151/mês) [@levaclinic2024]; 659.293 itens de cannabis dispensados em receita privada em 2024 (NHSBSA) e uma estimativa de 60.000-75.000 doentes activos em 2026, feita por consultoras do sector [@cicouncil2026patients]. O Project Twenty21 (registo lançado em 2020) continua a recolher dados para o NHS [@levaclinic2024]
 
 **Lição:** A comparticipação é um dos factores de acesso, não o único nem necessariamente o decisivo: o Canadá e o Reino Unido têm dezenas a centenas de milhares de doentes sem reembolso público, e na Alemanha o crescimento de 2024-25 ocorreu sobretudo por receita privada, após a reclassificação como não-estupefaciente [@cannabishealthnews2024]. A retirada da flor do seguro alemão em 2026 [@kvn2026bstabg] mostra que a comparticipação também pode recuar. Em Portugal, o preço legal acima do mercado negro [@euronews2024] é uma barreira que a comparticipação pode atenuar; a dimensão do efeito não está medida.
 
 ### Análise Custo-Benefício para o SNS {#análise-custo-benefício-para-o-sns}
 
-* **Custo estimado:** Com 5.000 doentes (pressuposto dos autores para os primeiros 2 anos; o Infarmed publica 7.023 embalagens prescritas em 2025 [@infarmed2026atividade], mas não o número de doentes, pelo que não há comparação directa) e um custo médio de €120/mês comparticipado a 69%, o encargo anual para o SNS seria de ~€5 milhões; com o gasto mensal de €150-300 referido acima, o mesmo cálculo dá €6,2-12,4 milhões (€8,1-16,2 milhões com comparticipação a 90%), pelo que o encargo deve ler-se como um intervalo de €5-12 milhões
+* **Custo estimado:** Com 5.000 doentes (pressuposto dos autores para os primeiros 2 anos; o Infarmed publica 7.023 embalagens prescritas em 2025 [@infarmed2026atividade], mas não o número de doentes, pelo que não há comparação directa; como ordem de grandeza, 7.023 embalagens por ano, a uma por mês por doente, correspondem a cerca de 600 doentes-ano (o factor é de cerca de 5 com o ritmo do 1.º semestre de 2026, e maior se cada doente consumir mais de uma embalagem por mês, como no gasto de €150–300 referido), pelo que 5.000 doentes supõem multiplicar o consumo actual por cerca de 5 a 17 vezes) e um custo de €120/mês, inferior ao gasto de €150–300 referido acima, comparticipado a 69%, o encargo anual para o SNS seria de ~€5 milhões; com o gasto mensal de €150-300 referido acima, o mesmo cálculo dá €6,2-12,4 milhões (€8,1-16,2 milhões com comparticipação a 90%), pelo que o encargo deve ler-se como um intervalo de €5-12 milhões a 69%, que sobe até ~€16 milhões se o escalão de 90% abranger todos os doentes
 * **Poupanças potenciais:** Substituição parcial de opióides, benzodiazepinas e anti-epilépticos de nova geração (não quantificada). Um estudo observacional nos EUA (Medicare Part D, 2010-2015) associou leis de cannabis medicinal a 8,5% menos doses diárias de opióides prescritas (14,4% em estados com dispensários; 6,9% só com autocultivo) [@bradford2018opioids]; a associação inicial entre estas leis e a mortalidade por opióides inverteu de sinal com séries mais longas (de −21% para +22,7%) [@shover2019opioids]. A evidência é observacional e inconsistente
 * **Balanço:** O investimento é modesto face à despesa do SNS (15.553 M€ em 2024 [@cfp2025sns]); eventuais poupanças líquidas não estão demonstradas
 
@@ -120,7 +119,7 @@ O Infarmed aprovou sete indicações em 2019 [@publico2019indicacoes]:
 
 A revisão *umbrella* do BMJ (2023) analisou 101 meta-análises sobre benefícios e riscos dos canabinóides, concluindo que existe evidência moderada a elevada para várias condições, mas também evidência convincente de riscos (psicose, gravidez, condução) e recomendando evitar o consumo na adolescência [@solmi2023bmj]:
 
-* **Dor crónica:** Evidência de baixa força para dor neuropática e insuficiente para outras dores (Nugent et al., *Ann Intern Med* 2017) [@nugent2017]
+* **Dor crónica:** Evidência de baixa força para dor neuropática e insuficiente para outras dores (Nugent et al., *Ann Intern Med* 2017) [@nugent2017]; o BMJ 2023 classifica a redução da dor como GRADE elevado para medicamentos à base de canábis, com mais sofrimento psicológico [@solmi2023bmj]
 * **Epilepsia refratária:** No ensaio de fase III para a Síndrome de Dravet, o CBD (canabidiol) reduziu significativamente a frequência de convulsões — mediana mensal de 12,4 para 5,9 (placebo: 14,9 para 14,1), diferença mediana ajustada de −22,8 pontos percentuais, p=0,01; a taxa de respondedores ≥50% (43% vs 27%, endpoint secundário) não atingiu significância (p=0,08) e houve mais efeitos adversos e abandonos; existem ensaios semelhantes na Síndrome de Lennox-Gastaut [@devinsky2017]. O CBD pode elevar as transaminases hepáticas, sobretudo com doses mais altas e com valproato em simultâneo; por isso o RCM do Epidyolex pede análises à função hepática antes do tratamento e ao 1.º, 3.º e 6.º mês e periodicamente depois (com vigilância mais apertada para quem toma valproato) e contra-indica-o com transaminases acima de 3 vezes o limite superior do normal e bilirrubina acima de 2 vezes [@ema2024epidyolexrcm].
 * **Espasticidade em esclerose múltipla:** O nabiximols (Sativex) é eficaz como terapêutica adjuvante na espasticidade refratária ao tratamento habitual (meta-análise de 7 ECR, com algumas preocupações de risco de viés) [@torresmoreno2023]
 * **PTSD (Perturbação de Stress Pós-Traumático):** Evidência limitada — um único ensaio pequeno com nabilona (NASEM 2017); são necessários mais ensaios clínicos [@national2017]
@@ -158,7 +157,7 @@ Paradoxalmente, o mercado interno absorveu em 2023 uma fracção ínfima desta p
 
 3. **Normas de qualidade:**
    * Manutenção das normas EU-GMP (*Good Manufacturing Practice*)
-   * Testes obrigatórios para pesticidas, metais pesados, micotoxinas e contaminantes microbiológicos (requisitos semelhantes aplicam-se na Alemanha à cannabis de clubes [@eurofins2024])
+   * Testes obrigatórios para pesticidas, metais pesados, micotoxinas e contaminantes microbiológicos (a Alemanha manda amostrar e examinar a cannabis dos clubes, com limites por regulamento: §18(2) e §27 KCanG [@kcang2024])
    * Rastreabilidade *seed-to-sale* através do sistema informático do Infarmed
 
 ## Tabela Comparativa Internacional {#tabela-comparativa-internacional}
@@ -166,9 +165,9 @@ Paradoxalmente, o mercado interno absorveu em 2023 uma fracção ínfima desta p
 | Critério | Portugal | Alemanha | Israel | Reino Unido | Canadá |
 |----------|----------|----------|--------|-------------|--------|
 | Ano de legalização | 2018 | 2017 | 1999 | 2018 | 2001 |
-| Doentes | Sem contagem de doentes; 7.023 embalagens prescritas em 2025 [@infarmed2026atividade] | 338.500 prescrições GKV (2022) [@globenewswire2024] | 129.900 licenças/prescrições activas (Mar 2025) [@aviram2025israel] | 60.000-75.000 (estimativa do sector, 2026; quase só privado) [@cicouncil2026patients] | 161.267 registos (Mar 2025), em queda desde 2020 [@healthcanada2025medical] |
+| Doentes | Sem contagem de doentes; 7.023 embalagens prescritas em 2025 [@infarmed2026atividade] | n.d. (sem número de doentes verificado) | 129.900 licenças/prescrições activas (Mar 2025) [@aviram2025israel] | 60.000-75.000 (estimativa do sector, 2026; quase só privado) [@cicouncil2026patients] | 153.207 registos (Mar 2026), em queda desde Mar 2023 [@healthcanada2025medical] |
 | Comparticipação | 159 embalagens em 2025, 146 do extracto de THC e CBD (farmácias comunitárias do continente, sem hospitais) [@infarmed2026dispensasns] | Seguro público para extractos, dronabinol e nabilona; flor excluída desde Jul 2026 [@kvn2026bstabg] | n.d. | Praticamente nenhuma (NHS muito raro) | Maioria dos planos provinciais não cobre |
-| Quem prescreve | Qualquer médico (na teoria) | Qualquer médico (16 especialidades sem aprovação prévia) | Médicos das HMO; licença IMCU para dor crónica e PTSD [@aviram2025israel] | Especialistas privados | Qualquer médico |
+| Quem prescreve | Qualquer médico (na teoria) | Qualquer médico (16 especialidades sem aprovação prévia) | Médicos das HMO; licença IMCU para dor crónica e PTSD [@aviram2025israel] | Especialistas privados | Médicos e *nurse practitioners* |
 | Indicações | 7 indicações restritas | Sem lista fixa ("perspectiva de benefício") | Lista de indicações aprovadas | Sem lista fixa | Sem lista fixa |
 | Custo para o doente | €150–300/mês (estimativa dos autores) | Copagamento 10% (€5-10/embalagem) nos produtos comparticipados; flor em receita privada | n.d. | ~£151/mês (privado) | $100–500 CAD/mês |
 | Produção nacional | 79,9 t exportadas em 2025 [@infarmed2026atividade] | Limitada (importa a maioria) | Significativa | Limitada | Excesso de oferta |
@@ -185,7 +184,7 @@ Paradoxalmente, o mercado interno absorveu em 2023 uma fracção ínfima desta p
    * Simplificação do processo de ACM
 
 2. **Médio prazo (6–18 meses):**
-   * Comparticipação condicionada das preparações e substâncias com ACM (registo de doentes e avaliação do Infarmed por produto e indicação), a 90% para doentes crónicos de baixos rendimentos
+   * Comparticipação condicionada das preparações e substâncias com ACM (registo de doentes e avaliação do Infarmed por produto e indicação), reforçada (proposta: 90%) para doentes crónicos de baixos rendimentos, através de regime especial a definir
    * Alargamento das indicações terapêuticas após revisão da evidência por comissão técnica
    * Obrigação de fornecimento contínuo ao mercado nacional para os titulares de ACM
 

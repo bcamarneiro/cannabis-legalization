@@ -18,11 +18,11 @@ Portugal transformou-se num polo de produção de cannabis medicinal para export
 | **2025** | **79.883** | **\+156%** |
 | 1.º sem. 2026 | 66.305 | 83% do total de 2025 |
 
-Fonte: Infarmed, relatório «Canábis Medicinal — Evolução da Atividade», quantidade exportada por cultivo e fabrico (Quadro 3 da edição de 2026, 1.º semestre; de 2022 em diante) [@infarmed2026atividade]; 2020-2021: edição de 2024 do mesmo relatório [@infarmed2024]. O ECO noticiou 32.558 kg para 2024 [@eco2024]; o Infarmed publica 31.188 kg. O Infarmed assinala que o destino predominante é a União Europeia (a Alemanha recebeu 58.257 kg, 73%, em 2025), em parte por operações de fabrico de matéria-prima a nível comunitário.
+Fonte: Infarmed, relatório «Canábis Medicinal — Evolução da Atividade», quantidade exportada por cultivo e fabrico (Quadro 3 da edição de 2026, 1.º semestre, com dados das entidades a 2-6-2026; de 2022 em diante) [@infarmed2026atividade]; 2020-2021: edição de 2024 do mesmo relatório [@infarmed2024]. O ECO noticiou 32.558 kg para 2024 [@eco2024]; o Infarmed publica 31.188 kg. O Infarmed assinala que o destino predominante é a União Europeia (a Alemanha recebeu 58.257 kg, 73%, em 2025), em parte por operações de fabrico de matéria-prima a nível comunitário.
 
 O Infarmed contava **38 autorizações de cultivo** válidas em 2025 e 27 a Junho de 2026 (49 e 38 de importação/exportação), e refere suspensões, revogações e não renovações de autorizações em 2025-2026 [@infarmed2026atividade]; a imprensa referia 41 empresas com licença de cultivo [@eco2024] e **25 empresas** com certificação EU-GMP [@prohibition2025] (dados de 2025).
 
-Contudo, o mercado interno é pequeno face às exportações: foram prescritas **7.023 embalagens** em 2025 (4.143 em 2024 e 1.157 em 2023; 5.413 só no 1.º semestre de 2026) [@infarmed2026atividade], com a flor a custar ~€150 por 15 g [@euronews2024]. Das preparações com ACM, segundo o OPCM, nenhuma é comparticipada pelo SNS [@opcm2025comparticipacao]; a excepção é o medicamento Sativex (esclerose múltipla), comparticipado a 37% [@publico2019sativex]. A prescrição cresceu cerca de seis vezes entre 2023 e 2025, quase ao mesmo ritmo que as exportações (cerca de 6,7 vezes); o Infarmed não publica o número de doentes.
+Contudo, o mercado interno é pequeno face às exportações: foram prescritas **7.023 embalagens** em 2025 (4.143 em 2024 e 1.157 em 2023; 5.413 no 1.º semestre de 2026, relatório com dados das entidades a 2-6-2026) [@infarmed2026atividade], com a flor a custar ~€150 por 15 g [@euronews2024]. Segundo o Infarmed, em 2025 as farmácias comunitárias do continente dispensaram 159 embalagens com comparticipação (146 de extracto THC+CBD, 6 de CBD, 7 de flor), sem contar o meio hospitalar [@infarmed2026dispensasns]; o Sativex foi lançado em 2019 com 37% de comparticipação [@publico2019sativex], valor que não se confirmou para hoje. A prescrição cresceu cerca de seis vezes entre 2023 e 2025, quase ao mesmo ritmo que as exportações (cerca de 6,7 vezes); o Infarmed não publica o número de doentes.
 
 ### Barreiras ao acesso: por que tão poucas variedades e receitas? {#barreiras-ao-acesso-por-que-tão-poucas-variedades-e-receitas}
 **Poucas variedades disponíveis em Portugal:**
@@ -68,7 +68,7 @@ Um estudo recente do Instituto para os Comportamentos Aditivos e as Dependência
 **População geral (15-74 anos):**
 
 * **~2% consumiram cannabis no último ano**
-* **Entre quem consumiu no último ano, cerca de um quarto a um terço apresenta consumo de risco ou dependência:** 27% dos homens e 22% das mulheres têm consumo de risco moderado/elevado (CAST); 32% dos homens e 19% das mulheres preenchem critérios de dependência (SDS)
+* **Entre quem consumiu no último ano, entre um quinto e um terço apresenta consumo de risco ou dependência:** 27% dos homens e 22% das mulheres têm consumo de risco moderado/elevado (CAST); 32% dos homens e 19% das mulheres preenchem critérios de dependência (SDS)
 * **Diferenças de género marcadas na população geral:**
   - Homens: 1,0% consomem quatro ou mais vezes por semana; 1,2% preenchem critérios de dependência
   - Mulheres: 0,1% e 0,2%, respectivamente
@@ -103,7 +103,7 @@ Estes dados reforçam a necessidade de:
 ## A descriminalização de 2001: 25 anos de resultados {#a-descriminalização-de-2001-resultados-comprovados}
 A Lei 30/2000 descriminalizou o consumo pessoal. Os indicadores em 25 anos:
 
-* **Mortes por overdose:** 6 por milhão (15-64 anos, 2019) vs. 23,7 de média UE [@transform2016pt]
+* **Mortes por overdose:** 6 por milhão (15-64 anos, 2019) vs. 23,7 de média UE [@transform2016pt] (briefing de uma organização que defende a reforma; dados primários do EUDA por confirmar)
 * **HIV relacionado com drogas injectadas:** de 1.287 novos diagnósticos (2001) para 16 (2019) — redução de mais de 98% [@transform2016pt]
 * **População prisional condenada por drogas:** de mais de 40% (2001) para 15,7% (2019) — abaixo da média europeia de 18% [@transform2016pt]
 
@@ -117,8 +117,8 @@ Os indicadores de dano melhoraram de forma acentuada no período em que o consum
 
 * Redução de mais de 98% nos diagnósticos de HIV relacionado com drogas injectadas [@transform2016pt]
 * As mortes por overdose situam-se muito abaixo da média europeia [@transform2016pt]
-* Portugal tem agora uma das taxas mais baixas de mortalidade por drogas na Europa (6 por milhão vs. 23,7 média UE, 2019) [@transform2016pt]
-* **O consumo não disparou após a descriminalização** — Entre os estudantes, o consumo mantém-se abaixo da média europeia [@transform2016pt]; na população geral (15-64 anos), a prevalência de cannabis ao longo da vida subiu de 7,6% em 2001 para 12,2% em 2022 [@balsa2023inpgnota] e o consumo recente mantém-se abaixo da média europeia (ver *Prevalência de consumo*, acima). **Nota metodológica:** não é possível provar causalidade (múltiplos factores confundidos: tendências europeias, mudanças culturais, políticas de prevenção). A conclusão defensável é que a descriminalização **não causou o aumento temido** pelos opositores [@greenwald2009; @springer2021pt]
+* Em 2019, último ano do briefing citado, Portugal tinha uma das taxas mais baixas de mortalidade por drogas na Europa (6 por milhão vs. 23,7 média UE) [@transform2016pt]
+* **O consumo não disparou após a descriminalização** — Entre os estudantes, o consumo mantém-se abaixo da média europeia [@transform2016pt]; na população geral (15-64 anos), a prevalência de cannabis ao longo da vida subiu de 7,6% em 2001 para 12,2% em 2022 [@balsa2023inpgnota] e o consumo recente mantém-se abaixo da média europeia (ver *Prevalência de consumo*, acima). **Nota metodológica:** não é possível provar causalidade (múltiplos factores confundidos: tendências europeias, mudanças culturais, políticas de prevenção). A conclusão defensável é que depois da descriminalização o consumo recente ficou abaixo da média europeia (2022); a prevalência ao longo da vida subiu 61% em 21 anos (7,6% para 12,2%), com um máximo intermédio de 11,7% em 2007 e uma descida até 9,4% em 2012, e não se pode atribuir causa nem à subida nem à ausência de aumento [@balsa2023inpgnota]
 
 **2\. O sistema judicial tornou-se mais eficaz e humano**
 
@@ -129,7 +129,7 @@ Retirar utilizadores do sistema penal libertou recursos e reduziu pressão sobre
 
 **3\. O modelo requer financiamento sustentado para funcionar**
 
-**Lição crítica:** O desinvestimento durante o período de austeridade mostrou a fragilidade do modelo [@transform2016pt; @open2013]:
+**Lição crítica:** O desinvestimento durante o período de austeridade pode ter fragilizado o modelo (a ligação não está estabelecida) [@transform2016pt; @open2013]:
 
 * Cortes no financiamento após 2009 [@transform2016pt]
 * **O sucesso não é automático** — depende de investimento contínuo

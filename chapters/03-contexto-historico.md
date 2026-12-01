@@ -23,7 +23,7 @@ Além do uso industrial, a cannabis consta de farmacopeias europeias do século 
 
 ### Mudança de Paradigma Global (1960-1970s) {#mudança-de-paradigma-global-1960-1970s}
 
-O regime internacional de controlo da cannabis remonta à Convenção de Genebra de 1925 e foi consolidado pela Convenção Única de 1961, que agregou tratados de 1912-1953; os EUA foram o principal promotor deste regime, e a "War on Drugs" declarada por Nixon em 1971 intensificou a pressão sobre os aliados. Três convenções estruturam o regime actual:
+O regime internacional de controlo da cannabis remonta à Convenção de Genebra de 1925 e foi consolidado pela Convenção Única de 1961, que agregou tratados de 1912-1953. Três convenções estruturam o regime actual:
 
 * **Convenção Única sobre Estupefacientes (1961)** — classificou a cannabis nas Listas I e IV; a Lista IV agrupava as substâncias consideradas particularmente susceptíveis de abuso e com escasso valor terapêutico. Em 2 de Dezembro de 2020, a Comissão de Estupefacientes da ONU retirou a cannabis da Lista IV (27 votos a favor, 25 contra e uma abstenção), reconhecendo-lhe utilidade médica; mantém-se na Lista I, onde também está, por exemplo, a morfina [@unnews2020]
 * **Convenção sobre Substâncias Psicotrópicas (1971)** — reforçou o controlo sobre substâncias sintéticas e sobre o THC isolado
@@ -38,7 +38,7 @@ O **Decreto-Lei n.º 420/70, de 3 de Setembro de 1970**, actualizou o regime de 
 **Contexto político:**
 
 * **Estado Novo (1933-1974):** a lei foi aprovada nos últimos anos da ditadura
-* **Pressão internacional:** Portugal ratificou a Convenção Única de 1961 em **Dezembro de 1971** (assinara-a em Março de 1961) [@untc1961], pouco depois da entrada em vigor do DL 420/70
+* **Contexto internacional:** Portugal ratificou a Convenção Única de 1961 em **Dezembro de 1971** (assinara-a em Março de 1961) [@untc1961], pouco depois da entrada em vigor do DL 420/70
 * **EUA:** a "War on Drugs" de Nixon foi declarada em Junho de 1971; não há fonte conhecida que documente pressão directa dos EUA sobre a legislação portuguesa de 1970
 
 **Evolução legislativa pós-tratados:**
@@ -73,7 +73,7 @@ Em **2000-2001**, Portugal **descriminalizou** (não legalizou) o consumo e a po
 
 **Resultado:** a lei entrou em vigor em **Julho de 2001** [@parlamento2000lei30]. Vinte e cinco anos depois (2026), o modelo português é **internacionalmente reconhecido**, com contradições e limites apontados na literatura [@springer2021pt; @transform2016pt]:
 
-* O consumo **não disparou** como a oposição previu: a prevalência de cannabis ao longo da vida (15-64 anos) subiu moderadamente, de 7,6% em 2001 para 12,2% em 2022 [@balsa2023inpgnota] (10,5% na faixa 15-74 anos usada no capítulo anterior); o consumo recente mantém-se abaixo da média europeia (ver capítulo [*O panorama português em números*](#o-panorama-português-em-números))
+* A prevalência de cannabis ao longo da vida (15-64 anos) subiu 61% (de 7,6% em 2001 para 12,2% em 2022, com 11,7% já em 2007 e 9,4% em 2012) [@balsa2023inpgnota] (10,5% na faixa 15-74 anos usada no capítulo anterior); o consumo recente mantém-se abaixo da média europeia (ver capítulo [*O panorama português em números*](#o-panorama-português-em-números))
 * Mortes relacionadas com drogas: 6 por milhão (15-64 anos, 2019) contra 23,7 na UE [@transform2016pt]
 * VIH associado a consumo injectado: de 1.287 novos diagnósticos em 2001 para 16 em 2019 [@transform2016pt]
 
@@ -101,7 +101,7 @@ Em **2018**, Portugal legalizou o **uso medicinal da cannabis** através da **Le
 * **Exportações:** Portugal é **um dos maiores exportadores mundiais** de cannabis medicinal — 79.883 kg em 2025 (31.188 kg em 2024) [@infarmed2026atividade]; a imprensa sectorial coloca-o em 2.º lugar, sem ranking oficial [@eco2024; @cannareporter2024]
 * **Prescrições internas:** **7.023 embalagens prescritas** em 2025, contra 1.157 em 2023 [@infarmed2026atividade; @cannareporter2024]; em 2023, 17 kg vendidos no mercado interno, ~0,14% dos 11.973 kg exportados nesse ano [@cannabislaw2024export]
 * **Uso recreativo:** cerca de 2% da população de 15-74 anos (~180.000 pessoas) consumiu cannabis no último ano [@carapinha2024icad]; não há mercado legal, pelo que o abastecimento é ilegal
-* **Sanções persistentes:** o consumo é contra-ordenação desde a Lei 30/2000, tratada nas CDT (processos administrativos: 10.445 em 2018 e 6.378 em 2021 [@icad2024anexo; @sicad2021relatorio]); os processos só com cannabis foram 83% em 2018 e 75% em 2021, mais 3% com cannabis e outras substâncias em 2021 [@icad2024anexo; @sicad2021relatorio]. Subsistiam condenações em tribunal: em 2021 houve 747 condenados na categoria «consumo» (todas as substâncias; inclui cultivo, aquisição e detenção para consumo; 1.447 em 2019), 628 deles a multa e 19 a prisão efectiva [@dgpj2026estupefacientes]; no ICAD, que regista a substância, a droga era a cannabis em 861 dos 1.668 condenados de 2021 e «polidrogas» em 514, entre traficantes e consumidores [@icad2024anexo]. Com a Lei n.º 55/2023, de 8 de Setembro, a detenção para consumo próprio passou a ser contra-ordenação independentemente da quantidade [@tc2025acordao347], e nessa categoria os condenados foram 525 em 2023, 28 em 2024 e 26 em 2025 [@dgpj2026estupefacientes]; o cultivo continua a ser crime (art. 40.º do DL 15/93) [@icad2024anexo]. Separados os dois crimes, os condenados por cultivo para consumo foram 68 em 2019-2025 (17 em 2021, 6 em 2025), e a duração média dos processos de consumo passou de 4 meses em 2019 para 17 em 2025 [@dgpj2026consumocultivo]. Na polícia, a cannabis é a maior parte da actividade: em 2025, a PSP fez 1.727 apreensões de cannabis em autos por consumo (70% das apreensões nesses autos), com 2,3 g em média por apreensão, e 1.585 dos seus 2.949 detidos por estupefacientes foram-no por cannabis [@psp2026estupefacientes]
+* **Processos e condenações persistentes:** o consumo é contra-ordenação desde a Lei 30/2000, tratada nas CDT (processos administrativos: 10.445 em 2018 e 6.378 em 2021 [@icad2024anexo; @sicad2021relatorio]); os processos só com cannabis foram 83% em 2018 e 75% em 2021, mais 3% com cannabis e outras substâncias em 2021 [@icad2024anexo; @sicad2021relatorio]. Subsistiam condenações em tribunal: em 2021 houve 747 condenados na categoria «consumo» (todas as substâncias; inclui cultivo, aquisição e detenção para consumo; 1.447 em 2019), 628 deles a multa e 19 a prisão efectiva [@dgpj2026estupefacientes]; no ICAD, que regista a substância, a droga era a cannabis em 861 dos 1.668 condenados de 2021 e «polidrogas» em 514, entre traficantes e consumidores [@icad2024anexo]. Com a Lei n.º 55/2023, de 8 de Setembro, a detenção para consumo próprio passou a ser contra-ordenação independentemente da quantidade [@tc2025acordao347], e nessa categoria os condenados foram 525 em 2023, 28 em 2024 e 26 em 2025 [@dgpj2026estupefacientes]; o cultivo continua a ser crime (art. 40.º do DL 15/93) [@icad2024anexo]. Separados os dois crimes, os condenados por cultivo para consumo foram 68 em 2019-2025 (17 em 2021, 6 em 2025), e a duração média dos processos de consumo passou de 4 meses em 2019 para 17 em 2025 [@dgpj2026consumocultivo]. Na polícia, a cannabis é a maior parte da actividade: em 2025, a PSP fez 1.727 apreensões de cannabis em autos por consumo (70% das apreensões nesses autos), com 2,3 g em média por apreensão, e 1.585 dos seus 2.949 detidos por estupefacientes foram-no por cannabis [@psp2026estupefacientes]
 
 **Assimetria legal:**
 
@@ -126,7 +126,7 @@ A história recente pode resumir-se em **quatro momentos datados**:
 
 * **Estatuto internacional:** a ONU retirou a cannabis da Lista IV em 2020, reconhecendo-lhe valor médico [@unnews2020]; a Lista I não impede regulação médica, e o enquadramento do uso adulto nas convenções é discutido no capítulo sobre modelos internacionais
 * **Precedente:** a descriminalização de 2000 foi acompanhada de reduções mensuráveis de dano (mortes, VIH, população prisional) [@transform2016pt], sem que a causalidade esteja demonstrada; é razoável testar, com avaliação, se a regulação do abastecimento acrescenta ganhos
-* **Assimetria económica:** em 2023 Portugal exportou 99,85% da cannabis medicinal que vendeu [@cannabislaw2024export]; o acesso medicinal é pequeno (7.023 embalagens prescritas em 2025 [@infarmed2026atividade]) e o acesso adulto não existe
+* **Assimetria económica:** em 2023 Portugal exportou cerca de 99,9% da cannabis medicinal que vendeu [@cannabislaw2024export]; o acesso medicinal é pequeno (7.023 embalagens prescritas em 2025 [@infarmed2026atividade]) e o acesso adulto não existe
 * **Saúde pública:** quem consome só tem o mercado ilegal, sem controlo de potência, contaminantes ou idade
 
 Na leitura dos autores, estes quatro momentos mostram que Portugal já mudou de política de drogas quando a evidência o justificou. A regulação proposta é apresentada como o passo seguinte dessa lógica, sujeito às mesmas exigências de avaliação.
