@@ -1,6 +1,6 @@
 # Dotação de prevenção e tratamento da Fase 2: conta de baixo para cima
 
-Nota de trabalho para a bead hal-bw5q. O capítulo 8 propõe €10-15M/ano nos anos 1-2 e €20-40M/ano depois para tratamento, prevenção nas escolas, investigação e formação de profissionais de saúde, sem conta nem fonte (cap. 8:655). Esta nota faz a conta de baixo para cima e separa duas perguntas: **quanta despesa nova a regulação causa**, e **quanto custa a prevenção escolar, conforme quantos alunos se quiser abranger**. Data: 01-12-2026. Revista quatro vezes por um revisor adversarial. Ainda não adoptada nos capítulos.
+Nota de trabalho para a bead hal-bw5q. O capítulo 8 propõe €10-15M/ano nos anos 1-2 e €20-40M/ano depois para tratamento, prevenção nas escolas, investigação e formação de profissionais de saúde, sem conta nem fonte (cap. 8:655). Esta nota faz a conta de baixo para cima e separa duas perguntas: **quanta despesa nova a regulação causa**, e **quanto custa a prevenção escolar, conforme quantos alunos se quiser abranger**. Data: 01-12-2026. Revista cinco vezes por um revisor adversarial; a quinta ronda já não teve objecções que mudassem números. Ainda não adoptada nos capítulos.
 
 ## Resumo
 
@@ -74,7 +74,7 @@ Câmbios usados: USD 0,86 e CAD 0,62 por euro.
 | Custo por utente-ano de ambulatório (pressuposto) | €1.000 | €1.500 | €2.500 |
 | M€/ano com 4.500 / 9.800 / 16.650 membros (cap. 8) | 0,04 / 0,10 / 0,17 | 0,28 / 0,54 / 0,87 | 1,43 / 2,76 / 4,47 |
 
-O alto com 16.650 membros dá ~890 entradas novas por ano, mais do que todos os novos utentes por canábis de 2024 (807), e +73% sobre as 1.227 entradas actuais. Os readmitidos por canábis já subiram de 128 (2015) para 420 (2024), sem regulação.
+O alto com 16.650 membros dá ~890 entradas novas por ano, mais do que os novos utentes por canábis de 2024 (807), e +73% sobre as 1.227 entradas actuais. Os readmitidos por canábis já subiram de 128 (2015) para 420 (2024), sem regulação.
 
 **2. Informação pública:** €0,25 / 1,0 / 3,0M/ano (pressuposto).
 - O baixo é um chão: a verba federal alemã à escala portuguesa.
@@ -116,9 +116,9 @@ Os cenários só mexem no tratamento, uma das linhas mais pequenas: o núcleo va
 
 ## Limites
 
-- **Os preços são todos pressupostos.** No total central (€4,7M), as escolas pesam ~48%, a informação pública ~22%, a investigação ~13%, o tratamento ~12% e a formação ~6%. Um programa escolar português com custo publicado resolveria a maior linha; o custo por utente (uma auditoria do Tribunal de Contas ao ICAD, ou os montantes dos PRI) resolve pouco.
+- **Os preços são todos pressupostos.** No total central com uma dose por aluno (€4,7M), as escolas pesam ~48%, a informação pública ~22%, a investigação ~13%, o tratamento ~12% e a formação ~6%. Um programa escolar português com custo publicado resolveria a maior linha; o custo por utente (uma auditoria do Tribunal de Contas ao ICAD, ou os montantes dos PRI) resolve pouco. Com uma dose por ano para todos, as escolas pesam ~85%.
 - **A dose da prevenção escolar é a maior escolha,** e é política: com uma dose por aluno ou uma por ano para todos, o total vai de ~€5M para ~€16,5M no central. E é bruta: o que já se gasta hoje em prevenção escolar não está descontado.
-- **A referenciação conta-se como acréscimo à taxa de entrada que os membros já teriam** (pressuposto; os membros já são consumidores, e parte deles entraria em tratamento sem clube). Fica por contar a perda de entradas que hoje chegam pelas CDT, se os membros deixarem de ser autuados; o cap. 8 só trata as CDT como poupança.
+- **A referenciação conta-se bruta**, sem descontar a taxa de entrada que os membros já teriam (~0,7% ao ano): os membros já são consumidores, e parte deles entraria em tratamento sem clube. Isto sobrestima o tratamento. Fica por contar a perda de entradas que hoje chegam pelas CDT, se os membros deixarem de ser autuados; o cap. 8 só trata as CDT como poupança.
 - **A referenciação e a permanência não têm âncora** fora das taxas actuais. No alto (5%, 2 anos, €2.500), o tratamento chega a €2,8M/ano no realista e a €4,5M no optimista.
 - **A preparação de 2028 não está nos totais.**
 - **Se a rede actual já não chega** (DN), a procura nova entra numa capacidade curta, e o custo marginal pode ser maior do que o médio.
