@@ -314,7 +314,7 @@ Na Alemanha, o relatório intercalar oficial encomendado pelo Ministério da Sa�
 
 O que a Alemanha mostra com mais clareza é outra coisa: na Baviera, os crimes relacionados com cannabis caíram cerca de **56%** em 2024, sobretudo porque posse e consumo deixaram de ser crime; a SPIEGEL refere ainda cerca de **100.000 processos penais evitados** (a fonte secundária não indica o âmbito geográfico) [@businesscannabis2025a]. Isto é poupança de recursos policiais e judiciais, não prova de menos tráfico.
 
-Posso concordar que devemos investir mais em prevenção e tratamento — é por isso que propomos uma linha orçamental dedicada a esse fim, e dizemos quanto custa: ~€5M/ano para o que a regulação acrescenta ([ver financiamento](#financiamento)). Mas dizer que não há qualquer prova de que a legalização reduz o mercado ilegal é ignorar o caso canadiano; dizer que a prova é definitiva é ignorar o alemão."
+Posso concordar que devemos investir mais em prevenção e tratamento — é por isso que propomos uma linha orçamental dedicada a esse fim, e dizemos quanto custa: ~€5M/ano para tratamento, informação e um programa escolar ([ver financiamento](#financiamento)). Mas dizer que não há qualquer prova de que a legalização reduz o mercado ilegal é ignorar o caso canadiano; dizer que a prova é definitiva é ignorar o alemão."
 
 **Dados de suporte:**
 
@@ -545,7 +545,7 @@ As iniciativas parlamentares para legalizar o uso adulto existem pelo menos desd
 
 **Resposta curta (30s):**
 
-"Concordo completamente. Por isso propomos uma linha orçamental própria no Orçamento do Estado para prevenção e tratamento, com a conta feita de baixo para cima: **~€5 milhões/ano** (entre €2M e €11M) para o que a regulação acrescenta, condicionados à avaliação ([ver faseamento](#financiamento)). Quem quiser prevenção todos os anos em todas as escolas, do 7.º ao 12.º ano, tem de somar ~€12M/ano: é política de prevenção geral, que se justifica por si, não custo da regulação. Sejamos claros sobre a origem do dinheiro: vem do OE. Com os nossos pressupostos, as poupanças de enforcement, mesmo somadas ao IVA das entregas, só chegam, no centro, para os custos regulatórios (~€1,2M/ano; €0,7-1,9M/ano; com os custos altos, e contando as poupanças, o pessimista fica em −€0,6M/ano), quanto mais para a prevenção. O que a regulação acrescenta não é dinheiro novo — é a obrigação legal de o gastar em prevenção, que a proibição nunca criou."
+"Concordo completamente. Por isso propomos uma linha orçamental própria no Orçamento do Estado para prevenção e tratamento, com a conta feita de baixo para cima: **~€5 milhões/ano** (entre €2M e €11M): cerca de €2,4M é despesa que a regulação causa (tratamento de quem os clubes encaminham, informação, investigação, formação) e cerca de €2,2M um programa de prevenção dado uma vez a cada aluno do 3.º ciclo, condicionados à avaliação ([ver faseamento](#financiamento)). Quem quiser prevenção todos os anos em todas as escolas, do 7.º ao 12.º ano, tem de somar ~€12M/ano: é política de prevenção geral, que se justifica por si, não custo da regulação. Sejamos claros sobre a origem do dinheiro: vem do OE. Com os nossos pressupostos, as poupanças de enforcement, mesmo somadas ao IVA das entregas, só chegam, no centro, para os custos regulatórios (~€1,2M/ano; €0,7-1,9M/ano; com os custos altos, e contando as poupanças, o pessimista fica em −€0,6M/ano), quanto mais para a prevenção. O que a regulação acrescenta não é dinheiro novo — é a obrigação legal de o gastar em prevenção, que a proibição nunca criou."
 
 **Resposta desenvolvida (2min):**
 
