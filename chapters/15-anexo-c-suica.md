@@ -144,7 +144,7 @@ O anteprojecto não fixa, no comunicado, taxas de imposto nem número de plantas
 | **Venda comercial** | Anteprojecto CanPG prevê venda sem fins lucrativos | Condicional, Fase 3 (depende de dados e de coordenação UE) |
 | **Qualidade produto** | Produção suíça controlada, rastreabilidade, THC ≤20% | Laboratórios ISO 17025, testes obrigatórios |
 | **Preço** | Orientado pelo preço do mercado ilegal local, por regra | €2,40-4,80/g sem IVA no modelo de custos do Anexo A (recuperação de custos; depende do consumo médio) |
-| **Tributação** | IVA 8,1%; sem imposto do tabaco; taxa de orientação proposta no CanPG | Sem impostos específicos na Fase 2; IVA: quotas estatutárias isentas (art. 9.º, n.º 19, CIVA) e entregas de cannabis a 23% (ver cap. 4) |
+| **Tributação** | IVA 8,1%; sem imposto do tabaco; taxa de orientação proposta no CanPG | Sem impostos específicos na Fase 2; IVA: quotas estatutárias isentas (leitura dos autores, salvo parecer da AT; art. 9.º, n.º 19, CIVA) e entregas de cannabis a 23% (ver cap. 4) |
 | **Coordenação federal** | BAG autoriza e supervisiona; análise comparativa independente | ICAD supervisão, INFARMED licenciamento |
 | **Duração avaliação** | 5 anos por ensaio, prorrogáveis uma vez até 2 anos | Fase de clubes = fase de avaliação (2029-2032; ver cap. 11) |
 | **Fonte legal vs ilegal** | Fonte principal legal para a maioria; em três ensaios, metade a dois terços exclusiva ou quase exclusivamente | Captura esperada por cenário: ver análise do gap de mercado (cap. 8) |
