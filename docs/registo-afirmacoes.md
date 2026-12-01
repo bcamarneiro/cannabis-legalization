@@ -25,7 +25,7 @@ Este registo reúne as **afirmações em que o argumento assenta** — não toda
 | IVA das entregas (Fase 2) | €0,5 / 1,1 / 1,9M/ano | derivado | membros dos clubes (4.500 / 9.800 / 16.650) × 23% × ~€42/mês pagos por grama (Anexo A, opção 3); quotas isentas (leitura dos autores, salvo parecer da AT; art. 9.º n.º 19 do CIVA; se tributadas, IVA ≈ €0,9 / 1,9 / 3,3M/ano); acrescentado a 01-12-2026 |
 | Custos regulatórios | €15 / 17 / 20M/ano | pressuposto | Assunção dos autores, sem fonte e não construída de baixo para cima; por verificar. O balanço depende quase todo dela |
 | Balanço operacional (custo líquido) | −€13,8 a −€15,7M/ano | derivado | poupança + IVA − custos; actualizado a 01-12-2026 |
-| Balanço a 10 anos | −€135M a −€151M | derivado | inclui investimento inicial €20-30M; actualizado a 01-12-2026 |
+| Balanço a 10 anos | −€135M a −€151M | derivado | inclui investimento inicial de €25M (central de €20-30M, ±€5M); actualizado a 01-12-2026 |
 | Investimento inicial | €20-30M | pressuposto | Assunção dos autores (custos regulatórios de arranque, €10-15M/ano × 2); sem fonte, por verificar |
 | Preço do mercado ilegal | €5,33/g (2023) | confirmado | [@icad2024anexo] (Quadro 170; liamba, média) |
 | Volume do mercado ilegal | 36-58 t/ano | secundária | [@ribeiro2024economic] (working paper, não revisto por pares) |
