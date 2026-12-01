@@ -714,7 +714,7 @@ A ausência de uma estratégia media pode comprometer a viabilidade política da
 
 **Síntese balanço fiscal modelo não-comercial português:**
 
-Diferentemente de modelos comerciais (Colorado, Canadá), Portugal propõe clubes **sem fins lucrativos** (cost-recovery). O impacto fiscal baseia-se em **poupanças**, **custos** e no **IVA** das entregas de cannabis aos membros (as quotas estatutárias estão isentas); não há impostos específicos sobre a cannabis. Os valores abaixo são estimativas e pressupostos dos autores; não há dados orçamentais por substância do Ministério da Justiça nem da Saúde.
+Diferentemente de modelos comerciais (Colorado, Canadá), Portugal propõe clubes **sem fins lucrativos** (cost-recovery). O impacto fiscal baseia-se em **poupanças**, **custos** e no **IVA** das entregas de cannabis aos membros (as quotas estatutárias estão isentas, leitura dos autores, salvo parecer da AT); não há impostos específicos sobre a cannabis. Os valores abaixo são estimativas e pressupostos dos autores; não há dados orçamentais por substância do Ministério da Justiça nem da Saúde.
 
 ![Balanço fiscal do modelo português (valores assumidos neste capítulo): com ~180.000 consumidores no último ano e 46 clubes, as poupanças de enforcement estimadas (€0,7-2,4M/ano) e o IVA das entregas aos membros (€0,5-1,9M/ano) ficam muito abaixo dos custos regulatórios assumidos (€15-20M/ano, pressuposto por verificar) em todos os cenários; a prevenção e o tratamento (€20-40M/ano) são pagos pelo Orçamento do Estado; uma Fase 3 (condicional e especulativa) daria €37-60M/ano de receitas fiscais.](assets/diagrams/balanco-fiscal.png){width=70%}
 
@@ -755,7 +755,7 @@ Captura de mercado por cenário (ver [análise de sensibilidade](#sensitivity-ro
 | Categoria | Valor Anual | Impacto OE |
 | :---- | :---- | :---- |
 | **Poupanças enforcement** (captura 5-18%) | -€0,7-2,4M | 5,3% × €13,6M = €0,7M; 17,6% × €13,6M = €2,4M |
-| **IVA das entregas** (receita) | -€0,5-1,9M | 4.500 a 16.650 membros dos clubes × ~€116 por ano (23% sobre ~€42/mês pagos por grama, opção 3 do Anexo A); quotas estatutárias isentas (art. 9.º n.º 19 do CIVA) [@civa2024]; o autocultivo não paga |
+| **IVA das entregas** (receita) | -€0,5-1,9M | 4.500 a 16.650 membros dos clubes × ~€116 por ano (23% sobre ~€42/mês pagos por grama, opção 3 do Anexo A); quotas estatutárias isentas (leitura dos autores, salvo parecer da AT; art. 9.º n.º 19 do CIVA) [@civa2024], e se forem tributadas o IVA sobe para ~€0,9 / 2,0 / 3,3M/ano (estas contas ficam do lado prudente); o autocultivo não paga |
 | **Custos regulatórios** (escala 18-37 clubes) | +€15-20M | Crescem com escala; pressuposto sem fonte, por verificar |
 | **Poupanças saúde pública** (produtos testados) | não quantificado | Plausível, sem dados PT para estimar |
 | **Dotação prevenção** | +€20-40M | Maioritariamente OE |
@@ -776,7 +776,7 @@ Captura de mercado por cenário (ver [análise de sensibilidade](#sensitivity-ro
 
 ##### Retorno sobre Investimento (ROI) — Análise 10 anos
 
-**Investimento inicial acumulado (Anos 1-2):** €20-30M (custos regulatórios de arranque de €10-15M/ano × 2 anos; exclui a dotação de prevenção, que é despesa de política e não investimento no modelo). Nos cálculos a 10 anos usa-se o valor central de **€25M**.
+**Investimento inicial acumulado (Anos 1-2):** €20-30M (pressuposto por verificar: custos regulatórios de arranque de €10-15M/ano × 2 anos, sem fonte; exclui a dotação de prevenção, que é despesa de política e não investimento no modelo). Nos cálculos a 10 anos usa-se o valor central de **€25M**.
 
 **Poupanças e receitas acumuladas (Anos 3-10):**
 
@@ -823,7 +823,7 @@ Impactos positivos **não incluídos** no balanço fiscal acima:
 | :---- | :---- | :---- | :---- |
 | **Colorado** (2021) | Comercial: 15% excise (grossista) + 15% imposto especial de venda a retalho, mais impostos locais (o imposto estadual geral de 2,9% não se aplica ao retalho de cannabis recreativa desde Julho de 2017) | $423M no ano civil 2021 (≈€360M à taxa média de 2021); $325M em 2022 [@colorado2022tax] | Afectação definida por lei estadual (percentagens não analisadas aqui) |
 | **Canadá** (acumulado desde Out 2018) | Comercial (impostos federais + provinciais) | $5,4B CAD acumulado: $1,2B federal + $4,2B provincial [@cbcnews2025] | Afectação não analisada aqui |
-| **Portugal** (proposta) | **Não-comercial (cost-recovery)** | **€0 impostos específicos**; IVA: quotas estatutárias isentas (art. 9.º n.º 19 CIVA), entregas de cannabis sujeitas à taxa normal — ver capítulo 4 | **Poupanças enforcement** e IVA das entregas (não impostos cannabis) |
+| **Portugal** (proposta) | **Não-comercial (cost-recovery)** | **€0 impostos específicos**; IVA: quotas estatutárias isentas (leitura dos autores, salvo parecer da AT; art. 9.º n.º 19 CIVA), entregas de cannabis sujeitas à taxa normal — ver capítulo 4 | **Poupanças enforcement** e IVA das entregas (não impostos cannabis) |
 
 **Por que Portugal difere:**
 
@@ -857,7 +857,7 @@ Esta secção detalha três cenários para que os decisores avaliem o risco. Tod
 - **Denominador:** ~180.000 consumidores de cannabis no último ano (15-74 anos; 179.856 pessoas, 2% da população) [@carapinha2024icad]
 - **Base de custos que a captura pode tirar (base c):** €13,6M/ano (valor central do intervalo de €2-48M; ver tabela acima). O gasto actual total (base b, €30-98M/ano) não entra na fórmula, porque é sobretudo combate ao tráfico, que os clubes não eliminam
 - **Poupança de enforcement:** assumida proporcional à captura (captura × €13,6M). As poupanças que não dependem da captura (fim dos processos por consumo) já aconteceram com a Lei n.º 55/2023 e não se contam outra vez
-- **IVA das entregas:** 23% sobre a parte paga por grama, cerca de €42/mês por membro (20 g × €2,10, opção 3 do Anexo A), ou ~€116 por membro e por ano. As quotas estatutárias estão isentas (art. 9.º n.º 19 do CIVA) [@civa2024] e o autocultivo não paga. Se os clubes cobrassem tudo por grama, sem quota, o IVA subiria até €1,0 / 2,2 / 3,7M/ano
+- **IVA das entregas:** 23% sobre a parte paga por grama, cerca de €42/mês por membro (20 g × €2,10, opção 3 do Anexo A), ou ~€116 por membro e por ano. No entendimento dos autores, as quotas estatutárias ficam isentas (art. 9.º n.º 19 do CIVA) [@civa2024] na parte em que pagam serviços de interesse colectivo, salvo parecer da AT; a AT pode tratá-las como parte do preço da entrega, e nesse caso o IVA sobe para cerca de €0,9 / 2,0 / 3,3M/ano (23% sobre ~€72/mês, o custo por membro do Anexo A), pelo que as contas usadas estão do lado prudente. O autocultivo não paga
 - **Custos regulatórios:** €15 / 17 / 20M/ano, pressuposto sem fonte, por verificar; o balanço depende quase todo deles
 - **Investimento inicial:** €25M (ponto médio dos custos regulatórios de arranque acumulados nos anos 1-2, €20-30M)
 
@@ -970,7 +970,7 @@ Todos os valores acima baseiam-se **exclusivamente no modelo de clubes** sem ven
 | **Captura mercado ilegal** | 5,3% | 17,6% | Ver análise de sensibilidade e gap de mercado |
 | **Poupanças enforcement** | €0,7M/ano | €2,4M/ano | Captura × €13,6M (base c) |
 | **Custos regulatórios** | €15M/ano | €20M/ano | Pressuposto sem fonte, por verificar |
-| **Receitas fiscais directas** | €0 impostos específicos; IVA €0,5M/ano | €0 impostos específicos; IVA €1,9M/ano | Clubes cost-recovery; IVA: quotas isentas, entregas de cannabis tributadas (ver capítulo 4) |
+| **Receitas fiscais directas** | €0 impostos específicos; IVA €0,5M/ano | €0 impostos específicos; IVA €1,9M/ano | Clubes cost-recovery; IVA: quotas isentas (leitura dos autores, salvo parecer da AT), entregas de cannabis tributadas (ver capítulo 4) |
 | **Balanço 10 anos** | −€135M | −€151M | Balanço operacional × 8 anos − investimento inicial de €25M |
 | **Payback** | não ocorre | não ocorre | — |
 
@@ -995,7 +995,7 @@ Todos os valores acima baseiam-se **exclusivamente no modelo de clubes** sem ven
 
 - **Balanço operacional Fase 2:** −€13,8 a −€15,7M/ano
 - **Receitas fiscais Fase 3:** +€37-60M/ano
-- **TOTAL:** +€21 a +€46M/ano, só se a Fase 3 se concretizar
+- **TOTAL:** +€21 a +€46M/ano, só se a Fase 3 se concretizar. A receita da Fase 3 é só a taxa específica: não inclui o IVA de 23% sobre as vendas nem poupanças de enforcement, e sobrepõe-se em parte aos membros da Fase 2 (cujo IVA a Fase 2 já conta); por isso a soma é indicativa
 
 **A Fase 3 pode nunca acontecer:**
 
