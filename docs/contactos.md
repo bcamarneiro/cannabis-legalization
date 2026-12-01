@@ -1,10 +1,10 @@
 # Registo de contactos
 
-Quem foi contactado, quando, o que respondeu, o que deu e o que falta. **Última actualização: 12-11-2026.**
+Quem foi contactado, quando, o que respondeu, o que deu e o que falta. **Última actualização: 01-12-2026.**
 
 As regras são as do resto do documento: contam os factos e as datas, a falta de resposta também se regista, e cada linha muda no mesmo dia em que o contacto muda. Só entra aqui quem já foi contactado. O texto integral de cada pedido e o detalhe de cada resposta estão em [pedidos-de-dados.md](pedidos-de-dados.md), e os ficheiros recebidos em [dados/](dados/).
 
-Pessoas singulares não são identificadas pelo nome, salvo se o autorizarem.
+Pessoas singulares não se identificam neste registo, nem pelo nome nem por uma descrição que permita chegar a elas, e o que responderam por email não se cita.
 
 ## Entidades públicas (Lei n.º 26/2016)
 
@@ -15,18 +15,38 @@ Pedidos enviados a 12-13/10/2026. Prazo de resposta: 10 dias úteis. Cada entida
 | DGPJ | **Respondido** | 20/10/2026 | Processos, arguidos, condenados e duração média, 2019-2025, com o consumo separado do cultivo. | Custo por processo: não o detém nem conhece quem o tenha. Nada a pedir. | Nenhum |
 | ICAD | **Em curso** | 26/10/2026 | Ponto 1: sem documento na forma pedida (remete para «Instrumentos de gestão»). Ponto 3: recusado, seria elaborar um estudo. Ponto 4: não existem estudos de custos. | Ponto 2 (contra-ordenações por substância, 2024-2025). | Aguardar até 11/12/2026 (prorrogação do art. 15.º, n.º 4) |
 | PSP | **Respondido** | 12/11/2026 | Pontos 1 a 3: apreensões, detidos e inquéritos por substância, 2019-2025. Ponto 4: a PSP não tem uma contabilização específica dos recursos e custos (horas, efectivos, encargos). Tratado como pedido de imprensa. | Nada a pedir. | Nenhum |
-| Infarmed | **Resposta parcial** | 19/10/2026 | Ponto 1: embalagens comparticipadas dispensadas, 2019 a Julho de 2026. | Pontos 2 a 4, anunciados para «posteriormente», sem data. Identificação das linhas de CBD e de flor. | Data pedida a 11/11/2026. A 12/11, o CIMI pediu colaboração ao serviço responsável e responde «logo que possível». Aguardar |
-| PJ / LPC | **Resposta parcial** | 11/11/2026 | Pelo Gabinete de Imagem e Comunicação, remete para as estatísticas públicas da UNCTE (pontos 1 e 2, no máximo). Antes, a 15/10, tinha pedido a carteira de jornalista. | Pontos 3 e 4: teor de THC e análises do Laboratório de Polícia Científica. | Pedir os pontos 3 e 4 ao LPC |
+| Infarmed | **Resposta parcial** | 20/11/2026 | Ponto 1 (19/10): embalagens comparticipadas dispensadas, 2019 a Julho de 2026. Pontos 2 a 4 (20/11): os dados de prescritores e doentes estão na Base de Dados Nacional de Prescrição, a pedir à SPMS; segundo o Infarmed, o quadro legal em vigor não prevê comparticipação das preparações e substâncias à base da planta, o que não explica as embalagens de flor comparticipadas em 2025 no quadro do ponto 1; os relatórios de avaliação remetem para o documento de evolução da actividade. | Identificação das linhas de CBD e de flor (pedida a 11/11, sem resposta). Prescritores e doentes (SPMS, entidade diferente). | Nenhum envio novo por agora |
+| PJ / LPC | **Respondido** | 25/11/2026 | Pontos 1 e 2 (11/11): remete para as estatísticas públicas da UNCTE. Pontos 3 e 4 (25/11): teor médio, mediano e modal de THC da canábis herbácea e da resina por ano, 2019-2025 (herbácea, média de 7,5% para 11,1%; resina, de 15,4% para 27,8%); o custo das análises segue a tabela da Portaria n.º 175/2011. Um valor do quadro (mediana da resina em 2021) vem com gralha no original. | Nada a pedir. | Nenhum |
 | GNR | **Respondido** | 06/11/2026 | Pontos 1 a 3: remete para relatórios públicos (UNCTE 2025 da PJ, relatório anual do ICAD de 2024, RASI 2025). Ponto 4: a GNR não elabora estatística com esses dados. Fora do prazo de 10 dias úteis. | Dados da própria GNR, se os relatórios não os separarem por força policial. | Ver se os relatórios indicados cobrem os pontos 1 a 3 |
-| DGRSP | **Recepção confirmada** | 11/11/2026 | Nada ainda. O Responsável pelo Acesso à Informação reencaminhou o pedido para o centro de competências de comunicação e relações públicas. | Todo o pedido. | Aguardar |
-| DGAV | **Em curso** | 12/11/2026 | Nada ainda. Pediu os elementos à Direção de Serviços de Sanidade Vegetal e prevê responder na semana de 16/11. | Todo o pedido. | Aguardar |
-| INMLCF | **Sem resposta** | — | Nada. | Todo o pedido. | Lembrete enviado a 11/11/2026; aguardar |
+| DGRSP | **Sem resposta** | 11/11/2026 | Nada. A 11/11 o Responsável pelo Acesso à Informação reencaminhou o pedido para o centro de competências de comunicação e relações públicas; não houve resposta de fundo até 26/11/2026. | Todo o pedido. | Nenhum: fica registado como sem resposta |
+| DGAV | **Sem resposta** | 12/11/2026 | Nada. A 12/11 pediu os elementos à Direção de Serviços de Sanidade Vegetal e previa responder na semana seguinte; não houve resposta de fundo até 26/11/2026, dez dias úteis depois. | Todo o pedido. | Nenhum: fica registado como sem resposta |
+| INMLCF | **Em curso** | 23/11/2026 | Nada ainda. A 19/11 o Responsável pelo Acesso à Informação deu parecer favorável e reencaminhou o pedido para o Serviço de Química e Toxicologia Forenses; a 23/11 esse serviço disse que está a sistematizar a informação para responder. | Todo o pedido. | Aguardar até 09/12/2026 |
 
 ## Investigadores e revisores
 
-| Quem | Contactado em | Sobre o quê | Estado |
+| Contactados | Quando | Sobre o quê | Estado |
 | :---- | :---- | :---- | :---- |
-| Investigador, co-autor de um artigo de 2015 sobre custos sociais das drogas em Portugal | 12/10/2026 | Se é possível actualizar a estimativa e isolar um número para a canábis (capítulo 8, #64) | Sem resposta |
+| 6 investigadores, médicos e outros profissionais | 12/10/2026 (1) e 16/11/2026 (5 novos e o primeiro de novo) | Temas dos capítulos 8 e 9 e leitura da nota da Fase 1 | 1 respondeu a 16/11/2026 e a conversa continua; 5 sem resposta |
+
+## Associações, ordens e instituições
+
+Contactadas a 16/11/2026, por email, com a nota da Fase 1 e uma pergunta a cada uma. Não se pediu apoio nem posição. Estas entidades não têm prazo de resposta: «aguarda» não quer dizer falta de colaboração.
+
+| Entidade | Sobre o quê | Estado |
+| :---- | :---- | :---- |
+| Sociedade Portuguesa de Esclerose Múltipla (SPEM) | Porque desceram as embalagens comparticipadas de extracto de THC e CBD, a substância do Sativex (336 em 2021, 146 em 2025) | Enviado a 16/11; aguarda |
+| Associação Portuguesa para o Estudo da Dor (APED) | Se a nota resume bem a revisão Cochrane de 2026 sobre dor neuropática | Enviado a 16/11; aguarda |
+| Liga Portuguesa Contra a Epilepsia (LPCE) | Se a nota descreve bem o que se sabe sobre canabidiol em epilepsias raras | **Respondido** a 19/11/2026: a descrição da nota sobre o CBD em epilepsia está correcta |
+| Associação Síndrome de Dravet Portugal | Que produtos são as embalagens de CBD comparticipadas em 2025 | Enviado a 16/11; aguarda |
+| Observatório Português da Canábis Medicinal (OPCM) | Que produtos são as embalagens de CBD e de flor comparticipadas em 2025 | **Respondido** a 22/11/2026: nos doentes que acompanha, nenhum teve comparticipação de canábis medicinal pelo SNS, salvo os tratados com o extracto de THC e CBD (Sativex). Pediu a nota num formato editável para a apreciar; não foi enviada |
+| Ordem dos Farmacêuticos | Onde há ganho de segurança no circuito de dispensa | Enviado a 16/11; aguarda |
+| Associação Nacional das Farmácias (ANF) | Que produtos são as 13 embalagens comparticipadas em 2025 | Enviado a 16/11; aguarda |
+| Associação Portuguesa de Economia da Saúde (APES) | Como estimar o número de doentes elegíveis | Enviado a 16/11; aguarda |
+| Conselho Nacional de Ética para as Ciências da Vida (CNECV) | Se há trabalho posterior ao Parecer 103/CNECV/2018 | Enviado a 16/11; aguarda |
+| Centro de Direito Biomédico (Universidade de Coimbra) | Se a Lei n.º 33/2018 e o Decreto-Lei n.º 8/2019 impedem simplificar a prescrição e a dispensa | **Respondido** a 16/11/2026: é um centro de formação e não trata de questões jurídicas nem dá aconselhamento |
+| Confederação dos Agricultores de Portugal (CAP) | Quanto demora a autorização da DGAV para cultivar cânhamo | Enviado a 16/11; aguarda |
+| Associação dos Jovens Agricultores de Portugal (AJAP) | Se a autorização da DGAV fez adiar ou desistir do cânhamo | Enviado a 16/11; aguarda |
+| Cânhamor | De onde vem o cânhamo que usa e se a autorização pesa nessa escolha | Enviado a 16/11; aguarda |
 
 ## Partidos
 
