@@ -144,7 +144,7 @@ Modelos comerciais (Colorado, Washington, Canadá) geram receitas fiscais signif
 
 * Custos actuais de enforcement, estimados a partir de fontes publicadas: €30-98M/ano (valor central ~€56M/ano). A parte que a captura pelos clubes pode tirar a esse gasto é de €2-48M/ano (valor central €13,6M), porque o grosso é combate ao tráfico
 * Poupanças de enforcement, proporcionais à captura de 5,3% / 9,6% / 17,6% dos ~180.000 consumidores no último ano [@carapinha2024icad], sobre a base de €13,6M: €0,7M / €1,3M / €2,4M por ano
-* IVA de 23% sobre a parte das entregas paga por grama (as quotas estão isentas, leitura dos autores, salvo parecer da AT; se forem tributadas o IVA sobe para €0,9M / €2,0M / €3,3M por ano), com base no Anexo A: €0,5M / €1,1M / €1,9M por ano
+* IVA de 23% sobre a parte das entregas paga por grama (as quotas estão isentas, leitura dos autores, salvo parecer da AT; se forem tributadas o IVA sobe para €0,9M / €1,9M / €3,3M por ano), com base no Anexo A: €0,5M / €1,1M / €1,9M por ano
 * Custos regulatórios: €15M / €17M / €20M por ano (pressuposto sem fonte, por verificar; o balanço depende quase todo deles)
 * **Balanço operacional: −€13,8M / −€14,6M / −€15,7M por ano** (sinal negativo = custo líquido para o Estado); em 10 anos, com o investimento inicial de €25M (€20-30M, pressuposto por verificar), −€135M / −€142M / −€151M
 * A dotação de €20-40M/ano para prevenção e tratamento é por isso uma despesa do Orçamento do Estado, não uma afectação de poupanças

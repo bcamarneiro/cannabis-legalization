@@ -671,11 +671,11 @@ As poupanças que não dependem da captura já aconteceram em grande parte. Depo
 * **Anos 6-10 (2034-2038, regime permanente):**
   * Dotação de €20-40M/ano, dependente da avaliação de 2029-2032
   * As poupanças de enforcement não chegam para os custos regulatórios; a dotação vem toda do OE
-  * **Se os clubes falharem:** o enforcement mantém-se e os seus custos também; o Estado perde o investimento inicial em licenciamento e supervisão (€20-30M acumulados nos anos 1-2) e continua a gastar como actualmente. O período de avaliação (2029-2032) permite identificar falhas cedo
+  * **Se os clubes falharem:** o enforcement mantém-se e os seus custos também; o Estado perde o investimento inicial em licenciamento e supervisão (€20-30M acumulados nos anos 1-2, pressuposto por verificar) e continua a gastar como actualmente. O período de avaliação (2029-2032) permite identificar falhas cedo
 
 **Reversibilidade:**
 
-* O investimento inicial (€10-15M/ano de OE) é experimental e reversível
+* O investimento inicial (custos regulatórios de arranque, €10-15M/ano nos Anos 1-2, pressuposto por verificar) e a dotação inicial são experimentais e reversíveis
 * A expansão só acontece se os dados mostrarem eficácia (consumo juvenil, mercado ilegal, custos)
 
 **Nota:** Os valores desta secção são estimativas e pressupostos dos autores. Compromisso: publicar uma análise custo-benefício com dados orçamentais oficiais antes da implementação dos clubes.
@@ -755,7 +755,7 @@ Captura de mercado por cenário (ver [análise de sensibilidade](#sensitivity-ro
 | Categoria | Valor Anual | Impacto OE |
 | :---- | :---- | :---- |
 | **Poupanças enforcement** (captura 5-18%) | -€0,7-2,4M | 5,3% × €13,6M = €0,7M; 17,6% × €13,6M = €2,4M |
-| **IVA das entregas** (receita) | -€0,5-1,9M | 4.500 a 16.650 membros dos clubes × ~€116 por ano (23% sobre ~€42/mês pagos por grama, opção 3 do Anexo A); quotas estatutárias isentas (leitura dos autores, salvo parecer da AT; art. 9.º n.º 19 do CIVA) [@civa2024], e se forem tributadas o IVA sobe para ~€0,9 / 2,0 / 3,3M/ano (estas contas ficam do lado prudente); o autocultivo não paga |
+| **IVA das entregas** (receita) | -€0,5-1,9M | 4.500 a 16.650 membros dos clubes × ~€116 por ano (23% sobre ~€42/mês pagos por grama, opção 3 do Anexo A); quotas estatutárias isentas (leitura dos autores, salvo parecer da AT; art. 9.º n.º 19 do CIVA) [@civa2024], e se forem tributadas o IVA sobe para ~€0,9 / 1,9 / 3,3M/ano (estas contas ficam do lado prudente); o autocultivo não paga |
 | **Custos regulatórios** (escala 18-37 clubes) | +€15-20M | Crescem com escala; pressuposto sem fonte, por verificar |
 | **Poupanças saúde pública** (produtos testados) | não quantificado | Plausível, sem dados PT para estimar |
 | **Dotação prevenção** | +€20-40M | Maioritariamente OE |
@@ -776,7 +776,7 @@ Captura de mercado por cenário (ver [análise de sensibilidade](#sensitivity-ro
 
 ##### Retorno sobre Investimento (ROI) — Análise 10 anos
 
-**Investimento inicial acumulado (Anos 1-2):** €20-30M (pressuposto por verificar: custos regulatórios de arranque de €10-15M/ano × 2 anos, sem fonte; exclui a dotação de prevenção, que é despesa de política e não investimento no modelo). Nos cálculos a 10 anos usa-se o valor central de **€25M**.
+**Investimento inicial acumulado (Anos 1-2):** €20-30M (pressuposto por verificar: custos regulatórios de arranque de €10-15M/ano × 2 anos, sem fonte; exclui a dotação de prevenção, que é despesa de política e não investimento no modelo; não inclui o subsídio de arranque aos clubes (€2,3-4,6M, pago uma vez; Anexo A), que acresce à perda a 10 anos). Nos cálculos a 10 anos usa-se o valor central de **€25M**.
 
 **Poupanças e receitas acumuladas (Anos 3-10):**
 
@@ -836,7 +836,7 @@ Impactos positivos **não incluídos** no balanço fiscal acima:
 **Cenário pessimista: Clubes falham a captar mercado ilegal**
 
 - **Impacto:** O Estado continua a gastar o que gasta hoje em enforcement (base b: €30-98M/ano, central ~€56M) e suporta custos regulatórios de €15M/ano com poupanças de ~€0,7M/ano e ~€0,5M/ano de IVA
-- **Perda:** Investimento inicial em licenciamento e supervisão (€20-30M) + custo operacional líquido (~€13,8M/ano). Como os custos regulatórios assumidos são mais baixos quando há menos clubes, este cenário custa ao Estado menos do que o optimista: esses custos têm uma parte fixa e sobem menos do que o número de clubes (de €15M com 18 clubes para €20M com 37), mas sobem €5M, e as poupanças e o IVA, juntos, só €3,1M
+- **Perda:** Investimento inicial em licenciamento e supervisão (€20-30M, pressuposto por verificar) + custo operacional líquido (~€13,8M/ano). Como os custos regulatórios assumidos são mais baixos quando há menos clubes, este cenário custa ao Estado menos do que o optimista: esses custos têm uma parte fixa e sobem menos do que o número de clubes (de €15M com 18 clubes para €20M com 37), mas sobem €5M, e as poupanças e o IVA, juntos, só €3,1M
 - **Mitigação:** O próprio modelo de clubes funciona como fase de avaliação — a monitorização no período de avaliação (2029-2032) permite identificar falhas e ajustar antes de considerar expansão comercial
 - **Decisão reversível:** Após a avaliação de 2029-2032, se os dados mostrarem ineficácia, suspender novas licenças e não avançar para modelo comercial
 
@@ -857,7 +857,7 @@ Esta secção detalha três cenários para que os decisores avaliem o risco. Tod
 - **Denominador:** ~180.000 consumidores de cannabis no último ano (15-74 anos; 179.856 pessoas, 2% da população) [@carapinha2024icad]
 - **Base de custos que a captura pode tirar (base c):** €13,6M/ano (valor central do intervalo de €2-48M; ver tabela acima). O gasto actual total (base b, €30-98M/ano) não entra na fórmula, porque é sobretudo combate ao tráfico, que os clubes não eliminam
 - **Poupança de enforcement:** assumida proporcional à captura (captura × €13,6M). As poupanças que não dependem da captura (fim dos processos por consumo) já aconteceram com a Lei n.º 55/2023 e não se contam outra vez
-- **IVA das entregas:** 23% sobre a parte paga por grama, cerca de €42/mês por membro (20 g × €2,10, opção 3 do Anexo A), ou ~€116 por membro e por ano. No entendimento dos autores, as quotas estatutárias ficam isentas (art. 9.º n.º 19 do CIVA) [@civa2024] na parte em que pagam serviços de interesse colectivo, salvo parecer da AT; a AT pode tratá-las como parte do preço da entrega, e nesse caso o IVA sobe para cerca de €0,9 / 2,0 / 3,3M/ano (23% sobre ~€72/mês, o custo por membro do Anexo A), pelo que as contas usadas estão do lado prudente. O autocultivo não paga
+- **IVA das entregas:** 23% sobre a parte paga por grama, cerca de €42/mês por membro (20 g × €2,10, opção 3 do Anexo A), ou ~€116 por membro e por ano. No entendimento dos autores, as quotas estatutárias ficam isentas (art. 9.º n.º 19 do CIVA) [@civa2024] na parte em que pagam serviços de interesse colectivo, salvo parecer da AT; a AT pode tratá-las como parte do preço da entrega, e nesse caso o IVA sobe para cerca de €0,9 / 1,9 / 3,3M/ano (23% sobre ~€72/mês, o custo por membro do Anexo A), pelo que as contas usadas estão do lado prudente. O autocultivo não paga
 - **Custos regulatórios:** €15 / 17 / 20M/ano, pressuposto sem fonte, por verificar; o balanço depende quase todo deles
 - **Investimento inicial:** €25M (ponto médio dos custos regulatórios de arranque acumulados nos anos 1-2, €20-30M)
 

@@ -287,7 +287,7 @@ Nota: Rácio pessoal-membros conservador (1:66-111), garantindo atendimento pers
 * **Exemplo consumidor médio (20g/mês):**
   - Quota: €30
   - Cannabis: 20g × €2,10 ≈ €42
-  - **Total: ≈ €72/mês sem IVA** (igual à quota necessária de um clube de 400 membros); com o IVA de 23% sobre a parte paga por grama (cenário base do capítulo 4), até ≈ €82/mês — ainda abaixo do mercado ilegal (20 g a €5,33/g ≈ €107 [@icad2024anexo]); a vantagem do clube está também na qualidade testada e na segurança jurídica
+  - **Total: ≈ €72/mês sem IVA** (igual à quota necessária de um clube de 400 membros); com o IVA de 23% sobre a parte paga por grama (cenário base do capítulo 4), ≈ €82/mês; se a AT tributar também a quota, ≈ €89/mês (leitura dos autores em contrário, salvo parecer da AT) — ainda abaixo do mercado ilegal (20 g a €5,33/g ≈ €107 [@icad2024anexo]); a vantagem do clube está também na qualidade testada e na segurança jurídica
 
 ### Comparação Preços: Clube vs Mercado Negro vs Comercial {#comparação-preços-clube-vs-mercado-negro-vs-comercial}
 

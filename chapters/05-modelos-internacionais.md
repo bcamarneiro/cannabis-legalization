@@ -120,7 +120,7 @@ As medidas seguintes visam mitigar as dificuldades alemãs; a sua eficácia ter�
 
 | Problema Alemanha | Solução proposta Portugal |
 | :---- | :---- |
-| **Sem subsídio estatal** | **Subsídio €50-100k por clube** (despesa de saúde pública assumida; ver balanço negativo abaixo) |
+| **Sem subsídio estatal** | **Subsídio €50-100k por clube** (despesa de saúde pública assumida; acresce ao balanço negativo abaixo) |
 | **Licenciamento descentralizado** | **ICAD centralizado** — regras uniformes nacionais; as câmaras decidem onde ficam os clubes (distância a escolas, zonas, horários), não se existem |
 | **Bloqueio político regional** | Framework **nacional** que limita o bloqueio por via de zonamento (tensão entre prerrogativa central e autonomia local) |
 | **Cultivo indoor** | Clima mediterrânico: outdoor/estufa viável 8-10 meses/ano no Sul (pressuposto dos autores); indoor permitido com **contrato de energia 100% renovável obrigatório** |

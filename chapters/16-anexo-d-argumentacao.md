@@ -551,14 +551,14 @@ As iniciativas parlamentares para legalizar o uso adulto existem pelo menos desd
 
 "Estamos de acordo na importância da prevenção. A questão é como financiá-la de forma sustentável. Actualmente, a prevenção e o tratamento competem com hospitais, escolas e pensões pelo Orçamento de Estado. E os serviços de saúde mental e tratamento de dependências têm historicamente um financiamento limitado face às necessidades.
 
-A nossa proposta não resolve essa concorrência — torna-a explícita: **€20-40 milhões/ano** para prevenção, tratamento e investigação, em linha orçamental dedicada do Orçamento do Estado ([ver detalhes](#financiamento)). Começa com €10-15M/ano (Anos 1-2, licenciamento nacional) e passa a €20-40M/ano a partir do Ano 3, se a avaliação prevista no cronograma (ver capítulo 11) o justificar. Não contamos com poupanças de enforcement para a financiar: com os pressupostos do capítulo 8, essas poupanças (€0,7-2,4M/ano conforme a captura) ficam muito abaixo dos custos regulatórios (€15-20M/ano), e o modelo de clubes tem um custo líquido de cerca de €14-18M/ano. **Crítico:** Se os clubes falharem, o enforcement mantém-se com os custos actuais e o Estado perde o investimento inicial em licenciamento e supervisão (€20-30M nos Anos 1-2); o período de avaliação existe para detectar isso cedo e suspender novas licenças.
+A nossa proposta não resolve essa concorrência — torna-a explícita: **€20-40 milhões/ano** para prevenção, tratamento e investigação, em linha orçamental dedicada do Orçamento do Estado ([ver detalhes](#financiamento)). Começa com €10-15M/ano (Anos 1-2, licenciamento nacional) e passa a €20-40M/ano a partir do Ano 3, se a avaliação prevista no cronograma (ver capítulo 11) o justificar. Não contamos com poupanças de enforcement para a financiar: com os pressupostos do capítulo 8, essas poupanças (€0,7-2,4M/ano conforme a captura), mesmo somadas ao IVA das entregas (€0,5-1,9M/ano), ficam muito abaixo dos custos regulatórios assumidos (€15-20M/ano, um pressuposto por verificar), e o modelo de clubes tem um custo líquido de cerca de €13,8-15,7M/ano. **Crítico:** Se os clubes falharem, o enforcement mantém-se com os custos actuais e o Estado perde o investimento inicial em licenciamento e supervisão (€20-30M nos Anos 1-2, pressuposto por verificar); o período de avaliação existe para detectar isso cedo e suspender novas licenças.
 
 Propomos afetar estes fundos a:
 * Reforço do ICAD (tratamento de dependências)
 * Programas de prevenção nas escolas
 * Investigação científica sobre riscos e benefícios
 * Formação de profissionais de saúde
-* Fiscalização dos clubes e controlo de qualidade
+* (A fiscalização dos clubes e o controlo de qualidade entram nos custos regulatórios do capítulo 8, não nesta dotação)
 
 Prevenção e regulação não são opostos — são complementares. A regulação não paga a prevenção; obriga a pagá-la, e liga o acesso legal à cannabis a prevenção obrigatória em cada clube."
 
@@ -566,7 +566,7 @@ Prevenção e regulação não são opostos — são complementares. A regulaç�
 
 * Custos actuais de enforcement estimados em €30-98M/ano (valor central ~€56M), dos quais a captura pelos clubes pode tirar €2-48M (valor central €13,6M); poupanças de €0,7M / €1,3M / €2,4M por ano para capturas de 5,3% / 9,6% / 17,6%, e IVA das entregas de €0,5M / €1,1M / €1,9M, contra custos regulatórios de €15M / €17M / €20M por ano (pressuposto por verificar) — balanço operacional de −€13,8M a −€15,7M/ano; estimativa própria dos autores, a partir de fontes publicadas mas sem dados orçamentais oficiais por substância ([ver método no capítulo de financiamento](#financiamento))
 * Proposta faseada: €10-15M/ano nos Anos 1-2 → €20-40M/ano a partir do Ano 3, sempre via Orçamento do Estado, condicionada à avaliação
-* Risco limitado, mas a perda de €135-151M em 10 anos conforme o cenário depende quase toda dos custos regulatórios assumidos (€15-20M/ano e investimento inicial de €20-30M, pressupostos por verificar) (€130-156M com o investimento inicial de €20-30M, mais o custo operacional líquido; ver capítulo 8), maior no cenário optimista, porque os custos regulatórios assumidos sobem mais com o número de clubes do que as poupanças e o IVA; se os clubes falharem, o enforcement mantém-se com os custos actuais
+* Risco limitado, mas a perda de €135-151M em 10 anos conforme o cenário (€130-156M com o investimento inicial no intervalo de €20-30M; ver capítulo 8) depende quase toda dos custos regulatórios assumidos (€15-20M/ano e o investimento inicial, pressupostos por verificar); é maior no cenário optimista, porque os custos regulatórios assumidos sobem mais com o número de clubes do que as poupanças e o IVA; se os clubes falharem, o enforcement mantém-se com os custos actuais
 * Consumo de risco jovens 15-34 anos (sob proibição): 1,3%, estável entre 2012 e 2022 [@carapinha2024icad]
 * Modelo actual: prevenção compete com hospitais/escolas/pensões por Orçamento de Estado, sem dotação obrigatória
 * Modelo proposto: dotação obrigatória do OE, com oficiais de prevenção nos clubes; possíveis taxas de licenciamento, ainda não estimadas
