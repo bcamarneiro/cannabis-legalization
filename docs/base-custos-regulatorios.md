@@ -4,8 +4,8 @@ Nota de trabalho para a bead hal-k0gy (custos regulatórios de €15-20M/ano sem
 
 ## Resumo
 
-- **Custos regulatórios em regime permanente: €0,7-2,0M/ano, central ~€1,2M**, com 18 a 37 clubes a funcionar. Os €15-20M/ano do capítulo 8 são 13 a 17 vezes o valor central.
-- **Quase todo o custo é uma equipa fixa** (8 a 12 pessoas a tempo inteiro), e não o trabalho por clube. O governo alemão estimou ~12 horas de fiscalização por clube e por ano, mas o Bundesrat contestou: só o pessoal da inspecção anual fica «provavelmente bem acima» do que o governo conta. Em Portugal, os directores de licenciamento e de inspecção do Infarmed admitiram que o instituto não tinha meios humanos para responder aos pedidos de licença da canábis medicinal; a directora de inspecção confirmou que não tinha meios para fiscalizar as quintas de forma regular.
+- **Custos regulatórios em regime permanente: €0,7-1,9M/ano, central ~€1,2M**, com 18 a 37 clubes a funcionar. Os €15-20M/ano do capítulo 8 são 13 a 17 vezes o valor central.
+- **Quase todo o custo é fixo**: a equipa (8 a 12 pessoas a tempo inteiro, cerca de metade), a base de dados nacional e a avaliação. O trabalho por clube pesa pouco. O governo alemão estimou ~12 horas de fiscalização por clube e por ano, mas o Bundesrat contestou: só o pessoal da inspecção anual fica «provavelmente bem acima» do que o governo conta. Em Portugal, os directores de licenciamento e de inspecção do Infarmed admitiram que o instituto não tinha meios humanos para responder aos pedidos de licença da canábis medicinal; a directora de inspecção confirmou que não tinha meios para fiscalizar as quintas de forma regular.
 - **Arranque (2028 de preparação, 2029-2030 de licenciamento): €2,0-6,4M, central ~€3,7M**, contra os €20-30M actuais. A isto soma-se o subsídio de arranque aos clubes licenciados (Anexo A): €1,35 / 2,1 / 2,8M nos três cenários.
 - **Balanço operacional** (poupanças de enforcement + IVA das entregas + taxas − custos regulatórios), central: **+€0,1 / +€1,3 / +€3,2M/ano** (pessimista / realista / optimista).
   - **Só em caixa: −€0,6 / €0,0 / +€0,8M/ano.** As poupanças de enforcement (base c) são custo económico marginal, e não se sabe quanto delas sai do Orçamento do Estado. Em caixa, a poupança fica entre zero e a base c, e esta linha mostra o extremo de zero.
@@ -34,12 +34,15 @@ Legenda: **[P]** fonte primária aberta a 01-12-2026; **[imprensa]** só imprens
 | Mesma Drucksache, parecer do Bundesrat (pp. 165-166) | Crítica dos Länder à estimativa | Diz que a estimativa do governo é «nicht annähernd nachvollziehbar» e que só o pessoal da inspecção anual «dürften eher deutlich über» os ~€1.200 por clube. Este valor é conta do Bundesrat para o primeiro ano (€1,2M para 1.000 clubes) | [P] |
 | Landtag de Baden-Württemberg, Drs. 17/7524 (pergunta de 25-09-2024, resposta de 21-10-2024; dados a 09-10-2024) | Postos previstos | 2 postos na autoridade de licença e 5 na fiscalização, todos ainda sem cobertura orçamental, para 60 pedidos. A resposta não diz para quantos clubes chegam | [P] |
 | Governo da Baviera, comunicado n.º 84 (12-03-2024); Landtag, Drs. 19/2553 | Unidade central de controlo | 20 postos «im Endausbau»; «rund sechs Millionen Euro» para montar e operar (o período não é dito); uma inspecção por trimestre | [P] |
+| epd (12-03-2024), sobre o mesmo comunicado | Baviera, repartição | €4,7M de montagem, uma vez, e €1,2M/ano de funcionamento | [imprensa] |
 | Nordkurier (29-09-2024), a citar uma resposta parlamentar | Brandemburgo: 3 postos | €641.000/ano, com 10 pedidos | [imprensa] |
-| MaltaToday (Orçamento 2026) | Autoridade maltesa (ARUC), toda a autoridade | €1,1M em 2026, com 22-23 associações licenciadas | [imprensa] |
+| MaltaToday (06-11-2025, Orçamento de 2026) | Autoridade maltesa (ARUC), toda a autoridade | Dotação do Orçamento de €1,1M em 2026, sem a educação (€0,4M, à parte) e sem as receitas próprias de taxas | [imprensa] |
+| GrowerIQ | Associações licenciadas em Malta | 22 em Fevereiro de 2026 | [imprensa] |
 | Observador (2026), caso da rede de falsa canábis medicinal | Capacidade do Infarmed | Os directores de licenciamento e de inspecção do Infarmed admitiram em depoimento que a instituição «não estava dotada dos meios humanos — técnicos e inspetores — necessários para responder à avalanche de pedidos» | [imprensa] |
 | Executive Digest (14-08-2026), a citar o Expresso | Capacidade de inspecção do Infarmed | A directora de inspecção confirmou ao MP que o Infarmed «não tinha meios humanos suficientes para fiscalizar de forma regular as quintas de produção» | [imprensa] |
-| NRW, regulamento de taxas (GV. NRW. 2024 S. 702) | Taxas cobradas aos clubes | Licença €1.150; análise laboratorial €670 por amostra; inspecções cobradas ao tempo | [P] |
+| NRW, regulamento de taxas (GV. NRW. 2024 S. 702) | Taxas cobradas aos clubes | Licença €1.150; amostra de controlo €93 + €670 de laboratório + deslocação e material (≥ €803 por amostra), cobrada ao clube; inspecções cobradas ao tempo | [P] |
 | Decreto-Lei n.º 29-A/2026, anexo (tabela remuneratória única) | Técnico superior | Níveis 16 / 21 / 26: €1.499,15 / €1.762,31 / €2.028,62 por mês. Com 14 meses, 23,75% de encargos e o subsídio de refeição, dá ~€27-37 mil por ano ao empregador | [P] para a tabela; encargos e subsídio de refeição de fontes secundárias |
+| Infarmed, Canábis Medicinal — Evolução da Atividade (1.º semestre de 2026), Quadros 1 e 2 [@infarmed2026atividade] | Inspecções do Infarmed ao sector | 38 inspecções em 2024 e 57 em 2025, para 38 autorizações de cultivo e 28 de fabrico (2025); 32 no 1.º semestre de 2026. «Durante os anos de 2025 e 2026, foram reforçados os procedimentos de controlo» | [P] |
 | PJ, resposta de 25-11-2026 [@pj2026teorthc]; Portaria n.º 175/2011 | Preço de uma análise química | Segundo a PJ, €71,30 a €326,40 por lote na análise quantitativa. Na Portaria, 3,2 UC (€326,40) para GC-MS | [P] |
 | Anexo A deste documento | O que o clube já paga | Por clube e por ano: testes €18-43 mil, rastreabilidade €2-4 mil, licenças e taxas €2-3 mil. Subsídio de arranque só para clubes com licença aprovada | — |
 
@@ -58,7 +61,8 @@ O script está no fim. Cada linha tem três pontos: baixo, central e alto.
 
 Âncoras:
 - **Baden-Württemberg** previu 7 postos só para licenciar e fiscalizar [P]. O regime português pede mais. O caso do Infarmed mostra o que acontece quando a equipa fica curta.
-- **Malta**: a autoridade inteira custa €1,1M para 22-23 associações [imprensa]. Escalada a 37 clubes, dá ~€1,8M, dentro do intervalo desta nota.
+- **Malta**: a dotação do Orçamento à autoridade inteira é €1,1M, com ~22 associações [imprensa]. Escalada a 37 clubes, dá ~€1,8M, dentro do intervalo desta nota; com as receitas próprias de taxas, que não se confirmaram, pode passar o ponto alto.
+- **Baviera**: €1,2M/ano de funcionamento para 20 postos, ~€60 mil por posto [imprensa], o centro desta nota.
 - **Trabalho por clube.** São as ~12 horas por ano do governo alemão, mais as inspecções-surpresa do Anexo A (10% dos clubes por trimestre, ou seja, 0,4 por clube × 207 min) e as auditorias trimestrais de preços (4 × 60 min, **pressuposto**): ~17 horas (707 + 83 + 240 min). Para 46 clubes, isto dá menos de uma pessoa. Mesmo a quadruplicar, cabe nesta equipa.
 
 **2. Base de dados nacional de membros.** Impede a dupla filiação e controla o limite mensal (Anexo A). É um sistema transaccional. Na leitura dos autores, e sem parecer da CNPD, trata dados de categoria especial do RGPD (exige avaliação de impacto e consulta prévia) e o art. 35.º da Constituição limita-a.
@@ -69,7 +73,7 @@ O script está no fim. Cada linha tem três pontos: baixo, central e alto.
 
 **3. Avaliação e relatórios.** O cap. 11 prevê uma comissão técnica independente, relatórios públicos anuais e recolha de dados a partir de 2029. **€0,15 / 0,30 / 0,50M/ano** (pressuposto). As contas mantêm-na nos 8 anos. Se acabar em 2032, o total a 10 anos melhora ~€1,8M.
 
-**4. Amostras de controlo do Estado.** **1 / 2 / 4 por clube e por ano**, a €280 / 330 / 670 por amostra, entre o preço de laboratório e a taxa da NRW. Dá **€0,005-0,10M/ano**.
+**4. Amostras de controlo do Estado.** **1 / 2 / 4 por clube e por ano**, a €280 / 330 / 670 por amostra, entre o preço de laboratório e o laboratório da NRW (€670; a NRW cobra estas amostras ao clube). Dá **€0,005-0,10M/ano**.
 
 **5. Contencioso e apoio jurídico** (recursos de licenças recusadas ou revogadas). **€0,02 / 0,05 / 0,10M/ano** (pressuposto).
 
@@ -86,11 +90,12 @@ O script está no fim. Cada linha tem três pontos: baixo, central e alto.
 | | Pessimista (18 clubes) | Realista (28) | Optimista (37) |
 | :---- | :---- | :---- | :---- |
 | Custos regulatórios (baixo / central / alto) | 0,68 / **1,16** / 1,90 | 0,68 / **1,17** / 1,93 | 0,68 / **1,17** / 1,95 |
-| Custo por utilizador legal (central) | €122 | €68 | €37 |
+| Custo por utilizador legal (clubes + autocultivo; central) | €122 | €68 | €37 |
+| Custo por membro de clube (central) | €258 | €119 | €71 |
 | Taxas de licença (Anexo A, €2-3 mil por clube) | 0,04-0,05 | 0,06-0,08 | 0,07-0,11 |
 | Taxa por clube que cobriria o custo central | €65 mil | €42 mil | €32 mil |
 
-A última linha mostra porque é que as taxas não recuperam o custo: um clube médio custa ~€200-300 mil por ano (Anexo A).
+A última linha mostra porque é que as taxas não recuperam o custo: um clube médio custa ~€280-410 mil por ano (Anexo A).
 
 ### Balanço operacional (M€/ano)
 
@@ -107,7 +112,7 @@ As poupanças de enforcement e o IVA das entregas são os do capítulo 8 (€0,7
 
 2028 é o ano de preparação e 2029-2030 os do licenciamento. Por prudência, contam-se sem receitas. Entram dois anos de custos de regime permanente, a construção da base de dados e a preparação: **€2,0 / 3,7 / 6,4M.** O subsídio de arranque vem à parte e é só para os clubes com licença (€50 / 75 / 100 mil por clube, Anexo A): **€1,35 / 2,1 / 2,8M** no centro dos três cenários.
 
-### 10 anos (2029-2038)
+### 10 anos (2029-2038, mais a preparação de 2028)
 
 Balanço operacional × 8 − arranque − subsídio de arranque do cenário:
 
@@ -123,9 +128,10 @@ Sem a dotação de prevenção.
 ## O que muda nos capítulos
 
 **O que se diz:**
-- «A regulação é um custo orçamental líquido» passa a «custo orçamental líquido pequeno»: em caixa e a 10 anos, de ~0 a −€10M no centro e até ~−€25M no pior caso, contra −€135 a −€151M. No balanço anual em caixa, fica perto do equilíbrio (−€0,6 a +€0,8M). Com a dotação de prevenção, a Fase 2 continua a ser um gasto líquido grande, e isso é uma escolha de política, não um custo do modelo.
+- «A regulação é um custo orçamental líquido» passa a «custo orçamental líquido pequeno»: em caixa e a 10 anos, já com o subsídio de arranque, de ~0 a −€10M no centro e até ~−€25M no pior caso, contra −€135 a −€151M (que não o incluem). No balanço anual em caixa, fica perto do equilíbrio (−€0,6 a +€0,8M). Com a dotação de prevenção, a Fase 2 continua a ser um gasto líquido grande, e isso é uma escolha de política, não um custo do modelo.
 - Mantém-se a conclusão «a justificação do modelo de clubes não é fiscal».
-- O cenário optimista deixa de ser o mais caro.
+- O cenário optimista deixa de ser o mais caro por utilizador e passa a ter o melhor balanço.
+- O subsídio de arranque é para os clubes licenciados de cada cenário: €1,35 / 2,1 / 2,8M (€0,9-3,7M), e não €2,3-4,6M para 46. Onde o balanço a 10 anos já o inclui, não se soma outra vez.
 - Junto de cada balanço, escrever «sem a dotação de prevenção (€10-15M/ano nos anos 1-2, €20-40M/ano depois)».
 - Base c, no cap. 8 (l. 633): dizer que é custo marginal, e não necessariamente caixa.
 
@@ -134,22 +140,25 @@ Sem a dotação de prevenção.
   - a secção Financiamento, as três tabelas por período, o investimento inicial, o ROI a 10 anos, a análise de sensibilidade e a conclusão fiscal;
   - l. 397: «destruída sob supervisão Infarmed» passa a «supervisão documental, com verificação por amostragem»;
   - l. 604: «Auditores e inspectores: +20-40 postos» passa a «8-12»;
-  - l. 605: o total de ~230-250 postos passa a ~215-220.
+  - l. 605: o total de ~230-250 postos passa a ~215-220;
+  - l. 753 e 957: o subsídio por cenário.
 - **Cap. 1:** TL;DR e l. 124 e 128.
 - **Cap. 4:** l. 133, 149 e 154 («o Estado perde o investimento inicial (€20-30M)»).
 - **Cap. 5:** l. 146.
 - **Cap. 12:** l. 26.
-- **Cap. 16:** l. 554, 567 e 569.
+- **Cap. 16:** l. 554, 567 e 569 (tirar «mais o subsídio» se o balanço já o incluir).
+- **Anexo A:** l. 415: o subsídio por cenário, e «crescem com o número de clubes» passa a «são quase todos fixos».
 - **`docs/base-custos-repressao.md`** e **`docs/registo-afirmacoes.md`**: os balanços que citam.
 - **Diagrama `balanco-fiscal`:** na fonte `.mmd` e na imagem `.png`.
 
 ## Limites
 
-- **A equipa fixa é a linha que manda, e não tem fonte portuguesa.** Assenta em Baden-Württemberg, em Malta, no parecer do Bundesrat e no caso do Infarmed. Se o regulador for o ICAD ou o Infarmed e usar pessoal que já existe, o custo em caixa desce. O caso do Infarmed mostra, porém, que esse pessoal não chega para o que já faz. Uma entidade nova, com conselho directivo, aproxima o custo do ponto alto.
-- **A base de dados nacional não tem valor publicado.** O intervalo é um pressuposto.
+- **A equipa fixa é a maior linha (metade do custo), e não tem fonte portuguesa.** Assenta em Baden-Württemberg, em Malta, no parecer do Bundesrat e no caso do Infarmed. Se o regulador for o ICAD ou o Infarmed e usar pessoal que já existe, o custo em caixa desce. O caso do Infarmed mostra, porém, que esse pessoal não chegava: até à operação policial no sector, as quintas eram vistoriadas na licença e não com regularidade, e o Infarmed reforçou depois a inspecção (57 em 2025, contra 38 em 2024). Uma entidade nova, com conselho directivo, aproxima o custo do ponto alto.
+- **A base de dados nacional não tem valor publicado,** e a avaliação (€0,15-0,50M/ano) também não. Os dois intervalos são pressupostos.
+- **A montagem bávara (€4,7M) fica acima do arranque desta nota** sem os dois anos de regime. Não se sabe o que inclui.
 - **A Drucksache alemã é uma estimativa feita antes da lei,** por um governo que a defendia. O Bundesrat contestou-a, e os Länder críticos (a Baviera) puseram mais pessoal.
 - **Perguntas a fazer:**
-  - ao ICAD e ao Infarmed: o custo anual de uma equipa de inspecção e o número de inspecções por inspector;
+  - ao ICAD e ao Infarmed: o custo anual de uma equipa de inspecção e quantos inspectores fizeram as 57 inspecções de 2025;
   - à ARUC (Malta): o relatório e contas.
 
 ## Script
