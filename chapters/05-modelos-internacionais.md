@@ -143,7 +143,7 @@ Os parâmetros seguintes são pressupostos dos autores (os mesmos da [análise d
 
 1. **Autocultivo é canal independente:** 3 plantas/pessoa não depende de clubes funcionarem
 2. **Fim dos processos por posse e cultivo:** decorre da alteração legal em si, não do número de clubes activos. Nos tribunais a poupança é pequena, porque a Lei n.º 55/2023 já a fez quase toda: em 2025 houve 20 condenações por consumo e 6 por cultivo para consumo, contra 1.447 em 2019 [@dgpj2026consumocultivo]. O custo dos processos nas CDT não está separado no orçamento do ICAD [@icad2026resposta]
-3. **Balanço económico:** negativo em todos os cenários — custo líquido operacional de €14,3M a €17,6M por ano e balanço a 10 anos de −€139M a −€166M, sem recuperação do investimento inicial de €20-30M; números e pressupostos na [análise de sensibilidade económica](#sensitivity-roi) do capítulo 8. O modelo é um custo de saúde pública assumido, não uma poupança
+3. **Balanço económico:** negativo em todos os cenários — custo líquido operacional de €13,8M a €15,7M por ano e balanço a 10 anos de −€135M a −€151M, com custos regulatórios assumidos e por verificar, sem recuperação do investimento inicial de €20-30M; números e pressupostos na [análise de sensibilidade económica](#sensitivity-roi) do capítulo 8. O modelo é um custo de saúde pública assumido, não uma poupança
 
 **Diferença estrutural Portugal vs. Alemanha:**
 

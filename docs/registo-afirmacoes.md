@@ -22,9 +22,10 @@ Este registo reúne as **afirmações em que o argumento assenta** — não toda
 | Consumidores no último ano | ~180.000 (2%, 15-74) | confirmado | [@carapinha2024icad] (ICAD/INPG 2022) |
 | Captura de mercado por cenário | 5,3 / 9,6 / 17,6% | pressuposto | Cenários dos autores (taxa operacional × clubes × membros + autocultivo) |
 | Poupança de repressão | €0,7 / 1,3 / 2,4M/ano | derivado | captura × €13,6M (base c); actualizado a 01-12-2026 (antes, captura × €60M) |
-| Custos regulatórios | €15 / 17 / 20M/ano | pressuposto | Assunção dos autores |
-| Balanço operacional (custo líquido) | −€14,3 a −€17,6M/ano | derivado | poupança − custos; actualizado a 01-12-2026 |
-| Balanço a 10 anos | −€139M a −€166M | derivado | inclui investimento inicial €20-30M; actualizado a 01-12-2026 |
+| IVA das entregas (Fase 2) | €0,5 / 1,1 / 1,9M/ano | derivado | membros dos clubes (4.500 / 9.800 / 16.650) × 23% × ~€42/mês pagos por grama (Anexo A, opção 3); quotas isentas (art. 9.º n.º 19 do CIVA); acrescentado a 01-12-2026 |
+| Custos regulatórios | €15 / 17 / 20M/ano | pressuposto | Assunção dos autores, sem fonte e não construída de baixo para cima; por verificar. O balanço depende quase todo dela |
+| Balanço operacional (custo líquido) | −€13,8 a −€15,7M/ano | derivado | poupança + IVA − custos; actualizado a 01-12-2026 |
+| Balanço a 10 anos | −€135M a −€151M | derivado | inclui investimento inicial €20-30M; actualizado a 01-12-2026 |
 | Investimento inicial | €20-30M | pressuposto | Assunção dos autores |
 | Preço do mercado ilegal | €5,33/g (2023) | confirmado | [@icad2024anexo] (Quadro 170; liamba, média) |
 | Volume do mercado ilegal | 36-58 t/ano | secundária | [@ribeiro2024economic] (working paper, não revisto por pares) |

@@ -594,7 +594,7 @@ Produtores podem **fornecer assistência técnica** a clubes (mediante pagamento
 
 **Reconhecimento de impacto laboral:**
 
-**Redução de trabalho policial em cannabis:** A regulação reduz a necessidade de policiamento ligado à cannabis. Não existem dados de PSP/GNR sobre ETC afectos a cannabis: as duas forças responderam em 2026 que não contabilizam as horas, os efectivos nem os custos afectos aos estupefacientes [@psp2026estupefacientes; @gnr2026resposta]. Qualquer número seria hipótese dos autores, pelo que não quantificamos.
+**Redução de trabalho policial em cannabis:** A regulação reduz a necessidade de policiamento ligado à cannabis. A PSP e a GNR responderam em 2026 que não contabilizam as horas, os efectivos nem os custos afectos aos estupefacientes [@psp2026estupefacientes; @gnr2026resposta], pelo que não se estima o número de postos de trabalho afectados. O custo estima-se a partir dos orçamentos das duas forças (€7-32M/ano, central €18,2M), e a parte que a captura pelos clubes pode tirar entra na poupança de enforcement (ver [Financiamento](#financiamento)).
 
 **Criação de empregos em clubes** (hipótese dos autores para os ~46 clubes propostos, ver distribuição geográfica abaixo):
 
@@ -638,21 +638,22 @@ A extrapolação alemã (~€173M) fica acima da base b. Parte da diferença vem
 
 O que as respostas dão é volume, não custo. Em 2025, a PSP fez 3.653 apreensões de cannabis em processos-crime (54% das suas apreensões nesses processos) e 1.727 em autos por consumo (70%), e 1.585 dos seus 2.949 detidos por estupefacientes foram-no por cannabis (54%) [@psp2026estupefacientes]. Nos tribunais, findaram em julgamento 1.744 processos por estupefacientes, 1.714 deles por tráfico, sem distinção de substância [@dgpj2026estupefacientes]. A repartição por substância vem do ICAD: em 2024, 53% dos presumíveis infractores eram-no só por cannabis e 67% com alguma cannabis; entre os traficantes condenados, 33% só por cannabis e 55% com alguma cannabis [@icad2025anexo].
 
-**Custos regulatórios novos (pressupostos dos autores):**
+**Custos regulatórios novos (pressuposto dos autores, sem fonte, por verificar):**
 
 * Licenciamento e fiscalização, análises laboratoriais obrigatórias, formação de Oficiais de Prevenção, sistemas de rastreabilidade
 * **Estimativa:** €10-15M/ano no arranque; €15-20M/ano em regime permanente (escala com o número de clubes)
+* **Por verificar:** estes valores não têm fonte e não foram construídos de baixo para cima (pessoal × custo, testes de controlo do Estado separados dos que o Anexo A já põe no custo dos clubes, software com preço de referência). Também não levam o factor de custo marginal aplicado às poupanças, embora parte da fiscalização possa vir da reconversão de agentes da PSP e da GNR. O balanço operacional depende quase todo deles: as poupanças de enforcement e o IVA das entregas somam €1,2-4,3M/ano nos três cenários, e o resto do balanço são estes custos
 
 **O que as poupanças dependem de facto:**
 
-A poupança de enforcement só se materializa na medida em que a oferta legal desloque o mercado ilegal. Com 46 clubes (máximo 23.000 membros) e ~180.000 consumidores no último ano em Portugal [@carapinha2024icad], a captura directa máxima dos clubes é ~13% (23.000/180.000). Na [análise de sensibilidade](#sensitivity-roi), assumindo poupanças proporcionais à captura sobre a base c, as poupanças anuais ficam em €0,7-2,4M nos três cenários, **muito abaixo dos custos regulatórios (€15-20M/ano)**. O modelo de clubes não se autofinancia, e o ponto de equilíbrio não é alcançável: exigiria uma captura de 110-147% dos consumidores (ver cálculo adiante).
+A poupança de enforcement só se materializa na medida em que a oferta legal desloque o mercado ilegal. Com 46 clubes (máximo 23.000 membros) e ~180.000 consumidores no último ano em Portugal [@carapinha2024icad], a captura directa máxima dos clubes é ~13% (23.000/180.000). Na [análise de sensibilidade](#sensitivity-roi), assumindo poupanças proporcionais à captura sobre a base c, as poupanças anuais ficam em €0,7-2,4M nos três cenários, **muito abaixo dos custos regulatórios assumidos (€15-20M/ano)**. Com esses custos, que são um pressuposto por verificar, o modelo de clubes não se autofinancia, mesmo contando o IVA das entregas aos membros (€0,5-1,9M/ano; ver cálculo adiante).
 
 As poupanças que não dependem da captura já aconteceram em grande parte. Depois da Lei n.º 55/2023, que tornou a detenção para consumo contra-ordenação independentemente da quantidade [@tc2025acordao347], houve em 2025 20 condenações por consumo e 6 por cultivo para consumo, contra 1.447 em 2019 [@dgpj2026consumocultivo]. O fim da criminalização do autocultivo continua a ser um ganho de direitos e de segurança jurídica, mas o seu efeito orçamental é pequeno. Os processos de contra-ordenação nas CDT (6.085 só de cannabis em 2024) [@icad2025anexo] diminuiriam com a entrada de membros nos clubes, mas o seu custo não está separado no orçamento do ICAD [@icad2026resposta] e não entra na base.
 
 **Dotação para prevenção e tratamento (decisão política, não resultado do modelo):**
 
 * Propõe-se **€20-40M/ano** para: serviços de tratamento (reforço do ICAD), prevenção nas escolas, investigação e formação de profissionais de saúde (a fiscalização dos clubes e o controlo de qualidade estão nos custos regulatórios acima, não nesta dotação)
-* Nos cenários calculados, esta dotação **não é coberta** por poupanças de enforcement e teria de vir do Orçamento do Estado. As poupanças nem cobrem os custos regulatórios: mesmo no cenário optimista (€2,4M/ano), não sobra nada para a dotação
+* Nos cenários calculados, esta dotação **não é coberta** por poupanças de enforcement e teria de vir do Orçamento do Estado. As poupanças e o IVA das entregas nem cobrem os custos regulatórios assumidos: mesmo no cenário optimista (€2,4M/ano de poupança e €1,9M/ano de IVA), não sobra nada para a dotação
 * **Fonte adicional:** Taxas de licenciamento pagas pelos clubes ao regulador (montante a definir). As jóias e quotas dos membros financiam o clube (cost-recovery), não o Estado
 
 **Faseamento do financiamento:**
@@ -713,9 +714,9 @@ A ausência de uma estratégia media pode comprometer a viabilidade política da
 
 **Síntese balanço fiscal modelo não-comercial português:**
 
-Diferentemente de modelos comerciais (Colorado, Canadá), Portugal propõe clubes **sem fins lucrativos** (cost-recovery). O impacto fiscal baseia-se exclusivamente em **poupanças** e **custos**, não em receitas fiscais. Os valores abaixo são estimativas e pressupostos dos autores; não há dados orçamentais por substância do Ministério da Justiça nem da Saúde.
+Diferentemente de modelos comerciais (Colorado, Canadá), Portugal propõe clubes **sem fins lucrativos** (cost-recovery). O impacto fiscal baseia-se em **poupanças**, **custos** e no **IVA** das entregas de cannabis aos membros (as quotas estatutárias estão isentas); não há impostos específicos sobre a cannabis. Os valores abaixo são estimativas e pressupostos dos autores; não há dados orçamentais por substância do Ministério da Justiça nem da Saúde.
 
-![Balanço fiscal do modelo português (valores assumidos neste capítulo): com ~180.000 consumidores no último ano e 46 clubes, as poupanças de enforcement estimadas (€0,7-2,4M/ano) ficam muito abaixo dos custos regulatórios (€15-20M/ano) em todos os cenários; a prevenção e o tratamento (€20-40M/ano) são pagos pelo Orçamento do Estado; uma Fase 3 (condicional e especulativa) daria €37-60M/ano de receitas fiscais.](assets/diagrams/balanco-fiscal.png){width=70%}
+![Balanço fiscal do modelo português (valores assumidos neste capítulo): com ~180.000 consumidores no último ano e 46 clubes, as poupanças de enforcement estimadas (€0,7-2,4M/ano) e o IVA das entregas aos membros (€0,5-1,9M/ano) ficam muito abaixo dos custos regulatórios assumidos (€15-20M/ano, pressuposto por verificar) em todos os cenários; a prevenção e o tratamento (€20-40M/ano) são pagos pelo Orçamento do Estado; uma Fase 3 (condicional e especulativa) daria €37-60M/ano de receitas fiscais.](assets/diagrams/balanco-fiscal.png){width=70%}
 
 ##### Situação Actual (2026) — Proibição
 
@@ -740,8 +741,8 @@ Captura de mercado por cenário (ver [análise de sensibilidade](#sensitivity-ro
 
 | Categoria | Valor Anual | Impacto OE |
 | :---- | :---- | :---- |
-| **Custos regulatórios novos** | +€10-15M | Novo gasto OE |
-| Licenciamento e fiscalização clubes | €3-5M | ICAD/Infarmed (pessoal, auditorias) — proporcionais ao nº de clubes licenciados |
+| **Custos regulatórios novos** (pressuposto sem fonte, por verificar) | +€10-15M | Novo gasto OE |
+| Licenciamento e fiscalização clubes | €3-5M | ICAD/Infarmed (pessoal, auditorias) — crescem com o nº de clubes licenciados, com uma parte fixa |
 | Análises laboratoriais obrigatórias | €2-3M | Laboratórios ISO 17025 (subcontratados) |
 | Formação Oficiais Prevenção | €2-3M | Cursos certificação, supervisão clínica |
 | Sistemas rastreabilidade/monitorização | €3-4M | Software seed-to-sale, base dados nacional |
@@ -754,52 +755,55 @@ Captura de mercado por cenário (ver [análise de sensibilidade](#sensitivity-ro
 | Categoria | Valor Anual | Impacto OE |
 | :---- | :---- | :---- |
 | **Poupanças enforcement** (captura 5-18%) | -€0,7-2,4M | 5,3% × €13,6M = €0,7M; 17,6% × €13,6M = €2,4M |
-| **Custos regulatórios** (escala 18-37 clubes) | +€15-20M | Crescem com escala |
+| **IVA das entregas** (receita) | -€0,5-1,9M | 4.500 a 16.650 membros dos clubes × ~€116 por ano (23% sobre ~€42/mês pagos por grama, opção 3 do Anexo A); quotas estatutárias isentas (art. 9.º n.º 19 do CIVA) [@civa2024]; o autocultivo não paga |
+| **Custos regulatórios** (escala 18-37 clubes) | +€15-20M | Crescem com escala; pressuposto sem fonte, por verificar |
 | **Poupanças saúde pública** (produtos testados) | não quantificado | Plausível, sem dados PT para estimar |
 | **Dotação prevenção** | +€20-40M | Maioritariamente OE |
-| **DESPESA OPERACIONAL LÍQUIDA DO OE (sem dotação)** | **+€14,3 a +€17,6M/ano** | **Custo líquido** (balanço operacional de −€14,3 a −€17,6M): custos regulatórios excedem poupanças |
-| **BALANÇO LÍQUIDO ANOS 3-5** | **+€34 a +€58M/ano** | **Aumento gasto OE** |
+| **DESPESA OPERACIONAL LÍQUIDA DO OE (sem dotação)** | **+€13,8 a +€15,7M/ano** | **Custo líquido** (balanço operacional de −€13,8 a −€15,7M): custos regulatórios excedem poupanças e IVA |
+| **BALANÇO LÍQUIDO ANOS 3-5** | **+€34 a +€56M/ano** | **Aumento gasto OE** |
 
 **Anos 6-10 (Regime Permanente 2034-2038):**
 
 | Categoria | Valor Anual | Impacto OE |
 | :---- | :---- | :---- |
 | **Poupanças enforcement** (captura 5-18%) | -€0,7-2,4M | Idem; a captura máxima directa dos clubes é 23.000/180.000 = 12,8% |
+| **IVA das entregas** (receita) | -€0,5-1,9M | Idem |
 | **Poupanças saúde pública** | não quantificado | — |
-| **Custos regulatórios** (46 clubes) | +€15-20M | Custos fixos fiscalização, testes, monitorização |
+| **Custos regulatórios** (46 clubes) | +€15-20M | Custos fixos fiscalização, testes, monitorização; pressuposto sem fonte, por verificar |
 | **Dotação prevenção** | +€20-40M | Maioritariamente OE |
-| **DESPESA OPERACIONAL LÍQUIDA DO OE (sem dotação)** | **+€14,3 a +€17,6M/ano** | **Custo líquido** (balanço operacional de −€14,3 a −€17,6M) |
-| **BALANÇO LÍQUIDO ANOS 6-10** | **+€34 a +€58M/ano** | **Aumento gasto OE** |
+| **DESPESA OPERACIONAL LÍQUIDA DO OE (sem dotação)** | **+€13,8 a +€15,7M/ano** | **Custo líquido** (balanço operacional de −€13,8 a −€15,7M) |
+| **BALANÇO LÍQUIDO ANOS 6-10** | **+€34 a +€56M/ano** | **Aumento gasto OE** |
 
 ##### Retorno sobre Investimento (ROI) — Análise 10 anos
 
 **Investimento inicial acumulado (Anos 1-2):** €20-30M (custos regulatórios de arranque de €10-15M/ano × 2 anos; exclui a dotação de prevenção, que é despesa de política e não investimento no modelo). Nos cálculos a 10 anos usa-se o valor central de **€25M**.
 
-**Poupanças acumuladas (Anos 3-10):**
+**Poupanças e receitas acumuladas (Anos 3-10):**
 
 - Enforcement: €0,7-2,4M/ano × 8 anos = €6-19M
+- IVA das entregas: €0,5-1,9M/ano × 8 anos = €4-15M
 - Saúde pública: não quantificado
-- **TOTAL POUPANÇAS:** €6-19M
+- **TOTAL POUPANÇAS E RECEITAS:** €10-34M
 
 **Custos acumulados (Anos 3-10):**
 
-- Regulatórios: €15-20M/ano × 8 anos = €120-160M
+- Regulatórios: €15-20M/ano × 8 anos = €120-160M (pressuposto sem fonte, por verificar)
 - **TOTAL CUSTOS OPERACIONAIS:** €120-160M
 
 **BALANÇO 10 ANOS (2029-2038), por cenário (balanço operacional × 8 anos − investimento de €25M; são os mesmos valores da [análise de sensibilidade](#sensitivity-roi)):**
 
-- **Pessimista:** −€14,3M × 8 − €25M = **−€139M** (poupanças €6M − custos €120M − investimento €25M)
-- **Realista:** −€15,7M × 8 − €25M = **−€151M**
-- **Optimista:** −€17,6M × 8 − €25M = **−€166M** (poupanças €19M − custos €160M − investimento €25M)
-- Com esta base, o cenário optimista é o mais caro: os custos regulatórios crescem com o número de clubes mais depressa do que as poupanças
+- **Pessimista:** −€13,8M × 8 − €25M = **−€135M** (poupanças €6M + IVA €4M − custos €120M − investimento €25M)
+- **Realista:** −€14,6M × 8 − €25M = **−€142M**
+- **Optimista:** −€15,7M × 8 − €25M = **−€151M** (poupanças €19M + IVA €15M − custos €160M − investimento €25M)
+- O cenário optimista é o mais caro por causa do pressuposto dos custos regulatórios: têm uma parte fixa e sobem menos do que o número de clubes (de €15M com 18 clubes para €20M com 37, +33% para +106%), mas sobem €5M, enquanto as poupanças e o IVA, juntos, sobem só €3,1M (de €1,2M para €4,3M)
 - Com o investimento nos extremos do intervalo (€20-30M), cada balanço desloca-se ±€5M
 - **ROI:** **negativo em todos os cenários** (o investimento inicial não é recuperado e a operação tem custo líquido anual)
 
 **Tempo de payback:** não ocorre no horizonte de 10 anos com estes pressupostos.
 
-**Ponto de equilíbrio:** as poupanças igualariam os custos regulatórios quando captura × base = custos, isto é, captura = €15-20M / €13,6M = **110-147%** dos consumidores. Esse ponto não existe: mesmo com todos os consumidores no circuito legal, a poupança (€13,6M) ficaria abaixo dos custos regulatórios. Só com a base c alta (€47,5M), que põe todos os pressupostos do lado favorável, o limiar seria de 32-42%, ainda acima do cenário optimista (17,6%) e da captura directa máxima dos 46 clubes (12,8%).
+**De que depende o resultado:** as poupanças de enforcement e o IVA somam €1,2-4,3M/ano; o resto do balanço são os custos regulatórios de €15-20M/ano, que são um pressuposto sem fonte, por verificar. O sinal do balanço depende por isso quase todo desses custos e das taxas de licença que os possam recuperar (montante a definir).
 
-**Leitura:** a regulação é um custo orçamental líquido, não uma poupança. A Lei n.º 55/2023 já tirou dos tribunais quase todos os casos de consumo, e o que resta do gasto com a cannabis é sobretudo combate ao tráfico, que os clubes não eliminam. A justificação do modelo de clubes não é fiscal. Assenta na saúde pública e na redução de danos (prevenção obrigatória, referenciação para tratamento), nos direitos (fim da criminalização do autocultivo), na qualidade do produto (testes de contaminantes, limites e rotulagem do THC) e na parte do mercado que sai do circuito ilegal. O custo operacional líquido estimado (€14,3-17,6M/ano) é o preço dessa política.
+**Leitura:** com os custos regulatórios assumidos, a regulação é um custo orçamental líquido, não uma poupança. A Lei n.º 55/2023 já tirou dos tribunais quase todos os casos de consumo, e o que resta do gasto com a cannabis é sobretudo combate ao tráfico, que os clubes não eliminam. A justificação do modelo de clubes não é fiscal. Assenta na saúde pública e na redução de danos (prevenção obrigatória, referenciação para tratamento), nos direitos (fim da criminalização do autocultivo), na qualidade do produto (testes de contaminantes, limites e rotulagem do THC) e na parte do mercado que sai do circuito ilegal. O custo operacional líquido assumido (€13,8-15,7M/ano, que depende quase todo dos custos regulatórios por verificar) é o preço dessa política.
 
 ##### Benefícios Não-Quantificados (qualitativos)
 
@@ -819,30 +823,30 @@ Impactos positivos **não incluídos** no balanço fiscal acima:
 | :---- | :---- | :---- | :---- |
 | **Colorado** (2021) | Comercial: 15% excise (grossista) + 15% imposto especial de venda a retalho, mais impostos locais (o imposto estadual geral de 2,9% não se aplica ao retalho de cannabis recreativa desde Julho de 2017) | $423M no ano civil 2021 (≈€360M à taxa média de 2021); $325M em 2022 [@colorado2022tax] | Afectação definida por lei estadual (percentagens não analisadas aqui) |
 | **Canadá** (acumulado desde Out 2018) | Comercial (impostos federais + provinciais) | $5,4B CAD acumulado: $1,2B federal + $4,2B provincial [@cbcnews2025] | Afectação não analisada aqui |
-| **Portugal** (proposta) | **Não-comercial (cost-recovery)** | **€0 impostos específicos**; IVA: quotas estatutárias isentas (art. 9.º n.º 19 CIVA), entregas de cannabis sujeitas à taxa normal — ver capítulo 4 | **Poupanças enforcement** (não impostos cannabis) |
+| **Portugal** (proposta) | **Não-comercial (cost-recovery)** | **€0 impostos específicos**; IVA: quotas estatutárias isentas (art. 9.º n.º 19 CIVA), entregas de cannabis sujeitas à taxa normal — ver capítulo 4 | **Poupanças enforcement** e IVA das entregas (não impostos cannabis) |
 
 **Por que Portugal difere:**
 
 - Clubes não-comerciais **não geram impostos específicos sobre cannabis**
-- O balanço fiscal baseia-se em **poupanças de enforcement** contra custos regulatórios, não em impostos
+- O balanço fiscal baseia-se em **poupanças de enforcement** e no IVA das entregas, contra custos regulatórios; não há impostos específicos
 - Com os pressupostos deste capítulo, esse balanço é negativo (ver acima)
 
 ##### Mitigação de Riscos Fiscais
 
 **Cenário pessimista: Clubes falham a captar mercado ilegal**
 
-- **Impacto:** O Estado continua a gastar o que gasta hoje em enforcement (base b: €30-98M/ano, central ~€56M) e suporta custos regulatórios de €15M/ano com poupanças de ~€0,7M/ano
-- **Perda:** Investimento inicial em licenciamento e supervisão (€20-30M) + custo operacional líquido (~€14M/ano). Como os custos regulatórios descem com o número de clubes, este cenário custa ao Estado menos do que o optimista
+- **Impacto:** O Estado continua a gastar o que gasta hoje em enforcement (base b: €30-98M/ano, central ~€56M) e suporta custos regulatórios de €15M/ano com poupanças de ~€0,7M/ano e ~€0,5M/ano de IVA
+- **Perda:** Investimento inicial em licenciamento e supervisão (€20-30M) + custo operacional líquido (~€13,8M/ano). Como os custos regulatórios assumidos são mais baixos quando há menos clubes, este cenário custa ao Estado menos do que o optimista: esses custos têm uma parte fixa e sobem menos do que o número de clubes (de €15M com 18 clubes para €20M com 37), mas sobem €5M, e as poupanças e o IVA, juntos, só €3,1M
 - **Mitigação:** O próprio modelo de clubes funciona como fase de avaliação — a monitorização no período de avaliação (2029-2032) permite identificar falhas e ajustar antes de considerar expansão comercial
 - **Decisão reversível:** Após a avaliação de 2029-2032, se os dados mostrarem ineficácia, suspender novas licenças e não avançar para modelo comercial
 
 **Cenário optimista: 80% dos clubes operacionais e autocultivo ao dobro da proporção uruguaia**
 
-- **Impacto:** Captura ~18% dos consumidores; poupanças de enforcement ~€2,4M/ano contra custos regulatórios de €20M/ano
-- **Resultado:** Custo líquido de ~€17,6M/ano, o maior dos três cenários; o ponto de equilíbrio (110-147% de captura) não é alcançável
+- **Impacto:** Captura ~18% dos consumidores; poupanças de enforcement ~€2,4M/ano e ~€1,9M/ano de IVA contra custos regulatórios de €20M/ano
+- **Resultado:** Custo líquido de ~€15,7M/ano, o maior dos três cenários, por causa da escala assumida dos custos regulatórios
 - **Sem precedente empírico para mais:** nenhum modelo só de clubes tem dados de captura comparáveis; no Uruguai, com clubes, farmácias e autocultivo, o Observatório Uruguaio de Drogas (2024), citado pelo IRCCA, estima que 46% dos consumidores actuais estão registados; a 31/12/2025 havia 113.548 registados [@ircca2025resumen]
 
-**Conclusão fiscal:** O modelo não-comercial tem risco fiscal limitado e estimado (investimento inicial reversível e custo operacional líquido de €14,3-17,6M/ano), e não oferece ganho fiscal. A decisão deve assentar na saúde pública, nos direitos, na qualidade do produto e na redução do mercado ilegal, não numa expectativa de poupança.
+**Conclusão fiscal:** O modelo não-comercial tem risco fiscal limitado (investimento inicial reversível e custo operacional líquido assumido de €13,8-15,7M/ano, que depende quase todo dos custos regulatórios por verificar), e não oferece ganho fiscal. A decisão deve assentar na saúde pública, nos direitos, na qualidade do produto e na redução do mercado ilegal, não numa expectativa de poupança.
 
 ##### Análise de Sensibilidade: ROI por Cenário {#sensitivity-roi}
 
@@ -853,6 +857,8 @@ Esta secção detalha três cenários para que os decisores avaliem o risco. Tod
 - **Denominador:** ~180.000 consumidores de cannabis no último ano (15-74 anos; 179.856 pessoas, 2% da população) [@carapinha2024icad]
 - **Base de custos que a captura pode tirar (base c):** €13,6M/ano (valor central do intervalo de €2-48M; ver tabela acima). O gasto actual total (base b, €30-98M/ano) não entra na fórmula, porque é sobretudo combate ao tráfico, que os clubes não eliminam
 - **Poupança de enforcement:** assumida proporcional à captura (captura × €13,6M). As poupanças que não dependem da captura (fim dos processos por consumo) já aconteceram com a Lei n.º 55/2023 e não se contam outra vez
+- **IVA das entregas:** 23% sobre a parte paga por grama, cerca de €42/mês por membro (20 g × €2,10, opção 3 do Anexo A), ou ~€116 por membro e por ano. As quotas estatutárias estão isentas (art. 9.º n.º 19 do CIVA) [@civa2024] e o autocultivo não paga. Se os clubes cobrassem tudo por grama, sem quota, o IVA subiria até €1,0 / 2,2 / 3,7M/ano
+- **Custos regulatórios:** €15 / 17 / 20M/ano, pressuposto sem fonte, por verificar; o balanço depende quase todo deles
 - **Investimento inicial:** €25M (ponto médio dos custos regulatórios de arranque acumulados nos anos 1-2, €20-30M)
 
 **Variáveis-chave e intervalos:**
@@ -867,8 +873,9 @@ Esta secção detalha três cenários para que os decisores avaliem o risco. Tod
 | **Total utilizadores legais** | 9.500 | 17.300 | 31.650 | Clubes + autocultivo |
 | **Captura mercado** (de 180.000) | **5,3%** | **9,6%** | **17,6%** | 9.500 / 180.000; 17.300 / 180.000; 31.650 / 180.000 |
 | **Poupança enforcement/ano** | €0,7M | €1,3M | €2,4M | Captura × €13,6M |
-| **Custos regulatórios/ano** | €15M | €17M | €20M | Escala com nº clubes (pressuposto) |
-| **Balanço operacional/ano** | **−€14,3M** | **−€15,7M** | **−€17,6M** | Poupança − custos |
+| **IVA das entregas/ano** | €0,5M | €1,1M | €1,9M | Membros dos clubes × ~€116 |
+| **Custos regulatórios/ano** | €15M | €17M | €20M | Escala com nº clubes (pressuposto sem fonte, por verificar) |
+| **Balanço operacional/ano** | **−€13,8M** | **−€14,6M** | **−€15,7M** | Poupança + IVA − custos |
 
 **Cenário 1: PESSIMISTA (40% clubes operacionais)**
 
@@ -882,10 +889,11 @@ Esta secção detalha três cenários para que os decisores avaliem o risco. Tod
 | **Total utilizadores legais** | 9.500 | — |
 | Captura mercado | 5,3% | 9.500 / 180.000 |
 | Poupança enforcement/ano | €0,7M | 5,3% × €13,6M |
+| IVA das entregas/ano | €0,5M | 4.500 × ~€116 |
 | Custos regulatórios/ano | €15M | Escala reduzida |
-| **Balanço operacional/ano** | **−€14,3M** | €0,7M − €15M |
+| **Balanço operacional/ano** | **−€13,8M** | €0,7M + €0,5M − €15M |
 | Investimento inicial | €25M | — |
-| **Balanço 10 anos** (8 anos de operação) | **−€139M** | −€14,3M × 8 − €25M |
+| **Balanço 10 anos** (8 anos de operação) | **−€135M** | −€13,8M × 8 − €25M |
 | **ROI** | **negativo** | Investimento não recuperado; custo operacional líquido |
 
 **Cenário 2: REALISTA (60% clubes operacionais)**
@@ -900,10 +908,11 @@ Esta secção detalha três cenários para que os decisores avaliem o risco. Tod
 | **Total utilizadores legais** | 17.300 | — |
 | Captura mercado | 9,6% | 17.300 / 180.000 |
 | Poupança enforcement/ano | €1,3M | 9,6% × €13,6M |
+| IVA das entregas/ano | €1,1M | 9.800 × ~€116 |
 | Custos regulatórios/ano | €17M | — |
-| **Balanço operacional/ano** | **−€15,7M** | €1,3M − €17M |
+| **Balanço operacional/ano** | **−€14,6M** | €1,3M + €1,1M − €17M |
 | Investimento inicial | €25M | — |
-| **Balanço 10 anos** | **−€151M** | −€15,7M × 8 − €25M |
+| **Balanço 10 anos** | **−€142M** | −€14,6M × 8 − €25M |
 | **ROI** | **negativo** | — |
 
 **Cenário 3: OPTIMISTA (80% clubes operacionais)**
@@ -918,33 +927,34 @@ Esta secção detalha três cenários para que os decisores avaliem o risco. Tod
 | **Total utilizadores legais** | 31.650 | — |
 | Captura mercado | 17,6% | 31.650 / 180.000 |
 | Poupança enforcement/ano | €2,4M | 17,6% × €13,6M |
+| IVA das entregas/ano | €1,9M | 16.650 × ~€116 |
 | Custos regulatórios/ano | €20M | Escala plena |
-| **Balanço operacional/ano** | **−€17,6M** | €2,4M − €20M |
+| **Balanço operacional/ano** | **−€15,7M** | €2,4M + €1,9M − €20M |
 | Investimento inicial | €25M | — |
-| **Balanço 10 anos** | **−€166M** | −€17,6M × 8 − €25M |
+| **Balanço 10 anos** | **−€151M** | −€15,7M × 8 − €25M |
 | **ROI** | **negativo** | — |
 
-**Sensibilidade à base de custos:** Com a base c alta (€47,5M), as poupanças sobem para €2,5 / 4,6 / 8,4M/ano e o balanço operacional fica em −€12,5 / −12,4 / −11,6M/ano (−€125 / −124 / −118M em 10 anos). Com a base c baixa (€2,2M), as poupanças ficam abaixo de €0,4M/ano em todos os cenários e o balanço a 10 anos vai de −€144M a −€182M. Mesmo que a captura tirasse a fracção proporcional de todo o gasto actual (base b central, €56M), o que os dados não sustentam, as poupanças seriam de €3,0-9,9M/ano e o balanço continuaria negativo. O resultado qualitativo (custo líquido e ROI negativo em 10 anos) não depende da base escolhida.
+**Sensibilidade à base de custos:** Com a base c alta (€47,5M), as poupanças sobem para €2,5 / 4,6 / 8,4M/ano e o balanço operacional fica em −€12,0 / −11,3 / −9,7M/ano (−€121 / −115 / −103M em 10 anos). Com a base c baixa (€2,2M), as poupanças ficam abaixo de €0,4M/ano em todos os cenários e o balanço a 10 anos vai de −€140M a −€167M. Mesmo que a captura tirasse a fracção proporcional de todo o gasto actual (base b central, €56M), o que os dados não sustentam, as poupanças seriam de €3,0-9,9M/ano e o balanço continuaria negativo. O resultado qualitativo (custo líquido e ROI negativo em 10 anos) não depende da base escolhida; depende dos custos regulatórios assumidos.
 
-**Hipótese alta de autocultivo (fora dos cenários):** com 30.000 autocultivadores, quatro vezes a proporção uruguaia, os utilizadores legais seriam 46.650 (25,9% dos consumidores), a poupança €3,5M/ano e o balanço operacional −€16,5M/ano (−€157M em 10 anos; −€7,7M/ano com a base c alta). Nem nesta hipótese o balanço passa a positivo. Não há dados que a sustentem; a Alemanha, onde as sementes se podem importar livremente da UE, é o caso a acompanhar.
+**Hipótese alta de autocultivo (fora dos cenários):** com 30.000 autocultivadores, quatro vezes a proporção uruguaia, os utilizadores legais seriam 46.650 (25,9% dos consumidores), a poupança €3,5M/ano e o balanço operacional, com o IVA, −€14,6M/ano (−€142M em 10 anos; −€5,8M/ano com a base c alta). Com os custos regulatórios assumidos, nem nesta hipótese o balanço passa a positivo. Não há dados que a sustentem; a Alemanha, onde as sementes se podem importar livremente da UE, é o caso a acompanhar.
 
-**Ponto de equilíbrio operacional:** captura = custos regulatórios / base = €15-20M / €13,6M = **110-147%** dos consumidores, um limiar inatingível (32-42% com a base c alta). A captura directa máxima dos 46 clubes é 23.000 / 180.000 = **12,8%**.
+**Captura directa máxima:** a dos 46 clubes é 23.000 / 180.000 = **12,8%** dos consumidores.
 
 **Síntese:**
 
 | Cenário | Captura | Balanço operacional/ano | Balanço 10 anos |
 | :---- | :---- | :---- | :---- |
-| **Pessimista** | 5,3% | −€14,3M | −€139M |
-| **Realista** | 9,6% | −€15,7M | −€151M |
-| **Optimista** | 17,6% | −€17,6M | −€166M |
+| **Pessimista** | 5,3% | −€13,8M | −€135M |
+| **Realista** | 9,6% | −€14,6M | −€142M |
+| **Optimista** | 17,6% | −€15,7M | −€151M |
 
 Não atribuímos probabilidades aos cenários nem calculamos um valor "esperado": não há base empírica para o fazer.
 
 **Leitura dos resultados:**
 
-1. **O risco fiscal é limitado e estimado:** perda de €139-166M em 10 anos (investimento inicial + custo operacional líquido) com a base c central, maior no cenário optimista, porque os custos regulatórios crescem com o número de clubes. Com o investimento no intervalo €20-30M, €134-144M no pessimista e €161-171M no optimista. Com a base c baixa, €144-182M; sem qualquer poupança de enforcement, €145-185M. A dotação de prevenção (€20-40M/ano) é despesa à parte
-2. **Nenhum cenário se autofinancia** com os pressupostos deste capítulo; o modelo de clubes é um custo de política de saúde pública, da ordem de €14,3-17,6M/ano em operação
-3. **O que mudaria o resultado:** custos regulatórios bem abaixo de €15M/ano, ou uma parte do gasto actual deslocável pela captura muito maior do que a estimada (mesmo a base c alta, €47,5M, deixa o equilíbrio em 32-42% de captura). Mais clubes não chegam: com a base c central, nem a captura de todos os consumidores cobriria os custos regulatórios. Um gasto actual mais alto também não, porque é sobretudo combate ao tráfico, e as poupanças independentes da captura (fim dos processos por consumo) já aconteceram com a Lei n.º 55/2023. Estas hipóteses devem ser testadas com dados reais na avaliação de 2029-2032
+1. **O risco fiscal é limitado, mas assenta nos custos regulatórios assumidos:** perda de €135-151M em 10 anos (investimento inicial + custo operacional líquido) com a base c central, maior no cenário optimista, porque os custos regulatórios assumidos sobem mais com o número de clubes do que as poupanças e o IVA. Com o investimento no intervalo €20-30M, €130-140M no pessimista e €146-156M no optimista. Com a base c baixa, €140-167M; sem qualquer poupança de enforcement, €141-170M. A dotação de prevenção (€20-40M/ano) é despesa à parte
+2. **Nenhum cenário se autofinancia** com os pressupostos deste capítulo; o modelo de clubes é um custo de política de saúde pública, da ordem de €13,8-15,7M/ano em operação
+3. **O que mudaria o resultado:** sobretudo os custos regulatórios, que são um pressuposto sem fonte e de que o balanço depende quase todo (poupanças e IVA somam €1,2-4,3M/ano); taxas de licença que os recuperem; ou uma parte do gasto actual deslocável pela captura muito maior do que a estimada (com a base c alta, €47,5M, o balanço fica em −€9,7 a −€12,0M/ano). Um gasto actual mais alto pesa pouco, porque é sobretudo combate ao tráfico, e as poupanças independentes da captura (fim dos processos por consumo) já aconteceram com a Lei n.º 55/2023. Estas hipóteses devem ser testadas com dados reais na avaliação de 2029-2032
 4. **A decisão de prosseguir** deve ser tomada pelos objectivos de saúde pública, de direitos, de qualidade do produto e de redução do mercado ilegal, com este custo líquido assumido, e não por uma expectativa de poupança
 
 ##### ROI Análise: Fase 2 (Clubes) vs Fase 3 (Comercial Potencial)
@@ -959,9 +969,9 @@ Todos os valores acima baseiam-se **exclusivamente no modelo de clubes** sem ven
 | :---- | :---- | :---- | :---- |
 | **Captura mercado ilegal** | 5,3% | 17,6% | Ver análise de sensibilidade e gap de mercado |
 | **Poupanças enforcement** | €0,7M/ano | €2,4M/ano | Captura × €13,6M (base c) |
-| **Custos regulatórios** | €15M/ano | €20M/ano | Pressuposto |
-| **Receitas fiscais directas** | €0 impostos específicos | €0 impostos específicos | Clubes cost-recovery; IVA: quotas isentas, entregas de cannabis tributadas (ver capítulo 4) |
-| **Balanço 10 anos** | −€139M | −€166M | Balanço operacional × 8 anos − investimento inicial de €25M |
+| **Custos regulatórios** | €15M/ano | €20M/ano | Pressuposto sem fonte, por verificar |
+| **Receitas fiscais directas** | €0 impostos específicos; IVA €0,5M/ano | €0 impostos específicos; IVA €1,9M/ano | Clubes cost-recovery; IVA: quotas isentas, entregas de cannabis tributadas (ver capítulo 4) |
+| **Balanço 10 anos** | −€135M | −€151M | Balanço operacional × 8 anos − investimento inicial de €25M |
 | **Payback** | não ocorre | não ocorre | — |
 
 **Viabilidade standalone:** A Fase 2 visa os objectivos de redução de danos (produto testado, fim da criminalização do consumo e do autocultivo, prevenção obrigatória) independentemente de uma Fase 3. A quota de mercado que consegue deslocar é limitada pela escala (46 clubes) e é um pressuposto a validar.
@@ -983,9 +993,9 @@ Todos os valores acima baseiam-se **exclusivamente no modelo de clubes** sem ven
 
 **Balanço combinado Fase 2 + Fase 3 (hipotético):**
 
-- **Balanço operacional Fase 2:** −€14,3 a −€17,6M/ano
+- **Balanço operacional Fase 2:** −€13,8 a −€15,7M/ano
 - **Receitas fiscais Fase 3:** +€37-60M/ano
-- **TOTAL:** +€19 a +€46M/ano, só se a Fase 3 se concretizar
+- **TOTAL:** +€21 a +€46M/ano, só se a Fase 3 se concretizar
 
 **A Fase 3 pode nunca acontecer:**
 
@@ -995,13 +1005,13 @@ Todos os valores acima baseiam-se **exclusivamente no modelo de clubes** sem ven
 
 **Estratégia fiscal prudente:**
 
-1. **Planear com base na Fase 2 standalone**, assumindo o seu custo líquido (€14,3-17,6M/ano) como custo de uma política de saúde pública
+1. **Planear com base na Fase 2 standalone**, assumindo o seu custo líquido (€13,8-15,7M/ano) como custo de uma política de saúde pública
 2. **Não prometer receitas fiscais comerciais** — dependem de factores externos fora do controlo de Portugal
 3. **Tratar a Fase 3 como hipótese condicional** — se acontecer, as receitas permitem financiar prevenção e tratamento; se não acontecer, os objectivos de redução de danos da Fase 2 mantêm-se
 
 **Mensagem política:**
 
-*"O modelo de clubes (Fase 2) é uma política de saúde pública com custo líquido estimado de €14,3-17,6 milhões/ano, não uma fonte de poupança. Testa produto, acaba com a criminalização do consumo e do autocultivo, e impõe prevenção obrigatória. Não depende de venda comercial futura (Fase 3), e não prometemos receitas que não controlamos."*
+*"O modelo de clubes (Fase 2) é uma política de saúde pública com um custo líquido de €13,8-15,7 milhões/ano, assumido pelos autores e dependente de custos regulatórios ainda por verificar, não uma fonte de poupança. Testa produto, acaba com a criminalização do consumo e do autocultivo, e impõe prevenção obrigatória. Não depende de venda comercial futura (Fase 3), e não prometemos receitas que não controlamos."*
 
 #### Estimativa de Clubes Necessários: Distribuição Geográfica Nacional
 

@@ -7,7 +7,7 @@ Nota de trabalho para a issue #64. Diz o que as fontes publicadas permitem estim
 - **Base b, o que o Estado gasta hoje com a canábis na polícia, tribunais, prisões e laboratório: €30-98M/ano, central ~€56M.** Os €40-80M sobrevivem como ordem de grandeza, mas as prisões pesam mais e os tribunais menos do que o assumido.
 - **Base c, a parte que a captura pelos clubes pode deslocar: €2-48M/ano, central ~€14M.** A Lei n.º 55/2023 já tirou o consumo dos tribunais (26 condenações em 2025). O resto é sobretudo tráfico, e os clubes não o eliminam.
 - **Recomendação:** na fórmula «captura × base» do capítulo 8, substituir o €60M por ~€14M, com sensibilidade de €2-48M. Os €40-80M ficam só para descrever o gasto actual.
-- **Efeito:** as poupanças caem para €0,7-2,4M/ano e o balanço a 10 anos para −€139 a −€166M. A justificação dos clubes não é fiscal, e esta base reforça essa leitura.
+- **Efeito:** as poupanças caem para €0,7-2,4M/ano e o balanço a 10 anos para −€139 a −€166M (−€135 a −€151M depois de o capítulo 8 passar a contar o IVA das entregas, €0,5-1,9M/ano). A justificação dos clubes não é fiscal, e esta base reforça essa leitura.
 
 ## Fontes abertas
 
@@ -102,11 +102,12 @@ Os números derivados recalculam-se com a aritmética do capítulo:
 | Balanço operacional/ano | −€11,8 / −11,2 / −9,4M | −€14,3 / −15,7 / −17,6M | −€12,5 / −12,4 / −11,6M |
 | Balanço a 10 anos | −€119 / −115 / −100M | −€139 / −151 / −166M | −€125 / −124 / −118M |
 | Poupanças acumuladas em 8 anos | €26-85M | €6-19M | €20-67M |
-| Ponto de equilíbrio (captura) | 25-33% | 110-147% (inatingível) | 32-42% |
 | Hipótese alta de autocultivo (25,9%) | €15,5M; −€4,5M/ano; −€61M | €3,5M; −€16,5M/ano; −€157M | €12,3M; −€7,7M/ano; −€87M |
 | Fase 2 + Fase 3 (combinado) | +€26 a +€51M/ano | +€19 a +€46M/ano | +€25 a +€48M/ano |
 
 Com a base c central, a ordem dos cenários inverte-se: o «optimista» passa a ser o mais caro, porque os custos regulatórios crescem com o número de clubes mais depressa do que as poupanças. A perda «sem qualquer poupança» (−€145M a 10 anos, no cenário pessimista) passa a ficar perto dos resultados e deixa de ser um caso extremo.
+
+A tabela não conta o IVA das entregas, que o capítulo 8 passou a incluir no balanço a 01-12-2026 (€0,5 / 1,1 / 1,9M/ano). Com ele e a base c central, o balanço fica em −€13,8 / −14,6 / −15,7M/ano e −€135 / −142 / −151M a 10 anos. O resultado depende quase todo dos custos regulatórios (€15-20M/ano), que são um pressuposto sem fonte, por verificar. O ponto de equilíbrio em captura saiu da tabela e do capítulo: dependia por inteiro desse pressuposto.
 
 ### Locais a alterar
 
@@ -147,7 +148,7 @@ Números de linha em `origin/main` a 30-11-2026.
 - `docs/registo-afirmacoes.md`, linha 20: o estado e o texto. A frase «a DGRSP ainda não respondeu» perde peso, porque os dados publicados chegam. Também as linhas 23, 25 e 26.
 - `assets/diagrams/balanco-fiscal.mmd`, linha 4: €3,2-15,5M; −€4,5 a −€11,8M. O PNG tem de ser regenerado.
 
-A conclusão do capítulo não muda de sentido: o modelo de clubes é um custo de política de saúde pública. Fica mais caro, com ≈ €14-18M/ano de custo operacional líquido na base c central, e o ponto de equilíbrio deixa de existir com 46 clubes.
+A conclusão do capítulo não muda de sentido: o modelo de clubes é um custo de política de saúde pública. Fica mais caro, com ≈ €14-18M/ano de custo operacional líquido na base c central (€13,8-15,7M/ano depois de contado o IVA das entregas), e esse custo depende quase todo dos custos regulatórios, que estão por verificar.
 
 ## Lacunas
 
