@@ -1,6 +1,6 @@
 # Custos regulatórios da Fase 2: estimativa de baixo para cima
 
-Nota de trabalho para a bead hal-k0gy (custos regulatórios de €15-20M/ano sem fonte). Refaz, a partir de actividades, pessoal e preços com fonte, o que o Estado gasta para licenciar, fiscalizar e acompanhar os clubes da Fase 2. Ainda não foi adoptada nos capítulos. Data: 01-12-2026. Revista duas vezes na mesma data por um revisor adversarial; esta versão incorpora as duas revisões.
+Nota de trabalho para a bead hal-k0gy (custos regulatórios de €15-20M/ano sem fonte). Refaz, a partir de actividades, pessoal e preços com fonte, o que o Estado gasta para licenciar, fiscalizar e acompanhar os clubes da Fase 2. Ainda não foi adoptada nos capítulos. Data: 01-12-2026. Revista quatro vezes na mesma data por um revisor adversarial; esta versão incorpora as quatro revisões.
 
 ## Resumo
 
@@ -34,10 +34,11 @@ Legenda: **[P]** fonte primária aberta a 01-12-2026; **[imprensa]** só imprens
 | Mesma Drucksache, parecer do Bundesrat (pp. 165-166) | Crítica dos Länder à estimativa | Diz que a estimativa do governo é «nicht annähernd nachvollziehbar» e que só o pessoal da inspecção anual «dürften eher deutlich über» os ~€1.200 por clube. Este valor é conta do Bundesrat para o primeiro ano (€1,2M para 1.000 clubes) | [P] |
 | Landtag de Baden-Württemberg, Drs. 17/7524 (pergunta de 25-09-2024, resposta de 21-10-2024; dados a 09-10-2024) | Postos previstos | 2 postos na autoridade de licença e 5 na fiscalização, todos ainda sem cobertura orçamental, para 60 pedidos. A resposta não diz para quantos clubes chegam | [P] |
 | Governo da Baviera, comunicado n.º 84 (12-03-2024); Landtag, Drs. 19/2553 | Unidade central de controlo | 20 postos «im Endausbau»; «rund sechs Millionen Euro» para montar e operar (o período não é dito); uma inspecção por trimestre | [P] |
-| epd (12-03-2024), sobre o mesmo comunicado | Baviera, repartição | €4,7M de montagem, uma vez, e €1,2M/ano de funcionamento | [imprensa] |
+| epd (12-03-2024), sobre a conferência de imprensa do mesmo dia | Baviera, repartição | €4,7M de montagem, uma vez, e €1,2M/ano de funcionamento | [imprensa] |
 | Nordkurier (29-09-2024), a citar uma resposta parlamentar | Brandemburgo: 3 postos | €641.000/ano, com 10 pedidos | [imprensa] |
-| MaltaToday (06-11-2025, Orçamento de 2026) | Autoridade maltesa (ARUC), toda a autoridade | Dotação do Orçamento de €1,1M em 2026, sem a educação (€0,4M, à parte) e sem as receitas próprias de taxas | [imprensa] |
-| GrowerIQ | Associações licenciadas em Malta | 22 em Fevereiro de 2026 | [imprensa] |
+| MaltaToday (06-11-2025, Orçamento de 2026) | Autoridade maltesa (ARUC), toda a autoridade | Dotação do Orçamento de €1,1M em 2026, sem a educação (€0,4M, à parte) | [imprensa] |
+| MaltaToday (18-11-2026), contas da ARUC de 2023 e 2024 | Receita da ARUC | €1.561.316 em 2024 e €1.502.358 em 2023; €345.470 pagos por 8 clubes em 2024, os primeiros a abrir; contribuições do Estado −€280.512; 25 clubes hoje | [imprensa] |
+| GrowerIQ | Associações licenciadas em Malta | 19 em Abril de 2025 e 22 em Fevereiro de 2026 | [imprensa] |
 | Observador (2026), caso da rede de falsa canábis medicinal | Capacidade do Infarmed | Os directores de licenciamento e de inspecção do Infarmed admitiram em depoimento que a instituição «não estava dotada dos meios humanos — técnicos e inspetores — necessários para responder à avalanche de pedidos» | [imprensa] |
 | Executive Digest (14-08-2026), a citar o Expresso | Capacidade de inspecção do Infarmed | A directora de inspecção confirmou ao MP que o Infarmed «não tinha meios humanos suficientes para fiscalizar de forma regular as quintas de produção» | [imprensa] |
 | NRW, regulamento de taxas (GV. NRW. 2024 S. 702) | Taxas cobradas aos clubes | Licença €1.150; amostra de controlo €93 + €670 de laboratório + deslocação e material (≥ €803 por amostra), cobrada ao clube; inspecções cobradas ao tempo | [P] |
@@ -61,8 +62,8 @@ O script está no fim. Cada linha tem três pontos: baixo, central e alto.
 
 Âncoras:
 - **Baden-Württemberg** previu 7 postos só para licenciar e fiscalizar [P]. O regime português pede mais. O caso do Infarmed mostra o que acontece quando a equipa fica curta.
-- **Malta**: a dotação do Orçamento à autoridade inteira é €1,1M, com ~22 associações [imprensa]. Escalada a 37 clubes, dá ~€1,8M, dentro do intervalo desta nota; com as receitas próprias de taxas, que não se confirmaram, pode passar o ponto alto.
-- **Baviera**: €1,2M/ano de funcionamento para 20 postos, ~€60 mil por posto [imprensa], o centro desta nota.
+- **Malta**: a dotação do Orçamento à autoridade inteira é €1,1M em 2026, com 22 a 25 associações [imprensa]. A ARUC recebeu ainda €345 mil dos clubes em 2024, e a receita total foi €1,56M em 2024 e €1,50M em 2023, antes de abrir o primeiro clube [imprensa]. A receita não é despesa, e a ARUC faz mais do que regular clubes, mas isto põe Malta no ponto alto desta nota e confirma que a parte fixa é grande. Escalar a 37 clubes dá €1,6-2,1M, conforme o número de clubes de Malta (25 a 19).
+- **Baviera**: €1,2M/ano de funcionamento [imprensa], para uma unidade que no «Endausbau» terá 20 postos (comunicado). Se todos estiverem cheios, ~€60 mil por posto, o centro desta nota.
 - **Trabalho por clube.** São as ~12 horas por ano do governo alemão, mais as inspecções-surpresa do Anexo A (10% dos clubes por trimestre, ou seja, 0,4 por clube × 207 min) e as auditorias trimestrais de preços (4 × 60 min, **pressuposto**): ~17 horas (707 + 83 + 240 min). Para 46 clubes, isto dá menos de uma pessoa. Mesmo a quadruplicar, cabe nesta equipa.
 
 **2. Base de dados nacional de membros.** Impede a dupla filiação e controla o limite mensal (Anexo A). É um sistema transaccional. Na leitura dos autores, e sem parecer da CNPD, trata dados de categoria especial do RGPD (exige avaliação de impacto e consulta prévia) e o art. 35.º da Constituição limita-a.
@@ -153,13 +154,13 @@ Sem a dotação de prevenção.
 
 ## Limites
 
-- **A equipa fixa é a maior linha (metade do custo), e não tem fonte portuguesa.** Assenta em Baden-Württemberg, em Malta, no parecer do Bundesrat e no caso do Infarmed. Se o regulador for o ICAD ou o Infarmed e usar pessoal que já existe, o custo em caixa desce. O caso do Infarmed mostra, porém, que esse pessoal não chegava: até à operação policial no sector, as quintas eram vistoriadas na licença e não com regularidade, e o Infarmed reforçou depois a inspecção (57 em 2025, contra 38 em 2024). Uma entidade nova, com conselho directivo, aproxima o custo do ponto alto.
+- **A equipa fixa é a maior linha (metade do custo), e não tem fonte portuguesa.** Assenta em Baden-Württemberg, em Malta, no parecer do Bundesrat e no caso do Infarmed. Se o regulador for o ICAD ou o Infarmed e usar pessoal que já existe, o custo em caixa desce. O caso do Infarmed mostra, porém, que esse pessoal não chegava: até à operação policial no sector, as quintas eram vistoriadas na licença e não com regularidade, e o Infarmed reforçou depois os procedimentos e o número de inspecções (57 em 2025, contra 38 em 2024), sem que o relatório diga se com mais pessoal. A imprensa diz que antes só se vistoriava na licença; o relatório dá 32 a 38 inspecções por ano em 2022-2024. Uma entidade nova, com conselho directivo, aproxima o custo do ponto alto.
 - **A base de dados nacional não tem valor publicado,** e a avaliação (€0,15-0,50M/ano) também não. Os dois intervalos são pressupostos.
 - **A montagem bávara (€4,7M) fica acima do arranque desta nota** sem os dois anos de regime. Não se sabe o que inclui.
 - **A Drucksache alemã é uma estimativa feita antes da lei,** por um governo que a defendia. O Bundesrat contestou-a, e os Länder críticos (a Baviera) puseram mais pessoal.
 - **Perguntas a fazer:**
   - ao ICAD e ao Infarmed: o custo anual de uma equipa de inspecção e quantos inspectores fizeram as 57 inspecções de 2025;
-  - à ARUC (Malta): o relatório e contas.
+  - à ARUC (Malta): a despesa de pessoal (as contas de 2023 e 2024 já são públicas) e como se calculam as taxas dos clubes.
 
 ## Script
 
