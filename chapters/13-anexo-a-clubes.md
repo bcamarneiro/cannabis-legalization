@@ -25,7 +25,7 @@ Os Cannabis Social Clubs (CSCs), oficialmente designados *Anbauvereinigungen* (a
 | Idade mínima | 18 anos |
 | Residência | Residência ou domicílio habitual na Alemanha há pelo menos 6 meses (§16(4) KCanG, por remissão para as definições do §1, n.º 16-17); a filiação cessa se o domicílio deixar a Alemanha (§16(5)) [@kcang2024] |
 | Exclusividade | Apenas 1 clube por pessoa em todo o país |
-| Período mínimo | 3 meses de filiação obrigatória |
+| Período mínimo | 3 meses de filiação obrigatória (§16(5) KCanG) |
 | Declaração escrita | Confirmar que não é membro de outro CSC |
 
 A regra de exclusividade e o requisito de residência destinam-se a prevenir a acumulação de quantidades acima do legal e o turismo cannábico.
@@ -46,14 +46,14 @@ Para evitar replicar os problemas de Amsterdam/Barcelona, Portugal implementaria
 
 | Requisito | Especificação | Verificação |
 | :---- | :---- | :---- |
-| **Residência mínima** | Residência legal em Portugal há pelo menos 6 meses — o mesmo prazo que a lei alemã exige (§16(4) e §1, n.º 16-17, KCanG) | Certificado de residência ou morada no Cartão de Cidadão |
+| **Residência mínima** | Residência legal em Portugal há pelo menos 6 meses — o mesmo prazo que a lei alemã exige (§16(4) e §1, n.º 16-17, KCanG) | Certificado de residência |
 | **Registo antecipado** | Mínimo 15 dias antes da primeira visita | Base de dados nacional CSCs (prevenir dupla filiação) |
 | **Proibição turistas** | Sem excepções para visitantes temporários | Verificação ID obrigatória a cada visita |
 | **Penalidade clubes** | Admitir turistas = revogação permanente licença | Auditorias ICAD/Infarmed |
 
 **Justificação:**
 
-1. **Evitar problemas documentados:** o turismo cannabis gera incómodo público, invocado por residentes do Bairro da Luz Vermelha de Amsterdam na cobertura da proibição de fumar na rua [@schengen2024amsterdam], e em Barcelona as inspecções municipais detectaram venda e consumo no local em clubes [@ara2024barcelona]
+1. **Evitar problemas documentados:** o turismo cannabis gera incómodo público, invocado por residentes do Bairro da Luz Vermelha de Amsterdam na cobertura da proibição de fumar na rua [@schengen2024amsterdam], e em Barcelona as inspecções municipais, feitas aos clubes com mais queixas dos vizinhos, detectaram venda e consumo no local em clubes [@ara2024barcelona]
 2. **Proteger o modelo não-comercial:** a venda a não-sócios transforma clubes em negócios de facto, o que a jurisprudência espanhola trata como tráfico [@cgpj2015ebers]
 3. **Prevenir pressão expansionista:** Barcelona chegou a 212 clubes sem regulação nacional [@ara2024barcelona]
 4. **Manter escala controlada:** clubes para residentes mantêm-se pequenos/médios (modelo cooperativa)
@@ -71,7 +71,6 @@ Diferentemente de Amsterdam, onde a regra de residentes não obteve maioria loca
 * Sistema NIF já existente e obrigatório
 * Base de dados nacional CSCs centralizada (prevenir dupla filiação)
 * Auditorias ICAD/Infarmed regulares com poder revogação imediata
-* Nenhuma indústria turística cannabis pré-existente a defender status quo
 
 ## Limites de Distribuição aos Membros {#limites-de-distribuição-aos-membros}
 
@@ -201,7 +200,7 @@ O Cannabis Social Club Ganderkesee (Baixa Saxónia), presumivelmente o primeiro 
 | **Insumos agrícolas** | €8.000 - €12.000 | Fertilizantes, substratos, nutrientes, controlo de pragas orgânico |
 | **Sementes certificadas** | €3.000 - €5.000 | Fornecedores licenciados, variedades testadas (6-10 strains) |
 | **Manutenção equipamento** | €4.000 - €6.000 | Reparações, substituição lâmpadas, calibração sistemas |
-| **TOTAL CULTIVO** | **€60.000 - €98.000** | ~€200-330/membro/ano |
+| **TOTAL CULTIVO** | **€60.000 - €98.000** | ~€200-330/membro/ano (clube de 300) |
 
 #### 2. Custos de Pessoal (cerca de 45-55% do total)
 
@@ -234,7 +233,7 @@ Nota: Rácio pessoal-membros conservador (1:66-111), garantindo atendimento pers
 | **Licenças e taxas** | €2.000 - €3.000 | Renovação licença ICAD/Infarmed, registos |
 | **Contabilidade e legal** | €3.000 - €5.000 | Serviços externos, consultoria fiscal |
 | **Comunicação e IT** | €2.000 - €3.000 | Website, plataforma membros, telefone, internet |
-| **TOTAL FIXOS** | **€19.000 - €29.000** | ~€63-97/membro/ano |
+| **TOTAL FIXOS** | **€19.000 - €29.000** | ~€63-97/membro/ano (clube de 300) |
 
 #### 5. Reserva Operacional (10% custos totais)
 
@@ -293,22 +292,22 @@ Nota: Rácio pessoal-membros conservador (1:66-111), garantindo atendimento pers
 
 | Modelo | Preço/grama | Finalidade lucro |
 | :---- | :---- | :---- |
-| **Mercado ilegal PT** | €5,33 (média de 2023) [@icad2024anexo] | Lucro, sem custos de conformidade nem controlo de qualidade |
+| **Mercado ilegal PT** | €5,33 (média de 2023; mediana €4,73) [@icad2024anexo] | Lucro, sem custos de conformidade nem controlo de qualidade |
 | **Clube social (proposta PT)** | €1,95 - €5,66, sem IVA, no modelo de custos deste anexo (400 membros, 15-30 g/mês por membro; €2,40-4,80 no ponto médio); mais alto se o consumo médio for menor (estimativa dos autores) | Recuperação de custos, sem fins lucrativos, preços transparentes |
-| **Farmácia PT (medicinal)** | ~€10/g (€150 por 15 g, preço legal Tilray) [@euronews2024] | Medicinal, prescrição obrigatória |
+| **Farmácia PT (medicinal)** | ~€10/g (€150 por 15 g, produto Tilray, 2024) [@euronews2024] | Medicinal, prescrição obrigatória |
 
-**Vantagem competitiva dos clubes:** no modelo de custos deste anexo, o custo por grama (€2,40-4,80 no ponto médio, sem IVA) fica abaixo do preço do mercado ilegal (€5,33/g em 2023 [@icad2024anexo]) se o consumo médio por membro for de 15-30 g/mês; com o IVA de 23% sobre as entregas (cenário base do capítulo 4), pode chegar a €2,95-5,90/g e, com consumos menores ou custos no limite alto, aproxima-se do preço ilegal ou ultrapassa-o. A experiência suíça mostra que a fiabilidade do produto atrai utilizadores mesmo a preços iguais aos do mercado ilegal, mas que o preço (descontos de quantidade) é a principal razão para compras ilegais residuais [@bag2025pilotversuche]. O argumento para os clubes é a qualidade testada e a redução de riscos; a vantagem de preço depende do consumo médio efectivo dos membros.
+**Vantagem competitiva dos clubes:** no modelo de custos deste anexo, o custo por grama (€2,40-4,80 no ponto médio, sem IVA) fica abaixo do preço do mercado ilegal (€5,33/g em 2023 [@icad2024anexo]; a mediana da mesma série é €4,73/g, e a série refere-se ao mercado de tráfico e de tráfico-consumo, não necessariamente ao preço pago por um consumidor final) se o consumo médio por membro for de 15-30 g/mês; com o IVA de 23% sobre as entregas (cenário base do capítulo 4), pode chegar a €2,95-5,90/g e, com consumos menores ou custos no limite alto, aproxima-se do preço ilegal ou ultrapassa-o. A experiência suíça mostra que a fiabilidade do produto atrai utilizadores mesmo a preços iguais aos do mercado ilegal, mas que o preço (descontos de quantidade) é a principal razão para compras ilegais residuais [@bag2025pilotversuche]. O argumento para os clubes é a qualidade testada e a redução de riscos; a vantagem de preço depende do consumo médio efectivo dos membros.
 
 ### Viabilidade Económica: Ponto de Equilíbrio {#viabilidade-económica-ponto-de-equilíbrio}
 
 #### Clube Pequeno (200 membros)
 
-* **Custos anuais:** €200.000 (economias escala menores)
+* **Custos anuais:** €200.000 (estimativa dos autores; com a equipa de 4,5 FTE da tabela detalhada, o mínimo desse quadro, sem reserva, seria €255.100, ou ≈€106/mês/membro)
 * **Quota necessária:** €83/mês/membro
 * **Produção anual:** 36-72 kg (180-360 g/membro/ano, i.e. 15-30 g/mês)
 * **Risco:** Vulnerável a flutuações (quebras colheita, saídas membros)
 
-#### Clube Médio (400 membros) — OPTIMAL
+#### Clube Médio (400 membros) — dimensão de referência
 
 * **Custos anuais:** €344.000 (ponto médio da estimativa acima; economias escala adequadas)
 * **Quota necessária:** €72/mês/membro
@@ -322,7 +321,7 @@ Nota: Rácio pessoal-membros conservador (1:66-111), garantindo atendimento pers
 * **Produção anual:** 90-180 kg (180-360 g/membro/ano)
 * **Risco:** Perda de proximidade, dificulta monitorização individualizada
 
-**Conclusão:** Clubes 300-400 membros representam ponto óptimo entre viabilidade económica e missão saúde pública.
+**Conclusão:** a tabela mostra custo por membro decrescente até ao limite de 500; a escolha de 300-400 membros como dimensão de referência é um pressuposto dos autores (proximidade e monitorização individualizada), não decorre dos números.
 
 ### Financiamento Inicial: Necessidades de Investimento {#financiamento-inicial}
 
@@ -335,6 +334,8 @@ Nota: Rácio pessoal-membros conservador (1:66-111), garantindo atendimento pers
 | Licenças e seguros (ano 1) | €8.000 - €12.000 |
 | Capital de giro (6 meses operação) | €100.000 - €150.000 |
 | **TOTAL NECESSÁRIO** | **€168.000 - €252.000** |
+
+Nota: seis meses do custo anual do modelo acima (€280.600-407.200) seriam €140.300-203.600, mais do que o capital de giro indicado. O Passo 2 abaixo prevê uma equipa reduzida nos primeiros seis meses; com a equipa completa, o total e o gap seguintes são um mínimo.
 
 #### O Gap de Capital: Análise Realista {#gap-capital}
 
@@ -353,7 +354,7 @@ Nota: Rácio pessoal-membros conservador (1:66-111), garantindo atendimento pers
 
 Não há dados publicados sobre taxas de sobrevivência ou estrutura de financiamento destes clubes.
 
-**Lição:** os clubes uruguaios, espanhóis e alemães operam sem subsídio público previsto na lei; a sua estrutura de financiamento não está documentada. Portugal, **com** subsídio, clima favorável e infra-estrutura de cannabis medicinal existente, partiria de condições mais favoráveis.
+**Lição:** os clubes uruguaios, espanhóis e alemães operam sem subsídio público previsto na lei; a sua estrutura de financiamento não está documentada. Portugal, **com** subsídio e infra-estrutura de cannabis medicinal existente, partiria de condições mais favoráveis.
 
 ### Modelo de Financiamento Faseado (Proposta Revisada) {#modelo-faseado}
 
@@ -369,9 +370,9 @@ Para mitigar o risco de "pagar antes de ver", propõe-se modelo em 3 fases:
 | Elaboração plano segurança/prevenção | €2.000-5.000 | Pro-bono ou fundadores |
 | Candidatura a licença ICAD | €1.000-3.000 | Taxas administrativas |
 | Consultoria legal inicial | €2.000-4.000 | Fundadores ou subsídio |
-| **TOTAL FASE 1** | **€5.500-13.000** | 10-20 fundadores × €300-650 |
+| **TOTAL PASSO 1** | **€5.500-13.000** | 20 fundadores × €275-650 (ou 10 fundadores × €550-1.300) |
 
-**Risco fundadores:** €300-650/pessoa — recuperável se licença aprovada; perda aceitável se rejeitada.
+**Risco fundadores:** €275-650/pessoa (com 20 fundadores) — recuperável se licença aprovada; perda aceitável se rejeitada.
 
 #### Passo 2: Pós-Licenciamento, Pré-Operação (€100k-150k necessário)
 
@@ -384,7 +385,7 @@ Para mitigar o risco de "pagar antes de ver", propõe-se modelo em 3 fases:
 | Sementes certificadas (primeiro ciclo) | €3.000-5.000 | Subsídio estatal |
 | Licenças, seguros, compliance | €8.000-12.000 | Quotas fundadores |
 | Salários 6 meses (equipa reduzida) | €40.000-50.000 | Quotas fundadores (200 × €200-250) |
-| **TOTAL FASE 2** | **€106.000-157.000** | Subsídio (€50-100k) + Quotas (€40-60k) |
+| **TOTAL PASSO 2** | **€106.000-157.000** | Subsídio (€50-100k) + Quotas (€40-60k) |
 
 **Risco fundadores:** €200-250/pessoa **após** licença aprovada — investimento com visibilidade clara.
 
@@ -394,14 +395,14 @@ Para mitigar o risco de "pagar antes de ver", propõe-se modelo em 3 fases:
 
 | Métrica | Valor |
 | :---- | :---- |
-| Membros necessários para break-even | 200-300 |
+| Membros necessários para break-even | ≈400 (com a quota de €72/mês do clube médio acima) |
 | Quota mensal necessária | €70-100 |
 | Tempo até break-even | 12-18 meses pós-primeira colheita |
 | Churn esperado | 15-25%/ano (necessário recrutar novos membros) |
 
 **Vantagem do modelo faseado:**
 
-* **Passo 1:** Risco baixo (€300-650/pessoa), permite testar viabilidade legal
+* **Passo 1:** Risco baixo (€275-650/pessoa, com 20 fundadores), permite testar viabilidade legal
 * **Passo 2:** Risco moderado (€200-250/pessoa), mas só após licença confirmada
 * **Passo 3:** Risco operacional normal, financiado por utilizadores reais (não promessas)
 
@@ -432,7 +433,9 @@ Para mitigar o risco de "pagar antes de ver", propõe-se modelo em 3 fases:
 | **Fundador Prata** | €500 | Crédito €650 (18 meses) + voto AG + prioridade variedades | 50-80 |
 | **Fundador Ouro** | €1.000 | Crédito €1.400 (24 meses) + voto AG + acesso pré-lançamento | 20-40 |
 | **TOTAL** | — | — | 170-270 pessoas |
-| **Capital gerado** | **€70.000-117.500** | — | — |
+| **Pré-pagamentos recebidos** | **€70.000-117.500**, a devolver em crédito de compra de €90.500-153.000 | — | — |
+
+**Nota:** os pré-pagamentos não são capital a fundo perdido: cada escalão devolve em crédito mais do que recebe (+20%, +30% e +40%), e o modelo de custos não inclui o custo desses bónus. Os valores por fundador deste quadro (€70.000-117.500; média de €412-435) diferem dos do Passo 2 (200 × €200-250) e da síntese (200 × €350): são três hipóteses dos autores, por reconciliar.
 
 **Viabilidade:** encontrar 170-270 pessoas dispostas a adiantar €250-1.000 por acesso a cannabis legal testada é um pressuposto dos autores, não um dado. A procura existe: ~180.000 pessoas de 15-74 anos consumiram cannabis no último ano (INPG 2022) [@carapinha2024icad], sem qualquer controlo de qualidade no mercado ilegal.
 
@@ -445,7 +448,7 @@ Para mitigar o risco de "pagar antes de ver", propõe-se modelo em 3 fases:
 | **Caixa Geral de Depósitos** | Banco público | Apoio economia social | ✅ Alta (missão pública) |
 | **Crédito Agrícola Mútuo** | Cooperativa | Cooperativas, agricultura | ✅ Alta (modelo cooperativo) |
 | **Montepio** | Mutualista | Economia social/solidária | ⚠️ Média (depende política interna) |
-| **CASES (via PT2030)** | Fundo UE | Economia social | ✅ Alta (se enquadrado como IPSS) |
+| **CASES** | Cooperativa de interesse público (economia social); não é um fundo da UE | Economia social | ⚠️ A confirmar com a CASES |
 
 **Proposta legislativa — "Safe Harbor" bancário:**
 
@@ -475,9 +478,9 @@ Artigo XX — Acesso a Serviços Financeiros
 
 | Plataforma | Modelo | Adequação |
 | :---- | :---- | :---- |
-| **PPL** (ppl.pt) | Donativo/recompensa | ✅ Ideal para pré-lançamento |
+| **PPL** | Donativo/recompensa | ✅ Ideal para pré-lançamento |
 | **Raize** | Empréstimo P2P | ⚠️ Depende de política interna |
-| **Seedrs Portugal** | Equity crowdfunding | ❌ Inadequado (clubes non-profit) |
+| **Plataformas de equity crowdfunding** | Equity crowdfunding | ❌ Inadequado (clubes non-profit) |
 
 **Campanha modelo PPL:**
 
@@ -485,11 +488,9 @@ Artigo XX — Acesso a Serviços Financeiros
 * **Recompensas:** Membership priority, merchandise, tours instalações pós-abertura
 * **Público:** Comunidade cannabis existente, apoiantes harm reduction
 
-**Precedente:** Cooperativas agrícolas e associações culturais portuguesas financiam-se regularmente via PPL (€10k-100k por campanha).
-
 #### 5. Parcerias com Indústria Cannabis Medicinal {#parcerias-medicinal}
 
-**Contexto:** Portugal tem dezenas de empresas licenciadas para cannabis medicinal — exportou 79.883 kg em 2025 [@infarmed2026atividade] e cerca de 150 pedidos tinham decisão de aptidão documental, a aguardar que os requerentes pedissem a vistoria do Infarmed [@eco2024] — com infra-estrutura e know-how orientados para exportação. A existência de capacidade disponível para parcerias com clubes é um pressuposto dos autores.
+**Contexto:** Portugal tem empresas licenciadas para cannabis medicinal — exportou 79.883 kg em 2025 [@infarmed2026atividade] e cerca de 150 pedidos tinham decisão de aptidão documental, a aguardar que os requerentes pedissem a vistoria do Infarmed [@eco2024] — com infra-estrutura e know-how orientados para exportação. A existência de capacidade disponível para parcerias com clubes é um pressuposto dos autores.
 
 **Modelo de parceria:**
 
@@ -509,7 +510,7 @@ Artigo XX — Acesso a Serviços Financeiros
 | Fonte | Valor | % Total | Condições |
 | :---- | :---- | :---- | :---- |
 | Subsídio estatal | €75.000 | 37% | Regime de clubes aprovado por AR |
-| Quotas fundadores | €70.000 | 35% | 200 fundadores × €350 média |
+| Quotas fundadores | €70.000 | 35% | 200 fundadores × €350 média (pré-pagamentos devolvidos em crédito de compra) |
 | Crédito cooperativo (CGD/CA) | €40.000 | 20% | Legislação safe harbor |
 | Crowdfunding (PPL) | €15.000 | 8% | Campanha comunidade |
 | **TOTAL** | **€200.000** | 100% | — |
@@ -525,7 +526,7 @@ Artigo XX — Acesso a Serviços Financeiros
 | Crowdfunding | €20.000 | 10% |
 | **TOTAL** | **€200.000** | 100% |
 
-**Conclusão:** Mesmo sem subsídio estatal, o financiamento é possível — como sugerem as licenças concedidas na Alemanha (494 em 1 de Outubro de 2026; o número de clubes a operar não é publicado) [@bcav2026] e os 557 clubes uruguaios registados no fim de 2025 [@ircca2025resumen]. O subsídio **acelera** arranque e **reduz risco** para fundadores, mas não é condição sine qua non.
+**Conclusão:** Sem subsídio, o cenário acima depende de €120.000 de quotas de fundadores (~€600 por fundador, com 200 fundadores), um pressuposto que este anexo considera irrealista na secção «O Gap de Capital». As licenças concedidas na Alemanha e os clubes uruguaios registados não documentam como se financiam, e são clubes de outra escala e de outro modelo de pessoal (na Alemanha o cultivo é feito pelos membros, §17 KCanG; no Uruguai o máximo são 45 sócios). Não há evidência de que o modelo de custos deste anexo se financie sem subsídio.
 
 **Prazo até break-even:** 12-18 meses (após primeira colheita comercializável, estabilização base membros)
 
@@ -535,9 +536,9 @@ Internacionalmente, empresas e associações ligadas à cannabis enfrentam restr
 
 **O problema:**
 
-* **EUA:** Cannabis permanece ilegal federalmente (Schedule I), o que impede bancos federais de oferecer serviços. Resultado: os negócios de cannabis operam quase inteiramente em numerário, criando riscos de segurança [@cuna2025]. O SAFE Banking Act, introduzido em 2017 [@govinfo2017safe] e aprovado várias vezes pela Câmara dos Representantes desde Setembro de 2019 [@hfsc2019safe], nunca foi aprovado pelo Senado.
+* **EUA:** A cannabis de uso adulto permanece ilegal federalmente (Schedule I; desde 28 de Abril de 2026, só os produtos aprovados pela FDA e a cannabis medicinal com licença estadual passaram a Schedule III [@dea2026rescheduling]), o que impede bancos federais de oferecer serviços. Resultado: os negócios de cannabis operam quase inteiramente em numerário, criando riscos de segurança [@cuna2025]. O SAFE Banking Act, introduzido em 2017 [@govinfo2017safe] e aprovado várias vezes pela Câmara dos Representantes desde Setembro de 2019 [@hfsc2019safe], nunca foi aprovado pelo Senado.
 * **Europa:** O risco é menor (sem conflito federal/estadual), mas bancos europeus aplicam frequentemente políticas de *de-risking*, recusando clientes do sector cannabis por receio de compliance com regulação anti-branqueamento.
-* **Reino Unido:** Empresas de CBD e cannabis medicinal reportam encerramento de contas por alguns bancos britânicos (p. ex. Metro Bank), com algumas a recorrer à Co-Op [@healtheuropa2022].
+* **Reino Unido:** Empresas de CBD e cannabis medicinal reportam encerramento de contas por alguns bancos britânicos (p. ex. Metro Bank), com uma organização sem fins lucrativos (não uma empresa de cannabis) a recorrer à Co-op [@healtheuropa2022].
 
 **Situação em Portugal:**
 

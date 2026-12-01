@@ -21,7 +21,7 @@ O objectivo da regulação do uso recreativo, tal como aqui proposta, não é pr
 * Não existe mercado legal para uso recreativo: o consumo recreativo abastece-se no mercado ilegal (sem estimativa quantitativa da quota)
 * Mercado ilegal estimado em **36-58 toneladas/ano** (working paper, não revisto por pares) [@ribeiro2024economic]
 
-**Conclusão:** A proibição não elimina o consumo: gera entre cerca de 6 e 12 mil processos administrativos por ano (6.378 em 2021, 48% abaixo do máximo de 2017 [@sicad2021relatorio]), na grande maioria a pessoas sem dependência, mantém o cultivo e a posse acima de 10 doses como crime, e o consumo continua a abastecer-se de produto não regulado.
+**Conclusão:** A proibição não elimina o consumo: gera entre cerca de 6 e 12 mil processos administrativos por ano (6.378 em 2021, 48% abaixo do máximo de 2017 [@sicad2021relatorio]), na grande maioria a pessoas sem dependência, mantém o cultivo como crime, e o consumo continua a abastecer-se de produto não regulado.
 
 ### Impacto esperado dos clubes sociais no mercado ilegal {#impacto-esperado-dos-clubes-sociais-no-mercado-ilegal}
 
@@ -35,13 +35,13 @@ O objectivo da regulação do uso recreativo, tal como aqui proposta, não é pr
 
 * **Anos 1-2 (contados a partir do licenciamento, previsto para 2029; ver capítulo 11):** arranque do licenciamento nacional; captura inicial baixa (cenário pessimista do capítulo 8: ~5% dos ~180.000 consumidores no último ano)
 * **Anos 3-5:** 5-18% dos consumidores em canais legais conforme cenário (clubes + autocultivo; pressupostos dos autores, ver [análise do gap de mercado](#gap-mercado)); a capacidade directa dos 46 clubes limita-se a 12,8%
-* **Anos 6-10:** até ~18% com o modelo de clubes (Fase 2; limite superior dos cenários, não baseline), ou transição para modelo comercial regulado (Fase 3: ~78% da despesa legal, dados Canadá [@hammond2025]) — **CONDICIONAL a:** (1) dados positivos do modelo de clubes 2029-2032, (2) clarificação da compatibilidade com o direito da UE e o art. 71 da Convenção de Aplicação de Schengen (a Alemanha abandonou a venda comercial nacional em 2023 face a preocupações informais da Comissão Europeia, sem objecção formal; os pilotos regionais continuam por legislar por razões internas alemãs — ver capítulo 5), (3) renovação da aprovação parlamentar. **A Fase 3 (comercial) pode nunca acontecer** se a compatibilidade jurídica não for esclarecida. O modelo de clubes (Fase 2) já atinge os objectivos principais de redução de danos
+* **Anos 6-10:** até ~18% com o modelo de clubes (Fase 2; limite superior dos cenários, não baseline), ou transição para modelo comercial regulado (Fase 3: a quota legal no Canadá é de ~78% da despesa (12 meses até Setembro de 2022) a ~70% (contas nacionais, 2024), consoante a medida [@hammond2025; @statcan2025cannabis]) — **CONDICIONAL a:** (1) dados positivos do modelo de clubes 2029-2032, (2) clarificação da compatibilidade com o direito da UE e o art. 71 da Convenção de Aplicação de Schengen (a Alemanha abandonou a venda comercial nacional em 2023 face a preocupações informais da Comissão Europeia, sem objecção formal; os pilotos regionais continuam por legislar por razões internas alemãs — ver capítulo 5), (3) renovação da aprovação parlamentar. **A Fase 3 (comercial) pode nunca acontecer** se a compatibilidade jurídica não for esclarecida. O modelo de clubes (Fase 2) já atinge os objectivos principais de redução de danos
 
 **Hipóteses pelas quais a captura poderia aproximar-se do limite superior projectado ou da uruguaia (a testar, não demonstradas):**
 
 1. Sem registo biométrico (maior privacidade)
 2. Aprendizagem com a experiência uruguaia (potência competitiva desde o início)
-3. Sistema dual clubes + autocultivo (o Uruguai também tem ambos, além das farmácias)
+3. Sistema dual clubes + autocultivo (o Uruguai também tem ambos, mas a maioria dos registados (74%) acede por farmácia, canal que o modelo de clubes da Fase 2 não tem)
 
 ## Riscos do mercado não regulado (EUDA 2024-2025) {#riscos-do-mercado-não-regulado-euda-2024-2025}
 
@@ -86,7 +86,7 @@ O cultivo indoor, dominante em vários mercados legais e presente na produção 
 **Requisitos vinculativos propostos para clubes sociais:**
 
 - **Cultivo indoor permitido**, mas com **contrato de fornecimento de electricidade 100% renovável obrigatório** (com garantias de origem) OU instalação de painéis solares com apoio de programa governamental dedicado
-- Tanto quanto apurámos, nenhuma jurisdição exige hoje energia 100% renovável como condição de licenciamento do cultivo de cannabis (não verificado exaustivamente)
+- Tanto quanto apurámos, nenhuma jurisdição exige hoje energia 100% renovável como condição de licenciamento do cultivo de cannabis; há exigências de compensação de 100% do consumo eléctrico, por exemplo na cidade e no condado de Boulder (Colorado), por energia solar, quota de horta solar ou pagamento a um fundo (não verificado exaustivamente)
 - **Incentivo ao outdoor/greenhouse:** Clubes com cultivo predominantemente outdoor (>50%) beneficiam de processo de licenciamento simplificado e redução de taxa regulatória
 - **Certificação sustentável:** Clubes devem demonstrar redução progressiva pegada carbono em auditoria anual
 - **Agroecologia:** Incentivo a métodos regenerativos (permacultura, compostagem, sem pesticidas sintéticos)
@@ -114,7 +114,7 @@ O cultivo indoor, dominante em vários mercados legais e presente na produção 
 * **Menos processos administrativos nas CDT:** 75% dos processos por consumo envolviam apenas cannabis em 2021 (83% em 2018) [@icad2024anexo; @sicad2021relatorio]
 * **Menos urgências hospitalares:** hipótese (produtos testados vs. sintéticos não declarados), não demonstrada
 * **Recursos policiais libertados:** menos ocorrências por consumo remetidas às CDT (a GNR é a principal fonte de remessas [@sicad2021relatorio])
-* **Menos processos-crime por cultivo e posse** acima de 10 doses para consumo próprio (o consumo em si já não gera registo criminal desde 2001)
+* **Menos processos-crime por cultivo** para consumo próprio (o consumo em si já não gera registo criminal desde 2001, e a posse para consumo é contra-ordenação independentemente da quantidade desde a Lei n.º 55/2023)
 
 **4. Retirar rendimento ao crime organizado:**
 

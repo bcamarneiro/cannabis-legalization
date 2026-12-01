@@ -2,9 +2,9 @@
 
 \newpage
 
-> **TL;DR (30 segundos):** Portugal exportou 79.883 kg de cannabis medicinal em 2025; no mercado interno foram prescritas 7.023 embalagens (1.157 em 2023), e as farmácias comunitárias do continente dispensaram só 159 embalagens com comparticipação do SNS. O consumo recreativo não tem mercado legal: quem consome compra no mercado ilegal, sem controlo de qualidade. Propomos três pilares — (1) revisão cannabis medicinal com comparticipação SNS, (2) clubes sociais + autocultivo para adultos (modelo alemão 2024), (3) cânhamo industrial — implementados em três fases: Fase 1 (imediata: cânhamo + medicinal), Fase 2 (clubes + autocultivo, após resultados), Fase 3 (venda comercial, horizonte condicional). Evidência internacional sobre consumo juvenil: mista — nos EUA não se observou o aumento previsto; no Canadá a série dos 16-19 anos está acima do nível de 2018. Balanço económico: com os pressupostos dos autores (sem dados orçamentais oficiais), as poupanças de enforcement e o IVA das entregas não cobrem os custos regulatórios (um pressuposto por verificar, de que o resultado depende quase todo); o modelo de clubes é um custo líquido de saúde pública de €13,8-15,7M/ano, não uma poupança, a que acresce a dotação de prevenção e tratamento de €20-40M/ano que o documento propõe (capítulo 08). **Não é modelo comercial** — é redução de danos para quem já consome.
+> **TL;DR (30 segundos):** Portugal exportou 79.883 kg de cannabis medicinal em 2025; no mercado interno foram prescritas 7.023 embalagens (1.157 em 2023), e as farmácias comunitárias do continente dispensaram 159 embalagens com comparticipação do SNS (sem contar hospitais). O consumo recreativo não tem mercado legal: quem consome compra no mercado ilegal, sem controlo de qualidade. Propomos três pilares — (1) revisão cannabis medicinal com comparticipação SNS, (2) clubes sociais + autocultivo para adultos (modelo alemão 2024), (3) cânhamo industrial — implementados em três fases: Fase 1 (imediata: cânhamo + medicinal), Fase 2 (clubes + autocultivo, após resultados), Fase 3 (venda comercial, horizonte condicional). Evidência internacional sobre consumo juvenil: mista — nos EUA não se observou o aumento previsto; no Canadá a série dos 16-19 anos está acima do nível de 2018. Balanço económico: com os pressupostos dos autores (sem dados orçamentais oficiais), as poupanças de enforcement e o IVA das entregas não cobrem os custos regulatórios (um pressuposto por verificar, de que o resultado depende quase todo); o modelo de clubes é um custo líquido de saúde pública de €13,8-15,7M/ano, não uma poupança, a que acresce a dotação de prevenção e tratamento de €20-40M/ano que o documento propõe (capítulo 08). **Não é modelo comercial** — é redução de danos para quem já consome.
 
-> **Origem e independência:** o documento começou em Janeiro de 2026 como trabalho no contexto do LIVRE, com contributos de pessoas do partido; desde Outubro de 2026 é mantido de forma independente. Nenhum partido tem controlo editorial e todos recebem as mesmas perguntas (ver anexo E).
+> **Origem e independência:** o documento começou em Janeiro de 2026 como trabalho no contexto do LIVRE, com contributos de pessoas do partido; desde Outubro de 2026 é mantido de forma independente. Nenhum partido tem controlo editorial e todos receberão as mesmas perguntas (pedidos ainda por enviar) (ver anexo E).
 
 ---
 
@@ -16,7 +16,7 @@ Portugal encontra-se numa posição paradoxal: é um dos maiores exportadores mu
 - **Canabinóides sintéticos** em circulação, descritos por uma página informativa norte-americana sem fonte primária como 2 a 800 vezes mais potentes que o THC [@oasas2024synthetic] (ver capítulo 06)
 - **Potência** sem rotulagem nem controlo
 - **Sem controlo ambiental:** o cultivo clandestino não está sujeito a qualquer regra energética ou ambiental; como ordem de grandeza, o cultivo indoor legal nos EUA emite 2.283-5.184 kg CO₂e por kg de flor seca [@nature2021cannabis]; não há medição para o cultivo ilegal em Portugal
-- **Sanções persistentes:** os processos nas CDT só com cannabis foram 83% dos 10.445 de 2018 e 75% dos 6.378 de 2021 [@icad2024anexo; @sicad2021relatorio]; em 2021 houve 747 condenados em tribunal na categoria «consumo» (todas as substâncias; inclui cultivo, aquisição e detenção para consumo) [@dgpj2026estupefacientes]; com a Lei n.º 55/2023, de 8 de Setembro, a detenção para consumo próprio passou a ser contra-ordenação independentemente da quantidade [@tc2025acordao347], e nessa categoria os condenados foram 28 em 2024 e 26 em 2025 [@dgpj2026estupefacientes]; o cultivo continua a ser crime (art. 40.º do DL 15/93) [@icad2024anexo], com 68 condenados por cultivo para consumo em 2019-2025 [@dgpj2026consumocultivo]
+- **Processos e condenações persistentes:** os processos nas CDT só com cannabis foram 83% dos 10.445 de 2018 e 75% dos 6.378 de 2021 [@icad2024anexo; @sicad2021relatorio]; em 2021 houve 747 condenados em tribunal na categoria «consumo» (todas as substâncias; inclui cultivo, aquisição e detenção para consumo) [@dgpj2026estupefacientes]; com a Lei n.º 55/2023, de 8 de Setembro, a detenção para consumo próprio passou a ser contra-ordenação independentemente da quantidade [@tc2025acordao347], e nessa categoria os condenados foram 28 em 2024 e 26 em 2025 [@dgpj2026estupefacientes]; o cultivo continua a ser crime (art. 40.º do DL 15/93) [@icad2024anexo], com 68 condenados por cultivo para consumo em 2019-2025 [@dgpj2026consumocultivo]
 
 ## O que propomos: três pilares, três fases {#o-que-propomos-três-pilares-três-fases}
 
@@ -35,7 +35,7 @@ Os pilares descrevem a substância de cada proposta. As fases descrevem a sequê
 
 * **Objectivo:** Garantir acesso efectivo para doentes com prescrição médica
 * **Medidas:** Comparticipação SNS, simplificação da prescrição, alargamento de indicações, formação médicos família
-* **Urgência:** Em 2025 Portugal exportou 79.883 kg e foram prescritas internamente 7.023 embalagens [@infarmed2026atividade]; o acesso dos doentes continua limitado: nesse ano, as farmácias comunitárias do continente dispensaram com comparticipação do SNS 159 embalagens, 146 delas do extracto de THC e CBD, a substância do Sativex [@infarmed2026dispensasns]
+* **Urgência:** Em 2025 Portugal exportou 79.883 kg e foram prescritas internamente 7.023 embalagens [@infarmed2026atividade]; o acesso dos doentes continua limitado: nesse ano, as farmácias comunitárias do continente dispensaram com comparticipação do SNS 159 embalagens, 146 delas do extracto de THC e CBD (a categoria do Sativex, por confirmar com o Infarmed) [@infarmed2026dispensasns]
 
 #### Pilar 2: Cannabis Recreativa
 
@@ -58,7 +58,7 @@ Os pilares descrevem a substância de cada proposta. As fases descrevem a sequê
 
 **Máximo consenso político — avançar já:**
 
-* Consenso alargado esperado (posições documentadas no anexo E) — em 2018, PSD, PS, BE, PCP, PEV e PAN votaram a favor da Lei 33/2018, com abstenção do CDS-PP [@publico2018b]
+* Precedente de votação alargada em 2018 (Lei 33/2018, parlamento sem CHEGA, IL nem LIVRE); as posições actuais sobre comparticipação e prescrição ainda não estão documentadas (anexo E) — em 2018, PSD, PS, BE, PCP, PEV e PAN votaram a favor da Lei 33/2018, com abstenção do CDS-PP [@publico2018b]
 * Cânhamo **pode e deve avançar imediatamente**, independentemente do debate recreativo
 * **Quick wins:** Comparticipação SNS, prescrição simplificada, programa piloto cânhamo 1000ha, parcerias universitárias
 
@@ -72,9 +72,9 @@ Os pilares descrevem a substância de cada proposta. As fases descrevem a sequê
 
 Evidência internacional sobre impacto:
 
-- Colorado (venda legal desde 2014): consumo juvenil (secundário, último mês) de 19,7% em 2013 para 12,8% em 2023, -35%, sem alteração entre 2021 e 2023 [@cdphe2024]; a tendência nacional no mesmo período e grupo etário foi de 23% para 17%, cerca de -26% [@cdc2024yrbs] (inquéritos distintos, HKCS e YRBS, comparáveis só em tendência; ver secção [*Impacto no consumo juvenil*](#3.5-impacto-no-consumo-juvenil))
+- Colorado (venda legal desde 2014; valores confirmados por imprensa, CDPHE por abrir): consumo juvenil (secundário, último mês) de 19,7% em 2013 para 12,8% em 2023, -35%, sem alteração entre 2021 e 2023 [@cdphe2024]; a tendência nacional no mesmo período e grupo etário foi de 23% para 17%, cerca de -26% [@cdc2024yrbs] (inquéritos distintos, HKCS e YRBS, comparáveis só em tendência; ver secção [*Impacto no consumo juvenil*](#3.5-impacto-no-consumo-juvenil))
 - Canadá: a Statistics Canada indica que o consumo juvenil (15-17 anos) não aumentou no primeiro ano pós-legalização, sem permitir inferência causal [@statcan2019youth]; no Canadian Cannabis Survey (16-19 anos, último ano), 36% em 2018 e entre 37% e 44% nos anos seguintes (41% em 2024) — não há declínio claro [@healthcanada2024]
-- Alemanha (lei em vigor desde Abril de 2024): 337 associações de cultivo autorizadas em 759 pedidos em Outubro de 2025 (respostas dos Länder entre 30 de Julho e 8 de Outubro) [@bcav2025] e 494 em 916 pedidos a 1 de Outubro de 2026 (alguns Länder com dados de Julho-Setembro) [@bcav2026]; o primeiro relatório intercalar da avaliação oficial (EKOCAN, Setembro de 2025) indica que, nos primeiros doze meses, as quotas de mercado legais cresceram e as ilegais recuaram — sobretudo por via da cannabis medicinal em farmácia e do autocultivo privado —, mas conclui que as associações de cultivo (menos de 0,1% do mercado em 2024) ainda não dão um contributo relevante para essa deslocação [@ekocan2025]
+- Alemanha (lei em vigor desde Abril de 2024; associações a partir de Julho): 337 associações de cultivo autorizadas em 759 pedidos em Outubro de 2025 (respostas dos Länder entre 30 de Julho e 8 de Outubro) [@bcav2025] e 494 em 916 pedidos a 1 de Outubro de 2026 (alguns Länder com dados de Julho-Setembro) [@bcav2026]; o primeiro relatório intercalar da avaliação oficial (EKOCAN, Setembro de 2025) indica que, nos primeiros doze meses, as quotas de mercado legais cresceram e as ilegais recuaram — sobretudo por via da cannabis medicinal em farmácia e do autocultivo privado —, mas conclui que as associações de cultivo (menos de 0,1% do mercado em 2024) ainda não dão um contributo relevante para essa deslocação [@ekocan2025]
 
 #### Fase 3 (condicional — 2033+): Venda Comercial Regulada
 
@@ -82,13 +82,13 @@ Evidência internacional sobre impacto:
 * Venda comercial licenciada, se clubes demonstrarem eficácia sem efeitos adversos
 * **Condições:** dados positivos + coordenação europeia (UE/Schengen) + nova votação parlamentar
 * **Se dados negativos:** permanecer na Fase 2 e ajustar — Fase 3 pode nunca acontecer
-* Objectivos de harm reduction já atingidos na Fase 2, independentemente da Fase 3
+* Objectivos de harm reduction visados na Fase 2, independentemente da Fase 3; a parte do mercado que se consegue deslocar é o que a avaliação 2029-2032 vai medir (pressuposto: 5-18%)
 
 ## Porquê esta abordagem? {#porquê-esta-abordagem}
 
-**1. Separar o QUE do QUANDO:** Os três pilares (Medicinal, Recreativo, Cânhamo) descrevem propostas distintas que podem ser avaliadas independentemente. As três fases organizam a implementação de forma pragmática — cada fase valida a seguinte, e os ganhos são permanentes.
+**1. Separar o QUE do QUANDO:** Os três pilares (Medicinal, Recreativo, Cânhamo) descrevem propostas distintas que podem ser avaliadas independentemente. As três fases organizam a implementação de forma pragmática — cada fase abre a seguinte; só a avaliação 2029-2032 (Fase 2) condiciona a Fase 3, e os ganhos são permanentes.
 
-**2. Começar pelo consenso, construir credibilidade:** O cânhamo industrial não gera controvérsia ideológica — é agricultura. A revisão medicinal tem precedente de consenso (votação 2018). A Fase 1 demonstra resultados concretos e constrói a confiança institucional necessária para a Fase 2.
+**2. Começar pelo consenso, construir credibilidade:** O cânhamo industrial não gera controvérsia ideológica — é agricultura. A revisão medicinal tem precedente de votação alargada (2018), sobre a lei e não sobre a comparticipação. A Fase 1 demonstra resultados concretos e constrói a confiança institucional necessária para a Fase 2.
 
 **3. Evitar confusão de objectivos:** Separar claramente pilares e fases responde antecipadamente à desinformação que mistura "comparticipação para doentes" com "legalização recreativa". São propostas distintas (pilares), com calendários distintos (fases), públicos distintos e mecanismos de financiamento distintos.
 
@@ -115,17 +115,17 @@ Marcos principais (calendário detalhado, cenários e contingências no capítul
 
 ## Pressupostos, limites e condições {#honestidade-com-eleitores-e-decisores-políticos}
 
-**A proposta segue uma lógica de validação progressiva — cada fase valida a seguinte:**
+**A proposta segue uma lógica de progressão — cada fase abre a seguinte; só a avaliação 2029-2032 (Fase 2) condiciona a Fase 3:**
 
-* **Fase 1 (cânhamo + medicinal) é consensual e avança já** — precedentes claros, apoio transversal
+* **Fase 1 (cânhamo + medicinal) é consensual e avança já** — precedente de 2018; posições actuais por documentar (anexo E)
 * **Fase 2 (clubes + autocultivo) é viável após Fase 1 construir credibilidade** — o modelo alemão está em vigor desde 2024 sem objecção formal da Comissão Europeia (ver capítulo 10); a sua eficácia está em avaliação
 * **Fase 3 (venda comercial) pode nunca acontecer** — depende de factores fora de controlo Portugal (coordenação UE, dados dos clubes)
 
-**Benefício Fase 2 standalone:** Captura estimada de 5-18% do mercado ilegal conforme cenário (pressuposto dos autores, sujeito a validação — ver análise do gap de mercado no capítulo 08; o cenário central usa a proporção de autocultivadores registada no Uruguai), fim da criminalização do consumo e do autocultivo, produto testado — **mesmo sem venda comercial (Fase 3)**, objectivos principais de harm reduction atingidos. Em termos financeiros, a Fase 2 não se autofinancia: com os pressupostos do capítulo 08, as poupanças de enforcement (€0,7-2,4M/ano) e o IVA das entregas (€0,5-1,9M/ano) ficam muito abaixo dos custos regulatórios assumidos (€15-20M/ano, sem fonte, por verificar), num custo líquido operacional de €13,8-15,7M/ano, sem recuperação do investimento inicial assumido (€20-30M, pressuposto por verificar) em 10 anos
+**Benefício Fase 2 standalone:** Captura estimada de 5-18% do mercado ilegal conforme cenário (pressuposto dos autores, sujeito a validação — ver análise do gap de mercado no capítulo 08; o cenário central usa a proporção de autocultivadores registada no Uruguai), fim da criminalização do autocultivo (o consumo já é contra-ordenação desde a Lei 55/2023; 6 condenados por cultivo em 2025), produto testado — **mesmo sem venda comercial (Fase 3)**, os objectivos de harm reduction da Fase 2 não dependem dela. Em termos financeiros, a Fase 2 não se autofinancia: com os pressupostos do capítulo 08, as poupanças de enforcement (€0,7-2,4M/ano) e o IVA das entregas (€0,5-1,9M/ano) ficam muito abaixo dos custos regulatórios assumidos (€15-20M/ano, sem fonte, por verificar), num custo líquido operacional de €13,8-15,7M/ano, sem recuperação do investimento inicial assumido (€20-30M, pressuposto por verificar) em 10 anos
 
 **Os ganhos de cada fase são permanentes, independentemente de a seguinte avançar:**
 * Fase 1 → doentes com acesso medicinal, cânhamo em produção, emprego rural (estimativa indicativa no capítulo 09)
-* Fase 2 → consumidores protegidos, parte do mercado negro deslocada, fim dos processos por consumo e autocultivo (a um custo líquido operacional assumido de €13,8-15,7M/ano, sem contar a dotação de prevenção e tratamento de €20-40M/ano)
+* Fase 2 → consumidores protegidos, parte do mercado negro deslocada, fim do crime de cultivo para consumo, para os membros e autocultivadores registados (a um custo líquido operacional assumido de €13,8-15,7M/ano, sem contar a dotação de prevenção e tratamento de €20-40M/ano)
 * Fase 3 → captura adicional do mercado negro, receitas fiscais estimadas em €37-60M/ano (cenário especulativo do capítulo 08; se algum dia implementada)
 
 **Esta abordagem maximiza viabilidade política:** Não compromete quem a adopte com promessas dependentes de factores externos (mudanças lei UE), mas mantém ambição estratégica de longo prazo condicional a dados e coordenação europeia.

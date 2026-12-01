@@ -69,13 +69,13 @@ Na lei alemã chamam-se *Anbauvereinigungen* (associações de cultivo) [@kcang2
 
 **Disparidades regionais:**
 
-* **Líderes:** Renânia do Norte-Vestefália (96 licenças), Baixa Saxónia (68 licenças) — juntas representavam \>45% das 343 licenças emitidas em Outubro de 2025 [@mmjdaily2025]
-* **Bloqueio efectivo:** Baviera (de 44 pedidos, 8 licenças de cultivo e nenhum clube com local atribuído segundo a fonte, com restrições de zonamento severas) [@businesscannabis2025b]
+* **Líderes:** Renânia do Norte-Vestefália (96 licenças), Baixa Saxónia (68 licenças) — juntas representavam \>45% das 343 autorizações contadas pelo MMJ Daily em 20-10-2025 (o BCAv contava 337 licenças) [@mmjdaily2025; @bcav2025]
+* **Licenciamento muito lento:** Baviera (de 44 pedidos, 8 licenças de cultivo e nenhum clube com local atribuído segundo a fonte, com restrições de zonamento severas; a 1-10-2026, segundo o BCAv: 47 pedidos, 11 licenças, 6 recusas e 25 desistências) [@businesscannabis2025b; @bcav2026]
 
 ### Avaliação da implementação alemã (relatório intercalar, Setembro 2025) {#avaliação-da-implementação-alemã-janeiro-2026}
 **Dados de saúde pública:**
 
-* Cannabis é 2ª causa de tratamento ambulatório de dependências na Alemanha (após álcool) — **tendência de 20 anos, anterior à legalização**: casos em tratamento subiram de 7,1% (2001) para 19,9% (2021) do total [@manthey2024]
+* As perturbações por consumo de cannabis são o 2.º motivo de admissão em serviços ambulatórios de adição na Alemanha — **tendência de 20 anos, anterior à legalização**: casos em tratamento subiram de 7,1% (2001) para 19,9% (2021) do total [@manthey2024]
 * Consumo juvenil (12-17 anos) **continuou a diminuir** após a lei, segundo o relatório intercalar oficial (a fonte não publica percentagens) [@marijuanamoment2025]
 
 **Impacto no sistema judicial:**
@@ -85,7 +85,7 @@ Na lei alemã chamam-se *Anbauvereinigungen* (associações de cultivo) [@kcang2
 
 **Acesso ao mercado legal:**
 
-* Um inquérito online a consumidores (KonCanG, n=11.471; a fonte não descreve o recrutamento, pelo que a amostra não é necessariamente representativa) reporta que 88,4% obtêm cannabis de fontes legais, incluindo cultivo próprio e de amigos (vs. 23,5% antes da lei) [@internationalcbc2025]
+* Um inquérito online a consumidores (KonCanG, n=11.471; a fonte não descreve o recrutamento, pelo que a amostra não é necessariamente representativa) reporta que 88,4% compraram sobretudo cannabis de origem legal nos seis meses anteriores, incluindo cultivo próprio e de amigos (23,5% usavam já essas fontes antes da lei) [@internationalcbc2025]
 * Um inquérito populacional (n=1.478, Nov 2024-Jan 2025) encontrou 50,7% de consumidores com alguma fonte legal e concluiu que, pouco depois da reforma, a procura continuava maioritariamente satisfeita por fontes ilegais [@manthey2025germany]
 * O relatório intercalar oficial reconhece que a lei "ainda não contribuiu de forma significativa para a deslocação do mercado negro" pretendida pelo legislador [@marijuanamoment2025]
 
@@ -109,7 +109,7 @@ Na lei alemã chamam-se *Anbauvereinigungen* (associações de cultivo) [@kcang2
 | :---- | :---- | :---- |
 | **Sem apoio financeiro estatal** | A lei não prevê apoio público e proíbe o patrocínio dos clubes; os custos são cobertos, em princípio, pelas quotas dos membros fixadas nos estatutos, o que dificulta o arranque (cultivo, instalações, segurança) | KCanG §§6 e 24 [@kcang2024] |
 | **Licenciamento a cargo dos Länder** | Autoridades e ritmos diferentes em cada Land; dispersão visível nas estatísticas de licenças por Land | [@bcav2026] |
-| **Bloqueio político regional** (Baviera) | 44 pedidos, 8 licenças, nenhum clube com local de cultivo atribuído à data da fonte; restrições de zonamento | [@businesscannabis2025b] |
+| **Bloqueio político regional** (Baviera) | 44 pedidos, 8 licenças, nenhum clube com local de cultivo atribuído à data da fonte; restrições de zonamento (a 1-10-2026, segundo o BCAv: 47 pedidos, 11 licenças, 6 recusas e 25 desistências) | [@businesscannabis2025b; @bcav2026] |
 | **Cultivo indoor** (clima continental) | Dependência de cultivo interior durante todo o ano, com custos de energia mais elevados (pressuposto dos autores; sem comparação de preços verificada) | — |
 | **Sem fase piloto** | A lei abriu as candidaturas em todo o país em simultâneo (1 Jul 2024), sem fase experimental (observação dos autores) | [@kcang2024] |
 | **Limite de THC na condução** | Limite legal de 3,5 ng/ml de THC no soro desde 22 Ago 2024; a adequação dos testes rápidos ao novo limite é discutida, mas não foi localizada fonte primária sobre a sua calibração | [@bundesministerium2024] |
@@ -125,11 +125,11 @@ As medidas seguintes visam mitigar as dificuldades alemãs; a sua eficácia ter�
 | **Bloqueio político regional** | Framework **nacional** que limita o bloqueio por via de zonamento (tensão entre prerrogativa central e autonomia local) |
 | **Cultivo indoor** | Clima mediterrânico: outdoor/estufa viável 8-10 meses/ano no Sul (pressuposto dos autores); indoor permitido com **contrato de energia 100% renovável obrigatório** |
 | **Candidaturas em simultâneo** | **Licenciamento nacional faseado** com critérios definidos — modelo de clubes como fase de avaliação (2-3 anos) antes de decisão sobre venda comercial (calendário no capítulo 11) |
-| **Posse criminalizada até 2024** (com arquivamento discricionário de pequenas quantidades desde 1992, §31a BtMG [@btmg31a]) | Portugal: **25 anos de descriminalização** = menos estigma, associações já existentes |
+| **Posse criminalizada até 2024** (com arquivamento discricionário de pequenas quantidades desde 1992, §31a BtMG [@btmg31a]) | Portugal: **25 anos de descriminalização** do consumo |
 
 **Cenário para Portugal — análise de sensibilidade (cenários ilustrativos):**
 
-Os parâmetros seguintes são pressupostos dos autores (os mesmos da [análise de sensibilidade](#sensitivity-roi) do capítulo 8): 46 clubes licenciados na primeira vaga e 250-450 membros por clube activo. A única referência externa é a taxa de aprovação alemã — 337 licenças em 759 pedidos (44%) cerca de 15 meses após a abertura [@bcav2025] —, que mede licenciamento, não clubes a operar.
+Os parâmetros seguintes são pressupostos dos autores (os mesmos da [análise de sensibilidade](#sensitivity-roi) do capítulo 8): 46 clubes licenciados na primeira vaga e 250-450 membros por clube activo. A única referência externa é a proporção de pedidos já licenciados na Alemanha — 337 licenças em 759 pedidos (44%) cerca de 15 meses após a abertura, com 33 recusas e o resto por decidir [@bcav2025] —, que mede o ritmo do licenciamento, não clubes a operar nem a taxa de aprovação.
 
 | Cenário | Taxa operacional (pressuposto) | Clubes activos (de 46) | Membros servidos | Captura (com autocultivo, de ~180.000 consumidores) |
 | :---- | :---- | :---- | :---- | :---- |
@@ -163,14 +163,14 @@ Os parâmetros seguintes são pressupostos dos autores (os mesmos da [análise d
 * **Receitas fiscais:** $5,4 mil milhões CAD desde Outubro de 2018 (federal: $1,2B; províncias: $4,2B) [@cbcnews2025]
 * **Consumo juvenil:** 16-19 anos (últimos 12 meses): 36% (2018), 44% (2019-2020), 37% (2021-2022), 43% (2023), 41% (2024) — série oscilante, acima do nível pré-legalização, sem relação causal estabelecida [@healthcanada2024]
 
-**Alerta:** Crise de excesso de oferta levou a múltiplas falências e processos de reestruturação em 2024-2025 (nomeadamente Fire & Flower e Atlas, entre outros) [@insolvency2025].
+**Alerta:** Crise de excesso de oferta levou a múltiplas falências e processos de reestruturação desde 2023 (por exemplo, a Fire & Flower, em Junho de 2023, entre outros) [@insolvency2025].
 
 **Lição para Portugal:** Regular oferta desde o início; não permitir proliferação excessiva de licenças.
 
 ## Uruguai (2013): lições de uma década {#uruguai-2013-lições-de-uma-década}
-**Sucesso:** Idade média de primeiro uso subiu de 18 para 20 anos [@cdays2025]. Uso problemático estável em 2,1% desde 2011\. Consumo global desceu de 14,6% (2018) para 12,3% (2024) [@cdays2025].
+**Dados oficiais, segundo imprensa (inquérito e período não identificados):** idade média de primeiro uso de 18 para 20 anos [@cdays2025]. Uso problemático estável em 2,1% desde 2011\. Consumo global desceu de 14,6% (2018) para 12,3% (2024) [@cdays2025].
 
-**Problema:** A 31 de Dezembro de 2025 o IRCCA contava 113.548 registados nas três vias legais (83.567 adquirentes em farmácia, 19.589 sócios de 557 clubes e 10.392 autocultivadores); o Observatório Uruguaio de Drogas (2024), citado pelo IRCCA, estima que 46% dos consumidores actuais estão registados [@ircca2025resumen] — ou seja, mais de metade continua fora do sistema legal. Os limites de THC subiram de 9% para 15% (2022) e 20% (2024) [@latinamerica2024]. A variedade de 20% foi criada para atrair consumidores do mercado negro [@softsecrets2025]; a leitura de que os limites iniciais afastaram consumidores e de que só depois o mercado legal ganhou competitividade é interpretação deste documento, não estabelecida pelas fontes.
+**Problema:** A 31 de Dezembro de 2025 o IRCCA contava 113.548 registados nas três vias legais (83.567 adquirentes em farmácia, 19.589 sócios de 557 clubes e 10.392 autocultivadores); o Observatório Uruguaio de Drogas (2024), citado pelo IRCCA, estima que 46% dos consumidores actuais estão registados [@ircca2025resumen] — ou seja, mais de metade continua fora do sistema legal. Os limites de THC das variedades de farmácia subiram de 9% para 15% (2022) e 20% (2024) [@latinamerica2024]. A variedade de 20% foi criada para atrair consumidores do mercado negro [@softsecrets2025]; a leitura de que os limites iniciais afastaram consumidores e de que só depois o mercado legal ganhou competitividade é interpretação deste documento, não estabelecida pelas fontes.
 
 **Lição para Portugal:** Qualquer modelo deve oferecer produto competitivo com o mercado negro em potência, qualidade e preço desde o início.
 
@@ -193,7 +193,7 @@ A Tailândia ilustra os custos de liberalizar sem regulamentar e reverter depois
 
 **O problema:** Apesar de o governo insistir que "apenas a cannabis medicinal foi legalizada", a AP notava que não havia planos de monitorização séria do cultivo e da venda a pequena escala [@apnews2022thailand]. Na leitura deste documento, este vácuo regulatório resultou numa legalização recreativa *de facto*, sem qualquer enquadramento legal para a sustentar.
 
-**A expansão:** Em menos de dois anos, mais de 20.000 dispensários e lojas de cannabis proliferaram pelo país, muitos em zonas cinzentas com controlos mínimos [@lexology2026thailand]. O sector atraiu investimento massivo de pequenos empreendedores e agricultores.
+**A expansão:** Em menos de dois anos, cerca de 20.000 dispensários e lojas de cannabis proliferaram pelo país, muitos em zonas cinzentas com controlos mínimos [@lexology2026thailand]. O sector atraiu investimento massivo de pequenos empreendedores e agricultores.
 
 **O retrocesso:** O governo seguinte inverteu o rumo. Um projecto de nova regulação ministerial (entrada em vigor não confirmada pela fonte) restringiria a venda comercial a contextos médicos — hospitais, farmácias, clínicas de medicina tradicional — eliminando o modelo de dispensário recreativo [@bangkokpost2025cannabis; @lexology2026thailand]. Das 8.636 licenças expiradas em 2025, apenas 1.339 (15,5%) foram renovadas; 7.297 lojas não renovaram a licença [@bangkokpost2025cannabis; @nationthailand2026]. De 18.433 lojas registadas a 28 de Dezembro de 2025 restavam ~11.136 no início de 2026 [@nationthailand2026]; o pico fora de quase 20.000 [@lexology2026thailand].
 
@@ -205,7 +205,7 @@ A Tailândia ilustra os custos de liberalizar sem regulamentar e reverter depois
 
 **Evidência internacional — declínios observados após a legalização:**
 
-* **Colorado:** Consumo no último mês entre alunos do secundário desceu de 19,7% (2013, primeiro ano da série comparável do CDPHE) para 12,8% (2023), −35% (Healthy Kids Colorado Survey) [@cdphe2024]; o MPP (organização de advocacia), usando 2011 (22%) como base, calcula −42% [@mpp2024colorado].
+* **Colorado:** Consumo no último mês entre alunos do secundário desceu de 19,7% (2013, valor noticiado pelo Westword; não confirmado na página do CDPHE) para 12,8% (2023, CDPHE) [@cdphe2024]; o MPP (organização de advocacia), usando 2011 (22%) como base, calcula −42% [@mpp2024colorado].
 * **EUA geral:** MPP reporta que uso juvenil diminuiu em **19 de 21 estados** que legalizaram, com quedas superiores a 35% no Washington e no Colorado (os dois estados mais antigos); fonte interessada, associação não causal [@marijuanapolicy2025].
 * **Alemanha:** Consumo juvenil (12-17) continuou a diminuir no primeiro ano pós-legalização, segundo o relatório intercalar oficial, que não publica percentagens [@marijuanamoment2025].
 
@@ -215,7 +215,7 @@ A Tailândia ilustra os custos de liberalizar sem regulamentar e reverter depois
 
 * **Monitoring the Future (Univ. Michigan):** em 2023, o uso de cannabis no último ano foi de 8,3% (8.º ano), 17,8% (10.º) e 29,0% (12.º), estável desde 2021 e abaixo dos níveis pré-pandemia; o declínio desde o final dos anos 1990 é nacional, em estados com e sem legalização [@nida2023mtf; @monitoringthefuture2023]
 * **Factores de confusão a considerar:** Mudanças geracionais nas atitudes face a drogas, campanhas anti-tabagismo/vaping (que também afectam cannabis), aumento do financiamento de prevenção a nível nacional, mudanças metodológicas nos surveys pós-COVID-19
-* **Canadá (sem declínio):** o inquérito NCS registou uma queda pontual nos 15-17 anos (19,8%→10,4%, entre os 1.º-3.º trimestres de 2018, antes da legalização, e os quatro trimestres de 2019; a fonte assinala que as amostras trimestrais do NCS são modestas), que não se sustentou; o Canadian Cannabis Survey mostra 36% (2018) → 41% (2024) nos 16-19 anos [@statcan2019youth; @healthcanada2024]. O Canadá não é exemplo de declínio juvenil após a legalização.
+* **Canadá (sem declínio):** o inquérito NCS registou uma queda pontual nos 15-17 anos (consumo nos últimos 3 meses: 19,8%→10,4%, entre os 1.º-3.º trimestres de 2018, antes da legalização, e os quatro trimestres de 2019; a fonte assinala que as amostras trimestrais do NCS são modestas), que não se sustentou; o Canadian Cannabis Survey mostra 36% (2018) → 41% (2024) nos 16-19 anos [@statcan2019youth; @healthcanada2024]. O Canadá não é exemplo de declínio juvenil após a legalização.
 
 **Interpretação:**
 
@@ -226,4 +226,4 @@ Não podemos isolar o efeito causal da legalização vs. tendências nacionais. 
 3. **Múltiplos factores em jogo:** regulação (verificação de idade, educação, produto testado), tendências culturais e prevenção financiada coexistem; o peso de cada um não está medido
 4. **Portugal actual (venda proibida):** o mercado ilícito não tem verificação de idade nem controlo de qualidade
 
-**Conclusão:** Regulação não é panaceia. A evidência disponível — incluindo o estudo transversal repetido de Coley et al. (2024; YRBS 2011-2021, 47 estados dos EUA), que não encontrou aumento líquido do consumo juvenil, com reduções modestas associadas à legalização recreativa e maior frequência de consumo entre quem já consumia após o início das vendas retalhistas [@coley2024] — não mostra os aumentos de consumo juvenil que alguns opositores previam nos EUA. Contudo, os declínios observados são parcialmente atribuíveis a tendências nacionais pré-existentes (ver contexto crítico acima), e a série canadiana vai no sentido contrário, pelo que afirmações de causalidade em qualquer direcção devem ser cautelosas. A regulação permite criar mecanismos (verificação de idade, educação, financiamento de prevenção) que o mercado negro não tem; a sua eficácia ainda não foi medida.
+**Conclusão:** Regulação não é panaceia. A evidência disponível — incluindo o estudo transversal repetido de Coley et al. (2024; YRBS 2011-2021), que não encontrou aumento líquido do consumo juvenil, com associações limitadas entre legalização recreativa e consumo adolescente [@coley2024] — não mostra os aumentos de consumo juvenil que alguns opositores previam nos EUA. Contudo, os declínios observados são parcialmente atribuíveis a tendências nacionais pré-existentes (ver contexto crítico acima), e a série canadiana vai no sentido contrário, pelo que afirmações de causalidade em qualquer direcção devem ser cautelosas. A regulação permite criar mecanismos (verificação de idade, educação, financiamento de prevenção) que o mercado negro não tem; a sua eficácia ainda não foi medida.
