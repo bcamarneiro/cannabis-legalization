@@ -1,6 +1,6 @@
 # Custos regulatórios da Fase 2: estimativa de baixo para cima
 
-Nota de trabalho para a bead hal-k0gy (custos regulatórios de €15-20M/ano sem fonte). Refaz, a partir de actividades, pessoal e preços com fonte, o que o Estado gasta para licenciar, fiscalizar e acompanhar os clubes da Fase 2. Ainda não foi adoptada nos capítulos. Data: 01-12-2026. Revista quatro vezes na mesma data por um revisor adversarial; esta versão incorpora as quatro revisões.
+Nota de trabalho para a bead hal-k0gy (custos regulatórios de €15-20M/ano sem fonte). Refaz, a partir de actividades, pessoal e preços com fonte, o que o Estado gasta para licenciar, fiscalizar e acompanhar os clubes da Fase 2. Ainda não foi adoptada nos capítulos. Data: 01-12-2026. Revista cinco vezes na mesma data por um revisor adversarial; esta versão incorpora as cinco revisões.
 
 ## Resumo
 
@@ -37,13 +37,13 @@ Legenda: **[P]** fonte primária aberta a 01-12-2026; **[imprensa]** só imprens
 | epd (12-03-2024), sobre a conferência de imprensa do mesmo dia | Baviera, repartição | €4,7M de montagem, uma vez, e €1,2M/ano de funcionamento | [imprensa] |
 | Nordkurier (29-09-2024), a citar uma resposta parlamentar | Brandemburgo: 3 postos | €641.000/ano, com 10 pedidos | [imprensa] |
 | MaltaToday (06-11-2025, Orçamento de 2026) | Autoridade maltesa (ARUC), toda a autoridade | Dotação do Orçamento de €1,1M em 2026, sem a educação (€0,4M, à parte) | [imprensa] |
-| MaltaToday (18-11-2026), contas da ARUC de 2023 e 2024 | Receita da ARUC | €1.561.316 em 2024 e €1.502.358 em 2023; €345.470 pagos por 8 clubes em 2024, os primeiros a abrir; contribuições do Estado −€280.512; 25 clubes hoje | [imprensa] |
+| MaltaToday (18-11-2026), contas da ARUC de 2023 e 2024 | Receita da ARUC | €1.561.316 em 2024 e €1.502.358 em 2023; €345.470 pagos por 8 clubes a operar no fim de 2024 (~€43 mil por clube; o artigo não diz se são taxas de licença, de pedido ou por membro); as contribuições do Estado desceram €280.512; 25 clubes hoje | [imprensa] |
 | GrowerIQ | Associações licenciadas em Malta | 19 em Abril de 2025 e 22 em Fevereiro de 2026 | [imprensa] |
 | Observador (2026), caso da rede de falsa canábis medicinal | Capacidade do Infarmed | Os directores de licenciamento e de inspecção do Infarmed admitiram em depoimento que a instituição «não estava dotada dos meios humanos — técnicos e inspetores — necessários para responder à avalanche de pedidos» | [imprensa] |
 | Executive Digest (14-08-2026), a citar o Expresso | Capacidade de inspecção do Infarmed | A directora de inspecção confirmou ao MP que o Infarmed «não tinha meios humanos suficientes para fiscalizar de forma regular as quintas de produção» | [imprensa] |
 | NRW, regulamento de taxas (GV. NRW. 2024 S. 702) | Taxas cobradas aos clubes | Licença €1.150; amostra de controlo €93 + €670 de laboratório + deslocação e material (≥ €803 por amostra), cobrada ao clube; inspecções cobradas ao tempo | [P] |
 | Decreto-Lei n.º 29-A/2026, anexo (tabela remuneratória única) | Técnico superior | Níveis 16 / 21 / 26: €1.499,15 / €1.762,31 / €2.028,62 por mês. Com 14 meses, 23,75% de encargos e o subsídio de refeição, dá ~€27-37 mil por ano ao empregador | [P] para a tabela; encargos e subsídio de refeição de fontes secundárias |
-| Infarmed, Canábis Medicinal — Evolução da Atividade (1.º semestre de 2026), Quadros 1 e 2 [@infarmed2026atividade] | Inspecções do Infarmed ao sector | 38 inspecções em 2024 e 57 em 2025, para 38 autorizações de cultivo e 28 de fabrico (2025); 32 no 1.º semestre de 2026. «Durante os anos de 2025 e 2026, foram reforçados os procedimentos de controlo» | [P] |
+| Infarmed, Canábis Medicinal — Evolução da Atividade (1.º semestre de 2026), Quadros 1 e 2 [@infarmed2026atividade] | Inspecções do Infarmed ao sector | 38 inspecções em 2024 e 57 em 2025, para 38 autorizações de cultivo e 28 de fabrico (2025); 32 em 2026, até 02-06-2026. «Durante os anos de 2025 e 2026, foram reforçados os procedimentos de controlo» | [P] |
 | PJ, resposta de 25-11-2026 [@pj2026teorthc]; Portaria n.º 175/2011 | Preço de uma análise química | Segundo a PJ, €71,30 a €326,40 por lote na análise quantitativa. Na Portaria, 3,2 UC (€326,40) para GC-MS | [P] |
 | Anexo A deste documento | O que o clube já paga | Por clube e por ano: testes €18-43 mil, rastreabilidade €2-4 mil, licenças e taxas €2-3 mil. Subsídio de arranque só para clubes com licença aprovada | — |
 
@@ -62,7 +62,7 @@ O script está no fim. Cada linha tem três pontos: baixo, central e alto.
 
 Âncoras:
 - **Baden-Württemberg** previu 7 postos só para licenciar e fiscalizar [P]. O regime português pede mais. O caso do Infarmed mostra o que acontece quando a equipa fica curta.
-- **Malta**: a dotação do Orçamento à autoridade inteira é €1,1M em 2026, com 22 a 25 associações [imprensa]. A ARUC recebeu ainda €345 mil dos clubes em 2024, e a receita total foi €1,56M em 2024 e €1,50M em 2023, antes de abrir o primeiro clube [imprensa]. A receita não é despesa, e a ARUC faz mais do que regular clubes, mas isto põe Malta no ponto alto desta nota e confirma que a parte fixa é grande. Escalar a 37 clubes dá €1,6-2,1M, conforme o número de clubes de Malta (25 a 19).
+- **Malta**: a dotação do Orçamento à autoridade inteira é €1,1M em 2026, com 19 a 25 associações (19 licenciadas em Abril de 2025, 22 em Fevereiro de 2026, 25 em Novembro de 2026) [imprensa]. A ARUC recebeu ainda €345 mil dos clubes em 2024, e a receita total foi €1,56M em 2024, com 8 clubes a abrir durante o ano, e €1,50M em 2023, sem nenhum clube [imprensa]. A receita não é despesa, e a ARUC faz mais do que regular clubes (educação, redução de danos e investigação, por exemplo), mas isto põe Malta no ponto alto desta nota e confirma que a parte fixa é grande. Escalar só a dotação a 37 clubes dá €1,6-2,1M, conforme o número de clubes de Malta (25 a 19); com as taxas dos clubes, que em 2024 foram ~€43 mil por clube (345 mil / 8), o total de 2026 é maior e não se conhece.
 - **Baviera**: €1,2M/ano de funcionamento [imprensa], para uma unidade que no «Endausbau» terá 20 postos (comunicado). Se todos estiverem cheios, ~€60 mil por posto, o centro desta nota.
 - **Trabalho por clube.** São as ~12 horas por ano do governo alemão, mais as inspecções-surpresa do Anexo A (10% dos clubes por trimestre, ou seja, 0,4 por clube × 207 min) e as auditorias trimestrais de preços (4 × 60 min, **pressuposto**): ~17 horas (707 + 83 + 240 min). Para 46 clubes, isto dá menos de uma pessoa. Mesmo a quadruplicar, cabe nesta equipa.
 
@@ -96,7 +96,7 @@ O script está no fim. Cada linha tem três pontos: baixo, central e alto.
 | Taxas de licença (Anexo A, €2-3 mil por clube) | 0,04-0,05 | 0,06-0,08 | 0,07-0,11 |
 | Taxa por clube que cobriria o custo central | €65 mil | €42 mil | €32 mil |
 
-A última linha mostra porque é que as taxas não recuperam o custo: um clube médio custa ~€280-410 mil por ano (Anexo A).
+A última linha mostra porque é que as taxas não recuperam o custo com €2-3 mil por clube (Anexo A, pressuposto): um clube médio custa ~€280-410 mil por ano (Anexo A). Malta cobrou ~€43 mil por clube em 2024, dentro dos €32-65 mil desta linha; se Portugal cobrasse isso, o balanço melhoraria.
 
 ### Balanço operacional (M€/ano)
 
