@@ -23,7 +23,7 @@ Portugal encontra-se numa posição paradoxal: é um dos maiores exportadores mu
 Este documento propõe uma abordagem clara e faseada para a regulação da cannabis em Portugal. A proposta organiza-se em dois eixos ortogonais:
 
 > **Três PILARES** (o que propomos): Medicinal, Recreativo, Cânhamo Industrial
-> **Três FASES** (quando e em que ordem): Imediata → Após resultados → Horizonte condicional
+> **Três FASES** (quando e em que ordem): Imediata → Após a aprovação da Fase 1 → Horizonte condicional
 
 Os pilares descrevem a substância de cada proposta. As fases descrevem a sequência de implementação. Um pilar pode abranger múltiplas fases (ex: o Medicinal começa na Fase 1 e continua a evoluir). Uma fase contém elementos de múltiplos pilares.
 
@@ -86,7 +86,7 @@ Evidência internacional sobre impacto:
 
 ## Porquê esta abordagem? {#porquê-esta-abordagem}
 
-**1. Separar o QUE do QUANDO:** Os três pilares (Medicinal, Recreativo, Cânhamo) descrevem propostas distintas que podem ser avaliadas independentemente. As três fases organizam a implementação de forma pragmática — cada fase abre a seguinte; só a avaliação 2029-2032 (Fase 2) condiciona a Fase 3, e os ganhos são permanentes.
+**1. Separar o QUE do QUANDO:** Os três pilares (Medicinal, Recreativo, Cânhamo) descrevem propostas distintas que podem ser avaliadas independentemente. As três fases organizam a implementação de forma pragmática — cada fase abre a seguinte; a Fase 3 depende da avaliação 2029-2032 (Fase 2), da coordenação europeia e de nova votação parlamentar, e os ganhos são permanentes.
 
 **2. Começar pelo menos controverso, construir credibilidade:** O cânhamo industrial não gera controvérsia ideológica — é agricultura. A revisão medicinal tem precedente de votação alargada (2018), sobre a lei e não sobre a comparticipação. A Fase 1 demonstra resultados concretos e constrói a confiança institucional necessária para a Fase 2.
 
@@ -94,9 +94,9 @@ Evidência internacional sobre impacto:
 
 **4. Horizonte condicional, não promessa:** A Fase 3 (venda comercial) é deliberadamente apresentada como horizonte. Depende de factores externos (dados, coordenação UE) e pode nunca acontecer. Não se promete o que não se controla.
 
-**5. Aproveitar momentum:** O framework legal alemão de clubes sociais (2024) oferece modelo recente de regulação sem comercialização [@bundesgesundheit2024cannabis], embora o governo alemão, no segundo relatório intercalar (Abril de 2026), tenha dito que a legalização parcial «war ein Fehler» [@bmg2026evaluation; @zdf2026zwischenbericht]. Evidência de Colorado (10 anos), Canadá (primeiro ano pós-legalização) e estados dos EUA (YRBS 2011-2021, onde se observaram descidas modestas ou nenhuma alteração líquida) mostra que **não se registou nos EUA o aumento de consumo juvenil que opositores previam** [@statcan2019youth; @cdphe2024; @coley2024]; os dados canadianos mais recentes (16-19 anos) estão, contudo, acima do nível de 2018 [@healthcanada2024]. A evidência é, no conjunto, mista. Os declínios observados reflectem também tendências nacionais pré-existentes (ver secção [*Impacto no consumo juvenil*](#3.5-impacto-no-consumo-juvenil)), pelo que não se pode atribuir causalidade exclusiva à regulação.
+**5. Aproveitar momentum:** O framework legal alemão de clubes sociais (2024) oferece modelo recente de regulação sem comercialização [@bundesgesundheit2024cannabis], embora a ministra da Saúde alemã, no comunicado do segundo relatório intercalar (Abril de 2026), tenha dito que a legalização parcial «war ein Fehler» [@bmg2026evaluation; @zdf2026zwischenbericht]. Evidência de Colorado (10 anos), Canadá (primeiro ano pós-legalização) e estados dos EUA (YRBS 2011-2021, onde se observaram descidas modestas ou nenhuma alteração líquida) mostra que **não se registou nos EUA o aumento de consumo juvenil que opositores previam** [@statcan2019youth; @cdphe2024; @coley2024]; os dados canadianos mais recentes (16-19 anos) estão, contudo, acima do nível de 2018 [@healthcanada2024]. A evidência é, no conjunto, mista. Os declínios observados reflectem também tendências nacionais pré-existentes (ver secção [*Impacto no consumo juvenil*](#3.5-impacto-no-consumo-juvenil)), pelo que não se pode atribuir causalidade exclusiva à regulação.
 
-**Os objectivos são complementares, não conflituantes** — mas a sequência estratégica (consenso primeiro, controverso depois, comercial só se dados positivos) maximiza probabilidade de sucesso político.
+**Os objectivos são complementares, não conflituantes** — mas a sequência estratégica (menos controverso primeiro, mais controverso depois, comercial só se dados positivos) maximiza probabilidade de sucesso político.
 
 ## Cronograma proposto {#cronograma-proposto}
 
@@ -115,10 +115,10 @@ Marcos principais (calendário detalhado, cenários e contingências no capítul
 
 ## Pressupostos, limites e condições {#honestidade-com-eleitores-e-decisores-políticos}
 
-**A proposta segue uma lógica de progressão — cada fase abre a seguinte; só a avaliação 2029-2032 (Fase 2) condiciona a Fase 3:**
+**A proposta segue uma lógica de progressão — cada fase abre a seguinte; a Fase 3 depende da avaliação 2029-2032 (Fase 2), da coordenação europeia e de nova votação parlamentar:**
 
 * **Fase 1 (cânhamo + medicinal) tem precedente de votação alargada e avança já** — precedente de 2018; posições actuais por documentar (anexo E)
-* **Fase 2 (clubes + autocultivo) é viável após Fase 1 construir credibilidade** — o modelo alemão está em vigor desde 2024 sem objecção formal da Comissão Europeia (ver capítulo 10); a sua eficácia está em avaliação, e o governo alemão actual classificou a lei como erro em Abril de 2026 [@bmg2026evaluation]
+* **Fase 2 (clubes + autocultivo) é viável após Fase 1 construir credibilidade** — o modelo alemão está em vigor desde 2024 sem objecção formal da Comissão Europeia (ver capítulo 10); a sua eficácia está em avaliação, e a ministra da Saúde alemã classificou a lei como erro (e o ministro do Interior como «Rohrkrepierer») em Abril de 2026 [@bmg2026evaluation]
 * **Fase 3 (venda comercial) pode nunca acontecer** — depende de factores fora de controlo Portugal (coordenação UE, dados dos clubes)
 
 **Benefício Fase 2 standalone:** Captura estimada de 5-18% do mercado ilegal conforme cenário (pressuposto dos autores, sujeito a validação — ver análise do gap de mercado no capítulo 08; o cenário central usa a proporção de autocultivadores registada no Uruguai), fim da criminalização do autocultivo (o consumo já é contra-ordenação desde a Lei 55/2023; 6 condenados por cultivo para consumo em 2025), produto testado — **mesmo sem venda comercial (Fase 3)**, os objectivos de harm reduction da Fase 2 não dependem dela. Em termos financeiros, a Fase 2 não se autofinancia: com os pressupostos do capítulo 08, as poupanças de enforcement (€0,7-2,4M/ano) e o IVA das entregas (€0,5-1,9M/ano) ficam muito abaixo dos custos regulatórios assumidos (€15-20M/ano, sem fonte, por verificar), num custo líquido operacional de €13,8-15,7M/ano, sem recuperação do investimento inicial assumido (€20-30M, pressuposto por verificar) em 10 anos
