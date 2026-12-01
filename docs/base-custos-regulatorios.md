@@ -62,7 +62,7 @@ O script está no fim. Cada linha tem três pontos: baixo, central e alto.
 
 Âncoras:
 - **Baden-Württemberg** previu 7 postos só para licenciar e fiscalizar [P]. O regime português pede mais. O caso do Infarmed mostra o que acontece quando a equipa fica curta.
-- **Malta**: a dotação do Orçamento à autoridade inteira é €1,1M em 2026, com 19 a 25 associações (19 licenciadas em Abril de 2025, 22 em Fevereiro de 2026, 25 em Novembro de 2026) [imprensa]. A ARUC recebeu ainda €345 mil das associações em 2024, quando 8 estavam a operar no fim do ano (~€43 mil por associação; o artigo não diz que taxas são), e a receita total foi €1,56M em 2024 e €1,50M em 2023, sem nenhum clube [imprensa]. A receita não é despesa, e a ARUC faz mais do que regular clubes (educação, redução de danos e investigação, por exemplo), mas isto põe Malta no ponto alto desta nota e confirma que a parte fixa é grande. Escalar só a dotação a 37 clubes dá €1,6-2,1M, conforme o número de clubes de Malta (25 a 19); com as taxas dos clubes, que em 2024 foram ~€43 mil por clube (345 mil / 8), o total de 2026 é maior e não se conhece.
+- **Malta**: a dotação do Orçamento à autoridade inteira é €1,1M em 2026, com 19 a 25 associações (19 licenciadas em Abril de 2025, 22 em Fevereiro de 2026, 25 em Novembro de 2026) [imprensa]. A ARUC recebeu ainda €345 mil das associações em 2024, quando 8 estavam a operar no fim do ano (~€43 mil por associação; o artigo não diz que taxas são), e a receita total foi €1,56M em 2024 e €1,50M em 2023, sem nenhum clube [imprensa]. A receita não é despesa, e a ARUC faz mais do que regular clubes (educação, redução de danos e investigação, por exemplo), mas isto põe Malta no ponto alto desta nota e confirma que a parte fixa é grande. Escalar só a dotação a 37 clubes dá €1,6-2,1M, conforme o número de clubes de Malta (25 a 19); com o que a ARUC recebeu das associações, ~€43 mil por associação em 2024 (345 mil / 8), o total de 2026 é maior e não se conhece.
 - **Baviera**: €1,2M/ano de funcionamento [imprensa], para uma unidade que no «Endausbau» terá 20 postos (comunicado). Se todos estiverem cheios, ~€60 mil por posto, o centro desta nota.
 - **Trabalho por clube.** São as ~12 horas por ano do governo alemão, mais as inspecções-surpresa do Anexo A (10% dos clubes por trimestre, ou seja, 0,4 por clube × 207 min) e as auditorias trimestrais de preços (4 × 60 min, **pressuposto**): ~17 horas (707 + 83 + 240 min). Para 46 clubes, isto dá menos de uma pessoa. Mesmo a quadruplicar, cabe nesta equipa.
 
@@ -115,7 +115,7 @@ As poupanças de enforcement e o IVA das entregas são os do capítulo 8 (€0,7
 
 ### 10 anos (2029-2038, mais a preparação de 2028)
 
-Captura plena (cada cenário com a sua captura desde 2031): balanço operacional × 8 − arranque − subsídio de arranque do cenário. Captura gradual (pressuposto: a poupança, o IVA e as taxas sobem em linha recta de 1/8 do valor do cenário em 2031 até ao valor inteiro em 2038, em média 36/64 = 0,5625; os custos regulatórios contam inteiros): 8 × (0,5625 × (poupança + IVA + taxas) − custos) − arranque − subsídio. O capítulo 8 diz que a captura sobe devagar (análise do gap de mercado), e por isso a leitura gradual vem primeiro.
+Captura plena (cada cenário com a sua captura desde 2031): balanço operacional × 8 − arranque − subsídio de arranque do cenário. Captura gradual (pressuposto: a poupança e o IVA sobem em linha recta de 1/8 do valor do cenário em 2031 até ao valor inteiro em 2038, em média 36/64 = 0,5625; os custos regulatórios e as taxas de licença, anuais e por clube, contam inteiros): 8 × (0,5625 × (poupança + IVA) + taxas − custos) − arranque − subsídio. A rampa é um pressuposto prudente: é mais lenta do que as tabelas dos anos 3-10 do capítulo 8 e, no pessimista, do que a análise do gap de mercado (~5% em 5 anos); só o optimista (~18% em 10 anos) coincide com ela. As duas leituras são os extremos e o resultado provável fica entre elas; a gradual vem primeiro por prudência.
 
 | | Pessimista | Realista | Optimista |
 | :---- | :---- | :---- | :---- |
@@ -126,7 +126,7 @@ Captura plena (cada cenário com a sua captura desde 2031): balanço operacional
 | **Só em caixa, captura plena** (arranque e subsídio centrais) | **−10** | **−6** | **0** |
 | Pior caso (custos altos, IVA zero, sem poupança, taxas baixas; arranque e subsídio centrais a altos) | −20 a −23 | −21 a −24 | −21 a −25 |
 
-Sem a dotação de prevenção. O pior caso não tem poupança nem IVA, e a subida gradual só lhe mexe nas taxas (€0,13-0,26M em 10 anos): arredondado, fica igual.
+Sem a dotação de prevenção. O pior caso não tem poupança nem IVA, e as taxas contam inteiras nas duas leituras: a rampa não lhe mexe.
 
 ## O que muda nos capítulos
 
@@ -179,7 +179,7 @@ arranque=[2*custo(46,k)+reg_build[k]+pre[k] for k in range(3)]  # 1,97 / 3,66 / 
 # subsidio(n) = n*0.075 (central; 0.05 a 0.10 por clube)
 # balanço = poupança + IVA + taxas - custo(n,1); caixa = IVA + taxas - custo(n,1)
 # 10 anos (captura plena) = 8*balanço - arranque[1] - subsidio(n)
-# captura gradual: f = sum(range(1,9))/8/8 = 0,5625 (1/8 em 2031 ... 8/8 em 2038)
-# 10 anos (gradual) = 8*(f*(poupança+IVA+taxas) - custo(n,1)) - arranque[1] - subsidio(n)
-#   -> -8,7 / -4,0 / +3,9 com as poupanças; -11,9 / -9,8 / -6,9 só em caixa (-9 / -4 / +4 e -12 / -10 / -7)
+# captura gradual: f = sum(range(1,9))/8/8 = 0,5625 (1/8 em 2031 ... 8/8 em 2038); taxas e custos inteiros
+# 10 anos (gradual) = 8*(f*(poupança+IVA) + taxas - custo(n,1)) - arranque[1] - subsidio(n)
+#   -> -8,5 / -3,7 / +4,3 com as poupanças; -11,7 / -9,6 / -6,5 só em caixa (-9 / -4 / +4 e -12 / -10 / -7)
 ```

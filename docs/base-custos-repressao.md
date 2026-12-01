@@ -107,7 +107,7 @@ Os números derivados recalculam-se com a aritmética do capítulo:
 
 As linhas de balanço desta tabela usam os custos regulatórios antigos (€15 / 17 / 20M) e ficam só como registo da sensibilidade à base; não foram recalculadas com os custos de baixo para cima de `docs/base-custos-regulatorios.md`; com eles, o capítulo 8 dá os balanços da base c alta e baixa na sensibilidade à base de custos (01-12-2026). Com os custos antigos, a ordem dos cenários invertia-se (o «optimista» era o mais caro); com os novos, quase fixos, o optimista tem o melhor balanço.
 
-A tabela não conta o IVA das entregas, que o capítulo 8 passou a incluir no balanço a 01-12-2026 (€0,5 / 1,1 / 1,9M/ano). Com ele, a base c central e os custos regulatórios de baixo para cima (€0,7-1,9M/ano, central ~€1,2M; ver `docs/base-custos-regulatorios.md`), o balanço operacional é de +€0,1 / +€1,3 / +€3,2M/ano (só em caixa: −€0,6 / 0,0 / +€0,8M) e, a 10 anos, de −€9 / −€4 / +€4M com captura gradual e −€4 / +€5 / +€19M com captura plena (só em caixa: −€12 / −€10 / −€7M e −€10 / −€6 / 0M), já com o arranque e o subsídio de arranque e sem a dotação de prevenção. O resultado depende da equipa fixa de regulação, em parte pressuposto. O ponto de equilíbrio em captura saiu da tabela e do capítulo: dependia por inteiro dos custos antigos.
+A tabela não conta o IVA das entregas, que o capítulo 8 passou a incluir no balanço a 01-12-2026 (€0,5 / 1,1 / 1,9M/ano). Com ele, a base c central e os custos regulatórios de baixo para cima (€0,7-1,9M/ano, central ~€1,2M; ver `docs/base-custos-regulatorios.md`), o balanço operacional é de +€0,1 / +€1,3 / +€3,2M/ano (só em caixa: −€0,6 / 0,0 / +€0,8M) e, a 10 anos, de −€9 / −€4 / +€4M com captura gradual e −€4 / +€5 / +€19M com captura plena (só em caixa: −€12 / −€10 / −€7M e −€10 / −€6 / 0M), já com o arranque e o subsídio de arranque e sem a dotação de prevenção. Em caixa, o resultado depende da equipa fixa de regulação, em parte pressuposto; com as poupanças, depende sobretudo da base c. O ponto de equilíbrio em captura saiu da tabela e do capítulo: dependia por inteiro dos custos antigos.
 
 ### Locais a alterar
 
@@ -148,7 +148,7 @@ Números de linha em `origin/main` a 30-11-2026.
 - `docs/registo-afirmacoes.md`, linha 20: o estado e o texto. A frase «a DGRSP ainda não respondeu» perde peso, porque os dados publicados chegam. Também as linhas 23, 25 e 26.
 - `assets/diagrams/balanco-fiscal.mmd`, linha 4: €3,2-15,5M; −€4,5 a −€11,8M. O PNG tem de ser regenerado.
 
-A conclusão do capítulo não muda de sentido: o modelo de clubes é um custo de política de saúde pública. Com os custos regulatórios de baixo para cima (`docs/base-custos-regulatorios.md`), é um custo pequeno: balanço operacional de +€0,1 a +€3,2M/ano na base c central (só em caixa, de −€0,6 a +€0,8M/ano), sem a dotação de prevenção, e depende da equipa fixa de regulação, em parte pressuposto.
+A conclusão do capítulo não muda de sentido: o modelo de clubes é uma política de saúde pública. Com os custos regulatórios de baixo para cima (`docs/base-custos-regulatorios.md`), fica perto do equilíbrio orçamental: balanço operacional de +€0,1 a +€3,2M/ano na base c central (só em caixa, de −€0,6 a +€0,8M/ano), sem a dotação de prevenção, e depende, em caixa, da equipa fixa de regulação, em parte pressuposto, e, com as poupanças, da base c.
 
 ## Lacunas
 
