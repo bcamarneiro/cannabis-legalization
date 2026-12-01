@@ -156,7 +156,7 @@ Proposta indicativa de quatro regiões; o número final (3-5 regiões, como nos 
 
 A França é o **maior produtor europeu** de cânhamo, representando mais de **60% da produção da UE** [@ec2024]:
 
-* **24.600 hectares** cultivados por **1.850 produtores** em 2024, segundo a interprofissão [@interchanvre2024]; um testemunho de produtor publicado pela mesma interprofissão indica **7–8 t/ha de palha seca** (9–10 t/ha de palha enriada) e cerca de 1.100 kg/ha de semente [@interchanvre2024culture]. Não se encontrou fonte estável para a tonelagem nacional de fibra; o rendimento de **~1,2 t de fibra/ha** usado nas projecções deste capítulo é um pressuposto conservador dos autores
+* **22.600 hectares** cultivados por **1.550 produtores** em 2024, segundo a FranceAgriMer [@franceagrimer2026chanvre], que cita a InterChanvre como fonte; para o mesmo ano, 2024, a própria InterChanvre dá no seu sítio 24.600 ha e 1.850 produtores [@interchanvre2024], sem que a diferença venha explicada; as contas abaixo usam a área da FranceAgriMer, a menor, que é a que dá o rendimento por hectare mais alto; um testemunho de produtor publicado pela InterChanvre, a interprofissão do sector, indica **7–8 t/ha de palha seca** (9–10 t/ha de palha enriada) e cerca de 1.100 kg/ha de semente [@interchanvre2024culture]. A ficha da FranceAgriMer dá 140.000 t de palha desfibrada em 2024 (cerca de 6,2 t/ha) e, na primeira transformação, 28 % de fibra, isto é, cerca de 39.000 t, ou ~1,7 t de fibra/ha [@franceagrimer2026chanvre]; o rendimento de **~1,2 t de fibra/ha** usado nas projecções deste capítulo é um pressuposto dos autores, cerca de 30 % abaixo do realizado em França, por prudência (equivale a 15–20 % de fibra sobre a palha da tabela do cenário conservador, contra 25–28 % em França: perdas de arranque da fileira e curva de aprendizagem)
 * Foco principal em fibra para isolamento térmico, papel de cigarro e compósitos automóveis
 * A *InterChanvre* (interprofissão do cânhamo) coordena a cadeia de valor desde 2003 [@interchanvre2024]
 
@@ -183,12 +183,12 @@ Itália ilustra o potencial de recuperação de uma indústria histórica:
 | Indicador | Ano 1 | Ano 3 | Ano 5 | Pressuposto |
 |-----------|-------|-------|-------|-------------|
 | Hectares cultivados | 1.000 | 3.000 | 5.000 | Programa piloto e expansão (secção anterior) |
-| Palha produzida (t) | 7.000–8.000 | 21.000–24.000 | 35.000–40.000 | 7–8 t/ha de palha seca, testemunho de produtor publicado pela InterChanvre [@interchanvre2024culture] |
-| Fibra após transformação industrial (t) | ~1.200 | ~3.600 | ~6.000 | ~1,2 t de fibra/ha, pressuposto conservador dos autores, sem fonte estável |
+| Palha produzida (t) | 6.000–8.000 | 18.000–24.000 | 30.000–40.000 | 6–8 t/ha de palha, a gama da FranceAgriMer (a média realizada em França em 2024 foi ~6,2 t/ha; o topo da gama fica acima dela e não entra nas contas seguintes) [@franceagrimer2026chanvre] |
+| Fibra após transformação industrial (t) | ~1.200 | ~3.600 | ~6.000 | ~1,2 t de fibra/ha, pressuposto dos autores, cerca de 30 % abaixo do realizado em França por prudência; sobre a palha da linha anterior equivale a 15–20 % de fibra, contra os 25–28 % franceses, o que cobre perdas de arranque da fileira e uma curva de aprendizagem: a FranceAgriMer dá 28 % de fibra sobre 140.000 t de palha em 22.600 ha, isto é, ~1,7 t/ha já à saída da primeira transformação [@franceagrimer2026chanvre] |
 | Receita bruta ao agricultor (M€) | 0,6–1,2 | 1,8–3,6 | 3–6 | €600–1.200/ha (valor da linha «Fibra» da tabela acima, usado como aproximação da receita da palha; exclui a semente; pressuposto dos autores) |
 | Empregos directos | 50–100 | 150–300 | 250–500 | 1 emprego por 10–20 ha, pressuposto dos autores |
 
-*Nota: cenário ilustrativo dos autores, não uma previsão. Não inclui a semente, o CBD nem o valor acrescentado na transformação, que dependem de fileira industrial ainda inexistente em Portugal; o rendimento de fibra é o parâmetro menos seguro. Todos os parâmetros devem ser substituídos pelos dados dos ensaios piloto.*
+*Nota: cenário ilustrativo dos autores, não uma previsão. Não inclui a semente, o CBD nem o valor acrescentado na transformação, que dependem de fileira industrial ainda inexistente em Portugal; o rendimento de fibra é o parâmetro menos seguro (a FranceAgriMer implica ~1,7 t/ha à saída da primeira transformação; o valor usado fica cerca de 30 % abaixo, por prudência). Todos os parâmetros devem ser substituídos pelos dados dos ensaios piloto.*
 
 ### Subsídios PAC Disponíveis {#subsídios-pac-disponíveis}
 
