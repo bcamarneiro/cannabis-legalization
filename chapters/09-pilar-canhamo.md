@@ -59,7 +59,7 @@ Atualmente, o cultivo de cânhamo em Portugal exige:
 * Autorização da DGAV (Direcção-Geral de Alimentação e Veterinária), ao abrigo da Portaria n.º 83/2021, de 15 de Abril, alterada pelas Portarias n.º 14/2022 e n.º 64/2023 [@dgav2024canhamo]
 * Uso exclusivo de sementes certificadas de variedades aprovadas pela UE
 * Inspeções regulares ao longo do ciclo de cultivo
-* Declaração de cultivo junto do IFAP (Instituto de Financiamento da Agricultura e Pescas)
+* Pedido à DGAV instruído com a caracterização da exploração e as parcelas do iSIP/IFAP (Instituto de Financiamento da Agricultura e Pescas); controlo pelo IFAP, com a PJ, a GNR e a PSP (DGAV, 2022)
 
 ### Alterações Regulatórias Propostas {#alterações-regulatórias-propostas}
 
@@ -83,8 +83,8 @@ Atualmente, o cultivo de cânhamo em Portugal exige:
 
 O cânhamo sequestra carbono durante o cultivo, mas não mais do que o eucalipto por hectare e por ano:
 
-* **9 a 15 toneladas de CO₂/hectare** por ciclo de cultivo (período não especificado), segundo a Comissão Europeia [@ec2024]
-* Estimativa de Darshil Shah (Universidade de Cambridge), em entrevista: **8–15 t CO₂/ha** de cultivo; é uma estimativa do investigador, não um artigo revisto por pares, e não especifica a região [@dezeen2021hemp]
+* **9 a 15 toneladas de CO₂/hectare** por ciclo de cultivo (a Comissão refere cerca de cinco meses de crescimento), segundo a Comissão Europeia [@ec2024]
+* Estimativa de Darshil Shah (Universidade de Cambridge), em entrevista: **8–15 t CO₂/ha** de cultivo; é uma estimativa do investigador, não um artigo revisto por pares, e não especifica a região; a mesma entrevista afirma que o cânhamo é mais eficaz do que as florestas em geral (2–6 t CO₂/ha) [@dezeen2021hemp]
 * Não existe medição específica para Portugal
 * O *hempcrete* é classificado como **material carbono-negativo** (absorção de CO₂ no cultivo e na carbonatação da cal), embora não seja estrutural [@anthropocene2022]
 
@@ -168,7 +168,7 @@ Itália ilustra o potencial de recuperação de uma indústria histórica:
 * A área cultivada passou de **400 hectares em 2013** para **4.000 hectares em 2018** — crescimento de 10× em cinco anos [@enecta2024; @usdaitaly2020]
 * A Lei 242/2016, em vigor desde Janeiro de 2017, relançou o sector: mais de **800 explorações** agrícolas em 2018, como alternativa ao trigo duro [@usdaitaly2020]
 * O rendimento líquido estimado pela indústria (~€600/ha) é **cerca do dobro** do trigo duro (~€300/ha) [@usdaitaly2020]
-* Parte da expansão veio das cerca de 1.300 lojas de «cannabis light» (flor com THC até 0,6%) [@usdaitaly2020]; os dados acima são de 2018 e não reflectem desenvolvimentos posteriores
+* Em paralelo à expansão surgiram cerca de 1.300 lojas de «cannabis light» (flor com THC até 0,6%) e cerca de 80% da produção vai para a indústria alimentar [@usdaitaly2020]; os dados acima são de 2018. Em 2025 o Governo italiano proibiu a flor de cânhamo (DL 48/2025, convertido na Lei 80/2025, art. 18), norma contestada nos tribunais; o Tribunal de Brindisi levantou a questão da sua constitucionalidade (ordinanza n.º 26/2026) [@corte2026ord26]
 * Aplicações: materiais de construção, têxteis de moda, alimentação biológica
 
 ### Alemanha — Segundo Produtor Europeu {#alemanha-segundo-produtor-europeu}
@@ -187,7 +187,7 @@ Itália ilustra o potencial de recuperação de uma indústria histórica:
 | Palha produzida (t) | 6.000–8.000 | 18.000–24.000 | 30.000–40.000 | 6–8 t/ha de palha, a gama da FranceAgriMer (a média realizada em França em 2024 foi ~6,2 t/ha; o topo da gama fica acima dela e não entra nas contas seguintes) [@franceagrimer2026chanvre] |
 | Fibra após transformação industrial (t) | ~1.200 | ~3.600 | ~6.000 | ~1,2 t de fibra/ha, pressuposto dos autores, cerca de 30 % abaixo do realizado em França por prudência; sobre a palha da linha anterior equivale a 15–20 % de fibra, contra os 25–28 % franceses, o que cobre perdas de arranque da fileira e uma curva de aprendizagem: a FranceAgriMer dá 28 % de fibra sobre 140.000 t de palha em 22.600 ha, isto é, ~1,7 t/ha já à saída da primeira transformação [@franceagrimer2026chanvre] |
 | Receita bruta ao agricultor (M€) | 0,6–1,2 | 1,8–3,6 | 3–6 | €600–1.200/ha (valor da linha «Fibra» da tabela acima, usado como aproximação da receita da palha; exclui a semente; pressuposto dos autores) |
-| Empregos directos | 50–100 | 150–300 | 250–500 | 1 emprego por 10–20 ha, pressuposto dos autores; é quase uma exploração por emprego (a média francesa é 14,6 ha por produtor: 22.600 ha / 1.550), pelo que a linha não mede empregos a tempo inteiro, que dependem da transformação |
+| Postos de trabalho (proxy: 1 por 10–20 ha; não são empregos a tempo inteiro) | 50–100 | 150–300 | 250–500 | 1 emprego por 10–20 ha, pressuposto dos autores; é quase uma exploração por emprego (a média francesa é 14,6 ha por produtor: 22.600 ha / 1.550), pelo que a linha não mede empregos a tempo inteiro, que dependem da transformação |
 
 *Nota: cenário ilustrativo dos autores, não uma previsão. Não inclui a semente, o CBD nem o valor acrescentado na transformação, que dependem de fileira industrial ainda inexistente em Portugal; o rendimento de fibra é o parâmetro menos seguro (a FranceAgriMer implica ~1,7 t/ha à saída da primeira transformação; o valor usado fica cerca de 30 % abaixo, por prudência). Todos os parâmetros devem ser substituídos pelos dados dos ensaios piloto.*
 
@@ -204,13 +204,13 @@ Os agricultores de cânhamo em Portugal podem aceder a:
 
 Com 5.000 hectares em produção:
 
-* Sequestro estimado no cultivo: **45.000–75.000 toneladas CO₂/ano** (5.000 ha × 9–15 t CO₂/ha, valor da Comissão Europeia [@ec2024]); parte deste carbono regressa à atmosfera se a biomassa for queimada ou se decompuser
+* Sequestro estimado no cultivo: **45.000–75.000 toneladas CO₂ por campanha** (5.000 ha × 9–15 t CO₂/ha, valor da Comissão Europeia [@ec2024]); parte deste carbono regressa à atmosfera se a biomassa for queimada ou se decompuser
 * Se utilizado em *hempcrete*: sequestro adicional de longo prazo nos edifícios
 * Contribuição para as metas do PNEC (Plano Nacional Energia e Clima) 2030
 
 ## Proposta Legislativa Resumida {#proposta-legislativa-resumida}
 
-1. **Simplificação regulatória** para cânhamo com THC<0,3% — regime de licenciamento simplificado (Tipo A: licença automática, com resposta em 30 dias, sujeita a inspecção aleatória)
+1. **Simplificação regulatória** para cânhamo com THC<0,3% — regime de licenciamento simplificado (Tipo A: licença automática se o pedido estiver completo e sem decisão em 30 dias, sujeita a inspecção aleatória)
 2. **Programa piloto** em 3-5 regiões (proposta indicativa: as quatro da tabela acima) com 1.000 ha iniciais
 3. **Parcerias universidades-empresas** para I&D e certificação de variedades adaptadas ao clima português
 4. **Incentivos PAC e FEADER** para conversão de culturas e investimento em transformação

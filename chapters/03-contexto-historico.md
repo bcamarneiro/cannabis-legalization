@@ -73,7 +73,7 @@ Em **2000-2001**, Portugal **descriminalizou** (não legalizou) o consumo e a po
 
 **Resultado:** a lei entrou em vigor em **Julho de 2001** [@parlamento2000lei30]. Vinte e cinco anos depois (2026), o modelo português é **internacionalmente reconhecido**, com contradições e limites apontados na literatura [@springer2021pt; @transform2016pt]:
 
-* O consumo **não disparou** como a oposição previu: a prevalência de cannabis ao longo da vida (15-64 anos) subiu 61% (de 7,6% em 2001 para 12,2% em 2022) [@balsa2023inpgnota] (10,5% na faixa 15-74 anos usada no capítulo anterior); o consumo recente mantém-se abaixo da média europeia (ver capítulo [*O panorama português em números*](#o-panorama-português-em-números))
+* A prevalência de cannabis ao longo da vida (15-64 anos) subiu 61% (de 7,6% em 2001 para 12,2% em 2022, com 11,7% já em 2007 e 9,4% em 2012) [@balsa2023inpgnota] (10,5% na faixa 15-74 anos usada no capítulo anterior); o consumo recente mantém-se abaixo da média europeia (ver capítulo [*O panorama português em números*](#o-panorama-português-em-números))
 * Mortes relacionadas com drogas: 6 por milhão (15-64 anos, 2019) contra 23,7 na UE [@transform2016pt]
 * VIH associado a consumo injectado: de 1.287 novos diagnósticos em 2001 para 16 em 2019 [@transform2016pt]
 

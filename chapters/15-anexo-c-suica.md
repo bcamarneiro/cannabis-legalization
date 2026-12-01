@@ -116,7 +116,7 @@ Os relatórios comparativos do BAG (Dezembro de 2024 e Janeiro de 2026) registam
 
 ### Transição Pilotos → Legalização Nacional {#transição-pilotos-legalização-nacional}
 
-Em **29 de Agosto de 2025** (data do comunicado), a Comissão de Segurança Social e Saúde do Conselho Nacional (SGK-N) — não o governo — pôs em consulta pública sobre o anteprojecto da **Lei Federal sobre Produtos de Cannabis** (Cannabisproduktegesetz, CanPG), até **1 de Dezembro de 2025** [@parlament2025canpg]. O anteprojecto, aprovado pela comissão em meados de Fevereiro de 2025, concretiza a iniciativa parlamentar Siegenthaler 20.473 ("Regulação do mercado de cannabis para melhor protecção dos jovens e dos consumidores"), apresentada em 2020 — ou seja, o processo legislativo é anterior aos pilotos e decorreu em paralelo com eles. Os resultados da consulta foram divididos: a maioria dos cantões rejeitou o anteprojecto na forma proposta, enquanto cidades e organizações de prevenção o apoiaram. Na sessão de 6 a 8 de Maio de 2026 (comunicado de 8 de Maio) a comissão decidiu prosseguir os trabalhos e devolver o texto à subcomissão para revisão (protecção de menores, custos de execução para os cantões, venda online) [@parlament2026canpg].
+Em **29 de Agosto de 2025** (data do comunicado), a Comissão de Segurança Social e Saúde do Conselho Nacional (SGK-N) — não o governo — pôs em consulta pública o anteprojecto da **Lei Federal sobre Produtos de Cannabis** (Cannabisproduktegesetz, CanPG), até **1 de Dezembro de 2025** [@parlament2025canpg]. O anteprojecto, aprovado pela comissão em meados de Fevereiro de 2025, concretiza a iniciativa parlamentar Siegenthaler 20.473 ("Regulação do mercado de cannabis para melhor protecção dos jovens e dos consumidores"), apresentada em 2020 — ou seja, o processo legislativo é anterior aos pilotos e decorreu em paralelo com eles. Os resultados da consulta foram divididos: a maioria dos cantões rejeitou o anteprojecto na forma proposta, enquanto cidades e organizações de prevenção o apoiaram. Na sessão de 6 a 8 de Maio de 2026 (comunicado de 8 de Maio) a comissão decidiu prosseguir os trabalhos e devolver o texto à subcomissão para revisão (protecção de menores, custos de execução para os cantões, venda online) [@parlament2026canpg].
 
 ### Proposta Legislativa Principal {#proposta-legislativa-principal}
 
@@ -136,7 +136,7 @@ O anteprojecto não fixa, no comunicado, taxas de imposto nem número de plantas
 
 | Aspecto | Suíça (2023-2025) | Portugal (Proposta 2026) |
 | :---- | :---- | :---- |
-| **Approach inicial** | Pilotos científicos autorizados pelo BAG, em 7 ensaios | Licenciamento nacional de clubes desde o início da Fase 2, com avaliação em 2029-2032 (sem pilotos recreativos; ver cap. 11) |
+| **Approach inicial** | Pilotos científicos autorizados pelo BAG, em 7 ensaios | Licenciamento nacional de clubes a partir de 2029, com avaliação em 2029-2032 (sem pilotos recreativos; ver cap. 11) |
 | **Participantes** | Residentes no cantão, consumidores prévios (~10.400 em Jun 2025) | Aberto a todos os adultos (18-20 com limite THC 10%) |
 | **Idade mínima** | 18+ (sem restrição de THC por idade) | 18+ (10% THC), 21+ (sem limite) |
 | **Modelos distribuição** | Farmácias, lojas sem fins lucrativos, lojas com fins lucrativos simulados, *social clubs* (só Zurique), DIZ | Clubes sociais não-comerciais como canal primário |

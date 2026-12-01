@@ -303,7 +303,7 @@ Nota: Rácio pessoal-membros conservador (1:66-111), garantindo atendimento pers
 #### Clube Pequeno (200 membros)
 
 * **Custos anuais:** €200.000 (estimativa dos autores; com a equipa de 4,5 FTE da tabela detalhada, o mínimo desse quadro, sem reserva, seria €255.100, ou ≈€106/mês/membro)
-* **Quota necessária:** €83/mês/membro
+* **Quota necessária:** €83/mês/membro com os €200.000 da estimativa dos autores; ≈€106/mês com o mínimo do modelo detalhado
 * **Produção anual:** 36-72 kg (180-360 g/membro/ano, i.e. 15-30 g/mês)
 * **Risco:** Vulnerável a flutuações (quebras colheita, saídas membros)
 
@@ -385,7 +385,7 @@ Para mitigar o risco de "pagar antes de ver", propõe-se modelo em 3 fases:
 | Sementes certificadas (primeiro ciclo) | €3.000-5.000 | Subsídio estatal |
 | Licenças, seguros, compliance | €8.000-12.000 | Quotas fundadores |
 | Salários 6 meses (equipa reduzida) | €40.000-50.000 | Quotas fundadores (200 × €200-250) |
-| **TOTAL PASSO 2** | **€106.000-157.000** | Subsídio (€50-100k) + Quotas (€40-60k) |
+| **TOTAL PASSO 2** | **€106.000-157.000** | Subsídio (€50-100k) + Quotas (€48-62k) |
 
 **Risco fundadores:** €200-250/pessoa **após** licença aprovada — investimento com visibilidade clara.
 
@@ -395,7 +395,7 @@ Para mitigar o risco de "pagar antes de ver", propõe-se modelo em 3 fases:
 
 | Métrica | Valor |
 | :---- | :---- |
-| Membros necessários para break-even | ≈400 (com a quota de €72/mês do clube médio acima) |
+| Membros necessários para break-even | ≈400 com a quota de €72/mês do clube médio acima; ≈290 com €100/mês |
 | Quota mensal necessária | €70-100 |
 | Tempo até break-even | 12-18 meses pós-primeira colheita |
 | Churn esperado | 15-25%/ano (necessário recrutar novos membros) |
@@ -462,13 +462,15 @@ Artigo XX — Acesso a Serviços Financeiros
    de cannabis (Anbauvereinigungen) licenciadas pelo ICAD,
    com base exclusiva na natureza da actividade.
 
-2. O licenciamento pelo ICAD constitui certificação de conformidade
-   para efeitos de prevenção de branqueamento de capitais (Lei 83/2017).
+2. O licenciamento pelo ICAD é elemento a ponderar pelas entidades
+   obrigadas na avaliação de risco prevista na Lei 83/2017.
 
-3. O Banco de Portugal emitirá circular interpretativa no prazo de
-   60 dias após publicação da presente lei, clarificando procedimentos
+3. O Governo solicitará ao Banco de Portugal circular interpretativa no
+   prazo de 60 dias após publicação da presente lei, clarificando procedimentos
    de compliance aplicáveis a associações de cultivo licenciadas.
 ```
+
+**Nota:** proposta sujeita a parecer jurídico sobre a compatibilidade do n.º 1 com o regime de diligência e recusa da Lei 83/2017.
 
 **Impacto:** reduz a principal razão invocada para a recusa bancária — o risco de conformidade anti-branqueamento — porque o licenciamento estatal explícito e a circular do Banco de Portugal clarificam o estatuto do cliente.
 
@@ -515,7 +517,7 @@ Artigo XX — Acesso a Serviços Financeiros
 | Crowdfunding (PPL) | €15.000 | 8% | Campanha comunidade |
 | **TOTAL** | **€200.000** | 100% | — |
 
-**Gap residual:** €0 (mix cobre necessidades totais)
+**Gap residual:** €0 (mix cobre necessidades totais com o capital de giro da tabela; com seis meses da equipa completa, €208.000-306.000, o mix deixa um gap de €8.000-106.000)
 
 **Cenário sem subsídio estatal (Alemanha-like):**
 

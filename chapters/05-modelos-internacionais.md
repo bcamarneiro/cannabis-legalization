@@ -69,8 +69,8 @@ Na lei alemã chamam-se *Anbauvereinigungen* (associações de cultivo) [@kcang2
 
 **Disparidades regionais:**
 
-* **Líderes:** Renânia do Norte-Vestefália (96 licenças), Baixa Saxónia (68 licenças) — juntas representavam \>45% das 343 autorizações contadas pelo MMJ Daily em 20-10-2025 (o BCAv contava 337 licenças) [@mmjdaily2025; @bcav2025]
-* **Licenciamento muito lento:** Baviera (de 44 pedidos, 8 licenças de cultivo e nenhum clube com local atribuído segundo a fonte, com restrições de zonamento severas; a 1-10-2026, segundo o BCAv: 47 pedidos, 11 licenças, 6 recusas e 25 desistências) [@businesscannabis2025b; @bcav2026]
+* **Líderes:** Renânia do Norte-Vestefália (96 licenças), Baixa Saxónia (68 licenças) — juntas representavam \>45% das 343 autorizações contadas pelo MMJ Daily em 20-10-2025 (o BCAv contava 337 licenças, 93 delas em NRW) [@mmjdaily2025; @bcav2025]
+* **Bloqueio regional:** Baviera (de 44 pedidos, 8 licenças de cultivo e nenhum clube com local atribuído segundo a fonte, com restrições de zonamento severas; a 1-10-2026, segundo o BCAv: 47 pedidos, 11 licenças, 6 recusas e 25 desistências) [@businesscannabis2025b; @bcav2026]
 
 ### Avaliação da implementação alemã (relatório intercalar, Setembro 2025) {#avaliação-da-implementação-alemã-janeiro-2026}
 **Dados de saúde pública:**
@@ -94,6 +94,7 @@ Na lei alemã chamam-se *Anbauvereinigungen* (associações de cultivo) [@kcang2
 * Sem alterações significativas na condução sob efeito auto-reportada nem no número de mortos e feridos em acidentes rodoviários [@marijuanamoment2025]
 * Consumo juvenil continuou a descer [@marijuanamoment2025]
 * A ministra da Saúde assinalou, contudo, "tendências preocupantes" e lacunas de dados em algumas áreas [@marijuanamoment2025]
+* No segundo relatório intercalar (1-4-2026), a ministra da Saúde disse que «a legalização parcial da cannabis para fins recreativos foi um erro» e o ministro do Interior chamou à lei «um fracasso completo, que põe os jovens em risco e favorece a criminalidade»; o responsável do EKOCAN descreveu uma deslocação apenas parcial do mercado negro [@bmg2026evaluation; @zdf2026zwischenbericht]
 
 ### Análise Crítica: implementação lenta dos clubes alemães — causas e mitigações para Portugal {#alemanha-taxa-operacional}
 
@@ -129,7 +130,7 @@ As medidas seguintes visam mitigar as dificuldades alemãs; a sua eficácia ter�
 
 **Cenário para Portugal — análise de sensibilidade (cenários ilustrativos):**
 
-Os parâmetros seguintes são pressupostos dos autores (os mesmos da [análise de sensibilidade](#sensitivity-roi) do capítulo 8): 46 clubes licenciados na primeira vaga e 250-450 membros por clube activo. A única referência externa é a proporção de pedidos já licenciados na Alemanha — 337 licenças em 759 pedidos (44%) cerca de 15 meses após a abertura, com 33 recusas e o resto por decidir [@bcav2025] —, que mede o ritmo do licenciamento, não clubes a operar nem a taxa de aprovação.
+Os parâmetros seguintes são pressupostos dos autores (os mesmos da [análise de sensibilidade](#sensitivity-roi) do capítulo 8): 46 clubes licenciados na primeira vaga e 250-450 membros por clube activo. A única referência externa é a proporção de pedidos já licenciados na Alemanha — 337 licenças em 759 pedidos (44%) cerca de 15 meses após a abertura, com 33 recusas, 59 desistências e as restantes sem decisão registada [@bcav2025] —, que mede o ritmo do licenciamento, não clubes a operar nem a taxa de aprovação.
 
 | Cenário | Taxa operacional (pressuposto) | Clubes activos (de 46) | Membros servidos | Captura (com autocultivo, de ~180.000 consumidores) |
 | :---- | :---- | :---- | :---- | :---- |
@@ -163,12 +164,12 @@ Os parâmetros seguintes são pressupostos dos autores (os mesmos da [análise d
 * **Receitas fiscais:** $5,4 mil milhões CAD desde Outubro de 2018 (federal: $1,2B; províncias: $4,2B) [@cbcnews2025]
 * **Consumo juvenil:** 16-19 anos (últimos 12 meses): 36% (2018), 44% (2019-2020), 37% (2021-2022), 43% (2023), 41% (2024) — série oscilante, acima do nível pré-legalização, sem relação causal estabelecida [@healthcanada2024]
 
-**Alerta:** Crise de excesso de oferta levou a múltiplas falências e processos de reestruturação desde 2023 (por exemplo, a Fire & Flower, em Junho de 2023, entre outros) [@insolvency2025].
+**Alerta:** Crise de excesso de oferta levou a múltiplas falências e processos de reestruturação desde 2023 (por exemplo, a Fire & Flower, em Junho de 2023 [@cstoredecisions2023fireflower], entre outros) [@insolvency2025].
 
 **Lição para Portugal:** Regular oferta desde o início; não permitir proliferação excessiva de licenças.
 
 ## Uruguai (2013): lições de uma década {#uruguai-2013-lições-de-uma-década}
-**Dados oficiais, segundo imprensa (inquérito e período não identificados):** idade média de primeiro uso de 18 para 20 anos [@cdays2025]. Uso problemático estável em 2,1% desde 2011\. Consumo global desceu de 14,6% (2018) para 12,3% (2024) [@cdays2025].
+**Dados oficiais (VIII Encuesta Nacional da Junta Nacional de Drogas, 2024; população de 15 a 65 anos):** a prevalência no último ano foi de 14,6% em 2018 e 12,3% em 2024, o que a própria JND descreve como estabilidade, a confirmar por novas medições; a idade média de início foi de 20,1 anos em 2018 e em 2024 (18,3 em 2011); o uso problemático (2,1% da população) não mudou desde 2011 [@jnd2025encuesta].
 
 **Problema:** A 31 de Dezembro de 2025 o IRCCA contava 113.548 registados nas três vias legais (83.567 adquirentes em farmácia, 19.589 sócios de 557 clubes e 10.392 autocultivadores); o Observatório Uruguaio de Drogas (2024), citado pelo IRCCA, estima que 46% dos consumidores actuais estão registados [@ircca2025resumen] — ou seja, mais de metade continua fora do sistema legal. Os limites de THC das variedades de farmácia subiram de 9% para 15% (2022) e 20% (2024) [@latinamerica2024]. A variedade de 20% foi criada para atrair consumidores do mercado negro [@softsecrets2025]; a leitura de que os limites iniciais afastaram consumidores e de que só depois o mercado legal ganhou competitividade é interpretação deste documento, não estabelecida pelas fontes.
 
@@ -195,7 +196,7 @@ A Tailândia ilustra os custos de liberalizar sem regulamentar e reverter depois
 
 **A expansão:** Em menos de dois anos, cerca de 20.000 dispensários e lojas de cannabis proliferaram pelo país, muitos em zonas cinzentas com controlos mínimos [@lexology2026thailand]. O sector atraiu investimento massivo de pequenos empreendedores e agricultores.
 
-**O retrocesso:** O governo seguinte inverteu o rumo. Um projecto de nova regulação ministerial (entrada em vigor não confirmada pela fonte) restringiria a venda comercial a contextos médicos — hospitais, farmácias, clínicas de medicina tradicional — eliminando o modelo de dispensário recreativo [@bangkokpost2025cannabis; @lexology2026thailand]. Das 8.636 licenças expiradas em 2025, apenas 1.339 (15,5%) foram renovadas; 7.297 lojas não renovaram a licença [@bangkokpost2025cannabis; @nationthailand2026]. De 18.433 lojas registadas a 28 de Dezembro de 2025 restavam ~11.136 no início de 2026 [@nationthailand2026]; o pico fora de quase 20.000 [@lexology2026thailand].
+**O retrocesso:** O governo seguinte inverteu o rumo. Desde 26 de Junho de 2025, uma notificação do Ministério da Saúde classifica a flor de cannabis como erva controlada: a venda ao público exige receita, para um máximo de 30 dias de tratamento [@nationthailand2025prescription]. Uma regulação adicional restringiria a venda comercial a contextos médicos — hospitais, farmácias, clínicas de medicina tradicional — eliminando o modelo de dispensário recreativo [@bangkokpost2025cannabis; @lexology2026thailand]. Das 8.636 licenças expiradas em 2025, apenas 1.339 (15,5%) foram renovadas; 7.297 lojas não renovaram a licença [@bangkokpost2025cannabis; @nationthailand2026]. De 18.433 lojas registadas a 28 de Dezembro de 2025 restavam ~11.136 no início de 2026 [@nationthailand2026]; o pico fora de quase 20.000 [@lexology2026thailand].
 
 **Impacto humano:** Para milhares de pequenos agricultores e empresários que responderam ao incentivo estatal, o retrocesso regulatório representou, em muitos casos, perdas financeiras avultadas [@nationthailand2026].
 
