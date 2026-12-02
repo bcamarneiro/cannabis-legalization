@@ -16,7 +16,6 @@ CEN = {
     "desfavoravel": dict(C=407200, R=37000, infra=50000, var=42000, fund=(100, 50, 20), ramp=18, capex=90000,
                          pre=(50000, 24000, 14500, 7500, 3600)),
 }
-FONTES_SEM_SUBSIDIO = 15000 + 40000  # crowdfunding + crédito cooperativo do mix do anexo
 SUBSIDIO = 75000
 
 
