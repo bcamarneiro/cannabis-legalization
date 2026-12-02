@@ -230,7 +230,7 @@ Nota: Rácio pessoal-membros conservador (1:66-111), garantindo atendimento pers
 | :---- | :---- | :---- |
 | **Testes laboratoriais** | €18.240 / €26.196 / €56.060 | Por risco: potência e microbiologia (com Salmonella) em cada lote, 72 / 96 / 200 lotes × €185 / 200 / 235, mais 12 painéis mensais de contaminantes (metais, pesticidas, micotoxinas) × €410 / 583 / 755. Preços de laboratórios alemães (Miraculix, Vericann), sem IVA; a Salmonella (~€40) é pressuposto, sem preço |
 | **Auditoria financeira** | €3.000 / €4.000 / €5.000 | Auditor certificado externo, relatório anual; pressuposto |
-| **Sistemas rastreabilidade** | €2.400 / €4.800 / €6.000 | Software de gestão (€1/membro/mês, Cannanas) e seed-to-sale, que não tem preço: €6.000 é pressuposto |
+| **Sistemas rastreabilidade** | €2.400 / €4.800 / €6.000 | Software de gestão (€0,50-1/membro/mês; €1 na Cannanas) e seed-to-sale, que não tem preço: €6.000 é pressuposto |
 | **Seguros** | €4.000 / €5.000 / €6.000 | Responsabilidade civil, produtos, instalações; pressuposto (só a RC e a D&O têm preço, ~€430/ano) |
 | **TOTAL COMPLIANCE** | **€27.640 / €39.996 / €73.060** | ~€90-245/membro/ano (clube de 300) |
 
@@ -309,7 +309,7 @@ Nota: o regime por risco é decisão dos autores (02-12-2026). Os números do re
 | **Clube social (proposta PT)** | No central, com a quota e o IVA: €3,76 a 20 g/mês, €5,11 a 14 g e €5,86 a 12 g (estimativa dos autores; custo sem IVA e sem separar a quota, €1,82-6,06 nos três cenários e €2,22-4,45 no central, a 15-30 g/mês) | Recuperação de custos, sem fins lucrativos, preços transparentes |
 | **Farmácia PT (medicinal)** | ~€10/g (€150 por 15 g, produto Tilray, 2024) [@euronews2024] | Medicinal, prescrição obrigatória |
 
-**Vantagem competitiva dos clubes:** o preço por grama depende do consumo, porque a quota de €30 se divide pelos gramas. No central, com a quota e o IVA de 23% sobre a parte paga por grama (cenário base do capítulo 4), enquanto o clube paga a dívida de arranque, o grama sai a €3,76 a 20 g/mês, €4,81 a 15 g, €5,11 a 14 g e €5,86 a 12 g ([docs/base-custos-clube.md](../docs/base-custos-clube.md)). O mercado ilegal custa €5,33/g em 2023 [@icad2024anexo]; a mediana da mesma série é €4,73/g, e a série refere-se ao mercado de tráfico e de tráfico-consumo, não necessariamente ao preço pago por um consumidor final. O consumo observado anda pelos 11-14 g/mês por membro inscrito (Dortmund: ~14 g por membro; Barcelona: 11-14 g; Basileia: até ~11 g), abaixo dos 20 g do modelo. A esse consumo e enquanto há dívida, o clube central custa o mesmo que o mercado ilegal: a vantagem de preço só existe acima de ~15,3 g por membro, ou com menos pessoal. Depois da dívida e com a reserva cheia, o limiar desce para ~13,6 g (€4,60/g a 14 g). A experiência suíça mostra que a fiabilidade do produto atrai utilizadores mesmo a preços iguais aos do mercado ilegal, mas que o preço (descontos de quantidade) é a principal razão para compras ilegais residuais [@bag2025pilotversuche]. O argumento para os clubes é a qualidade testada e a redução de riscos; a vantagem de preço depende do consumo médio efectivo dos membros.
+**Vantagem competitiva dos clubes:** o preço por grama depende do consumo, porque a quota de €30 se divide pelos gramas. No central, com a quota e o IVA de 23% sobre a parte paga por grama (cenário base do capítulo 4), enquanto o clube paga a dívida de arranque, o grama sai a €3,76 a 20 g/mês, €4,81 a 15 g, €5,11 a 14 g e €5,86 a 12 g ([docs/base-custos-clube.md](../docs/base-custos-clube.md)). O mercado ilegal custa €5,33/g em 2023 [@icad2024anexo]; a mediana da mesma série é €4,73/g, e a série refere-se ao mercado de tráfico e de tráfico-consumo, não necessariamente ao preço pago por um consumidor final. O consumo observado anda pelos 11-14 g/mês por membro inscrito (Dortmund: ~14 g por membro; Barcelona: 11-14 g, num estudo de 2017-2020, não consultado directamente; Basileia: até ~11 g), abaixo dos 20 g do modelo. A esse consumo e enquanto há dívida, o clube central custa o mesmo que o mercado ilegal ou mais (€5,11/g a 14 g, €5,86 a 12 g, €6,33 a 11 g): a vantagem de preço só existe acima de ~15,3 g por membro, ou com menos pessoal. Depois da dívida e com a reserva cheia, o limiar desce para ~13,6 g (€4,60/g a 14 g). A experiência suíça mostra que a fiabilidade do produto atrai utilizadores mesmo a preços iguais aos do mercado ilegal, mas que o preço (descontos de quantidade) é a principal razão para compras ilegais residuais [@bag2025pilotversuche]. O argumento para os clubes é a qualidade testada e a redução de riscos; a vantagem de preço depende do consumo médio efectivo dos membros.
 
 ### Viabilidade Económica: Ponto de Equilíbrio {#viabilidade-económica-ponto-de-equilíbrio}
 
@@ -347,7 +347,7 @@ Nota: o regime por risco é decisão dos autores (02-12-2026). Os números do re
 | Adaptações das instalações | €20.000 - €30.000 |
 | Equipamento cultivo (infraestrutura completa) | €40.000 - €60.000 |
 | Seis meses até à primeira distribuição (equipa reduzida, cultivo, renda e custos fixos, conformidade, testes da primeira colheita) | €70.700 - €121.700 |
-| Défice da rampa de membros até ao equilíbrio mensal (incluindo o crédito dos fundadores) | €119.000 - €146.000 (€140.000 - €171.000 se a amortização da infra-estrutura ficar guardada para substituir o equipamento e não pagar dívida) |
+| Défice da rampa de membros até ao equilíbrio mensal (incluindo o crédito dos fundadores) | €119.000 - €146.000 (€140.000 - €171.000 se a amortização da infra-estrutura ficar guardada para substituir o equipamento e não pagar dívida; os extremos de cada linha vêm de cenários diferentes, e por isso as linhas não somam o total) |
 | **TOTAL NECESSÁRIO (pico de caixa)** | **€251.000 - €358.000** (€271.000 - €382.000 na segunda leitura) |
 
 Nota: o total é o pico de caixa de um clube de 400 membros, que chega 16-24 meses depois da primeira distribuição, nos três cenários e nas duas leituras da amortização da infra-estrutura explicadas em [docs/base-financiamento-clubes.md](../docs/base-financiamento-clubes.md). As instalações contam-se só pelas adaptações: a renda, as licenças e os seguros estão nos custos correntes. O Passo 1 (€5.500-13.000), os juros, o IVA não dedutível e o abandono de membros não estão contados.
@@ -396,7 +396,7 @@ Para mitigar o risco de "pagar antes de ver", propõe-se modelo em 3 fases:
 | Actividade | Custo | Fonte Proposta |
 | :---- | :---- | :---- |
 | Adaptações das instalações e equipamento de cultivo | €60.000-90.000 | Subsídio estatal |
-| Salários 6 meses (equipa reduzida: cultivador, meio posto de gestão, um Oficial de Prevenção nos dois últimos meses) | €40.000-50.000 | Quotas de fundadores |
+| Salários 6 meses (equipa reduzida: cultivador, meio posto de gestão, um Oficial de Prevenção nos dois últimos meses) | €39.400-49.800 | Quotas de fundadores |
 | Cultivo, renda e custos fixos, conformidade, testes da primeira colheita (6 meses) | €31.200-72.000 | Quotas de fundadores |
 | **TOTAL PASSO 2** | **€130.700-211.700** | Subsídio (€50-100k) + quotas de fundadores (€70-117,5k) |
 
