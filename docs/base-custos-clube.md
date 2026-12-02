@@ -1,6 +1,6 @@
 # Custos anuais de um clube de 400 membros: fontes para as linhas do Anexo A
 
-Nota de trabalho para a bead hal-y3v5. A tabela de custos do Anexo A (€280.600-407.200/ano a 400 membros) era estimativa dos autores sem fonte (revisão de 01-12-2026; `docs/TASKS.md`, ECON 3 e ECON 5). Esta nota dá fonte a cada linha que a tem, diz quais continuam a ser pressuposto e refaz o total. Data: 02-12-2026. Na mesma data foi revista seis vezes por um revisor adversarial e recebeu uma decisão dos autores sobre as análises (abaixo); esta versão incorpora tudo.
+Nota de trabalho para a bead hal-y3v5. A tabela de custos do Anexo A (€280.600-407.200/ano a 400 membros) era estimativa dos autores sem fonte (revisão de 01-12-2026; `docs/TASKS.md`, ECON 3 e ECON 5). Esta nota dá fonte a cada linha que a tem, diz quais continuam a ser pressuposto e refaz o total. Data: 02-12-2026. Na mesma data foi revista sete vezes por um revisor adversarial e recebeu uma decisão dos autores sobre as análises (abaixo); esta versão incorpora tudo.
 
 As contas estão em `docs/base-financiamento-clubes.py`, que passou a ter as linhas de custo uma a uma.
 - `python3 docs/base-financiamento-clubes.py` dá os custos, o preço ao consumo, o ponto de equilíbrio e a caixa.
@@ -33,9 +33,9 @@ As contas estão em `docs/base-financiamento-clubes.py`, que passou a ter as lin
   - A 14 g, o central cobre o custo com €63,7/mês: €2,41/g sem IVA e €5,11/g com o IVA na parte paga por grama.
   - Fica acima da mediana do mercado ilegal (€4,73) e abaixo da média (€5,33).
   - A 12 g, fica em €5,86/g, acima das duas.
-  - No central, enquanto paga a dívida, a vantagem de preço só existe acima de ~15,5 g por membro, ou com menos pessoal. A vantagem que sobra é a qualidade testada e a segurança jurídica.
+  - No central, enquanto paga a dívida, a vantagem de preço só existe acima de ~15,3 g por membro, ou com menos pessoal. A vantagem que sobra é a qualidade testada e a segurança jurídica.
 - **Depois da dívida e de encher a reserva, a quota desce.** A quota que cobre o custo leva a reserva de 10% (€24-40 mil por ano). Enquanto há dívida de arranque, essa parte paga-a. Depois, com a reserva no tecto do anexo («Acumulação máxima 10% custos anuais; excedente doado ICAD»), cobrá-la seria a transferência para o ICAD que esta nota recusa no €72. Por isso a reserva só se cobra até ao tecto.
-  - Os números abaixo supõem que a amortização do equipamento (€12-18 mil por ano) vai para o fundo de renovação, ou paga o crédito da primeira substituição, como se propõe em «O que fica para os autores», 3. Sem esse fundo, a amortização passa também o tecto e vai para o ICAD: €0,27 / 0,42 / 0,56M por ano no central, que o balanço não conta.
+  - Os números abaixo supõem que a amortização do equipamento (€12-18 mil por ano) vai para o fundo de renovação, ou paga o crédito das substituições, como se propõe em «O que fica para os autores», 3. Sem esse fundo, a amortização passa também o tecto e vai para o ICAD: €0,27 / 0,42 / 0,56M por ano no central, que o balanço não conta.
   - Sem a reserva, o central fica em €57,9 a 14 g e €60,6 a 20 g.
   - A 14 g são €4,60/g com IVA, abaixo da mediana do mercado ilegal, e o limiar desce para ~13,6 g.
   - O IVA por membro desce para ~€77-85.
@@ -137,7 +137,7 @@ Leitura:
   - A substituição de lâmpadas já está na manutenção.
 - **Substituição do equipamento.** O modelo de caixa não a tem. Na leitura principal, a amortização entra na quota e não sai em caixa: enquanto houver dívida de arranque, paga a dívida.
   - Na leitura B (`duplo`), a amortização fica guardada para substituir o equipamento e não paga dívida: crédito de €63 / 121 / 222 mil, pago nos meses 56 / 73 / 88.
-  - As regras do anexo não deixam fazer nenhuma das duas coisas (ver «O que fica para os autores», 3).
+  - As regras do anexo deixam a amortização pagar a dívida de arranque, mas não a deixam guardar nem pagar um crédito para a substituição (ver «O que fica para os autores», 3).
 - **Insumos.** Os €8-12 mil batem com o BOTEC indoor.
 - **Sementes e manutenção** ficam como pressuposto. O BOTEC trata a genética como investimento inicial, com propagação no próprio clube depois.
 
@@ -205,7 +205,7 @@ Os valores vêm de `python3 docs/base-financiamento-clubes.py`, na secção «ao
 O mercado ilegal custa €5,33 em média e €4,73 de mediana (2023, ICAD; anexo, «Comparação Preços»).
 - A 14-15 g, o central fica entre as duas.
 - A 12 g, fica acima das duas.
-- Abaixo da mediana, só acima de ~15,5 g, enquanto há dívida (depois, acima de ~13,6 g).
+- Abaixo da mediana, só acima de ~15,3 g, enquanto há dívida (depois, acima de ~13,6 g).
 
 O capítulo 8 conta ~€116 de IVA por membro e por ano (23% de €42/mês). Com o preço que cobre o custo, no central, são €93-101. É 13-20% menos, e o IVA das entregas do capítulo 8 (€0,5-1,9M) passa a €0,45 / 0,99 / 1,68M a 20 g (€0,42 / 0,91 / 1,55M a 14 g). Por coluna de custo, o IVA por membro vai de €67 a €145. Depois da dívida, a €85: €0,38 / 0,83 / 1,42M.
 
@@ -251,7 +251,7 @@ Por isso a quota de referência passa a ser **a que cobre o custo** (central: �
    - a dívida não é de arranque;
    - depois da dívida, a reserva está no tecto (10% dos custos, €24-40 mil), e a amortização inteira (€12-18 mil por ano) vai para o ICAD.
 
-   Proposta: a amortização vai para um fundo de renovação à parte, fora do tecto da reserva, **e** a excepção da dívida alarga-se à primeira substituição. O fundo sozinho não chega: o equipamento comprado à licença acaba no mês 54 da distribuição (com a vida de cinco anos de Caulkins), antes ou pouco depois de a dívida de arranque acabar (meses 38 / 48 / 61). Nessa altura o fundo tem €0-16 mil, contra €60-90 mil de equipamento. A primeira substituição paga-se com crédito, e a amortização da quota paga esse crédito. Os números da nota para depois da dívida supõem as duas coisas.
+   Proposta: a amortização vai para um fundo de renovação à parte, fora do tecto da reserva, **e** a excepção da dívida alarga-se às substituições do equipamento. O fundo sozinho não chega: o equipamento comprado à licença acaba no mês 54 da distribuição (com a vida de cinco anos de Caulkins), antes ou pouco depois de a dívida de arranque acabar (meses 38 / 48 / 61). Nessa altura o fundo tem €0-16 mil, contra €60-90 mil de equipamento. A primeira substituição paga-se com crédito, e a amortização da quota paga esse crédito. E não é só a primeira: a amortização junta exactamente um equipamento em cada ciclo de cinco anos, por isso o fundo chega a todas as substituições com os mesmos €0-16 mil, e cada uma pede um crédito de €44 / 67,5 / 90 mil. A excepção tem de valer para todas. A segunda cai por volta de 2040, fora do balanço a 10 anos. Os números da nota para depois da dívida supõem as duas coisas.
 
 ## O que muda no texto
 
@@ -264,8 +264,10 @@ Por isso a quota de referência passa a ser **a que cobre o custo** (central: �
   - clubes de 200 e 500 membros (a 200, com 1,5 Oficiais, como no cap. 8:94: ~€277.700 no central, €116/mês);
   - «Quota necessária: €72» (~314) e a quota mensal necessária da tabela-resumo (€58,5-84,8, ~400);
   - membros para equilibrar (~325 e ~399-400);
-  - caixa de arranque (pico, crédito, as duas leituras e os meses até pagar a dívida: ~339-345, ~402, ~519-528; em ~522, «só chegaria no cenário favorável» passa a «não chega em nenhum cenário»).
-- **A regra do preço e da reserva:** a opção 3 do Anexo A (~285) diz que, com a dívida paga e a reserva no tecto, o preço por grama deixa de cobrar a reserva; no Anexo A ~150, no capítulo 8 ~284 e no Anexo D ~378, «reserva operacional 10%» passa a «reserva operacional acumulada até 10% dos custos anuais».
+  - caixa de arranque (pico, crédito, as duas leituras e os meses até pagar a dívida: ~339-345, ~402, ~519-528; em ~522, «Um crédito de €40.000 só chegaria no cenário favorável, e só se a infra-estrutura for amortização.» passa a «Um crédito de €40.000 não chega em nenhum cenário: no favorável faltam ~€3.000.», e «A leitura da infra-estrutura como amortização é a mais favorável: implica uma vida útil do equipamento abaixo de dois anos.» passa a «A infra-estrutura é a amortização do equipamento de arranque a cinco anos; entre parênteses, a amortização fica guardada para o substituir e não paga dívida.»).
+- **A regra do preço e da reserva:** a opção 3 do Anexo A (~285) diz que, com a dívida paga e a reserva no tecto, o preço por grama deixa de cobrar a reserva; no Anexo A ~150 e ~243, no capítulo 8 ~284 e no Anexo D ~378, «reserva operacional 10%» passa a «reserva operacional acumulada até 10% dos custos anuais».
+  - Se os autores aceitarem a proposta de «O que fica para os autores», 3, entram nos mesmos sítios o fundo de renovação, fora do tecto da reserva, e a excepção da dívida alargada à substituição do equipamento (Anexo A ~151).
+  - Se não a aceitarem, os capítulos levam uma das duas saídas sem o fundo («Preço por grama e IVA», último parágrafo), e o balanço muda com ela.
 - **Capítulo 8:**
   - testes (~395-405: «cada lote», €150-300/lote, €18-43 mil, 10-12 lotes por mês);
   - o IVA das entregas e todos os balanços que o somam (~649-671 e ~701-1032: tabelas por cenário, 10 anos, ROI, conclusões, e o «−€0,6M» do pessimista com custos altos);
@@ -274,7 +276,7 @@ Por isso a quota de referência passa a ser **a que cobre o custo** (central: �
 - **Balanço fiscal noutros capítulos:** sumário executivo (TL;DR, l.5, e ~128), capítulo 4 (~147-149, incluindo o IVA com quotas tributadas), capítulo 5 (~147), capítulo 10 (~150), Anexo D (~568-570), capítulo 12 (~26).
 - **`docs/base-custos-repressao.md`:** o IVA das entregas e o balanço (~10, ~110, ~151).
 - **Diagrama `balanco-fiscal`:** a fonte `assets/diagrams/balanco-fiscal.mmd` (IVA e balanço) e a imagem `.png`.
-- **`docs/base-financiamento-clubes.md`:** o crédito de €40 mil, que deixa de chegar no favorável (~12, ~64); os pressupostos, a caixa e a sensibilidade (~68), o €72, o ponto de equilíbrio (~16, ~80-96, ~114), os juros e a metade dos fundadores (~102, ~106) e «Não mudam: o custo anual».
+- **`docs/base-financiamento-clubes.md`:** as duas leituras (~22-25): a A deixa de implicar uma vida abaixo de dois anos e passa a ser a principal; o crédito de €40 mil, que deixa de chegar no favorável (~12, ~64); o resumo (pico, meses até pagar e crédito sem subsídio: ~11, ~13, ~17), os pressupostos, a caixa e a sensibilidade (~68), a reserva e o seu tecto (~74: €24-40 mil, 10% dos custos sem a reserva), o €72, o ponto de equilíbrio (~16, ~80-96, ~114), os juros e a metade dos fundadores (~102, ~106) e «Não mudam: o custo anual».
 - **`docs/base-custos-regulatorios.md`:** testes e rastreabilidade por clube (~21, ~48); o IVA e o balanço (~10-14, ~99, ~103, as tabelas de balanço e de 10 anos, ~134), com o script no fim da nota.
 - **`docs/registo-afirmacoes.md`.**
 
