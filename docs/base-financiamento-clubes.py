@@ -9,18 +9,22 @@ import sys
 ESC = ("favoravel", "central", "desfavoravel")
 
 # Linhas anuais a 400 membros, por cenário (favorável, central, desfavorável). Fontes: docs/base-custos-clube.md.
-KWH_EUR = 0.171            # €/kWh, PT não doméstico, banda IB, 2025-S2, sem IVA (Eurostat nrg_pc_205)
+KWH_EUR = (0.171, 0.171, 0.209)  # €/kWh, PT não doméstico, banda IB, 2025-S2 (Eurostat nrg_pc_205): sem IVA; com todos os impostos
 PRODUCAO = (72, 96, 144)   # kg/ano: 400 membros a 15 / 20 / 30 g/mês
-KWH_KG = (1274, 1458, 2000)  # estufa medida / indoor medido (Boulder County 2020) / indoor LED central (Hanf, SWEEP)
-LOTES = tuple(p // 3 for p in PRODUCAO)  # lotes de 3 kg (limite de amostragem da Miraculix): 24 / 32 / 48
-PAINEL = (545, 770, 1000)  # €/lote, painel completo sem IVA: Miraculix 545; Vericann 905 + microbiologia ~95
+KWH_KG = (1458, 1458, 2000)  # indoor medido (Boulder County 2020, inclui o gás) / idem / calculadora LED (Hanf Magazin)
+# Análises por risco (cap. 8, decisão de 02-12-2026): potência e microbiologia em cada lote; contaminantes N vezes por ano
+LOTE_KG = (1.0, 0.72, 0.72)  # kg por lote; 0,72 = Dortmund (65,9 kg em 92 lotes)
+POR_LOTE = (145, 160, 195)   # € sem IVA: Miraculix Basic+micro 65+80, Advanced+micro 80+80; Vericann Basic 100 + micro ~95
+PAINEIS = (2, 4, 6)          # painéis de contaminantes por ano (Baviera: pelo menos 2)
+PAINEL = (465, 610, 755)     # € sem IVA: Miraculix contaminantes 340 + micotoxinas 125; Vericann metais+pesticidas+micotoxinas 150+320+285
+LOTES = tuple(p / l for p, l in zip(PRODUCAO, LOTE_KG))
 CAPEX = (60000, 75000, 90000)
 VIDA = 5                   # anos de amortização do equipamento (Caulkins 2010: 20%/ano)
 
 NOVO = {
     "cultivo": {
         "Infraestrutura (amortização)": tuple(c / VIDA for c in CAPEX),
-        "Energia": tuple(p * k * KWH_EUR for p, k in zip(PRODUCAO, KWH_KG)),
+        "Energia": tuple(p * k * e for p, k, e in zip(PRODUCAO, KWH_KG, KWH_EUR)),
         "Insumos agrícolas": (8000, 10000, 12000),
         "Sementes certificadas": (3000, 4000, 5000),
         "Manutenção equipamento": (4000, 5000, 6000),
@@ -33,7 +37,7 @@ NOVO = {
     },
     "encargos": (0.236, 0.245, 0.2575),  # TSU 22,3% (s/ fins lucrativos) ou 23,75%, mais seguro de acidentes 1,3-2,0%
     "compliance": {
-        "Testes laboratoriais": tuple(l * p for l, p in zip(LOTES, PAINEL)),
+        "Testes laboratoriais": tuple(l * pl + n * pp for l, pl, n, pp in zip(LOTES, POR_LOTE, PAINEIS, PAINEL)),
         "Auditoria financeira": (3000, 4000, 5000),
         "Sistemas rastreabilidade": (2400, 4800, 6000),
         "Seguros": (4000, 5000, 6000),
@@ -184,3 +188,9 @@ if __name__ == "__main__":
     resumo("rampa 24 meses", c, corre(c, duplo, ramp=24))
     resumo("só 340 membros (15% abaixo)", c, corre(c, duplo, alvo=340))
     resumo("quota €72 em todos: desfavorável", CEN["desfavoravel"], corre(CEN["desfavoravel"], duplo, quota=72))
+    print("== €72 de referência (€30 + €2,10/g: €61,5 / 72 / 93 a 15 / 20 / 30 g)")
+    for (k, c), q in zip(CEN.items(), (61.5, 72, 93)):
+        resumo(k, c, corre(c, duplo, quota=q))
+    print("== €72 fixos")
+    for k, c in CEN.items():
+        resumo(k, c, corre(c, duplo, quota=72))
