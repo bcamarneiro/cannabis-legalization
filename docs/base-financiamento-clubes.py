@@ -11,12 +11,12 @@ ESC = ("favoravel", "central", "desfavoravel")
 # Linhas anuais a 400 membros, por cenário (favorável, central, desfavorável). Fontes: docs/base-custos-clube.md.
 KWH_EUR = (0.171, 0.171, 0.209)  # €/kWh, PT não doméstico, banda IB, 2025-S2 (Eurostat nrg_pc_205): sem IVA; com todos os impostos
 PRODUCAO = (72, 96, 144)   # kg/ano: 400 membros a 15 / 20 / 30 g/mês
-KWH_KG = (1458, 1458, 2000)  # indoor medido (Boulder County 2020, inclui o gás) / idem / calculadora LED (Hanf Magazin)
-# Análises por risco (cap. 8, decisão de 02-12-2026): potência e microbiologia em cada lote; contaminantes N vezes por ano
-LOTE_KG = (1.0, 0.72, 0.72)  # kg por lote; 0,72 = Dortmund (65,9 kg em 92 lotes)
-POR_LOTE = (145, 160, 195)   # € sem IVA: Miraculix Basic+micro 65+80, Advanced+micro 80+80; Vericann Basic 100 + micro ~95
-PAINEIS = (2, 4, 6)          # painéis de contaminantes por ano (Baviera: pelo menos 2)
-PAINEL = (465, 610, 755)     # € sem IVA: Miraculix contaminantes 340 + micotoxinas 125; Vericann metais+pesticidas+micotoxinas 150+320+285
+KWH_KG = (1458, 1458, 2000)  # indoor medido (Boulder County 2020, inclui o gás) / idem / pressuposto, abaixo da calculadora LED (2.600) e do SWEEP
+# Análises por risco (cap. 8, decisão de 02-12-2026): potência e microbiologia em cada lote; painel de contaminantes uma vez por mês
+LOTE_KG = (1.0, 1.0, 0.72)   # kg por lote (colheita de uma variedade); 0,72 = Dortmund (65,9 kg em 92 lotes testados)
+POR_LOTE = (185, 200, 235)   # € sem IVA: potência Basic/Advanced (Miraculix 65/80; Vericann Basic 100) + microbiologia (Miraculix 80, 95 na FAQ) + Salmonella ~40 (pressuposto, sem preço)
+PAINEIS = (12, 12, 12)       # painéis de contaminantes por ano, um por mês (a condição bávara anulada pedia pelo menos 2)
+PAINEL = (410, 583, 755)     # € sem IVA, sem microbiologia: Miraculix metais 90 + pesticidas 195 + micotoxinas 125; ponto médio; Vericann 150 + 320 + 285
 LOTES = tuple(p / l for p, l in zip(PRODUCAO, LOTE_KG))
 CAPEX = (60000, 75000, 90000)
 VIDA = 5                   # anos de amortização do equipamento (Caulkins 2010: 20%/ano)
@@ -173,10 +173,38 @@ def tabela(CEN):
           f"central {CEN['central']['C'] / 144000:.2f} - {CEN['central']['C'] / 72000:.2f}")
 
 
+def a_consumo(g, base=None):
+    """Custos com a produção de g gramas/mês por membro nas três colunas (energia e lotes refeitos)."""
+    import copy
+    L = copy.deepcopy(base or NOVO)
+    prod = (400 * g * 12 / 1000,) * 3
+    L["cultivo"]["Energia"] = tuple(p * k * e for p, k, e in zip(prod, KWH_KG, KWH_EUR))
+    lotes = tuple(p / l for p, l in zip(prod, LOTE_KG))
+    L["compliance"]["Testes laboratoriais"] = tuple(l * pl + n * pp for l, pl, n, pp in zip(lotes, POR_LOTE, PAINEIS, PAINEL))
+    return custos(L)
+
+
+def consumo():
+    print("== ao consumo (preço que cobre o custo; €/g com IVA de 23% na parte paga por grama, quota de €30 isenta)")
+    for g in (12, 14, 15, 20):
+        out = []
+        for k, c in a_consumo(g).items():
+            q = c["C"] / 4800
+            out.append(f"{k}: quota {q:.1f}, €/g {(q - 30) / g:.2f}, com IVA {(30 + (q - 30) * 1.23) / g:.2f}, IVA/membro/ano {0.23 * (q - 30) * 12:.0f}")
+        print(f"{g} g: " + " | ".join(out))
+    lotes = tuple(p / l for p, l in zip(PRODUCAO, LOTE_KG))
+    full = tuple(l * (pl + pp) for l, pl, pp in zip(lotes, POR_LOTE, PAINEL))
+    tot = [c["C"] - c["testes"] * 1.1 + f * 1.1 for c, f in zip(custos(NOVO).values(), full)]
+    print("== painel completo em cada lote: análises " + " / ".join(f"{f:,.0f}" for f in full)
+          + "; total " + " / ".join(f"{t:,.0f} ({t / 4800:.1f}/mês)" for t in tot))
+
+
 if __name__ == "__main__":
     duplo = "duplo" in sys.argv[1:]
     CEN = cenarios(ANTES if "antes" in sys.argv[1:] else NOVO)
     tabela(CEN)
+    if "antes" not in sys.argv[1:]:
+        consumo()
     print("== leitura", "duplo" if duplo else "principal")
     for k, c in CEN.items():
         resumo(k, c, corre(c, duplo))
