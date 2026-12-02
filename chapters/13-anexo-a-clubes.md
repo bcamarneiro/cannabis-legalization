@@ -437,7 +437,7 @@ Para mitigar o risco de "pagar antes de ver", propõe-se modelo em 3 fases:
 | **TOTAL** | — | — | 170-270 pessoas |
 | **Pré-pagamentos recebidos** | **€70.000-117.500**, a devolver em crédito de compra de €90.500-153.000 | — | — |
 
-**Nota:** os pré-pagamentos não são capital a fundo perdido: cada escalão devolve em crédito mais do que recebe (+20%, +30% e +40%). Esse crédito paga quotas nos primeiros dois anos e sai da receita do clube; o pico de caixa da «Fase de Arranque» já o desconta. Este quadro é o único modelo de quotas de fundadores do anexo (média de €412-435 por pessoa).
+**Nota:** os pré-pagamentos não são capital a fundo perdido: cada escalão devolve em crédito mais do que recebe (+20%, +30% e +40%). Esse crédito paga quotas nos primeiros dois anos e sai da receita do clube; o pico de caixa da «Fase de Arranque» já o desconta. Este quadro é o único modelo de quotas de fundadores do anexo (média de €412-435 por pessoa). O bónus é um desconto de compra e não um juro; a sua compatibilidade com a proibição de distribuição de lucros a membros fica por confirmar em parecer jurídico.
 
 **Viabilidade:** encontrar 170-270 pessoas dispostas a adiantar €250-1.000 por acesso a cannabis legal testada é um pressuposto dos autores, não um dado. A procura existe: ~180.000 pessoas de 15-74 anos consumiram cannabis no último ano (INPG 2022) [@carapinha2024icad], sem qualquer controlo de qualidade no mercado ilegal.
 
@@ -488,7 +488,7 @@ Artigo XX — Acesso a Serviços Financeiros
 
 **Campanha modelo PPL:**
 
-* **Objectivo:** €20.000-50.000 (complementar a subsídio + quotas)
+* **Objectivo:** €20.000-50.000 (complementar a subsídio + quotas; a síntese conta só €15.000, por prudência)
 * **Recompensas:** Membership priority, merchandise, tours instalações pós-abertura
 * **Público:** Comunidade cannabis existente, apoiantes harm reduction
 
@@ -516,7 +516,7 @@ Artigo XX — Acesso a Serviços Financeiros
 | Subsídio estatal | €75.000 | €75.000 | €75.000 | Regime de clubes aprovado por AR; €50-100k desloca o crédito €25k para cada lado |
 | Quotas de fundadores | €117.500 | €93.750 | €70.000 | 270 / 220 / 170 fundadores nos escalões acima (pré-pagamentos devolvidos em crédito) |
 | Crowdfunding (PPL) | €15.000 | €15.000 | €15.000 | Campanha comunidade |
-| Crédito cooperativo (CGD/CA) | €16.700 (€62.900) | €70.700 (€122.000) | €143.000 (€206.500) | Legislação safe harbor e excepção da dívida de arranque à regra do excedente |
+| Crédito bancário ou cooperativo | €16.700 (€62.900) | €70.700 (€122.000) | €143.000 (€206.500) | Legislação safe harbor e excepção da dívida de arranque à regra do excedente |
 | **Pico de caixa** | **€224.200 (€270.400)** | **€254.500 (€305.800)** | **€303.000 (€366.500)** | — |
 
 Um crédito de €40.000 só chegaria no cenário favorável, e só se a infra-estrutura for amortização. Cada cenário cobra a quota que cobre o seu custo (€58,5 / 71,6 / 84,8 por mês); com €72 em todos, o desfavorável precisa de €199.000 de crédito e só o paga ao fim de quase dez anos, ou não o paga se a infra-estrutura sair em caixa. A leitura da infra-estrutura como amortização é a mais favorável: implica uma vida útil do equipamento abaixo de dois anos. Que a banca empreste €17.000-206.000 a uma associação sem historial é um pressuposto dos autores. Com metade dos fundadores, o crédito do cenário central sobe para €123.000 (€165.000).
