@@ -112,7 +112,7 @@ Um clube de 200 membros só se aguenta com uma equipa mais pequena, o que o anex
 - Gap e síntese: os três cenários e as duas leituras, em vez de «€200k necessários» e «gap residual €0 a €52.000».
 - Fundadores: um só modelo, o dos escalões. Saem os «10-20 fundadores × €300-650» do Passo 1 como quota de fundador (são o custo do Passo 1, pago por um núcleo), os «200 × €200-250» do Passo 2, os «200 × €350» da síntese e a nota que dava as três hipóteses por reconciliar.
 - Ponto de equilíbrio: as duas tabelas acima. Os clubes pequeno (€200.000 e €83, com a nota dos €255.100 e €106) e grande (€380.000, €63) passam aos valores desta nota.
-- Regra do excedente: a excepção para o serviço da dívida de arranque, no Anexo A e onde a regra aparece nos capítulos 5, 8 e 16.
+- Regra do excedente: a excepção para o serviço da dívida de arranque, no Anexo A e onde a regra se escreve por extenso, nos capítulos 8 e 16 (o capítulo 5 só a nomeia).
 - Cenário sem subsídio: os números acima em vez da tabela de €200.000; a conclusão fica.
 - Prazo até ao equilíbrio: o «12-18 meses após a primeira colheita» passa a 12-24 meses até ao pico da necessidade, e 25-88 meses até a dívida acabar.
 - Não mudam: o custo anual, a quota de €72 e a opção 3, e o subsídio.

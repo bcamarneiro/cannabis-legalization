@@ -375,7 +375,7 @@ A Alemanha implementa fiscalização através de documentação obrigatória (§
 
 2. **Transparência de preços obrigatória** — clubes definem preços com base nos custos reais (cultivo, salários, infraestrutura, testes), sem margem comercial. Publicação trimestral obrigatória de custos de produção por grama. Preço de referência indicativo (não vinculativo) publicado anualmente pelo ICAD
 
-3. **Proibição absoluta de retenção de excedentes** — qualquer surplus (receitas > custos + reserva operacional 10%; o serviço da dívida de arranque com crédito autorizado conta como custo) é **automaticamente doado ao ICAD** trimestralmente para financiar prevenção/tratamento. Distribuição de lucros a membros/direcção = revogação permanente da licença
+3. **Proibição absoluta de retenção de excedentes** — qualquer surplus (receitas > custos + reserva operacional 10%; o serviço da dívida de arranque conta como custo, nas condições do Anexo A) é **automaticamente doado ao ICAD** trimestralmente para financiar prevenção/tratamento. Distribuição de lucros a membros/direcção = revogação permanente da licença
 
 4. **Programa de whistleblowing** — canal confidencial para membros reportarem suspeitas de desvios comerciais (revenda, manipulação preços) anonimamente ao ICAD. Denunciante protegido contra retaliação, denúncias comprovadas que levem a revogação resultam em reembolso de quotas
 

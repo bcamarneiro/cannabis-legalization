@@ -148,7 +148,7 @@ Cada clube deve:
 ### 4. Proibição de Retenção de Excedentes {#proibição-de-retenção-de-excedentes}
 
 * **Regra:** Qualquer surplus financeiro (receitas > custos + reserva operacional 10%) é **automaticamente doado** ao ICAD para financiar prevenção e tratamento
-* **Dívida de arranque:** o serviço da dívida de arranque (juros e capital), contratada com uma instituição de crédito autorizada, prevista no plano aprovado pelo ICAD e publicada nas contas, conta como custo para efeitos do excedente, até a dívida acabar. Empréstimos de membros, da direcção, de funcionários ou de partes relacionadas não contam. Sem esta excepção, o clube não teria como pagar o crédito de arranque ([docs/base-financiamento-clubes.md](../docs/base-financiamento-clubes.md))
+* **Dívida de arranque:** o serviço da dívida de arranque (juros e capital), contratada com uma instituição de crédito autorizada, prevista no plano aprovado pelo ICAD e publicada nas contas, conta como custo para efeitos do excedente, até a dívida acabar. Empréstimos de membros, da direcção, de funcionários ou de partes relacionadas não contam. Sem esta excepção, o pagamento do crédito de arranque atrasa-se ou fica impossível, conforme a leitura dos custos ([docs/base-financiamento-clubes.md](../docs/base-financiamento-clubes.md))
 * **Transferência:** Automática ao fim de cada trimestre fiscal
 * **Proibição absoluta:** Distribuição de lucros a membros, direcção, ou funcionários (só salários compatíveis com mercado)
 * **Penalidade:** Retenção ilícita resulta em revogação permanente da licença + coima
@@ -342,7 +342,7 @@ Nota: o total é o pico de caixa de um clube de 400 membros, que chega 12-24 mes
 
 #### O Gap de Capital: Análise Realista {#gap-capital}
 
-**Problema identificado:** O documento propõe subsídio estatal €50.000-100.000 (central €75.000), um quarto a um terço do pico de caixa de €224.000-366.000. Com o subsídio central, os pré-pagamentos dos fundadores e €15.000 de crowdfunding, o clube ainda precisa de **€17.000-143.000 de crédito** (€63.000-206.000 se a linha anual de infra-estrutura sair em caixa), conforme o cenário ([docs/base-financiamento-clubes.md](../docs/base-financiamento-clubes.md)).
+**Problema identificado:** O documento propõe subsídio estatal €50.000-100.000 (central €75.000), um quinto a um terço do pico de caixa de €224.000-366.000. Com o subsídio central, os pré-pagamentos dos fundadores e €15.000 de crowdfunding, o clube ainda precisa de **€17.000-143.000 de crédito** (€63.000-206.000 se a linha anual de infra-estrutura sair em caixa), conforme o cenário ([docs/base-financiamento-clubes.md](../docs/base-financiamento-clubes.md)).
 
 **Crítica legítima:** Assumir que 200-300 pessoas pagam €500-1.000 **antes do clube existir** é irrealista — fundadores precisam ver licença aprovada antes de investir quantias significativas.
 
@@ -375,7 +375,7 @@ Para mitigar o risco de "pagar antes de ver", propõe-se modelo em 3 fases:
 | Consultoria legal inicial | €2.000-4.000 | Fundadores ou subsídio |
 | **TOTAL PASSO 1** | **€5.500-13.000** | Núcleo de 10-20 pessoas: €275-650 cada com 20, €550-1.300 com 10 (custo do Passo 1, não quota de fundador) |
 
-**Risco fundadores:** €275-650/pessoa (com 20 fundadores) — recuperável se licença aprovada; perda aceitável se rejeitada.
+**Risco do núcleo:** €275-650/pessoa (com 20 pessoas) — recuperável se licença aprovada; perda aceitável se rejeitada.
 
 #### Passo 2: Pós-Licenciamento, até à primeira distribuição (€130k-190k necessário)
 
@@ -388,7 +388,7 @@ Para mitigar o risco de "pagar antes de ver", propõe-se modelo em 3 fases:
 | Cultivo, renda e custos fixos, conformidade, testes da primeira colheita (6 meses) | €30.500-49.600 | Quotas de fundadores |
 | **TOTAL PASSO 2** | **€130.500-189.600** | Subsídio (€50-100k) + quotas de fundadores (€70-117,5k) |
 
-**Risco fundadores:** €250-1.000/pessoa (escalões abaixo) **após** licença aprovada — investimento com visibilidade clara. O que sobra dos fundadores e do subsídio paga o défice do Passo 3.
+**Risco fundadores:** €250-1.000/pessoa (escalões abaixo) **após** licença aprovada — investimento com visibilidade clara. O que sobrar dos fundadores e do subsídio paga o défice do Passo 3; no cenário desfavorável não sobra, e o crédito entra já neste passo.
 
 #### Passo 3: Operação (financiamento contínuo via quotas)
 
@@ -404,7 +404,7 @@ Para mitigar o risco de "pagar antes de ver", propõe-se modelo em 3 fases:
 
 **Vantagem do modelo faseado:**
 
-* **Passo 1:** Risco baixo (€275-650/pessoa, com 20 fundadores), permite testar viabilidade legal
+* **Passo 1:** Risco baixo (€275-650/pessoa, num núcleo de 20), permite testar viabilidade legal
 * **Passo 2:** Risco moderado (€250-1.000/pessoa, conforme o escalão), mas só após licença confirmada
 * **Passo 3:** Risco operacional normal, financiado por utilizadores reais (não promessas)
 
@@ -519,9 +519,9 @@ Artigo XX — Acesso a Serviços Financeiros
 | Crédito cooperativo (CGD/CA) | €16.700 (€62.900) | €70.700 (€122.000) | €143.000 (€206.500) | Legislação safe harbor e excepção da dívida de arranque à regra do excedente |
 | **Pico de caixa** | **€224.200 (€270.400)** | **€254.500 (€305.800)** | **€303.000 (€366.500)** | — |
 
-O crédito de €40.000 que este anexo previa chega só no cenário favorável, e só se a infra-estrutura for amortização. Que a banca empreste €17.000-206.000 a uma associação sem historial é um pressuposto dos autores. Com metade dos fundadores, o crédito do cenário central sobe para €123.000 (€165.000).
+Um crédito de €40.000 só chegaria no cenário favorável, e só se a infra-estrutura for amortização. Cada cenário cobra a quota que cobre o seu custo (€58,5 / 71,6 / 84,8 por mês); com €72 em todos, o desfavorável precisa de €199.000 de crédito e só o paga ao fim de quase dez anos, ou não o paga se a infra-estrutura sair em caixa. A leitura da infra-estrutura como amortização é a mais favorável: implica uma vida útil do equipamento abaixo de dois anos. Que a banca empreste €17.000-206.000 a uma associação sem historial é um pressuposto dos autores. Com metade dos fundadores, o crédito do cenário central sobe para €123.000 (€165.000).
 
-**Cenário sem subsídio estatal (Alemanha-like):** o crédito necessário sobe para €92.000 / 146.000 / 218.000 (€138.000 / 197.000 / 281.000), entre 2,3 e 7 vezes os €40.000 previstos.
+**Cenário sem subsídio estatal (Alemanha-like):** o crédito necessário sobe para €92.000 / 146.000 / 218.000 (€138.000 / 197.000 / 281.000).
 
 **Conclusão:** Sem subsídio, o clube depende de €92.000-281.000 de crédito bancário a uma associação nova, além dos pré-pagamentos dos fundadores. As licenças concedidas na Alemanha e os clubes uruguaios registados não documentam como se financiam, e são clubes de outra escala e de outro modelo de pessoal (na Alemanha o cultivo é feito pelos membros, §17 KCanG; no Uruguai o máximo são 45 sócios). Não há evidência de que o modelo de custos deste anexo se financie sem subsídio.
 
