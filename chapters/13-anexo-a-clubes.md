@@ -298,7 +298,7 @@ Nota: o regime por risco é decisão dos autores (02-12-2026). Os números do re
 * **Exemplo consumidor médio (20g/mês):**
   - Quota: €30
   - Cannabis: 20g × €1,84 ≈ €36,7
-  - **Total: ≈ €66,7/mês sem IVA** (igual à quota necessária de um clube central de 400 membros); com o IVA de 23% sobre a parte paga por grama (cenário base do capítulo 4), ≈ €75,1/mês; se a AT tributar também a quota, ≈ €82,0/mês (leitura dos autores em contrário, salvo parecer da AT) — ainda abaixo do mercado ilegal (20 g a €5,33/g ≈ €107 [@icad2024anexo]); a vantagem do clube está também na qualidade testada e na segurança jurídica
+  - **Total: ≈ €66,7/mês sem IVA** (igual à quota necessária de um clube central de 400 membros); com o IVA de 23% sobre a parte paga por grama (cenário base do capítulo 4), ≈ €75,1/mês; se a AT tributar também a quota, ≈ €82,0/mês (leitura dos autores em contrário, salvo parecer da AT) — abaixo do mercado ilegal a 20 g (20 g a €5,33/g ≈ €107 [@icad2024anexo]), mas não ao consumo observado de 11-14 g (ver «Comparação Preços»); a vantagem do clube está também na qualidade testada e na segurança jurídica
   - Com a dívida paga e a reserva no tecto, o preço por grama deixa de cobrar a reserva: €30 + ~€1,53/g × 20 g ≈ €60,6/mês sem IVA (€67,7 com IVA na parte por grama; €74,6 se a AT tributar a quota)
 
 ### Comparação Preços: Clube vs Mercado Negro vs Comercial {#comparação-preços-clube-vs-mercado-negro-vs-comercial}
@@ -306,16 +306,16 @@ Nota: o regime por risco é decisão dos autores (02-12-2026). Os números do re
 | Modelo | Preço/grama | Finalidade lucro |
 | :---- | :---- | :---- |
 | **Mercado ilegal PT** | €5,33 (média de 2023; mediana €4,73) [@icad2024anexo] | Lucro, sem custos de conformidade nem controlo de qualidade |
-| **Clube social (proposta PT)** | €1,82 - €6,06, sem IVA, no modelo de custos deste anexo (400 membros, 15-30 g/mês por membro; €2,22-4,45 no central); mais alto se o consumo médio for menor: no central, a 14 g/mês, €5,11 com a quota e o IVA (estimativa dos autores) | Recuperação de custos, sem fins lucrativos, preços transparentes |
+| **Clube social (proposta PT)** | No central, com a quota e o IVA: €3,76 a 20 g/mês, €5,11 a 14 g e €5,86 a 12 g (estimativa dos autores; custo sem IVA e sem separar a quota, €1,82-6,06 nos três cenários e €2,22-4,45 no central, a 15-30 g/mês) | Recuperação de custos, sem fins lucrativos, preços transparentes |
 | **Farmácia PT (medicinal)** | ~€10/g (€150 por 15 g, produto Tilray, 2024) [@euronews2024] | Medicinal, prescrição obrigatória |
 
-**Vantagem competitiva dos clubes:** o preço por grama depende do consumo, porque a quota de €30 se divide pelos gramas. No central, com a quota e o IVA de 23% sobre a parte paga por grama (cenário base do capítulo 4), enquanto o clube paga a dívida de arranque, o grama sai a €3,76 a 20 g/mês, €4,81 a 15 g, €5,11 a 14 g e €5,86 a 12 g ([docs/base-custos-clube.md](../docs/base-custos-clube.md)). O mercado ilegal custa €5,33/g em 2023 [@icad2024anexo]; a mediana da mesma série é €4,73/g, e a série refere-se ao mercado de tráfico e de tráfico-consumo, não necessariamente ao preço pago por um consumidor final. O consumo observado anda pelos 11-14 g/mês por membro inscrito (Dortmund: ~14 g por membro; Basileia e Barcelona: 11-14 g), abaixo dos 20 g do modelo. A esse consumo e enquanto há dívida, o clube central custa o mesmo que o mercado ilegal: a vantagem de preço só existe acima de ~15,3 g por membro, ou com menos pessoal. Depois da dívida e com a reserva cheia, o limiar desce para ~13,6 g (€4,60/g a 14 g). A experiência suíça mostra que a fiabilidade do produto atrai utilizadores mesmo a preços iguais aos do mercado ilegal, mas que o preço (descontos de quantidade) é a principal razão para compras ilegais residuais [@bag2025pilotversuche]. O argumento para os clubes é a qualidade testada e a redução de riscos; a vantagem de preço depende do consumo médio efectivo dos membros.
+**Vantagem competitiva dos clubes:** o preço por grama depende do consumo, porque a quota de €30 se divide pelos gramas. No central, com a quota e o IVA de 23% sobre a parte paga por grama (cenário base do capítulo 4), enquanto o clube paga a dívida de arranque, o grama sai a €3,76 a 20 g/mês, €4,81 a 15 g, €5,11 a 14 g e €5,86 a 12 g ([docs/base-custos-clube.md](../docs/base-custos-clube.md)). O mercado ilegal custa €5,33/g em 2023 [@icad2024anexo]; a mediana da mesma série é €4,73/g, e a série refere-se ao mercado de tráfico e de tráfico-consumo, não necessariamente ao preço pago por um consumidor final. O consumo observado anda pelos 11-14 g/mês por membro inscrito (Dortmund: ~14 g por membro; Barcelona: 11-14 g; Basileia: até ~11 g), abaixo dos 20 g do modelo. A esse consumo e enquanto há dívida, o clube central custa o mesmo que o mercado ilegal: a vantagem de preço só existe acima de ~15,3 g por membro, ou com menos pessoal. Depois da dívida e com a reserva cheia, o limiar desce para ~13,6 g (€4,60/g a 14 g). A experiência suíça mostra que a fiabilidade do produto atrai utilizadores mesmo a preços iguais aos do mercado ilegal, mas que o preço (descontos de quantidade) é a principal razão para compras ilegais residuais [@bag2025pilotversuche]. O argumento para os clubes é a qualidade testada e a redução de riscos; a vantagem de preço depende do consumo médio efectivo dos membros.
 
 ### Viabilidade Económica: Ponto de Equilíbrio {#viabilidade-económica-ponto-de-equilíbrio}
 
 #### Clube Pequeno (200 membros)
 
-* **Custos anuais:** €227.500-369.700 com 1,5 Oficiais de Prevenção em vez de 2 (como no capítulo 8) e a restante equipa e as instalações iguais às de 400 membros (central ~€277.700) [docs/base-financiamento-clubes.md](../docs/base-financiamento-clubes.md)
+* **Custos anuais:** €227.500-369.700 com 1,5 Oficiais de Prevenção em vez de 2 (como no capítulo 8) e a restante equipa e as instalações iguais às de 400 membros (central ~€277.700; conta a partir de `docs/base-financiamento-clubes.py`, com meio Oficial a menos em cada cenário; com 2 Oficiais, €103-164/mês, [docs/base-financiamento-clubes.md](../docs/base-financiamento-clubes.md))
 * **Quota necessária:** €95-154/mês/membro (central ~€116); só se aguenta com uma equipa ainda mais pequena, que este anexo não modela
 * **Produção anual:** 36-72 kg (180-360 g/membro/ano, i.e. 15-30 g/mês)
 * **Risco:** Vulnerável a flutuações (quebras colheita, saídas membros)
@@ -350,7 +350,7 @@ Nota: o regime por risco é decisão dos autores (02-12-2026). Os números do re
 | Défice da rampa de membros até ao equilíbrio mensal (incluindo o crédito dos fundadores) | €119.000 - €146.000 (€140.000 - €171.000 se a amortização da infra-estrutura ficar guardada para substituir o equipamento e não pagar dívida) |
 | **TOTAL NECESSÁRIO (pico de caixa)** | **€251.000 - €358.000** (€271.000 - €382.000 na segunda leitura) |
 
-Nota: o total é o pico de caixa de um clube de 400 membros, que chega 12-24 meses depois da primeira distribuição, nos três cenários e nas duas leituras da amortização da infra-estrutura explicadas em [docs/base-financiamento-clubes.md](../docs/base-financiamento-clubes.md). As instalações contam-se só pelas adaptações: a renda, as licenças e os seguros estão nos custos correntes. O Passo 1 (€5.500-13.000), os juros, o IVA não dedutível e o abandono de membros não estão contados.
+Nota: o total é o pico de caixa de um clube de 400 membros, que chega 16-24 meses depois da primeira distribuição, nos três cenários e nas duas leituras da amortização da infra-estrutura explicadas em [docs/base-financiamento-clubes.md](../docs/base-financiamento-clubes.md). As instalações contam-se só pelas adaptações: a renda, as licenças e os seguros estão nos custos correntes. O Passo 1 (€5.500-13.000), os juros, o IVA não dedutível e o abandono de membros não estão contados.
 
 #### O Gap de Capital: Análise Realista {#gap-capital}
 
@@ -389,7 +389,7 @@ Para mitigar o risco de "pagar antes de ver", propõe-se modelo em 3 fases:
 
 **Risco do núcleo:** €275-650/pessoa (com 20 pessoas) — recuperável se licença aprovada; perda aceitável se rejeitada.
 
-#### Passo 2: Pós-Licenciamento, até à primeira distribuição (€130k-190k necessário)
+#### Passo 2: Pós-Licenciamento, até à primeira distribuição (€131k-212k necessário)
 
 **Objectivo:** Setup físico após licença confirmada — fundadores pagam quando **vêem licença aprovada**.
 
@@ -397,8 +397,8 @@ Para mitigar o risco de "pagar antes de ver", propõe-se modelo em 3 fases:
 | :---- | :---- | :---- |
 | Adaptações das instalações e equipamento de cultivo | €60.000-90.000 | Subsídio estatal |
 | Salários 6 meses (equipa reduzida: cultivador, meio posto de gestão, um Oficial de Prevenção nos dois últimos meses) | €40.000-50.000 | Quotas de fundadores |
-| Cultivo, renda e custos fixos, conformidade, testes da primeira colheita (6 meses) | €30.500-49.600 | Quotas de fundadores |
-| **TOTAL PASSO 2** | **€130.500-189.600** | Subsídio (€50-100k) + quotas de fundadores (€70-117,5k) |
+| Cultivo, renda e custos fixos, conformidade, testes da primeira colheita (6 meses) | €31.200-72.000 | Quotas de fundadores |
+| **TOTAL PASSO 2** | **€130.700-211.700** | Subsídio (€50-100k) + quotas de fundadores (€70-117,5k) |
 
 **Risco fundadores:** €250-1.000/pessoa (escalões abaixo) **após** licença aprovada — investimento com visibilidade clara. O que sobrar dos fundadores e do subsídio paga o défice do Passo 3; no cenário desfavorável não sobra, e o crédito entra já neste passo.
 
@@ -410,7 +410,7 @@ Para mitigar o risco de "pagar antes de ver", propõe-se modelo em 3 fases:
 | :---- | :---- |
 | Membros necessários para break-even | à quota que cobre o custo, 400 por definição; com €72/mês, 294 / 367 / 539 (custos baixos / centrais / altos; o desfavorável fica acima do limite de 500; ver a tabela em «Viabilidade Económica») |
 | Quota mensal necessária a 400 membros | €54,7-90,9 (€66,7 no central) |
-| Tempo até ao equilíbrio mensal | 12-24 meses depois da primeira distribuição, com a rampa de membros de 12-18 meses |
+| Tempo até ao equilíbrio mensal | 16-24 meses depois da primeira distribuição, com a rampa de membros de 12-18 meses |
 | Tempo até pagar a dívida de arranque | 38-61 meses depois da primeira distribuição (56-88 se a amortização da infra-estrutura ficar guardada para substituir o equipamento), com todo o excedente para a dívida |
 | Churn esperado | 15-25%/ano (necessário recrutar novos membros) |
 
@@ -537,7 +537,7 @@ Um crédito de €40.000 não chega em nenhum cenário: no favorável faltam ~�
 
 **Conclusão:** Sem subsídio, o clube depende de €118.000-297.000 de crédito bancário a uma associação nova, além dos pré-pagamentos dos fundadores. As licenças concedidas na Alemanha e os clubes uruguaios registados não documentam como se financiam, e são clubes de outra escala e de outro modelo de pessoal (na Alemanha o cultivo é feito pelos membros, §17 KCanG; no Uruguai o máximo são 45 sócios). Não há evidência de que o modelo de custos deste anexo se financie sem subsídio.
 
-**Prazo até ao equilíbrio:** 12-24 meses depois da primeira distribuição até a receita mensal cobrir os custos; 38-61 meses até pagar a dívida de arranque (56-88 se a amortização ficar guardada para substituir o equipamento), com todo o excedente para a dívida e sem juros.
+**Prazo até ao equilíbrio:** 16-24 meses depois da primeira distribuição até a receita mensal cobrir os custos; 38-61 meses até pagar a dívida de arranque (56-88 se a amortização ficar guardada para substituir o equipamento), com todo o excedente para a dívida e sem juros.
 
 #### Desafio Bancário: Acesso a Serviços Financeiros {#desafio-bancario}
 
