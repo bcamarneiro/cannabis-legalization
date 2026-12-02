@@ -1,6 +1,6 @@
 # Financiamento de um clube: caixa até se pagar, quotas de fundadores e ponto de equilíbrio
 
-Nota de trabalho para a bead hal-mzzm. Responde às críticas da revisão de 01-12-2026 ao Anexo A: o capital de giro ficava abaixo de meio ano de custos; o gap e o ponto de equilíbrio eram circulares; havia três modelos de quotas de fundadores. Data: 02-12-2026. Revista duas vezes na mesma data por um revisor adversarial; esta versão incorpora as duas revisões.
+Nota de trabalho para a bead hal-mzzm. Responde às críticas da revisão de 01-12-2026 ao Anexo A: o capital de giro ficava abaixo de meio ano de custos; o gap e o ponto de equilíbrio eram circulares; havia três modelos de quotas de fundadores. Data: 02-12-2026. Revista três vezes na mesma data por um revisor adversarial; esta versão incorpora as três revisões.
 
 Não muda o custo anual do clube (€280.600-407.200, Anexo A), o subsídio de arranque (€50-100 mil, central €75 mil, que entra no balanço do capítulo 8) nem a quota de referência do clube central (€72/mês sem IVA, €30 de quota e ~€42 pagos por grama, que é a base do IVA no capítulo 8). Nos cenários favorável e desfavorável usa-se a quota que cobre o custo de cada um; o que acontece com €72 em todos vai na sensibilidade. Os custos são estimativa dos autores, sem fonte externa: os números abaixo herdam essa incerteza, e por isso vão em três cenários e em duas leituras, e não num número só.
 
@@ -9,7 +9,7 @@ As contas estão em `docs/base-financiamento-clubes.py`: `python3 docs/base-fina
 ## Resumo
 
 - **Um clube de 400 membros precisa de €224-366 mil de caixa** até a receita das quotas cobrir os custos do mês, conforme o cenário e a leitura da linha de infra-estrutura (abaixo). O pico chega 12 a 24 meses depois da primeira distribuição. O anexo diz €168-252 mil, com um capital de giro de €100-150 mil abaixo de meio ano de custos.
-- **O crédito de €40 mil do mix do anexo não chega, salvo no cenário favorável.** Com o subsídio de €75 mil, o crowdfunding de €15 mil e os fundadores de cada cenário, o clube precisa de €17 / 71 / 143 mil de crédito (favorável, central, desfavorável) na leitura A, e de €63 / 122 / 206 mil na leitura B. O subsídio de €50-100 mil desloca isto €25 mil para cada lado.
+- **O crédito de €40 mil do mix do anexo não chega, salvo no cenário favorável da leitura A.** Com o subsídio de €75 mil, o crowdfunding de €15 mil e os fundadores de cada cenário, o clube precisa de €17 / 71 / 143 mil de crédito (favorável, central, desfavorável) na leitura A, e de €63 / 122 / 206 mil na leitura B. O subsídio de €50-100 mil desloca isto €25 mil para cada lado. Cada cenário cobra a quota que cobre o seu custo (€58,5 / 71,6 / 84,8); com €72 em todos, o desfavorável precisa de €199 mil na leitura A e não recupera na B.
 - **Pago com todo o excedente em regime, esse crédito acaba 25 a 38 meses depois da primeira distribuição na leitura A e 54 a 88 meses na leitura B**, e só se a lei deixar (ponto seguinte). Nesses anos o clube não entrega excedente ao ICAD. Com 15% menos membros do que os 400, o central na leitura B fica com um défice de cerca de €15 mil por ano e não paga a dívida.
 - **A regra do excedente atrasa ou impede o pagamento da dívida de arranque.** O anexo manda doar ao ICAD tudo o que passe de custos mais uma reserva de 10%, e limita a reserva a 10% dos custos anuais. Amortizar um empréstimo não é custo. Propõe-se que o serviço da dívida de arranque, contratada com uma instituição de crédito autorizada, conte antes do excedente. O preço não muda.
 - **As quotas de fundadores são um só modelo**, o dos três escalões: 170-270 pessoas, €70.000-117.500, média €412-435 (€426 no central). São pré-pagamentos a devolver em crédito no clube (€90.500-153.000), e esse crédito sai da receita dos primeiros dois anos. O modelo de caixa já o desconta.
@@ -100,9 +100,10 @@ Um clube de 200 membros só se aguenta com uma equipa mais pequena, o que o anex
 
 ## Limites
 
-- **Juros:** não contados. A 6% ao ano (hipótese de taxa, sem fonte), sobre o saldo médio da dívida até acabar, seriam até cerca de €9 mil na leitura A e €5-37 mil na B, e atrasariam o fim da dívida.
+- **Juros:** não contados. A 6% ao ano (hipótese de taxa, sem fonte), desde o arranque até a dívida acabar, seriam €1-19 mil na leitura A e €10-70 mil na B, e atrasariam o fim da dívida até 22 meses.
 - **Abandono:** o anexo espera 15-25% de saída por ano. A rampa é líquida (entradas menos saídas); a sensibilidade de 340 membros mostra o efeito de não chegar aos 400.
-- **IVA nos custos:** o anexo não diz se os custos incluem IVA. Na parte isenta (as quotas, na leitura dos autores), o clube não deduz o IVA que paga, o que pode subir os custos. Não está contado.
+- **IVA nos custos:** o anexo não diz se os custos incluem IVA. Na parte isenta (as quotas, na leitura dos autores), o clube não deduz o IVA que paga, o que pode subir os custos, a começar pelo arranque (23% de €60-90 mil são €13.800-20.700). Não está contado.
+- **Fundadores:** com metade dos fundadores do cenário central (110 pessoas, €47.000), o crédito necessário sobe de €71 mil para €123 mil na leitura A e de €122 mil para €165 mil na B.
 - **Passo 1** (constituição, candidatura, consultoria; €5.500-13.000): pago pelos fundadores antes da licença, fora desta conta.
 
 ## O que muda no Anexo A e nos outros capítulos
@@ -113,4 +114,5 @@ Um clube de 200 membros só se aguenta com uma equipa mais pequena, o que o anex
 - Ponto de equilíbrio: as duas tabelas acima. Os clubes pequeno (€200.000 e €83, com a nota dos €255.100 e €106) e grande (€380.000, €63) passam aos valores desta nota.
 - Regra do excedente: a excepção para o serviço da dívida de arranque, no Anexo A e onde a regra aparece nos capítulos 5, 8 e 16.
 - Cenário sem subsídio: os números acima em vez da tabela de €200.000; a conclusão fica.
+- Prazo até ao equilíbrio: o «12-18 meses após a primeira colheita» passa a 12-24 meses até ao pico da necessidade, e 25-88 meses até a dívida acabar.
 - Não mudam: o custo anual, a quota de €72 e a opção 3, e o subsídio.
