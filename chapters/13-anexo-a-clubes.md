@@ -148,6 +148,7 @@ Cada clube deve:
 ### 4. Proibição de Retenção de Excedentes {#proibição-de-retenção-de-excedentes}
 
 * **Regra:** Qualquer surplus financeiro (receitas > custos + reserva operacional 10%) é **automaticamente doado** ao ICAD para financiar prevenção e tratamento
+* **Dívida de arranque:** o serviço da dívida de arranque (juros e capital), contratada com uma instituição de crédito autorizada, prevista no plano aprovado pelo ICAD e publicada nas contas, conta como custo para efeitos do excedente, até a dívida acabar. Empréstimos de membros, da direcção, de funcionários ou de partes relacionadas não contam. Sem esta excepção, o clube não teria como pagar o crédito de arranque ([docs/base-financiamento-clubes.md](../docs/base-financiamento-clubes.md))
 * **Transferência:** Automática ao fim de cada trimestre fiscal
 * **Proibição absoluta:** Distribuição de lucros a membros, direcção, ou funcionários (só salários compatíveis com mercado)
 * **Penalidade:** Retenção ilícita resulta em revogação permanente da licença + coima
@@ -239,7 +240,7 @@ Nota: Rácio pessoal-membros conservador (1:66-111), garantindo atendimento pers
 
 * **Fundo emergência:** €25.500 - €37.000/ano
 * **Finalidade:** Cobrir imprevistos (quebras colheita, reparações urgentes, flutuações procura)
-* **Regra:** Acumulação máxima 10% custos anuais; excedente doado ICAD
+* **Regra:** Acumulação máxima 10% custos anuais; excedente doado ICAD (o serviço da dívida de arranque conta como custo, ver «Proibição de Retenção de Excedentes»)
 
 ### CUSTO TOTAL CLUBE (400 membros médio) {#custo-total-clube-400-membros-médio}
 
@@ -302,8 +303,8 @@ Nota: Rácio pessoal-membros conservador (1:66-111), garantindo atendimento pers
 
 #### Clube Pequeno (200 membros)
 
-* **Custos anuais:** €200.000 (estimativa dos autores; com a equipa de 4,5 FTE da tabela detalhada, o mínimo desse quadro, sem reserva, seria €255.100, ou ≈€106/mês/membro)
-* **Quota necessária:** €83/mês/membro com os €200.000 da estimativa dos autores; ≈€106/mês com o mínimo do modelo detalhado
+* **Custos anuais:** €266.000-384.000 com a mesma equipa de 4,5 FTE e as mesmas instalações (central ~€325.000) [docs/base-financiamento-clubes.md](../docs/base-financiamento-clubes.md)
+* **Quota necessária:** €111-160/mês/membro (central ~€136); só se aguenta com uma equipa mais pequena, que este anexo não modela
 * **Produção anual:** 36-72 kg (180-360 g/membro/ano, i.e. 15-30 g/mês)
 * **Risco:** Vulnerável a flutuações (quebras colheita, saídas membros)
 
@@ -316,30 +317,32 @@ Nota: Rácio pessoal-membros conservador (1:66-111), garantindo atendimento pers
 
 #### Clube Grande (500 membros) — LIMITE LEGAL
 
-* **Custos anuais:** €380.000 (economias escala máximas)
-* **Quota necessária:** €63/mês/membro
+* **Custos anuais:** €288.000-419.000 com a mesma equipa e as mesmas instalações (central ~€353.000)
+* **Quota necessária:** €48-70/mês/membro (central ~€59); sobe se a equipa e a infra-estrutura crescerem com os membros
 * **Produção anual:** 90-180 kg (180-360 g/membro/ano)
 * **Risco:** Perda de proximidade, dificulta monitorização individualizada
+
+**Membros para equilibrar, por quota mensal sem IVA** (custos baixos / centrais / altos): com €60, 389 / 489 / 597; com €72, 318 / 398 / 482; com €85, 266 / 331 / 399; com €100, 223 / 277 / 333 ([docs/base-financiamento-clubes.md](../docs/base-financiamento-clubes.md)).
 
 **Conclusão:** a tabela mostra custo por membro decrescente até ao limite de 500; a escolha de 300-400 membros como dimensão de referência é um pressuposto dos autores (proximidade e monitorização individualizada), não decorre dos números.
 
 ### Financiamento Inicial: Necessidades de Investimento {#financiamento-inicial}
 
-#### Fase de Arranque (antes de primeira colheita)
+#### Fase de Arranque (até o clube se pagar)
 
 | Categoria | Investimento Inicial |
 | :---- | :---- |
-| Instalações (arrendamento + adaptações) | €20.000 - €30.000 |
+| Adaptações das instalações | €20.000 - €30.000 |
 | Equipamento cultivo (infraestrutura completa) | €40.000 - €60.000 |
-| Licenças e seguros (ano 1) | €8.000 - €12.000 |
-| Capital de giro (6 meses operação) | €100.000 - €150.000 |
-| **TOTAL NECESSÁRIO** | **€168.000 - €252.000** |
+| Seis meses até à primeira distribuição (equipa reduzida, cultivo, renda e custos fixos, conformidade, testes da primeira colheita) | €70.500 - €99.600 |
+| Défice da rampa de membros até ao equilíbrio mensal (incluindo o crédito dos fundadores) | €94.000 - €113.000 (€140.000 - €177.000 se a linha anual de infra-estrutura sair em caixa) |
+| **TOTAL NECESSÁRIO (pico de caixa)** | **€224.000 - €303.000** (€270.000 - €366.000 na segunda leitura) |
 
-Nota: seis meses do custo anual do modelo acima (€280.600-407.200) seriam €140.300-203.600, mais do que o capital de giro indicado. O Passo 2 abaixo prevê uma equipa reduzida nos primeiros seis meses; com a equipa completa, o total e o gap seguintes são um mínimo.
+Nota: o total é o pico de caixa de um clube de 400 membros, que chega 12-24 meses depois da primeira distribuição, nos três cenários e nas duas leituras da linha de infra-estrutura explicadas em [docs/base-financiamento-clubes.md](../docs/base-financiamento-clubes.md). As instalações contam-se só pelas adaptações: a renda, as licenças e os seguros estão nos custos correntes. Os juros, o IVA não dedutível e o abandono de membros não estão contados.
 
 #### O Gap de Capital: Análise Realista {#gap-capital}
 
-**Problema identificado:** O documento propõe subsídio estatal €50.000-100.000 (30-40% do necessário). O **gap restante de €68.000-202.000** (€118.000-152.000 se o subsídio acompanhar a dimensão do investimento) levanta questões legítimas sobre viabilidade.
+**Problema identificado:** O documento propõe subsídio estatal €50.000-100.000 (central €75.000), um quarto a um terço do pico de caixa de €224.000-366.000. Com o subsídio central, os pré-pagamentos dos fundadores e €15.000 de crowdfunding, o clube ainda precisa de **€17.000-143.000 de crédito** (€63.000-206.000 se a linha anual de infra-estrutura sair em caixa), conforme o cenário ([docs/base-financiamento-clubes.md](../docs/base-financiamento-clubes.md)).
 
 **Crítica legítima:** Assumir que 200-300 pessoas pagam €500-1.000 **antes do clube existir** é irrealista — fundadores precisam ver licença aprovada antes de investir quantias significativas.
 
@@ -370,24 +373,22 @@ Para mitigar o risco de "pagar antes de ver", propõe-se modelo em 3 fases:
 | Elaboração plano segurança/prevenção | €2.000-5.000 | Pro-bono ou fundadores |
 | Candidatura a licença ICAD | €1.000-3.000 | Taxas administrativas |
 | Consultoria legal inicial | €2.000-4.000 | Fundadores ou subsídio |
-| **TOTAL PASSO 1** | **€5.500-13.000** | 20 fundadores × €275-650 (ou 10 fundadores × €550-1.300) |
+| **TOTAL PASSO 1** | **€5.500-13.000** | Núcleo de 10-20 pessoas: €275-650 cada com 20, €550-1.300 com 10 (custo do Passo 1, não quota de fundador) |
 
 **Risco fundadores:** €275-650/pessoa (com 20 fundadores) — recuperável se licença aprovada; perda aceitável se rejeitada.
 
-#### Passo 2: Pós-Licenciamento, Pré-Operação (€100k-150k necessário)
+#### Passo 2: Pós-Licenciamento, até à primeira distribuição (€130k-190k necessário)
 
 **Objectivo:** Setup físico após licença confirmada — fundadores pagam quando **vêem licença aprovada**.
 
 | Actividade | Custo | Fonte Proposta |
 | :---- | :---- | :---- |
-| Instalações (arrendamento 6 meses + adaptações) | €25.000-40.000 | Subsídio estatal |
-| Equipamento cultivo básico | €30.000-50.000 | Subsídio estatal |
-| Sementes certificadas (primeiro ciclo) | €3.000-5.000 | Subsídio estatal |
-| Licenças, seguros, compliance | €8.000-12.000 | Quotas fundadores |
-| Salários 6 meses (equipa reduzida) | €40.000-50.000 | Quotas fundadores (200 × €200-250) |
-| **TOTAL PASSO 2** | **€106.000-157.000** | Subsídio (€50-100k) + Quotas (€48-62k) |
+| Adaptações das instalações e equipamento de cultivo | €60.000-90.000 | Subsídio estatal |
+| Salários 6 meses (equipa reduzida: cultivador, meio posto de gestão, um Oficial de Prevenção nos dois últimos meses) | €40.000-50.000 | Quotas de fundadores |
+| Cultivo, renda e custos fixos, conformidade, testes da primeira colheita (6 meses) | €30.500-49.600 | Quotas de fundadores |
+| **TOTAL PASSO 2** | **€130.500-189.600** | Subsídio (€50-100k) + quotas de fundadores (€70-117,5k) |
 
-**Risco fundadores:** €200-250/pessoa **após** licença aprovada — investimento com visibilidade clara.
+**Risco fundadores:** €250-1.000/pessoa (escalões abaixo) **após** licença aprovada — investimento com visibilidade clara. O que sobra dos fundadores e do subsídio paga o défice do Passo 3.
 
 #### Passo 3: Operação (financiamento contínuo via quotas)
 
@@ -395,15 +396,16 @@ Para mitigar o risco de "pagar antes de ver", propõe-se modelo em 3 fases:
 
 | Métrica | Valor |
 | :---- | :---- |
-| Membros necessários para break-even | depende da escala: ≈200 membros a €83-106/mês (clube pequeno) e ≈400 a €72/mês (clube médio), segundo os custos acima |
-| Quota mensal necessária | €70-106 (€72 no clube médio; €83-106 no pequeno) |
-| Tempo até break-even | 12-18 meses pós-primeira colheita |
+| Membros necessários para break-even | com €72/mês, ~320 / ~400 / ~480 (custos baixos / centrais / altos; ver a tabela em «Viabilidade Económica») |
+| Quota mensal necessária a 400 membros | €58,5-84,8 (€72 no central) |
+| Tempo até ao equilíbrio mensal | 12-24 meses depois da primeira distribuição, com a rampa de membros de 12-18 meses |
+| Tempo até pagar a dívida de arranque | 25-38 meses depois da primeira distribuição (54-88 se a linha anual de infra-estrutura sair em caixa), com todo o excedente para a dívida |
 | Churn esperado | 15-25%/ano (necessário recrutar novos membros) |
 
 **Vantagem do modelo faseado:**
 
 * **Passo 1:** Risco baixo (€275-650/pessoa, com 20 fundadores), permite testar viabilidade legal
-* **Passo 2:** Risco moderado (€200-250/pessoa), mas só após licença confirmada
+* **Passo 2:** Risco moderado (€250-1.000/pessoa, conforme o escalão), mas só após licença confirmada
 * **Passo 3:** Risco operacional normal, financiado por utilizadores reais (não promessas)
 
 ### Fontes de Financiamento Detalhadas {#fontes-financiamento}
@@ -435,7 +437,7 @@ Para mitigar o risco de "pagar antes de ver", propõe-se modelo em 3 fases:
 | **TOTAL** | — | — | 170-270 pessoas |
 | **Pré-pagamentos recebidos** | **€70.000-117.500**, a devolver em crédito de compra de €90.500-153.000 | — | — |
 
-**Nota:** os pré-pagamentos não são capital a fundo perdido: cada escalão devolve em crédito mais do que recebe (+20%, +30% e +40%), e o modelo de custos não inclui o custo desses bónus. Os valores por fundador deste quadro (€70.000-117.500; média de €412-435) diferem dos do Passo 2 (200 × €200-250) e da síntese (200 × €350): são três hipóteses dos autores, por reconciliar.
+**Nota:** os pré-pagamentos não são capital a fundo perdido: cada escalão devolve em crédito mais do que recebe (+20%, +30% e +40%). Esse crédito paga quotas nos primeiros dois anos e sai da receita do clube; o pico de caixa da «Fase de Arranque» já o desconta. Este quadro é o único modelo de quotas de fundadores do anexo (média de €412-435 por pessoa).
 
 **Viabilidade:** encontrar 170-270 pessoas dispostas a adiantar €250-1.000 por acesso a cannabis legal testada é um pressuposto dos autores, não um dado. A procura existe: ~180.000 pessoas de 15-74 anos consumiram cannabis no último ano (INPG 2022) [@carapinha2024icad], sem qualquer controlo de qualidade no mercado ilegal.
 
@@ -507,30 +509,23 @@ Artigo XX — Acesso a Serviços Financeiros
 
 ### Síntese: Mix de Financiamento Proposto {#mix-financiamento}
 
-**Para um clube típico (400 membros, €200k necessários):**
+**Para um clube típico de 400 membros**, nos três cenários do modelo de custos (favorável / central / desfavorável) e com a linha anual de infra-estrutura lida como amortização (entre parênteses, se sair em caixa) ([docs/base-financiamento-clubes.md](../docs/base-financiamento-clubes.md)):
 
-| Fonte | Valor | % Total | Condições |
-| :---- | :---- | :---- | :---- |
-| Subsídio estatal | €75.000 | 37% | Regime de clubes aprovado por AR |
-| Quotas fundadores | €70.000 | 35% | 200 fundadores × €350 média (pré-pagamentos devolvidos em crédito de compra) |
-| Crédito cooperativo (CGD/CA) | €40.000 | 20% | Legislação safe harbor |
-| Crowdfunding (PPL) | €15.000 | 8% | Campanha comunidade |
-| **TOTAL** | **€200.000** | 100% | — |
+| Fonte | Favorável | Central | Desfavorável | Condições |
+| :---- | :---- | :---- | :---- | :---- |
+| Subsídio estatal | €75.000 | €75.000 | €75.000 | Regime de clubes aprovado por AR; €50-100k desloca o crédito €25k para cada lado |
+| Quotas de fundadores | €117.500 | €93.750 | €70.000 | 270 / 220 / 170 fundadores nos escalões acima (pré-pagamentos devolvidos em crédito) |
+| Crowdfunding (PPL) | €15.000 | €15.000 | €15.000 | Campanha comunidade |
+| Crédito cooperativo (CGD/CA) | €16.700 (€62.900) | €70.700 (€122.000) | €143.000 (€206.500) | Legislação safe harbor e excepção da dívida de arranque à regra do excedente |
+| **Pico de caixa** | **€224.200 (€270.400)** | **€254.500 (€305.800)** | **€303.000 (€366.500)** | — |
 
-**Gap residual:** €0 a €52.000 (o mix de €200.000 cobre o mínimo da tabela de arranque, €168.000, e fica €52.000 aquém do máximo, €252.000; com seis meses da equipa completa, €208.000-306.000, o mix deixa um gap de €8.000-106.000)
+O crédito de €40.000 que este anexo previa chega só no cenário favorável, e só se a infra-estrutura for amortização. Que a banca empreste €17.000-206.000 a uma associação sem historial é um pressuposto dos autores. Com metade dos fundadores, o crédito do cenário central sobe para €123.000 (€165.000).
 
-**Cenário sem subsídio estatal (Alemanha-like):**
+**Cenário sem subsídio estatal (Alemanha-like):** o crédito necessário sobe para €92.000 / 146.000 / 218.000 (€138.000 / 197.000 / 281.000), entre 2,3 e 7 vezes os €40.000 previstos.
 
-| Fonte | Valor | % Total |
-| :---- | :---- | :---- |
-| Quotas fundadores (aumentadas) | €120.000 | 60% |
-| Crédito cooperativo | €60.000 | 30% |
-| Crowdfunding | €20.000 | 10% |
-| **TOTAL** | **€200.000** | 100% |
+**Conclusão:** Sem subsídio, o clube depende de €92.000-281.000 de crédito bancário a uma associação nova, além dos pré-pagamentos dos fundadores. As licenças concedidas na Alemanha e os clubes uruguaios registados não documentam como se financiam, e são clubes de outra escala e de outro modelo de pessoal (na Alemanha o cultivo é feito pelos membros, §17 KCanG; no Uruguai o máximo são 45 sócios). Não há evidência de que o modelo de custos deste anexo se financie sem subsídio.
 
-**Conclusão:** Sem subsídio, o cenário acima depende de €120.000 de quotas de fundadores (~€600 por fundador, com 200 fundadores), um pressuposto que este anexo considera irrealista na secção «O Gap de Capital». As licenças concedidas na Alemanha e os clubes uruguaios registados não documentam como se financiam, e são clubes de outra escala e de outro modelo de pessoal (na Alemanha o cultivo é feito pelos membros, §17 KCanG; no Uruguai o máximo são 45 sócios). Não há evidência de que o modelo de custos deste anexo se financie sem subsídio.
-
-**Prazo até break-even:** 12-18 meses (após primeira colheita comercializável, estabilização base membros)
+**Prazo até ao equilíbrio:** 12-24 meses depois da primeira distribuição até a receita mensal cobrir os custos; 25-38 meses até pagar a dívida de arranque (54-88 se a infra-estrutura sair em caixa), com todo o excedente para a dívida e sem juros.
 
 #### Desafio Bancário: Acesso a Serviços Financeiros {#desafio-bancario}
 
