@@ -1,6 +1,6 @@
 # Custos anuais de um clube de 400 membros: fontes para as linhas do Anexo A
 
-Nota de trabalho para a bead hal-y3v5. A tabela de custos do Anexo A (€280.600-407.200/ano a 400 membros) era estimativa dos autores sem fonte (revisão de 01-12-2026; `docs/TASKS.md`, ECON 3 e ECON 5). Esta nota dá fonte a cada linha que a tem, diz quais continuam a ser pressuposto e refaz o total. Data: 02-12-2026. Na mesma data foi revista dez vezes por um revisor adversarial e recebeu uma decisão dos autores sobre as análises (abaixo); esta versão incorpora tudo.
+Nota de trabalho para a bead hal-y3v5. A tabela de custos do Anexo A (€280.600-407.200/ano a 400 membros) era estimativa dos autores sem fonte (revisão de 01-12-2026; `docs/TASKS.md`, ECON 3 e ECON 5). Esta nota dá fonte a cada linha que a tem, diz quais continuam a ser pressuposto e refaz o total. Data: 02-12-2026. Na mesma data foi revista onze vezes por um revisor adversarial e recebeu uma decisão dos autores sobre as análises (abaixo); esta versão incorpora tudo.
 
 As contas estão em `docs/base-financiamento-clubes.py`, que passou a ter as linhas de custo uma a uma.
 - `python3 docs/base-financiamento-clubes.py` dá os custos, o preço ao consumo, o ponto de equilíbrio e a caixa.
@@ -195,14 +195,14 @@ Nenhum clube publica contas auditadas, e nenhum clube observado tem 400 membros 
 
 Os valores vêm de `python3 docs/base-financiamento-clubes.py`, na secção «ao consumo». A energia e as análises são refeitas à produção de cada consumo. A quota de €30 é isenta, e o resto paga-se por grama com IVA de 23%. A quota leva a reserva de 10%: são os preços enquanto o clube paga a dívida de arranque e enche a reserva. Os de depois estão no resumo.
 
-| Consumo (g/mês por membro) | Quota que cobre o custo, central (com reserva) | Preço por grama, além da quota, sem IVA | Custo por grama, com a quota e o IVA (fav. / central / desf.) | IVA por membro e por ano, central |
+| Consumo (g/mês por membro) | Quota que cobre o custo, central (com reserva) | Preço por grama, além dos €30 de quota, sem IVA | Custo por grama, com os €30 de quota e o IVA (fav. / central / desf.) | IVA por membro e por ano, central |
 | :---- | :---- | :---- | :---- | :---- |
 | 12 | €62,7 | €2,73 | 4,88 / **5,86** / 7,23 | €90 |
 | 14 | €63,7 | €2,41 | 4,27 / **5,11** / 6,34 | €93 |
 | 15 | €64,2 | €2,28 | 4,02 / **4,81** / 5,99 | €94 |
 | 20 | €66,7 | €1,84 | 3,16 / **3,76** / 4,74 | €101 |
 
-A comparação usa o custo por grama com a quota e o IVA: é o que o membro paga por mês, a dividir pelos gramas. O mercado ilegal custa €5,33 em média e €4,73 de mediana (2023, ICAD; anexo, «Comparação Preços»).
+A comparação usa o custo por grama com os €30 de quota e o IVA: é o que o membro paga por mês, a dividir pelos gramas. O mercado ilegal custa €5,33 em média e €4,73 de mediana (2023, ICAD; anexo, «Comparação Preços»).
 - A 14-15 g, o central fica entre as duas.
 - A 12 g, fica acima das duas.
 - Abaixo da mediana, só acima de ~15,3 g, enquanto há dívida (depois, acima de ~13,6 g).
@@ -245,7 +245,7 @@ Por isso a quota de referência passa a ser **a que cobre o custo** (central: �
 
 ## O que fica para os autores
 
-1. **Os 2 Oficiais de Prevenção a tempo inteiro.** São €69-88 mil por ano com encargos, 20-26% do custo do clube. A lei alemã pede um, membro do clube, sem horas nem remuneração fixadas. As tarefas do capítulo 8 parecem caber em bem menos de dois postos. Com um só posto, o custo central desce ~€43 mil com a reserva, e a quota de equilíbrio para ~€58. Enquanto há dívida, a 13-14 g, é também o que devolve a vantagem de preço (€4,3-4,6/g com IVA); a 11-12 g, não chega (€4,9-5,3).
+1. **Os 2 Oficiais de Prevenção a tempo inteiro.** São €69-88 mil por ano com encargos, 20-26% do custo do clube. A lei alemã pede um, membro do clube, sem horas nem remuneração fixadas. As tarefas do capítulo 8 parecem caber em bem menos de dois postos. Com um só posto, o custo central desce ~€43 mil com a reserva, e a quota de equilíbrio para ~€58. Enquanto há dívida, a 13-14 g, é também o que devolve a vantagem de preço (€4,3-4,6 por grama, com os €30 de quota e o IVA); a 11-12 g, não chega (€4,9-5,3).
 2. **Os gatilhos do regime por risco e a retirada de lotes** (ver «Conformidade e fixos»), que o capítulo 8 tem de escrever. Uma retirada pode levar até um mês de produção (~8 kg; ~€15 mil a devolver aos membros no central, sem IVA). Enquanto há dívida, a reserva está vazia: o regulamento tem de dizer se o lote retirado se repõe à custa do clube, dos membros ou de um seguro.
 3. **A substituição do equipamento.** O anexo não diz se os «custos» da regra do excedente são em caixa ou em contas.
    - Em caixa, como no modelo, as regras não deixam pagá-la. A dívida não é de arranque. Depois da dívida, a reserva está no tecto (10% dos custos, €24-40 mil), e a amortização inteira (€12-18 mil por ano) vai para o ICAD.
