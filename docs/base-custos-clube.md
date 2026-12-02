@@ -1,6 +1,6 @@
 # Custos anuais de um clube de 400 membros: fontes para as linhas do Anexo A
 
-Nota de trabalho para a bead hal-y3v5. A tabela de custos do Anexo A (€280.600-407.200/ano a 400 membros) era estimativa dos autores sem fonte (revisão de 01-12-2026; `docs/TASKS.md`, ECON 3 e ECON 5). Esta nota dá fonte a cada linha que a tem, diz quais continuam a ser pressuposto e refaz o total. Data: 02-12-2026. Na mesma data foi revista cinco vezes por um revisor adversarial e recebeu uma decisão dos autores sobre as análises (abaixo); esta versão incorpora tudo.
+Nota de trabalho para a bead hal-y3v5. A tabela de custos do Anexo A (€280.600-407.200/ano a 400 membros) era estimativa dos autores sem fonte (revisão de 01-12-2026; `docs/TASKS.md`, ECON 3 e ECON 5). Esta nota dá fonte a cada linha que a tem, diz quais continuam a ser pressuposto e refaz o total. Data: 02-12-2026. Na mesma data foi revista seis vezes por um revisor adversarial e recebeu uma decisão dos autores sobre as análises (abaixo); esta versão incorpora tudo.
 
 As contas estão em `docs/base-financiamento-clubes.py`, que passou a ter as linhas de custo uma a uma.
 - `python3 docs/base-financiamento-clubes.py` dá os custos, o preço ao consumo, o ponto de equilíbrio e a caixa.
@@ -28,14 +28,15 @@ As contas estão em `docs/base-financiamento-clubes.py`, que passou a ter as lin
 - **A caixa aperta.** A linha de infra-estrutura antiga era, no modelo de caixa, €30-50 mil por ano cobrados aos membros e não gastos. Com ela reduzida a €12-18 mil, e cada cenário a cobrar o seu custo:
   - o crédito de arranque sobe para €43 / 98 / 198 mil (era €16 / 70 / 142 mil);
   - sem subsídio, sobe para €118 / 173 / 273 mil (era €91 / 145 / 217 mil).
+  - O crédito de €40 mil do mix do anexo deixa de chegar em todos os cenários: no favorável faltam €3 mil.
 - **Ao consumo observado, enquanto paga a dívida de arranque, o clube custa o mesmo que o mercado ilegal.** O consumo observado anda pelos 11-14 g/mês por membro inscrito: em Dortmund, 21,9 g entre os que levantam e ~14 g por membro.
   - A 14 g, o central cobre o custo com €63,7/mês: €2,41/g sem IVA e €5,11/g com o IVA na parte paga por grama.
   - Fica acima da mediana do mercado ilegal (€4,73) e abaixo da média (€5,33).
   - A 12 g, fica em €5,86/g, acima das duas.
   - No central, enquanto paga a dívida, a vantagem de preço só existe acima de ~15,5 g por membro, ou com menos pessoal. A vantagem que sobra é a qualidade testada e a segurança jurídica.
 - **Depois da dívida e de encher a reserva, a quota desce.** A quota que cobre o custo leva a reserva de 10% (€24-40 mil por ano). Enquanto há dívida de arranque, essa parte paga-a. Depois, com a reserva no tecto do anexo («Acumulação máxima 10% custos anuais; excedente doado ICAD»), cobrá-la seria a transferência para o ICAD que esta nota recusa no €72. Por isso a reserva só se cobra até ao tecto.
-  - Os números abaixo supõem que a amortização do equipamento (€12-18 mil por ano) vai para o fundo de renovação proposto em «O que fica para os autores», 3. Sem esse fundo, a amortização passa também o tecto e vai para o ICAD: €0,27 / 0,42 / 0,56M por ano no central, que o balanço não conta.
-  - Sem ela, o central fica em €57,9 a 14 g e €60,6 a 20 g.
+  - Os números abaixo supõem que a amortização do equipamento (€12-18 mil por ano) vai para o fundo de renovação, ou paga o crédito da primeira substituição, como se propõe em «O que fica para os autores», 3. Sem esse fundo, a amortização passa também o tecto e vai para o ICAD: €0,27 / 0,42 / 0,56M por ano no central, que o balanço não conta.
+  - Sem a reserva, o central fica em €57,9 a 14 g e €60,6 a 20 g.
   - A 14 g são €4,60/g com IVA, abaixo da mediana do mercado ilegal, e o limiar desce para ~13,6 g.
   - O IVA por membro desce para ~€77-85.
 - **O IVA das entregas desce.** No capítulo 8 é ~€116 por membro e por ano (23% de €42/mês). Com o preço que cobre o custo, no central são ~€101 a 20 g e ~€93 a 14 g enquanto há dívida, e ~€85 e ~€77 depois.
@@ -192,9 +193,9 @@ Nenhum clube publica contas auditadas, e nenhum clube observado tem 400 membros 
 
 ## Preço por grama e IVA
 
-Os valores vêm de `python3 docs/base-financiamento-clubes.py`, na secção «ao consumo». A energia e as análises são refeitas à produção de cada consumo. A quota de €30 é isenta, e o resto paga-se por grama com IVA de 23%.
+Os valores vêm de `python3 docs/base-financiamento-clubes.py`, na secção «ao consumo». A energia e as análises são refeitas à produção de cada consumo. A quota de €30 é isenta, e o resto paga-se por grama com IVA de 23%. A quota leva a reserva de 10%: são os preços enquanto o clube paga a dívida de arranque e enche a reserva. Os de depois estão no resumo.
 
-| Consumo (g/mês por membro) | Quota que cobre o custo, central | €/g sem IVA | €/g com IVA (fav. / central / desf.) | IVA por membro e por ano, central |
+| Consumo (g/mês por membro) | Quota que cobre o custo, central (com reserva) | €/g sem IVA | €/g com IVA (fav. / central / desf.) | IVA por membro e por ano, central |
 | :---- | :---- | :---- | :---- | :---- |
 | 12 | €62,7 | €2,73 | 4,88 / **5,86** / 7,23 | €90 |
 | 14 | €63,7 | €2,41 | 4,27 / **5,11** / 6,34 | €93 |
@@ -217,12 +218,14 @@ Muda com ele o balanço fiscal. No central, a 20 g e enquanto há dívida, o ope
 | €93 (14 g) | +0,00 / +1,11 / +2,87 | −0,70 / −0,19 / +0,47 | −5,0 / +3,1 / +16,5 | −8,9 / −4,6 / +2,7 | −10,6 / −7,3 / −2,7 | −12,1 / −10,4 / −8,1 |
 | €85 (depois da dívida, 20 g) | −0,03 / +1,03 / +2,73 | −0,73 / −0,27 / +0,33 | −5,3 / +2,5 / +15,4 | −9,1 / −5,0 / +2,1 | −10,9 / −7,9 / −3,8 | −12,2 / −10,8 / −8,7 |
 | €101 até 2035, €85 depois | (transição) | (transição) | −4,9 / +3,3 / +16,8 | −8,9 / −4,7 / +2,6 | −10,5 / −7,1 / −2,4 | −12,1 / −10,5 / −8,2 |
+| €77 (depois da dívida, 14 g) | −0,07 / +0,96 / +2,60 | −0,77 / −0,34 / +0,20 | −5,6 / +1,9 / +14,4 | −9,2 / −5,3 / +1,5 | −11,2 / −8,5 / −4,8 | −12,4 / −11,2 / −9,3 |
+| €93 até 2035, €77 depois | (transição) | (transição) | −5,2 / +2,7 / +15,7 | −9,1 / −5,0 / +2,0 | −10,8 / −7,7 / −3,5 | −12,3 / −10,9 / −8,8 |
 
 Valores em €M por ano (operacional e caixa) e a 10 anos, nos cenários pessimista / realista / optimista do capítulo 8.
 
-**Depois da dívida de cada clube**, sem a reserva na quota (ver abaixo) e a 20 g, o IVA por membro desce para ~€85. O operacional passa a −€0,04 / +1,03 / +2,73M e o só em caixa a −€0,74 / −0,27 / +0,33M: o pessimista fica em zero também com as poupanças (−€0,04M). A dívida acaba no 4.º a 6.º ano de funcionamento, e a reserva enche no ano seguinte: com a primeira distribuição em 2031, a quota desce em 2035-2037, dentro da janela do balanço a 10 anos. Se a reserva continuasse a ser cobrada, iria para o ICAD (€24-40 mil por clube e por ano), e o balanço não a conta.
+**Depois da dívida de cada clube**, sem a reserva na quota (ver abaixo) e a 20 g, o IVA por membro desce para ~€85. O operacional passa a −€0,03 / +1,03 / +2,73M e o só em caixa a −€0,73 / −0,27 / +0,33M: o pessimista fica em zero também com as poupanças (−€0,03M). A 14 g, o IVA desce para ~€77, e o só em caixa para −€0,77 / −0,34 / +0,20M. A dívida acaba no 4.º a 6.º ano de funcionamento, e a reserva enche no ano seguinte: com a primeira distribuição em 2031, a quota desce em 2035-2037, dentro da janela do balanço a 10 anos. Se a reserva continuasse a ser cobrada, iria para o ICAD (€24-40 mil por clube e por ano), e o balanço não a conta.
 
-O balanço anual de regime permanente é o de €85, com o fundo de renovação («O que fica para os autores», 3), e é o que os capítulos levam. Sem o fundo, o IVA desce para ~€76 e as doações ao ICAD sobem €0,27-0,56M por ano. Os números com €101 valem só enquanto cada clube paga a dívida e enche a reserva. A 10 anos, os capítulos levam a linha mista.
+O balanço anual de regime permanente é o de €85, com o fundo de renovação («O que fica para os autores», 3), e é o que os capítulos levam. Sem o fundo, há duas saídas. Ou a quota continua a cobrar a amortização, e esta vai para o ICAD (€0,27-0,56M por ano, que o balanço não conta), com o IVA nos €85. Ou a quota deixa de a cobrar, e o IVA desce para ~€76. Nos dois casos, o clube fica sem dinheiro para substituir o equipamento. Os números com €101 valem só enquanto cada clube paga a dívida e enche a reserva. A 10 anos, os capítulos levam a linha mista.
 
 ## O que isto faz ao €72
 
@@ -236,7 +239,7 @@ O capítulo 8 e o anexo usam €72/mês sem IVA como quota de referência: €30
 
 Manter o €72 não se aguenta, por duas razões:
 - **Ao consumo observado não paga a dívida.** Com €2,10/g fixos e os custos centrais, a 14 g o clube precisa de ~€120 mil e só paga no mês 90. A 12 g não paga em dez anos (`a_consumo` no script).
-- **Ao consumo de cada coluna, cobra acima do custo.** Os €30 + €2,10/g dão €10-33 mil por clube e por ano acima do custo nas três colunas. Acabada a dívida, esse excedente iria para o ICAD: seria uma transferência dos membros para o Estado, que o capítulo 8 diz não haver («€0 impostos específicos»). A quota que cobre o custo faria o mesmo com a reserva de 10% depois de paga a dívida. Por isso a reserva só se cobra até ao tecto.
+- **Ao consumo de cada coluna, cobra acima do custo.** Os €30 + €2,10/g dão €10-33 mil por clube e por ano acima do custo nas três colunas. Acabada a dívida e cheia a reserva, o excedente sobe para €50-57 mil por clube e por ano, e iria para o ICAD: seria uma transferência dos membros para o Estado, que o capítulo 8 diz não haver («€0 impostos específicos»). A quota que cobre o custo faria o mesmo com a reserva de 10% depois de paga a dívida. Por isso a reserva só se cobra até ao tecto.
 
 Por isso a quota de referência passa a ser **a que cobre o custo** (central: €63-67 entre 12 e 20 g enquanto há dívida; €57-61 depois), e o €72 sai do texto como preço da proposta.
 
@@ -246,9 +249,9 @@ Por isso a quota de referência passa a ser **a que cobre o custo** (central: �
 2. **Os gatilhos do regime por risco e a retirada de lotes** (ver «Conformidade e fixos»), que o capítulo 8 tem de escrever. Uma retirada pode levar até um mês de produção (~8 kg; ~€15 mil a devolver aos membros no central, sem IVA). Enquanto há dívida, a reserva está vazia: o regulamento tem de dizer se o lote retirado se repõe à custa do clube, dos membros ou de um seguro.
 3. **A substituição do equipamento.** As regras do anexo não deixam pagá-la:
    - a dívida não é de arranque;
-   - depois da dívida, a reserva está no tecto (10% dos custos, €24-40 mil), e a amortização inteira (€12-18 mil por ano) vai para o ICAD. Os números da nota para depois da dívida supõem este fundo.
+   - depois da dívida, a reserva está no tecto (10% dos custos, €24-40 mil), e a amortização inteira (€12-18 mil por ano) vai para o ICAD.
 
-   Proposta: a amortização vai para um fundo de renovação à parte, fora do tecto da reserva, ou a excepção da dívida alarga-se à substituição.
+   Proposta: a amortização vai para um fundo de renovação à parte, fora do tecto da reserva, **e** a excepção da dívida alarga-se à primeira substituição. O fundo sozinho não chega: o equipamento comprado à licença acaba no mês 54 da distribuição (com a vida de cinco anos de Caulkins), antes ou pouco depois de a dívida de arranque acabar (meses 38 / 48 / 61). Nessa altura o fundo tem €0-16 mil, contra €60-90 mil de equipamento. A primeira substituição paga-se com crédito, e a amortização da quota paga esse crédito. Os números da nota para depois da dívida supõem as duas coisas.
 
 ## O que muda no texto
 
@@ -261,7 +264,8 @@ Por isso a quota de referência passa a ser **a que cobre o custo** (central: �
   - clubes de 200 e 500 membros (a 200, com 1,5 Oficiais, como no cap. 8:94: ~€277.700 no central, €116/mês);
   - «Quota necessária: €72» (~314) e a quota mensal necessária da tabela-resumo (€58,5-84,8, ~400);
   - membros para equilibrar (~325 e ~399-400);
-  - caixa de arranque (pico, crédito, as duas leituras e os meses até pagar a dívida: ~345, ~402, ~519-528).
+  - caixa de arranque (pico, crédito, as duas leituras e os meses até pagar a dívida: ~339-345, ~402, ~519-528; em ~522, «só chegaria no cenário favorável» passa a «não chega em nenhum cenário»).
+- **A regra do preço e da reserva:** a opção 3 do Anexo A (~285) diz que, com a dívida paga e a reserva no tecto, o preço por grama deixa de cobrar a reserva; no Anexo A ~150, no capítulo 8 ~284 e no Anexo D ~378, «reserva operacional 10%» passa a «reserva operacional acumulada até 10% dos custos anuais».
 - **Capítulo 8:**
   - testes (~395-405: «cada lote», €150-300/lote, €18-43 mil, 10-12 lotes por mês);
   - o IVA das entregas e todos os balanços que o somam (~649-671 e ~701-1032: tabelas por cenário, 10 anos, ROI, conclusões, e o «−€0,6M» do pessimista com custos altos);
@@ -270,11 +274,11 @@ Por isso a quota de referência passa a ser **a que cobre o custo** (central: �
 - **Balanço fiscal noutros capítulos:** sumário executivo (TL;DR, l.5, e ~128), capítulo 4 (~147-149, incluindo o IVA com quotas tributadas), capítulo 5 (~147), capítulo 10 (~150), Anexo D (~568-570), capítulo 12 (~26).
 - **`docs/base-custos-repressao.md`:** o IVA das entregas e o balanço (~10, ~110, ~151).
 - **Diagrama `balanco-fiscal`:** a fonte `assets/diagrams/balanco-fiscal.mmd` (IVA e balanço) e a imagem `.png`.
-- **`docs/base-financiamento-clubes.md`:** os pressupostos, a caixa e a sensibilidade (~68), o €72, o ponto de equilíbrio (~16, ~80-96, ~114) e «Não mudam: o custo anual».
+- **`docs/base-financiamento-clubes.md`:** o crédito de €40 mil, que deixa de chegar no favorável (~12, ~64); os pressupostos, a caixa e a sensibilidade (~68), o €72, o ponto de equilíbrio (~16, ~80-96, ~114), os juros e a metade dos fundadores (~102, ~106) e «Não mudam: o custo anual».
 - **`docs/base-custos-regulatorios.md`:** testes e rastreabilidade por clube (~21, ~48); o IVA e o balanço (~10-14, ~99, ~103, as tabelas de balanço e de 10 anos, ~134), com o script no fim da nota.
 - **`docs/registo-afirmacoes.md`.**
 
-Os valores novos saem de `python3 docs/base-financiamento-clubes.py`, salvo dois: o clube de 200 membros (o script mantém 2 Oficiais; com 1,5, ~€277.700, €116/mês) e a sensibilidade de 340 membros (o script mantém a quota de 400; com a que cobre o custo a 340, €76,9/mês, crédito de €83 mil, pago no mês 44).
+Os valores novos saem de `python3 docs/base-financiamento-clubes.py`, salvo os que pedem o módulo importado (o clube a 14 g, o €2,10/g a 12-14 g, os números de depois da dívida, a metade dos fundadores e os juros) e dois que o script dá de outra maneira: o clube de 200 membros (o script mantém 2 Oficiais; com 1,5, ~€277.700, €116/mês) e a sensibilidade de 340 membros (o script mantém a quota de 400; com a que cobre o custo a 340, €76,9/mês, crédito de €83 mil, pago no mês 44).
 
 ## Limites
 
