@@ -1,6 +1,6 @@
 # Custos anuais de um clube de 400 membros: fontes para as linhas do Anexo A
 
-Nota de trabalho para a bead hal-y3v5. A tabela de custos do Anexo A (€280.600-407.200/ano a 400 membros) era estimativa dos autores sem fonte (revisão de 01-12-2026; `docs/TASKS.md`, ECON 3 e ECON 5). Esta nota dá fonte a cada linha que a tem, diz quais continuam a ser pressuposto e refaz o total. Data: 02-12-2026. Na mesma data foi revista oito vezes por um revisor adversarial e recebeu uma decisão dos autores sobre as análises (abaixo); esta versão incorpora tudo.
+Nota de trabalho para a bead hal-y3v5. A tabela de custos do Anexo A (€280.600-407.200/ano a 400 membros) era estimativa dos autores sem fonte (revisão de 01-12-2026; `docs/TASKS.md`, ECON 3 e ECON 5). Esta nota dá fonte a cada linha que a tem, diz quais continuam a ser pressuposto e refaz o total. Data: 02-12-2026. Na mesma data foi revista nove vezes por um revisor adversarial e recebeu uma decisão dos autores sobre as análises (abaixo); esta versão incorpora tudo.
 
 As contas estão em `docs/base-financiamento-clubes.py`, que passou a ter as linhas de custo uma a uma.
 - `python3 docs/base-financiamento-clubes.py` dá os custos, o preço ao consumo, o ponto de equilíbrio e a caixa.
@@ -137,7 +137,7 @@ Leitura:
   - A substituição de lâmpadas já está na manutenção.
 - **Substituição do equipamento.** O modelo de caixa não a tem. Na leitura principal, a amortização entra na quota e não sai em caixa: enquanto houver dívida de arranque, paga a dívida.
   - Na leitura B (`duplo`), a amortização fica guardada para substituir o equipamento e não paga dívida: crédito de €63 / 121 / 222 mil, pago nos meses 56 / 73 / 88.
-  - As regras do anexo deixam a amortização pagar a dívida de arranque, mas não a deixam guardar nem pagar um crédito para a substituição (ver «O que fica para os autores», 3).
+  - Lidas em caixa, as regras do anexo deixam a amortização pagar a dívida de arranque, mas não a deixam guardar nem pagar um crédito para a substituição. Lidas em contas, deixam-na ficar no clube e pagar esse crédito, mas nada a reserva para isso (ver «O que fica para os autores», 3).
 - **Insumos.** Os €8-12 mil batem com o BOTEC indoor.
 - **Sementes e manutenção** ficam como pressuposto. O BOTEC trata a genética como investimento inicial, com propagação no próprio clube depois.
 
@@ -225,7 +225,7 @@ Valores em €M por ano (operacional e caixa) e a 10 anos, nos cenários pessimi
 
 **Depois da dívida de cada clube**, sem a reserva na quota (ver abaixo) e a 20 g, o IVA por membro desce para ~€85. O operacional passa a −€0,03 / +1,03 / +2,73M e o só em caixa a −€0,73 / −0,27 / +0,33M: o pessimista fica em zero também com as poupanças (−€0,03M). A 14 g, o IVA desce para ~€77, e o só em caixa para −€0,77 / −0,34 / +0,20M. A dívida acaba no 4.º a 6.º ano de funcionamento, e a reserva enche no ano seguinte: com a primeira distribuição em 2031, a quota desce em 2035-2037, dentro da janela do balanço a 10 anos. Se a reserva continuasse a ser cobrada, iria para o ICAD (€24-40 mil por clube e por ano), e o balanço não a conta.
 
-O balanço anual de regime permanente é o de €85, com o fundo de renovação («O que fica para os autores», 3), e é o que os capítulos levam. Sem o fundo, há duas saídas. Ou a quota continua a cobrar a amortização, e esta vai para o ICAD (€0,27-0,56M por ano, que o balanço não conta), com o IVA nos €85. Ou a quota deixa de a cobrar, e o IVA desce para ~€76. Nos dois casos, o clube fica sem dinheiro para substituir o equipamento. Os números com €101 valem só enquanto cada clube paga a dívida e enche a reserva. A 10 anos, os capítulos levam a linha mista.
+O balanço anual de regime permanente é o de €85, com o fundo de renovação («O que fica para os autores», 3), e é o que os capítulos levam. Sem o fundo, e lida a regra em caixa, há duas saídas. Ou a quota continua a cobrar a amortização, e esta vai para o ICAD (€0,27-0,56M por ano, que o balanço não conta), com o IVA nos €85. Ou a quota deixa de a cobrar, e o IVA desce para ~€76. Nos dois casos, o clube fica sem dinheiro para substituir o equipamento. Lida em contas, a primeira saída deixa a amortização no clube, mas nada a reserva para a substituição. Os números com €101 valem só enquanto cada clube paga a dívida e enche a reserva. A 10 anos, os capítulos levam a linha mista.
 
 ## O que isto faz ao €72
 
@@ -249,7 +249,7 @@ Por isso a quota de referência passa a ser **a que cobre o custo** (central: �
 2. **Os gatilhos do regime por risco e a retirada de lotes** (ver «Conformidade e fixos»), que o capítulo 8 tem de escrever. Uma retirada pode levar até um mês de produção (~8 kg; ~€15 mil a devolver aos membros no central, sem IVA). Enquanto há dívida, a reserva está vazia: o regulamento tem de dizer se o lote retirado se repõe à custa do clube, dos membros ou de um seguro.
 3. **A substituição do equipamento.** O anexo não diz se os «custos» da regra do excedente são em caixa ou em contas.
    - Em caixa, como no modelo, as regras não deixam pagá-la. A dívida não é de arranque. Depois da dívida, a reserva está no tecto (10% dos custos, €24-40 mil), e a amortização inteira (€12-18 mil por ano) vai para o ICAD.
-   - Em contas, a amortização é custo e fica no clube. Mas nenhuma regra a guarda para a substituição, e o crédito da substituição também não é de arranque.
+   - Em contas, a amortização é custo e fica no clube. Paga o crédito da substituição como paga a dívida de arranque (`docs/base-financiamento-clubes.md`, ~74). Mas nenhuma regra a reserva para isso, e pode ir parar a despesa corrente.
 
    Proposta, que resolve as duas leituras: a amortização vai para um fundo de renovação à parte, fora do tecto da reserva, **e** a excepção da dívida alarga-se às substituições do equipamento. O fundo sozinho não chega: o equipamento comprado à licença acaba no mês 54 da distribuição (com a vida de cinco anos de Caulkins), antes ou pouco depois de a dívida de arranque acabar (meses 38 / 48 / 61). Nessa altura o fundo tem €0-16 mil, contra €60-90 mil de equipamento. A primeira substituição paga-se com crédito, e a amortização da quota paga esse crédito. E não é só a primeira: a amortização junta exactamente um equipamento em cada ciclo de cinco anos, por isso o fundo chega a todas as substituições com os mesmos €0-16 mil, e cada uma pede um crédito de €44 / 67,5 / 90 mil. A excepção tem de valer para todas. A segunda cai por volta de 2040, fora do balanço a 10 anos. Os números da nota para depois da dívida supõem as duas coisas.
 
