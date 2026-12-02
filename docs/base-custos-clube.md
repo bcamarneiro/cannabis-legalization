@@ -29,7 +29,7 @@ As contas estão em `docs/base-financiamento-clubes.py`, que passou a ter as lin
   - o crédito de arranque sobe para €43 / 98 / 198 mil (era €16 / 70 / 142 mil);
   - sem subsídio, sobe para €118 / 173 / 273 mil (era €91 / 145 / 217 mil).
   - O crédito de €40 mil do mix do anexo deixa de chegar em todos os cenários: no favorável faltam €3 mil.
-- **Ao consumo observado, enquanto paga a dívida de arranque, o clube custa o mesmo que o mercado ilegal.** O consumo observado anda pelos 11-14 g/mês por membro inscrito: em Dortmund, 21,9 g entre os que levantam e ~14 g por membro.
+- **Ao consumo observado, enquanto paga a dívida de arranque, o clube custa o mesmo que o mercado ilegal, ou mais (€5,11-6,33/g a 14-11 g).** O consumo observado anda pelos 11-14 g/mês por membro inscrito: em Dortmund, 21,9 g entre os que levantam e ~14 g por membro.
   - A 14 g, o central cobre o custo com €63,7/mês: €30 de quota e €2,41 por grama, sem IVA. Com a quota e o IVA, o grama sai a €5,11.
   - Fica acima da mediana do mercado ilegal (€4,73) e abaixo da média (€5,33).
   - A 12 g, fica em €5,86/g, acima das duas.

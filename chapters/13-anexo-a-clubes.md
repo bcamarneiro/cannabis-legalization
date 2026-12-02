@@ -347,10 +347,10 @@ Nota: o regime por risco é decisão dos autores (02-12-2026). Os números do re
 | Adaptações das instalações | €20.000 - €30.000 |
 | Equipamento cultivo (infraestrutura completa) | €40.000 - €60.000 |
 | Seis meses até à primeira distribuição (equipa reduzida, cultivo, renda e custos fixos, conformidade, testes da primeira colheita) | €70.700 - €121.700 |
-| Défice da rampa de membros até ao equilíbrio mensal (incluindo o crédito dos fundadores) | €119.000 - €146.000 (€140.000 - €171.000 se a amortização da infra-estrutura ficar guardada para substituir o equipamento e não pagar dívida; os extremos de cada linha vêm de cenários diferentes, e por isso as linhas não somam o total) |
+| Défice da rampa de membros até ao equilíbrio mensal (incluindo o crédito dos fundadores) | €119.000 - €146.000 (€140.000 - €171.000 se a amortização da infra-estrutura ficar guardada para substituir o equipamento e não pagar dívida) |
 | **TOTAL NECESSÁRIO (pico de caixa)** | **€251.000 - €358.000** (€271.000 - €382.000 na segunda leitura) |
 
-Nota: o total é o pico de caixa de um clube de 400 membros, que chega 16-24 meses depois da primeira distribuição, nos três cenários e nas duas leituras da amortização da infra-estrutura explicadas em [docs/base-financiamento-clubes.md](../docs/base-financiamento-clubes.md). As instalações contam-se só pelas adaptações: a renda, as licenças e os seguros estão nos custos correntes. O Passo 1 (€5.500-13.000), os juros, o IVA não dedutível e o abandono de membros não estão contados.
+Nota: os extremos de cada linha vêm de cenários diferentes, e por isso as linhas não somam o total. O total é o pico de caixa de um clube de 400 membros, que chega 16-24 meses depois da primeira distribuição, nos três cenários e nas duas leituras da amortização da infra-estrutura explicadas em [docs/base-financiamento-clubes.md](../docs/base-financiamento-clubes.md). As instalações contam-se só pelas adaptações: a renda, as licenças e os seguros estão nos custos correntes. O Passo 1 (€5.500-13.000), os juros, o IVA não dedutível e o abandono de membros não estão contados.
 
 #### O Gap de Capital: Análise Realista {#gap-capital}
 
@@ -397,7 +397,7 @@ Para mitigar o risco de "pagar antes de ver", propõe-se modelo em 3 fases:
 | :---- | :---- | :---- |
 | Adaptações das instalações e equipamento de cultivo | €60.000-90.000 | Subsídio estatal |
 | Salários 6 meses (equipa reduzida: cultivador, meio posto de gestão, um Oficial de Prevenção nos dois últimos meses) | €39.400-49.800 | Quotas de fundadores |
-| Cultivo, renda e custos fixos, conformidade, testes da primeira colheita (6 meses) | €31.200-72.000 | Quotas de fundadores |
+| Cultivo, renda e custos fixos, conformidade, testes da primeira colheita (6 meses) | €31.300-71.900 | Quotas de fundadores |
 | **TOTAL PASSO 2** | **€130.700-211.700** | Subsídio (€50-100k) + quotas de fundadores (€70-117,5k) |
 
 **Risco fundadores:** €250-1.000/pessoa (escalões abaixo) **após** licença aprovada — investimento com visibilidade clara. O que sobrar dos fundadores e do subsídio paga o défice do Passo 3; no cenário desfavorável não sobra, e o crédito entra já neste passo.
