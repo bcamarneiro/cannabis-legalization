@@ -68,7 +68,7 @@ Cada clube deve ter um **Präventionsbeauftragter** (Oficial de Prevenção) —
 5. **Protecção de populações vulneráveis**
    - Identificar grávidas/lactantes e oferecer referenciação obstetrícia (ver secção Protecção Materno-Infantil)
    - Negar acesso a menores (verificação ID) — um dos **dois únicos poderes de veto do Oficial**
-   - Recusar admissão a candidatos com psicose activa não estabilizada — o outro poder de veto; decide o Oficial, e não lhe cabe nenhum outro. O veto assenta em diagnóstico conhecido (declarado pelo candidato ou informação clínica que ele traga), não no rastreio (PHQ-2, GAD-2, AUDIT-C, história familiar), que não detecta psicose
+   - Recusar admissão a candidatos com psicose activa não estabilizada — o outro poder de veto; decide o Oficial, e não lhe cabe nenhum outro. O veto assenta em diagnóstico conhecido (declarado pelo candidato ou informação clínica que ele traga), não no rastreio (PHQ-2, GAD-2, AUDIT-C, história familiar), que não detecta psicose. O clube não aplica os critérios de exclusão da prescrição de THC (gravidez, psicose pessoal estabilizada, capítulo 7): a receita é um acto médico pelo qual o médico responde, e a admissão num clube é uma escolha de adulto, como a compra de álcool. A assimetria é deliberada; a uma grávida, o clube referencia para a obstetrícia.
 
 6. **Relatórios e responsabilização**
    - Relatório trimestral ao ICAD: número de referenciações, padrões identificados, taxa de follow-up bem-sucedido
@@ -135,7 +135,7 @@ No mesmo inquérito, 27% dos jovens de 18 anos tinham consumido pelo menos uma s
    - Efeito sinérgico prejudicando coordenação motora, tempo de reação, julgamento (risco acrescido acidentes)
    - Potenciação de náuseas, vómitos, desorientação ("crossfade")
    - Maior risco comportamentos de risco (condução sob influência, relações sexuais não protegidas)
-   - Proibição absoluta ao volante (ver secção Cannabis e Condução)
+   - Infracção agravada ao volante acima do limite de THC (ver secção Cannabis e Condução)
 
 2. **Cannabis + Tabaco:**
    - Agravamento de problemas respiratórios (bronquite crónica, tosse persistente)
@@ -624,7 +624,7 @@ Produtores podem **fornecer assistência técnica** a clubes (mediante pagamento
 ## Condução {#condução}
 * Limite: 3,5 ng/ml de THC no soro sanguíneo (cerca de 2 ng/ml em sangue total; conversão no capítulo 4)
 * Condutores em regime probatório (os três primeiros anos da carta) e menores de 21 (critério proposto pelos autores): limiar analítico de 1,0 ng/ml no soro, com ou sem álcool (abaixo de 1,0 ng/ml não há infracção; o consumo misto agrava a infracção, a partir de 3,5 ng/ml para os outros condutores e a partir de 1,0 ng/ml para novatos e <21; ver capítulo 4)
-* Proibição absoluta: mistura cannabis + álcool
+* Consumo misto com álcool: infracção agravada acima do limite de THC (ver capítulo 4)
 * Investimento em tecnologia de testagem antes da implementação
 * Fundamentação e fontes: ver capítulo sobre a ciência (secção condução)
 

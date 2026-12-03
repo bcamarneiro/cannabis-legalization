@@ -43,7 +43,7 @@ O acesso legal à cannabis medicinal enfrenta obstáculos significativos:
 * **Indicações restritas:** A flor só pode ser prescrita para sete condições específicas, e só depois de as terapêuticas convencionais terem falhado [@euronews2024]
 * **Custo:** ~€150 por embalagem de 15 g, em regra sem comparticipação (7 embalagens de flor comparticipadas em 2025) [@euronews2024; @infarmed2026dispensasns], é um preço legal (~€10/g) acima do praticado no mercado ilegal — €5,33/g em 2023, preço médio da liamba segundo os dados policiais compilados pelo ICAD (€5,27-5,64 em 2019-2023) [@icad2024anexo]
 
-Estas barreiras fundamentam as propostas de simplificação do acesso e de comparticipação pelo SNS apresentadas no capítulo 07.
+Estas barreiras fundamentam as propostas de simplificação do acesso e de comparticipação pelo SNS apresentadas no capítulo 07; a comparticipação deixa a flor de fora (capítulo 7).
 
 ## O mercado negro: a realidade que a proibição não elimina {#o-mercado-negro-a-realidade-que-a-proibição-não-elimina}
 Um working paper divulgado na ResearchGate estima o mercado ilegal português de cannabis recreativa em **36-58 toneladas anuais** [@ribeiro2024economic]; é um documento de trabalho não revisto por pares, usado neste documento com reserva (ver análise do gap de mercado no capítulo 08).

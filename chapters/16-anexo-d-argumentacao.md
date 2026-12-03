@@ -176,7 +176,7 @@ A comparticipação tem de ser selectiva por uma razão simples de escala:
 
 **Por isso, a proposta é estratificada:**
 
-* **Comparticipação SNS apenas para quatro das sete indicações do Infarmed:** Dor oncológica (com a evidência da dor crónica em geral, de efeito pequeno; não há resultado próprio da oncológica, capítulo 4), epilepsia resistente, espasticidade EM, náuseas oncológicas — onde existe um potencial, não quantificado, de substituir medicação mais cara ou reduzir internamentos
+* **Comparticipação SNS apenas para quatro das sete indicações do Infarmed:** Dor oncológica (com a evidência da dor crónica em geral, de efeito pequeno; o capítulo 4 não traz resultado próprio da oncológica), epilepsia resistente, espasticidade EM, náuseas oncológicas — onde existe um potencial, não quantificado, de substituir medicação mais cara ou reduzir internamentos
 * **Para quem usa cannabis para stress e sono, como reporta a maioria dos respondentes de um inquérito online não representativo de 2021 (84% e 52%; 40% referem ansiedade ou depressão) [@cannareporter2022stress]:** Acesso legal via autocultivo regulado ou clubes sociais, com acompanhamento médico opcional (recomendado para ansiedade e depressão), **sem custos para o SNS**
 * **Resultado:** Sistema sustentável que protege os casos mais graves com comparticipação, enquanto oferece alternativa legal e segura (autocultivo/clubes) para quem usa cannabis para stress e sono
 
@@ -205,7 +205,7 @@ Não está quantificado se a comparticipação selectiva seria custo-neutra: a s
 
 **Resposta curta (30s):**
 
-"Não. A comparticipação é exclusivamente para **doentes com prescrição médica** para condições clínicas específicas (dor oncológica, epilepsia resistente, espasticidade da esclerose múltipla, náuseas e vómitos da quimioterapia). Não é para uso recreativo. Aliás, Portugal exportou 79,9 toneladas de cannabis medicinal em 2025 [@infarmed2026atividade], mas os doentes a quem é prescrita flor pagam cerca de €150 por 15 g do bolso (preço reportado em 2024) [@euronews2024] — uma incoerência que a comparticipação selectiva não resolve para a flor: a comparticipação cobre extractos e preparações padronizadas, e a flor fica fora até ao fim do Passo 3, quando o Infarmed a reavalia com os dados do registo (capítulo 7)."
+"Não. A comparticipação é exclusivamente para **doentes com prescrição médica** para condições clínicas específicas (dor oncológica, epilepsia resistente, espasticidade da esclerose múltipla, náuseas e vómitos da quimioterapia). Não é para uso recreativo. Aliás, Portugal exportou 79,9 toneladas de cannabis medicinal em 2025 [@infarmed2026atividade], mas os doentes a quem é prescrita flor pagam cerca de €150 por 15 g do bolso (preço reportado em 2024) [@euronews2024] — uma incoerência que a comparticipação selectiva não resolve para a flor: a comparticipação cobre extractos e preparações padronizadas, e a flor fica fora até ao fim do P3, quando o Infarmed a reavalia com os dados do registo (capítulo 7)."
 
 **Resposta desenvolvida (2min):**
 
@@ -337,7 +337,7 @@ Posso concordar que devemos investir mais em prevenção e tratamento — é por
 
 * **Limite de 3,5 ng/ml de THC no soro sanguíneo** (não comparável com limites em sangue total; ver capítulo 4) — estabelecido com base em recomendação de um grupo interdisciplinar de peritos liderado pelo Ministério dos Transportes alemão [@bundesministerium2024]
 * **Limiar reduzido para condutores novatos e menores de 21 anos** (ver capítulo 4); a Alemanha proíbe a cannabis ao volante aos condutores em período probatório e aos menores de 21 anos (§24c StVG) [@bundesministerium2024; @stvg2024para24c]
-* **Proibição absoluta** de mistura cannabis + álcool [@bundesministerium2024]
+* **Consumo misto agravado:** cannabis com álcool é infracção agravada acima do limite de THC, como na Alemanha (ver capítulo 4) [@stvg2024para24a]
 * **Investimento em tecnologia de testagem adequada** — aprender com os desafios alemães
 * **Formação das forças de segurança** para aplicação efectiva
 
@@ -350,7 +350,7 @@ A Alemanha enfrentou desafios iniciais com os testes rápidos disponíveis — o
 * Limite alemão: 3,5 ng/ml THC no soro sanguíneo [@bundesministerium2024]
 * Limite no trânsito em vigor desde 22/08/2024 (Lei da cannabis desde 1/04/2024) [@bundesministerium2024]
 * Alemanha: proibição de cannabis ao volante para condutores em período probatório e menores de 21 anos (§24c StVG) [@bundesministerium2024; @stvg2024para24c]; proposta PT: limiar reduzido de 1,0 ng/ml para os mesmos grupos (ver capítulo 4)
-* Proibição: cannabis + álcool [@bundesministerium2024]
+* Cannabis + álcool: infracção agravada a partir de 3,5 ng/ml de THC (§24a(2a) StVG) [@stvg2024para24a]
 * Dados alemães preliminares 2024-2025: sem alteração significativa em mortos/feridos nem na condução sob influência auto-reportada; monitorização em curso [@marijuanamoment2025; @businesscannabis2025traffic]
 * Risco individual: conduzir sob efeito de cannabis aumenta o risco de acidente (OR 1,27) [@solmi2023bmj]
 * Desafios alemães: testes rápidos policiais inadequados para novo limite
@@ -492,7 +492,7 @@ A 'normalização' que preocupa não se traduziu, até agora, numa explosão de 
 
 **Resposta:** É verdade que há um conflito jurídico, e não vale a pena negá-lo. O Órgão Internacional de Controlo de Estupefacientes (INCB) declarou que a legalização canadiana do uso não médico 'é incompatível com as obrigações jurídicas' dos Estados Partes e 'uma violação de disposições fundamentais da Convenção Única de 1961' [@incb2018canada], e reiterou-a no relatório anual de 2023, considerando as medidas que permitem o uso não médico de cannabis incompatíveis com as convenções de 1961, 1971 e 1988 [@incb2024report]. Não houve sanções, mas houve declarações públicas reiteradas de incumprimento. Canadá, Uruguai, Malta, Luxemburgo e Alemanha regularam apesar disso; a Alemanha abandonou o plano inicial de venda em lojas licenciadas e limitou-se a posse, autocultivo e clubes, porque o comércio de cannabis para uso recreativo poderia violar os tratados internacionais e europeus [@lancet2024germany]. As preocupações da Comissão Europeia, em consultas informais, levaram a esse redesenho em 2022-23; não houve decisão formal, e o que travou o pilar 2 depois foi a falta de lei habilitante e o fim da coligação (capítulo 10).
 
-Em Dezembro de 2020, a cannabis foi removida do Anexo IV da Convenção de 1961 da ONU (27-25-1), por recomendação da OMS, reconhecendo o seu potencial terapêutico [@unnews2020]. A cannabis permanece no Anexo I: a remoção do Anexo IV (reservado a drogas "sem vantagens terapêuticas substanciais") facilita o uso medicinal, mas não resolve a questão do uso adulto. A compatibilidade de uma venda comercial com o art. 71.º da Convenção de Aplicação de Schengen e com as convenções da ONU é contestada — o risco de violar os tratados internacionais e europeus pesou na decisão alemã de deixar cair a venda em lojas [@lancet2024germany], embora nenhuma decisão europeia a tenha bloqueado (capítulo 10) — e carece de parecer jurídico; é também por isso que a proposta privilegia autocultivo e clubes sem fins lucrativos.
+Em Dezembro de 2020, a cannabis foi removida do Anexo IV da Convenção de 1961 da ONU (27-25-1), por recomendação da OMS, reconhecendo o seu potencial terapêutico [@unnews2020]. A cannabis permanece no Anexo I: a remoção do Anexo IV (reservado a drogas "sem vantagens terapêuticas substanciais") facilita o uso medicinal, mas não resolve a questão do uso adulto. A compatibilidade de uma venda comercial com o art. 71.º da Convenção de Aplicação de Schengen e com as convenções da ONU é contestada — o risco de violar os tratados internacionais e europeus pesou na decisão alemã de deixar cair a venda em lojas [@lancet2024germany], embora nenhuma decisão europeia a tenha bloqueado (capítulo 10) — e carece de parecer jurídico; é também por isso que a proposta privilegia o autocultivo (o caso mais defensável) e os clubes sem fins lucrativos, cuja compatibilidade também pede parecer (capítulo 10).
 
 ### "Isto deveria ser tratado como questão técnico-científica, não política" {#isto-deveria-ser-tratado-como-questão-técnico-científica-não-política}
 
