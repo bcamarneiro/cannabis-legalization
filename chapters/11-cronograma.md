@@ -74,7 +74,7 @@ A proposta segue uma lógica pragmática: **cada fase abre caminho à seguinte**
   4. Parecer jurídico e coordenação europeia sobre a compatibilidade da venda comercial com o art. 71 da Convenção de Aplicação de Schengen (ver capítulo 10)
   5. Renovação de aprovação parlamentar (nova votação, não automatismo)
 - **Regra de recuo:** se um dos indicadores de dano (1 ou 2) ultrapassar o limiar durante a Fase 2, suspendem-se as novas licenças de clubes até nova avaliação
-- **Limite do teste:** os indicadores 1 e 2 são nacionais e os clubes captam 5-18% do mercado (cenários do capítulo 8); por isso, não ultrapassar o limiar não prova que o modelo seja inócuo, e a comissão técnica indica, ao fixar os limiares, a diferença mínima que estes indicadores conseguem detectar
+- **Limite do teste:** os indicadores 1 e 2 são nacionais e os clubes captam 5-18% do mercado (cenários do capítulo 8); por isso, não ultrapassar o limiar não prova que o modelo seja inócuo
 - **Se os dados da Fase 2 forem negativos:** Permanecer na Fase 2 e ajustar o modelo — não avançar para venda comercial
 - **Porquê os danos e não só a captura:** no Canadá, os internamentos atribuíveis à cannabis só subiram no período de comercialização (Mar 2020-Mar 2021), não no de legalização com restrições; como esse período coincidiu com a COVID-19, o estudo associa o aumento aos dois em conjunto [@myran2023hospitalizations]
 - **Fase 3 pode nunca acontecer** — os objectivos principais de redução de danos são os que a Fase 2 se propõe atingir
