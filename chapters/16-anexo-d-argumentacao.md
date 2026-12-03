@@ -176,15 +176,9 @@ A comparticipação tem de ser selectiva por uma razão simples de escala:
 
 **Por isso, a proposta é estratificada:**
 
-* **Comparticipação SNS apenas para três das sete indicações do Infarmed:** epilepsia resistente, espasticidade EM, náuseas oncológicas; a dor fica de fora (na oncológica, a revisão Cochrane de 2023 não encontra benefício do nabiximols nem do THC por via oromucosa, capítulo 7) — sem poupança com que se conte: os medicamentos destas três somam-se ao tratamento (capítulo 7)
+* **Comparticipação SNS apenas para três das sete indicações do Infarmed:** epilepsia resistente, espasticidade EM, náuseas oncológicas; a dor fica de fora por escolha dos autores, com evidência mista (capítulo 7) — sem poupança com que se conte: os medicamentos destas três somam-se ao tratamento (capítulo 7)
 * **Para quem usa cannabis para stress e sono, como reporta a maioria dos respondentes de um inquérito online não representativo de 2021 (84% e 52%; 40% referem ansiedade ou depressão) [@cannareporter2022stress]:** Acesso legal via autocultivo regulado ou clubes sociais, com acompanhamento médico opcional (recomendado para ansiedade e depressão), **sem custos para o SNS**
 * **Resultado:** Sistema que comparticipa três indicações estreitas, escolhidas pelos autores, enquanto oferece alternativa legal e segura (autocultivo/clubes) para quem usa cannabis para stress e sono
-
-A pergunta não é se a comparticipação custa dinheiro — é se custa **mais ou menos** que manter o status quo, onde:
-
-* Os doentes com prescrição de flor pagam ~€150 por 15 g (preço reportado em 2024) na farmácia, em regra sem comparticipação — mais do que no mercado negro, para onde muitos acabam por recorrer, aí sem controlo de qualidade [@euronews2024]
-* Não existe acesso legal para o consumo recreativo
-* Não geramos impostos específicos sobre cannabis (regime de IVA dos clubes: ver capítulo 4)
 
 Não está quantificado se a comparticipação selectiva seria custo-neutra: nas três indicações os medicamentos somam-se ao tratamento, e as poupanças com emergências não foram estimadas. Por isso propomos uma avaliação económica prévia do Infarmed por produto e acordos de partilha de risco (preço-volume) com os titulares."
 
