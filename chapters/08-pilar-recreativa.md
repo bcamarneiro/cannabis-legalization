@@ -431,8 +431,6 @@ Cannabis de autocultivo (3 plantas) com **sementes de origem e genética conheci
 
 #### Modelo de Enforcement (reactivo, não proactivo)
 
-**Como é fiscalizado o limite de 3 plantas:**
-
 ##### Comparação com Produção Doméstica de Vinho
 
 Portugal permite produção doméstica de vinho para consumo familiar; segundo o Instituto da Vinha e do Vinho, a Declaração de Colheita e Produção é obrigatória para os operadores que colheram uvas, com isenção apenas para viticultores associados a cooperativas que entregaram toda a uva e mantiveram o direito de vinificar menos de 10 hl para uso doméstico [@ivv2025]. No plano fiscal, o Código dos Impostos Especiais de Consumo trata como "pequenos produtores de vinho" quem produz em média menos de 1.000 hl por ano e dispensa-os das obrigações de controlo da produção e da circulação (CIEC, art. 81.º [@ciec2010]). O enforcement é **reactivo** (queixas de vizinhos, suspeita de venda comercial) não **proactivo** (inspecções domiciliares aleatórias).
