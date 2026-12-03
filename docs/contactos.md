@@ -38,7 +38,7 @@ Contactadas a 16/11/2026, por email, com a nota da Fase 1 e uma pergunta a cada 
 | Associação Portuguesa para o Estudo da Dor (APED) | Se a nota resume bem a revisão Cochrane de 2026 sobre dor neuropática | Enviado a 16/11; aguarda |
 | Liga Portuguesa Contra a Epilepsia (LPCE) | Se a nota descreve bem o que se sabe sobre canabidiol em epilepsias raras | **Respondido** a 19/11/2026: a descrição da nota sobre o CBD em epilepsia está correcta |
 | Associação Síndrome de Dravet Portugal | Que produtos são as embalagens de CBD comparticipadas em 2025 | Enviado a 16/11; aguarda |
-| Observatório Português da Canábis Medicinal (OPCM) | Que produtos são as embalagens de CBD e de flor comparticipadas em 2025 | **Respondido** a 22/11/2026: nos doentes que acompanha, nenhum teve comparticipação de canábis medicinal pelo SNS, salvo os tratados com o extracto de THC e CBD (Sativex). Pediu a nota num formato editável para a apreciar; não foi enviada |
+| Observatório Português da Canábis Medicinal (OPCM) | Que produtos são as embalagens de CBD e de flor comparticipadas em 2025 | **Respondido** a 22/11/2026: nos doentes que acompanha, nenhum teve comparticipação de canábis medicinal pelo SNS, salvo os tratados com o extracto de THC e CBD (Sativex). Pediu a nota num formato editável para a apreciar; enviada em Word a 03/12/2026, revista |
 | Ordem dos Farmacêuticos | Onde há ganho de segurança no circuito de dispensa | Enviado a 16/11; aguarda |
 | Associação Nacional das Farmácias (ANF) | Que produtos são as 13 embalagens comparticipadas em 2025 | Enviado a 16/11; aguarda |
 | Associação Portuguesa de Economia da Saúde (APES) | Como estimar o número de doentes elegíveis | Enviado a 16/11; aguarda |
