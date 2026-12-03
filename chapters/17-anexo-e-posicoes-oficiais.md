@@ -4,7 +4,7 @@
 
 ## Finalidade e regras {#finalidade-e-regras-do-registo}
 
-Este documento é independente de qualquer partido. Começou em Janeiro de 2026 como trabalho no contexto do LIVRE, com contributos de pessoas do partido; desde Outubro de 2026 é mantido de forma independente, sem controlo editorial de nenhum partido, e o LIVRE é registado pelas mesmas regras e receberá as mesmas perguntas que os restantes (pedidos ainda por enviar). Este anexo regista, para todos os partidos com representação parlamentar e pela mesma ordem, o que cada um defende oficialmente, para que o leitor possa comparar posições sem depender de interpretações.
+Este documento é independente de qualquer partido. Começou em Janeiro de 2026 como trabalho no contexto do LIVRE, com contributos de pessoas do partido; desde Outubro de 2026 é mantido de forma independente, sem controlo editorial de nenhum partido, e o LIVRE é registado pelas mesmas regras e recebeu as mesmas perguntas que os restantes (pedidos enviados a 3 de Dezembro de 2026). Este anexo regista, para todos os partidos com representação parlamentar e pela mesma ordem, o que cada um defende oficialmente, para que o leitor possa comparar posições sem depender de interpretações.
 
 Regras do registo:
 
@@ -26,24 +26,43 @@ Regras do registo:
 
 ## Registo por partido {#registo-por-partido}
 
-As colunas "Posição oficial" e "Posição documentada" resumem o que está citado no [mapa de posições](#mapa-de-posições), separando documentos e votações do partido (regra 2) de outras fontes, identificadas. "Pedido" e "Resposta" ficam em branco até serem enviados e recebidos.
+As colunas "Posição oficial" e "Posição documentada" resumem o que está citado no [mapa de posições](#mapa-de-posições), separando documentos e votações do partido (regra 2) de outras fontes, identificadas. "Pedido" e "Resposta" ficam em branco até serem enviados e recebidos. Os pedidos de 3-12-2026 seguiram por email para o endereço de cada grupo parlamentar ou deputado único publicado na página de contactos da Assembleia da República, com a nota técnica da Fase 1 em anexo e um prazo de 30 dias (até 2-1-2027).
 
 | Partido | Posição oficial (programa, projecto, votação, comunicado) | Posição documentada (outras fontes, identificadas) | Pedido enviado | Resposta (data, ligação) |
 | :---- | :---- | :---- | :---- | :---- |
-| BE | Não encontrada em fonte primária | A favor; projecto de lei de Maio de 2024 segundo o modelo alemão (associações de cultivo até 500 membros, autocultivo até 3 plantas, projectos-piloto municipais de venda), noticiado pelo Observador [@observador2024] | — | — |
-| CDS-PP | Contra; votou contra os projectos de BE e PAN em 18-1-2019 [@rtp2019chumbo; @cannareporter2024b] | — | — | — |
-| CHEGA | Não encontrada (programa e votações por verificar) | Contra a liberalização das drogas: declaração do líder do partido (tweet de 26-6-2023), citada no fact-check do Polígrafo de 5-7-2023 [@cannareporter2024b] | — | — |
-| IL | Não encontrada em fonte primária | A favor; proposta de Junho de 2021: autocultivo até 6 plantas, venda licenciada a maiores de 18 anos, sem controlo estatal de preços, noticiada pelo ECO (5-6-2021) [@eco2021] | — | — |
-| JPP | Não encontrada | Sem posição pública conhecida | — | — |
-| LIVRE | A favor; programa Legislativas 2025 (p. 45): "legalizar e regulamentar o consumo e a venda de canábis, inclusive para uso recreativo", com rotulagem informativa, informação de riscos e venda restrita a adultos [@livre2025programa] | — | — | — |
-| PAN | A favor; venda em farmácias e autocultivo até 6 plantas (projecto debatido a 17-1-2019 e votado a 18-1-2019) [@pan2021; @rtp2019chumbo] | — | — | — |
-| PCP | Contra o uso recreativo (votou contra em 18-1-2019) [@rtp2019chumbo]; votou a favor da cannabis medicinal em 2018 [@publico2018b] | — | — | — |
-| PS | Sem posição oficial; bancada dividida em 18-1-2019 (25-26 a favor, 8 contra, restantes abstenção) [@rtp2019chumbo]; grupo de trabalho anunciado em 2023 [@publico2023] | — | — | — |
-| PSD | Contra o uso recreativo; votou contra em 18-1-2019 [@rtp2019chumbo]; a favor do medicinal: votou a favor da Lei 33/2018 [@publico2018b] | Presidente do partido contra o uso recreativo e a favor do medicinal, em declaração oral (Lusa, 21-4-2023) [@lusa2023montenegro] | — | — |
+| BE | Não encontrada em fonte primária | A favor; projecto de lei de Maio de 2024 segundo o modelo alemão (associações de cultivo até 500 membros, autocultivo até 3 plantas, projectos-piloto municipais de venda), noticiado pelo Observador [@observador2024] | 3-12-2026 | — |
+| CDS-PP | Contra; votou contra os projectos de BE e PAN em 18-1-2019 [@rtp2019chumbo; @cannareporter2024b] | — | 3-12-2026 | — |
+| CHEGA | Não encontrada (programa e votações por verificar) | Contra a liberalização das drogas: declaração do líder do partido (tweet de 26-6-2023), citada no fact-check do Polígrafo de 5-7-2023 [@cannareporter2024b] | 3-12-2026 | — |
+| IL | Não encontrada em fonte primária | A favor; proposta de Junho de 2021: autocultivo até 6 plantas, venda licenciada a maiores de 18 anos, sem controlo estatal de preços, noticiada pelo ECO (5-6-2021) [@eco2021] | 3-12-2026 | — |
+| JPP | Não encontrada | Sem posição pública conhecida | 3-12-2026 | — |
+| LIVRE | A favor; programa Legislativas 2025 (p. 45): "legalizar e regulamentar o consumo e a venda de canábis, inclusive para uso recreativo", com rotulagem informativa, informação de riscos e venda restrita a adultos [@livre2025programa] | — | 3-12-2026 | — |
+| PAN | A favor; venda em farmácias e autocultivo até 6 plantas (projecto debatido a 17-1-2019 e votado a 18-1-2019) [@pan2021; @rtp2019chumbo] | — | 3-12-2026 | — |
+| PCP | Contra o uso recreativo (votou contra em 18-1-2019) [@rtp2019chumbo]; votou a favor da cannabis medicinal em 2018 [@publico2018b] | — | 3-12-2026 | — |
+| PS | Sem posição oficial; bancada dividida em 18-1-2019 (25-26 a favor, 8 contra, restantes abstenção) [@rtp2019chumbo]; grupo de trabalho anunciado em 2023 [@publico2023] | — | 3-12-2026 | — |
+| PSD | Contra o uso recreativo; votou contra em 18-1-2019 [@rtp2019chumbo]; a favor do medicinal: votou a favor da Lei 33/2018 [@publico2018b] | Presidente do partido contra o uso recreativo e a favor do medicinal, em declaração oral (Lusa, 21-4-2023) [@lusa2023montenegro] | 3-12-2026 | — |
 
 A JSD (organização de juventude do PSD) anunciou em 2019 um referendo interno sobre a legalização das drogas leves [@publico2018a]; não é posição do partido.
 
-Partidos sem representação parlamentar podem ser acrescentados a pedido, com as mesmas regras.
+### Partidos sem representação parlamentar {#partidos-sem-representação-parlamentar}
+
+No mesmo dia e com o mesmo texto, as perguntas foram enviadas aos 14 partidos inscritos no Tribunal Constitucional sem representação parlamentar, para o endereço publicado pela CNE ou no site do partido. As posições destes partidos ainda não foram pesquisadas; as respostas entram aqui pelas mesmas regras.
+
+| Partido | Pedido enviado | Resposta (data, ligação) |
+| :---- | :---- | :---- |
+| (A)TUA | 3-12-2026 | — |
+| ADN | 3-12-2026 | — |
+| MAS | 3-12-2026 | — |
+| MPT | 3-12-2026 | — |
+| Nós, Cidadãos! | 3-12-2026 | — |
+| Nova Direita | 3-12-2026 | — |
+| Partido Liberal Social | 3-12-2026 | — |
+| PCTP/MRPP | 3-12-2026 | — |
+| PEV | 3-12-2026 | — |
+| PPM | 3-12-2026 | — |
+| PTP | 3-12-2026 | — |
+| R.I.R. | 3-12-2026 | — |
+| Trabalhadores Unidos | 3-12-2026 | — |
+| Volt Portugal | 3-12-2026 | — |
 
 ## Formulação de referência da estratégia em três fases {#formulação-de-referência-da-estratégia-em-três-fases}
 
