@@ -1,6 +1,6 @@
 # Canábis medicinal e cânhamo industrial: o que pode avançar já
 
-**Nota técnica para revisão externa · Novembro de 2026.** Iniciativa independente de qualquer partido; começou em Janeiro de 2026 no contexto do LIVRE, de que o autor é militante. Bruno Camarneiro · documento completo, dados e fontes: [camarneiro.com/cannabis-legalization](https://camarneiro.com/cannabis-legalization/) · CC BY-SA 4.0
+**Nota técnica para revisão externa · Novembro de 2026, revista a 3 de Dezembro.** Iniciativa independente de qualquer partido; começou em Janeiro de 2026 no contexto do LIVRE, de que o autor é militante. Bruno Camarneiro · documento completo, dados e fontes: [camarneiro.com/cannabis-legalization](https://camarneiro.com/cannabis-legalization/) · CC BY-SA 4.0
 
 **Em resumo.** Portugal exporta canábis medicinal em grande escala, mas muito pouca chega aos doentes com apoio do Serviço Nacional de Saúde. O cânhamo industrial é uma cultura agrícola sujeita a autorização prévia. Esta nota propõe duas medidas que não dependem do debate sobre o uso recreativo: avaliar a aplicação da Lei n.º 33/2018 e rever o regime do cânhamo. A forma proposta é um projecto de resolução, com [minuta pública](https://github.com/bcamarneiro/cannabis-legalization/blob/main/docs/projeto-resolucao-fase1.md), que recomenda ao Governo e não cria despesa por si.
 
@@ -18,7 +18,7 @@
 - **O acesso interno não ganhou peso.** A prescrição cresceu a um ritmo semelhante ao das exportações, e continuou em 2026: 5.413 embalagens e 66.305 kg só no 1.º semestre [1].
 - **O doente paga quase tudo.** Uma caixa de 15 g de flor custava cerca de €150 em 2024 [3], e a flor só aparece comparticipada em 2025, em 7 embalagens [2].
 - **A oferta aumentou.** Havia 16 preparações e substâncias com autorização de colocação no mercado em 2025, contra uma em 2023 [1].
-- **Não se sabe quantos doentes há.** O Infarmed não publica esse número. Foi pedido ao abrigo da Lei n.º 26/2016 a 13 de Outubro; a resposta está pendente.
+- **Não se sabe quantos doentes há.** O Infarmed não publica esse número. Foi pedido ao abrigo da Lei n.º 26/2016 a 13 de Outubro; a 20 de Novembro o Infarmed respondeu que esses dados estão na Base de Dados Nacional de Prescrição, gerida pela SPMS.
 
 ## 2. Cânhamo industrial: uma cultura agrícola com regime de excepção
 
@@ -42,8 +42,8 @@ Há precedente de consenso: em votação final global, a Lei n.º 33/2018 teve o
 ## 4. O que esta nota não afirma
 
 - **Não afirma que comparticipar resolva o acesso.** O Canadá e o Reino Unido têm muitos doentes sem reembolso público, e a Alemanha retirou a flor do seguro público em Julho de 2026 [11]. Por isso se pede um estudo e não uma decisão.
-- **Não tem um custo fiabilizado.** O documento completo trabalha com €5 a 12 milhões/ano para 5.000 doentes, mas esse número de doentes é um pressuposto, não um dado.
-- **Não sabe o que são as 13 embalagens de CBD e de flor comparticipadas em 2025.** Só aparecem nesse ano, e a resposta do Infarmed não as identifica [2]. Em Março de 2025, o Observatório Português de Canábis Medicinal dizia que nenhuma preparação com autorização era comparticipada [12].
+- **Não tem um custo fiabilizado.** O documento completo estima cerca de €5 milhões/ano no cenário alto, com 5.000 doentes (€4,1 a 10,4 milhões, conforme o preço e a taxa de comparticipação), mas esse número de doentes é um pressuposto, não um dado.
+- **Não sabe o que são as 13 embalagens de CBD e de flor comparticipadas em 2025.** Só aparecem nesse ano, e a resposta do Infarmed não as identifica [2]. A 20 de Novembro, o Infarmed respondeu que o quadro legal não prevê a comparticipação de preparações à base da planta, o que não explica as embalagens de flor. Em Março de 2025, o Observatório Português de Canábis Medicinal dizia que nenhuma preparação com autorização era comparticipada [12].
 - **Não afirma que a canábis seja inócua.** Dependência, psicose e condução estão tratadas, com fontes, no capítulo 4 do documento completo.
 - **Não trata do uso por adultos.** O documento completo propõe também, mais tarde e com votação própria, um regime para adultos. Esta nota não depende dele: se nunca avançar, estas medidas valem por si.
 

@@ -1,6 +1,6 @@
 # Registo de contactos
 
-Quem foi contactado, quando, o que respondeu, o que deu e o que falta. **Última actualização: 01-12-2026.**
+Quem foi contactado, quando, o que respondeu, o que deu e o que falta. **Última actualização: 03-12-2026.**
 
 As regras são as do resto do documento: contam os factos e as datas, a falta de resposta também se regista, e cada linha muda no mesmo dia em que o contacto muda. Só entra aqui quem já foi contactado. O texto integral de cada pedido e o detalhe de cada resposta estão em [pedidos-de-dados.md](pedidos-de-dados.md), e os ficheiros recebidos em [dados/](dados/).
 
@@ -20,7 +20,7 @@ Pedidos enviados a 12-13/10/2026. Prazo de resposta: 10 dias úteis. Cada entida
 | GNR | **Respondido** | 06/11/2026 | Pontos 1 a 3: remete para relatórios públicos (UNCTE 2025 da PJ, relatório anual do ICAD de 2024, RASI 2025). Ponto 4: a GNR não elabora estatística com esses dados. Fora do prazo de 10 dias úteis. | Dados da própria GNR, se os relatórios não os separarem por força policial. | Ver se os relatórios indicados cobrem os pontos 1 a 3 |
 | DGRSP | **Sem resposta** | 11/11/2026 | Nada. A 11/11 o Responsável pelo Acesso à Informação reencaminhou o pedido para o centro de competências de comunicação e relações públicas; não houve resposta de fundo até 26/11/2026. | Todo o pedido. | Nenhum: fica registado como sem resposta |
 | DGAV | **Sem resposta** | 12/11/2026 | Nada. A 12/11 pediu os elementos à Direção de Serviços de Sanidade Vegetal e previa responder na semana seguinte; não houve resposta de fundo até 26/11/2026, dez dias úteis depois. | Todo o pedido. | Nenhum: fica registado como sem resposta |
-| INMLCF | **Em curso** | 23/11/2026 | Nada ainda. A 19/11 o Responsável pelo Acesso à Informação deu parecer favorável e reencaminhou o pedido para o Serviço de Química e Toxicologia Forenses; a 23/11 esse serviço disse que está a sistematizar a informação para responder. | Todo o pedido. | Aguardar até 09/12/2026 |
+| INMLCF | **Respondido** | 02/12/2026 | Quadro das análises de THC em amostras de sangue, 2019-2025 (a mesma informação que remete à ANSR), em folha de cálculo. | Nada a pedir. Transcrito em `dados/inmlcf-2026-12-02-thc-sangue.csv`. | Nenhum |
 
 ## Investigadores e revisores
 
@@ -38,7 +38,7 @@ Contactadas a 16/11/2026, por email, com a nota da Fase 1 e uma pergunta a cada 
 | Associação Portuguesa para o Estudo da Dor (APED) | Se a nota resume bem a revisão Cochrane de 2026 sobre dor neuropática | Enviado a 16/11; aguarda |
 | Liga Portuguesa Contra a Epilepsia (LPCE) | Se a nota descreve bem o que se sabe sobre canabidiol em epilepsias raras | **Respondido** a 19/11/2026: a descrição da nota sobre o CBD em epilepsia está correcta |
 | Associação Síndrome de Dravet Portugal | Que produtos são as embalagens de CBD comparticipadas em 2025 | Enviado a 16/11; aguarda |
-| Observatório Português da Canábis Medicinal (OPCM) | Que produtos são as embalagens de CBD e de flor comparticipadas em 2025 | **Respondido** a 22/11/2026: nos doentes que acompanha, nenhum teve comparticipação de canábis medicinal pelo SNS, salvo os tratados com o extracto de THC e CBD (Sativex). Pediu a nota num formato editável para a apreciar; não foi enviada |
+| Observatório Português da Canábis Medicinal (OPCM) | Que produtos são as embalagens de CBD e de flor comparticipadas em 2025 | **Respondido** a 22/11/2026: nos doentes que acompanha, nenhum teve comparticipação de canábis medicinal pelo SNS, salvo os tratados com o extracto de THC e CBD (Sativex). Pediu a nota num formato editável para a apreciar; enviada em Word a 03/12/2026, revista |
 | Ordem dos Farmacêuticos | Onde há ganho de segurança no circuito de dispensa | Enviado a 16/11; aguarda |
 | Associação Nacional das Farmácias (ANF) | Que produtos são as 13 embalagens comparticipadas em 2025 | Enviado a 16/11; aguarda |
 | Associação Portuguesa de Economia da Saúde (APES) | Como estimar o número de doentes elegíveis | Enviado a 16/11; aguarda |
