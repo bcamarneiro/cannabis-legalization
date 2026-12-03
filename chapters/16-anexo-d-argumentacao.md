@@ -176,7 +176,7 @@ A comparticipação tem de ser selectiva por uma razão simples de escala:
 
 **Por isso, a proposta é estratificada:**
 
-* **Comparticipação SNS apenas para quatro das sete indicações do Infarmed:** Dor oncológica (com a evidência da dor crónica em geral, de efeito pequeno; o capítulo 4 não traz resultado próprio da oncológica), epilepsia resistente, espasticidade EM, náuseas oncológicas — onde existe um potencial, não quantificado, de substituir medicação mais cara ou reduzir internamentos
+* **Comparticipação SNS apenas para quatro das sete indicações do Infarmed:** Dor oncológica (onde a revisão Cochrane de 2023 não encontra benefício do nabiximols nem do THC na dor refractária aos opióides, capítulo 7), epilepsia resistente, espasticidade EM, náuseas oncológicas — onde existe um potencial, não quantificado, de substituir medicação mais cara ou reduzir internamentos
 * **Para quem usa cannabis para stress e sono, como reporta a maioria dos respondentes de um inquérito online não representativo de 2021 (84% e 52%; 40% referem ansiedade ou depressão) [@cannareporter2022stress]:** Acesso legal via autocultivo regulado ou clubes sociais, com acompanhamento médico opcional (recomendado para ansiedade e depressão), **sem custos para o SNS**
 * **Resultado:** Sistema sustentável que protege os casos mais graves com comparticipação, enquanto oferece alternativa legal e segura (autocultivo/clubes) para quem usa cannabis para stress e sono
 

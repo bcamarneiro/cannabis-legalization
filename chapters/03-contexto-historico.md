@@ -118,7 +118,7 @@ A história recente pode resumir-se em **quatro momentos datados**:
 
 2. **1923-1970:** os estupefacientes passaram a estar sob controlo comercial e fiscal (1923, 1926) e, em 1970, o consumo foi incriminado pelo DL 420/70, antes da ratificação da Convenção de 1961 por Portugal (Dezembro de 1971) [@cej2020punibilidade; @coelho2023jurismat; @untc1961]
 
-3. **2000:** Portugal descriminalizou o consumo de todas as drogas; o consumo recente continua abaixo da média europeia; a prevalência ao longo da vida subiu de forma gradual (de 7,6% para 12,2% entre 2001 e 2022, ver acima), e o modelo tornou-se um caso de estudo internacional, com limites documentados [@transform2016pt; @springer2021pt]
+3. **2000:** Portugal descriminalizou o consumo de todas as drogas; o consumo recente continua abaixo da média europeia; a prevalência ao longo da vida subiu de 7,6% para 12,2% entre 2001 e 2022, com oscilações (11,7% em 2007, 9,4% em 2012, ver acima), e o modelo tornou-se um caso de estudo internacional, com limites documentados [@transform2016pt; @springer2021pt]
 
 4. **2018:** Portugal legalizou a cannabis medicinal mas manteve o uso adulto sem mercado legal: exportou 79.883 kg em 2025 [@infarmed2026atividade], enquanto milhares de processos administrativos (CDT) por ano — três quartos deles só por cannabis em 2021 — e condenações em tribunal (747 condenados na categoria «consumo» em 2021, antes da Lei n.º 55/2023) recaíram sobre consumidores [@icad2024anexo; @sicad2021relatorio; @dgpj2026estupefacientes]
 
