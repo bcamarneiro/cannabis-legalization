@@ -132,7 +132,7 @@ Em Portugal, cerca de 10,5% da população (15-74 anos) já experimentou cannabi
 * Portugal 2025: 79.883 kg exportados (+156% face a 2024) [@infarmed2026atividade]
 * 7.023 embalagens de produtos autorizados prescritas em 2025 (1.157 em 2023) [@infarmed2026atividade]
 * Lei 33/2018: prescrição só após falha de convencionais [@lei332018]; Deliberação 11/CD/2019 do Infarmed: 7 indicações [@publico2019indicacoes]
-* Umbrella review BMJ 2023 + meta-análise BMC Medicine 2022: evidência para canabinóides em indicações específicas (sobretudo CBD na epilepsia; dor crónica e espasticidade com evidência moderada), de qualidade variável e com má tolerabilidade; evidência de danos (baixo peso à nascença, psicose em adolescentes, acidentes de viação) e recomendação de evitar o consumo na adolescência [@solmi2023bmj; @hauser2022bmc]
+* Umbrella review BMJ 2023 + meta-análise BMC Medicine 2022: evidência para canabinóides em indicações específicas (sobretudo CBD na epilepsia; dor crónica e espasticidade com evidência moderada), de qualidade variável e com má tolerabilidade; evidência de danos (baixo peso à nascença, psicose em adolescentes, acidentes de viação) e recomendação de evitar o consumo na adolescência e no início da idade adulta, em pessoas com ou propensas a perturbação mental, na gravidez e antes de conduzir [@solmi2023bmj; @hauser2022bmc]
 * **Princípio:** CBD e THC têm aplicações terapêuticas distintas; 'CBD é suficiente' ignora indicações com evidência moderada para o THC
 
 ### "A comparticipação vai custar muito ao SNS" {#a-comparticipação-vai-custar-muito-ao-sns}

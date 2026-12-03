@@ -45,7 +45,7 @@ Cada clube deve ter um **Präventionsbeauftragter** (Oficial de Prevenção) —
 
 1. **Educação na admissão (obrigatória)**
    - Sessão individual 30-45 minutos antes do primeiro acesso
-   - Tópicos obrigatórios: riscos de dependência (transição para dependência ~9% dos utilizadores ao longo da vida, mais elevada em quem consome diariamente [@lopezquintero2011]), psicose (aOR 3,2 para uso diário; aOR 4,8 para uso diário de cannabis com THC ≥10% [@di2019]), impacto cognitivo 18-25 anos, **riscos poliuso cannabis+álcool/tabaco**
+   - Tópicos obrigatórios: riscos de dependência (transição para dependência de ~9% de quem alguma vez consumiu, ao longo da vida (probabilidade cumulativa desde o primeiro consumo), mais elevada em quem consome diariamente [@lopezquintero2011]; entre as pessoas que consomem, ~22% preenchem critérios de CUD e 13% de dependência (prevalência entre utilizadores, não risco vitalício), e ~33% dos jovens com consumo regular desenvolvem dependência [@leung2020]), psicose (aOR 3,2 para uso diário; aOR 4,8 para uso diário de cannabis com THC ≥10% [@di2019]), impacto cognitivo 18-25 anos, **riscos poliuso cannabis+álcool/tabaco**
    - **Screening rápido saúde mental:** PHQ-2 (depressão), GAD-2 (ansiedade), histórico psicose familiar
    - **Screening poliuso:** AUDIT-C (álcool, 3 questões), consumo tabaco (sim/não, frequência), outras substâncias (últimos 12 meses)
    - Documentação assinada pelo membro confirmando compreensão dos riscos
