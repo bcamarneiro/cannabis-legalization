@@ -358,6 +358,8 @@ Nota: os extremos de cada linha vêm de cenários diferentes, e por isso as linh
 
 **Crítica legítima:** Assumir que 200-300 pessoas pagam €500-1.000 **antes do clube existir** é irrealista — fundadores precisam ver licença aprovada antes de investir quantias significativas.
 
+**Sem crédito não há clube.** Mesmo com o subsídio e os fundadores, todos os cenários precisam de crédito, e nenhum banco se comprometeu a dá-lo: a circular do Banco de Portugal, a CGD, o Crédito Agrícola e a cooperativa de crédito (ver «Desafio Bancário») são propostas, não garantias. Este documento não propõe garantia pública aos empréstimos, que poria o risco do clube no Orçamento do Estado. O risco fica dito: se os bancos recusarem, o clube não abre, e o número de clubes a funcionar pode ficar abaixo do cenário pessimista.
+
 **Precedentes internacionais:**
 
 | País | Nº Clubes | Subsídio Estatal | Fonte |
@@ -412,7 +414,7 @@ Para mitigar o risco de "pagar antes de ver", propõe-se modelo em 3 fases:
 | Quota mensal necessária a 400 membros | €54,7-90,9 (€66,7 no central) |
 | Tempo até ao equilíbrio mensal | 16-24 meses depois da primeira distribuição, com a rampa de membros de 12-18 meses |
 | Tempo até pagar a dívida de arranque | 38-61 meses depois da primeira distribuição (56-88 se a amortização da infra-estrutura ficar guardada para substituir o equipamento), com todo o excedente para a dívida |
-| Churn esperado | 15-25%/ano (necessário recrutar novos membros) |
+| Saída de membros (churn) | 15-25%/ano (pressuposto): para manter 400, o clube recruta 60-100 membros por ano. O recrutamento não tem custo próprio no modelo. Se o clube ficar abaixo de 400, a quota que cobre o custo sobe: no central, €73,1 a 360 membros, €81,2 a 320 e €86,0 a 300 (€66,7 a 400), porque a equipa e as instalações não descem com os membros ([docs/base-financiamento-clubes.py](../docs/base-financiamento-clubes.py), `custo_n`) |
 
 **Vantagem do modelo faseado:**
 

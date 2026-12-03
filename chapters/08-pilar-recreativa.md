@@ -265,7 +265,10 @@ Os clubes devem implementar **rastreabilidade completa** da cannabis cultivada, 
 - **Registo individual de distribuições:** Cada entrega a um membro é documentada com data, quantidade e tipo de produto
 - **Objectivo:** Garantir cumprimento de limites mensais (50g/mês por membro) e prevenir revenda
 - **Rastreio "da semente à distribuição":** Documentação de todas as fases (sementeira, cultivo, colheita, armazenamento, entrega)
-- **Privacidade:** Dados de membros apenas acessíveis a autoridades em fiscalização oficial, não são públicos
+- **Privacidade e protecção de dados (RGPD):** Ser membro de um clube e as quantidades levantadas dizem respeito ao consumo de uma substância, e o rastreio de admissão (PHQ-2, GAD-2, AUDIT-C, história familiar de psicose) é informação de saúde: o tratamento cai na categoria especial do art. 9.º do RGPD. Propõe-se separar os dados em dois níveis:
+  - **No clube:** a identificação do membro, o rastreio e as notas do Oficial de Prevenção. O rastreio fica no clube, com acesso só do Oficial de Prevenção, e não é enviado ao Estado nem a outro clube.
+  - **Na base de dados nacional:** só um pseudónimo por membro (para verificar a inscrição num único clube e o limite mensal) e as quantidades levantadas, sem nome nem dados de saúde. O responsável pelo tratamento é o ICAD.
+  - **Antes de a base de dados funcionar:** avaliação de impacto sobre a protecção de dados (art. 35.º do RGPD) e parecer da CNPD sobre o diploma que a cria (art. 36.º, n.º 4). Prazos de conservação, regras de acesso das autoridades em fiscalização e direitos dos membros ficam na regulamentação, sujeitos a esse parecer.
 
 **Transparência financeira — Modelo base alemão (§1 Nr. 13, §§24 e 26 KCanG) [@kcang2024]:**
 
@@ -428,6 +431,8 @@ Cannabis de autocultivo (3 plantas) com **sementes de origem e genética conheci
 * **Sementes apenas de fornecedores autorizados** (potencial de THC da variedade conhecido; o teor final depende do cultivo — não conhecemos jurisdição de uso adulto que certifique um "THC máximo" por semente)
 * Plantas seguras e inacessíveis a menores
 * Proibida venda ou cedência
+
+**A objecção de João Goulão ao autocultivo** (capítulo 2): o autocultivo impede controlar a concentração e os contaminantes e cobrar impostos. É verdade, e esta proposta aceita-o. Com 3 plantas por adulto não há teste ao produto nem receita fiscal, e as sementes de fornecedores autorizados só dão a gama esperada de THC, não o teor final. O que se propõe em troca é informação: cada semente vendida leva a gama de THC da variedade e um guia de cultivo e de consumo de menor risco. O limite de 3 plantas mantém a escala pequena, de consumo próprio.
 
 #### Modelo de Enforcement (reactivo, não proactivo)
 
