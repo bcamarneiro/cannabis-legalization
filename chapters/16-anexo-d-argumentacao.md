@@ -139,13 +139,13 @@ Em Portugal, cerca de 10,5% da população (15-74 anos) já experimentou cannabi
 
 **Resposta curta (30s):**
 
-"Pode haver poupanças, mas não estão quantificadas: a evidência de que a cannabis reduz o uso de opiáceos é mista — estudos observacionais com resultados contraditórios e uma coorte prospectiva sem efeito poupador [@bradford2018opioids; @shover2019opioids; @campbell2018lancet] —, e o risco de morte por toxicidade directa é negligenciável [@rock2022deaths]. Por isso propomos comparticipação selectiva, avaliação económica prévia do Infarmed e acordos de partilha de risco (preço-volume) com os titulares. A questão não é se as pessoas vão usar — é se usam produto regulado com acompanhamento médico, ou continuam no mercado negro."
+"Não contamos com poupanças. A comparticipação deixa a dor de fora, e os medicamentos das três indicações somam-se ao tratamento em curso (capítulo 7). Fora dela, a evidência de que a cannabis reduz o uso de opiáceos é mista — estudos observacionais com resultados contraditórios e uma coorte prospectiva sem efeito poupador [@bradford2018opioids; @shover2019opioids; @campbell2018lancet] —, e o risco de morte por toxicidade directa é negligenciável [@rock2022deaths]. Por isso propomos comparticipação selectiva, avaliação económica prévia do Infarmed e acordos de partilha de risco (preço-volume) com os titulares. A questão não é se as pessoas vão usar — é se usam produto regulado com acompanhamento médico, ou continuam no mercado negro."
 
 **Resposta desenvolvida (2min):**
 
 "A comparticipação selectiva, que deixa a dor de fora, não poupa opiáceos ao SNS; os mecanismos abaixo valem para a cannabis medicinal em geral:
 
-**1. Redução de prescrições de medicação mais cara:**
+**1. Redução de prescrições de medicação mais cara (fora das três indicações comparticipadas):**
 
 * **Substituição de opiáceos:** Evidência mista. Estudos observacionais e inquéritos sugerem redução do uso de opiáceos em doentes com dor crónica, mas a coorte prospectiva POINT (Austrália, 4 anos, n=1.514) não encontrou evidência de que o consumo de cannabis reduzisse os opiáceos prescritos ou melhorasse a dor [@campbell2018lancet]; a revisão sistemática de Nugent et al. encontrou evidência limitada para dor neuropática e insuficiente para outros tipos de dor [@nugent2017]; em perturbação por uso de opiáceos a evidência é inconsistente e de qualidade baixa a moderada [@rock2024opioids; @ncbi2024opioids]
 * **Segurança superior:** O risco de morte por toxicidade directa da cannabis é **negligenciável (não nulo)**: um caso em 3.455 mortes com canabinóides detectados em Inglaterra; pode contribuir indirectamente, por exemplo em trauma ou doença cardíaca; a evidência é insuficiente para excluir casos raros [@rock2022deaths; @ncbi2017deaths]. Os opiáceos, pelo contrário, têm toxicidade letal em sobredosagem
@@ -176,9 +176,9 @@ A comparticipação tem de ser selectiva por uma razão simples de escala:
 
 **Por isso, a proposta é estratificada:**
 
-* **Comparticipação SNS apenas para três das sete indicações do Infarmed:** epilepsia resistente, espasticidade EM, náuseas oncológicas; a dor fica de fora (na oncológica, a revisão Cochrane de 2023 não encontra benefício do nabiximols nem do THC por via oromucosa, capítulo 7) — onde existe um potencial, não quantificado, de substituir medicação mais cara ou reduzir internamentos
+* **Comparticipação SNS apenas para três das sete indicações do Infarmed:** epilepsia resistente, espasticidade EM, náuseas oncológicas; a dor fica de fora (na oncológica, a revisão Cochrane de 2023 não encontra benefício do nabiximols nem do THC por via oromucosa, capítulo 7) — sem poupança com que se conte: os medicamentos destas três somam-se ao tratamento (capítulo 7)
 * **Para quem usa cannabis para stress e sono, como reporta a maioria dos respondentes de um inquérito online não representativo de 2021 (84% e 52%; 40% referem ansiedade ou depressão) [@cannareporter2022stress]:** Acesso legal via autocultivo regulado ou clubes sociais, com acompanhamento médico opcional (recomendado para ansiedade e depressão), **sem custos para o SNS**
-* **Resultado:** Sistema sustentável que comparticipa onde a evidência mostra benefício, enquanto oferece alternativa legal e segura (autocultivo/clubes) para quem usa cannabis para stress e sono
+* **Resultado:** Sistema sustentável que comparticipa três indicações estreitas, escolhidas pelos autores, enquanto oferece alternativa legal e segura (autocultivo/clubes) para quem usa cannabis para stress e sono
 
 A pergunta não é se a comparticipação custa dinheiro — é se custa **mais ou menos** que manter o status quo, onde:
 
@@ -196,7 +196,7 @@ Não está quantificado se a comparticipação selectiva seria custo-neutra: a s
 * Inquérito online do SICAD, 2021 (amostra A, n=3.188): 84% stress/relaxar, 52% sono, 40% ansiedade/depressão [@cannareporter2022stress; @publico2022depressao]; amostra B (produtos CBD, n=928): 71%, 51%, 38% [@publico2023consumidor; @sicnoticias2023consumidor]
 * Apenas 2 inquiridos (0,1%) usaram cannabis prescrita, 95% consumiram cannabis ilegal (amostra online) [@cannareporter2022stress]
 * Proposta: comparticipação selectiva (três das sete indicações do Infarmed, capítulo 7) + acesso regulado sem custos SNS (autocultivo/clubes)
-* Poupanças potenciais, não quantificadas: substituição de opiáceos (incerta), redução de emergências
+* Poupanças potenciais, não quantificadas: substituição de opiáceos (incerta, e fora das três indicações comparticipadas), redução de emergências
 * **Princípio:** A comparticipação selectiva tem de ser avaliada economicamente antes de ser alargada; a hipótese de neutralidade de custos está por demonstrar
 
 ### "A proposta quer comparticipação para quem fuma canábis recreativamente em cafés" {#a-proposta-quer-comparticipação-para-quem-fuma-canábis-recreativamente-em-cafés}
