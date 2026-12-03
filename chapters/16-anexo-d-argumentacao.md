@@ -176,7 +176,7 @@ A comparticipação tem de ser selectiva por uma razão simples de escala:
 
 **Por isso, a proposta é estratificada:**
 
-* **Comparticipação SNS apenas para indicações com evidência robusta:** Dor oncológica, epilepsia resistente, espasticidade EM, náuseas oncológicas — onde existe um potencial, não quantificado, de substituir medicação mais cara ou reduzir internamentos
+* **Comparticipação SNS apenas para quatro das sete indicações do Infarmed:** Dor oncológica (com a evidência da dor crónica em geral, de efeito pequeno; não há resultado próprio da oncológica, capítulo 4), epilepsia resistente, espasticidade EM, náuseas oncológicas — onde existe um potencial, não quantificado, de substituir medicação mais cara ou reduzir internamentos
 * **Para quem usa cannabis para stress e sono, como reporta a maioria dos respondentes de um inquérito online não representativo de 2021 (84% e 52%; 40% referem ansiedade ou depressão) [@cannareporter2022stress]:** Acesso legal via autocultivo regulado ou clubes sociais, com acompanhamento médico opcional (recomendado para ansiedade e depressão), **sem custos para o SNS**
 * **Resultado:** Sistema sustentável que protege os casos mais graves com comparticipação, enquanto oferece alternativa legal e segura (autocultivo/clubes) para quem usa cannabis para stress e sono
 
@@ -195,7 +195,7 @@ Não está quantificado se a comparticipação selectiva seria custo-neutra: a s
 * Overdose fatal cannabis: risco negligenciável, um caso com toxicidade da cannabis referida em 3.455 mortes com canabinóides detectados em Inglaterra, mas evidência insuficiente (NASEM 2017) [@rock2022deaths; @ncbi2017deaths]
 * Inquérito online do SICAD, 2021 (amostra A, n=3.188): 84% stress/relaxar, 52% sono, 40% ansiedade/depressão [@cannareporter2022stress; @publico2022depressao]; amostra B (produtos CBD, n=928): 71%, 51%, 38% [@publico2023consumidor; @sicnoticias2023consumidor]
 * Apenas 2 inquiridos (0,1%) usaram cannabis prescrita, 95% consumiram cannabis ilegal (amostra online) [@cannareporter2022stress]
-* Proposta: comparticipação selectiva (evidência robusta) + acesso regulado sem custos SNS (autocultivo/clubes)
+* Proposta: comparticipação selectiva (quatro das sete indicações do Infarmed, capítulo 7) + acesso regulado sem custos SNS (autocultivo/clubes)
 * Poupanças potenciais, não quantificadas: substituição de opiáceos (incerta), redução de emergências
 * **Princípio:** A comparticipação selectiva tem de ser avaliada economicamente antes de ser alargada; a hipótese de neutralidade de custos está por demonstrar
 
@@ -214,7 +214,7 @@ Não está quantificado se a comparticipação selectiva seria custo-neutra: a s
 **Cannabis medicinal (comparticipação SNS):**
 
 * **Público-alvo:** Doentes com prescrição médica para condições clínicas específicas
-* **Indicações:** Dor oncológica, epilepsia resistente a tratamento, espasticidade em esclerose múltipla, náuseas quimioterapia (4 das 7 indicações da Deliberação n.º 11/CD/2019 do Infarmed [@publico2019indicacoes]; a Lei 33/2018 exige falha de tratamentos convencionais [@lei332018])
+* **Indicações:** Dor oncológica, epilepsia resistente a tratamento, espasticidade em esclerose múltipla, náuseas quimioterapia (4 das 7 indicações da Deliberação n.º 11/CD/2019 do Infarmed [@publico2019indicacoes]; a Lei 33/2018 exige falha de tratamentos convencionais [@lei332018]; a proposta tira essa exigência no acesso e mantém-na como condição do reembolso, capítulo 7)
 * **Sistema:** Prescrição médica obrigatória, dispensação em farmácia, seguimento clínico
 * **Custo actual:** ~€150 por 15 g de flor (preço reportado em 2024), **em regra sem comparticipação** [@euronews2024; @infarmed2026dispensasns]
 * **Situação portuguesa:** Portugal exportou **79.883 kg** em 2025 e foram prescritas **7.023 embalagens de produtos autorizados** [@infarmed2026atividade]; em 2023, 99,85% das quantidades vendidas foram exportadas [@cannabislaw2024export] (unidades e anos diferentes, não comparáveis)

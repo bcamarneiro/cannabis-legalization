@@ -39,7 +39,7 @@ Reconhecemos os riscos e por isso propomos medidas específicas, inspiradas em m
 | :---- | :---- |
 | **Psicose (aOR 3,2 para uso diário; 4,8 para uso diário + THC ≥10%; adultos 18-64)** | Clubes a partir dos 18 anos; 18-20 anos com THC ≤10% e limite de 30 g/mês (limita a quantidade, não a frequência); venda comercial (Fase 3, condicional) só a partir dos 21 (ver capítulo 8) + Oficial de Prevenção (vê quantidades levantadas, não a frequência) + referenciação SNS |
 | **Alta potência isolada** | Limites de THC obrigatórios (10% para 18-20, sem limite 21+); rotulagem clara da potência, com aviso forte acima de 15% de THC para todos os maiores de 21; educação sobre dosagem |
-| **Dependência (CUD)** | Oficial de Prevenção, que vê as quantidades levantadas e não a frequência, identifica uso problemático; encaminhamento SNS para apoio |
+| **Dependência (CUD)** | Oficial de Prevenção, que vê as quantidades levantadas e não a frequência, sinaliza aumentos; encaminhamento SNS para apoio |
 | **Falta de informação** | Folhetos obrigatórios em todos os produtos; campanhas educativas; sessões trimestrais nos clubes sobre "consumo consciente" |
 | **Acesso juvenil (<18 anos)** | Verificação rigorosa de idade nos clubes; proibição de publicidade; 200m distância escolas |
 | **Consumo problemático** | Financiamento de tratamento e prevenção via Orçamento do Estado, com conta de baixo para cima (~€5M/ano; [ver estimativas](#financiamento)) |
@@ -53,7 +53,7 @@ O que o EU-GEI mostra [@di2019]: o uso diário, por si só, associa-se a cerca d
 
 O que o nosso modelo para 18-20 anos faz com isso:
 
-1. **Limite de potência (10%)** — corresponde ao limiar de "alta potência" do estudo e actua sobre o factor com aOR mais baixo (1,6). É a parte directamente apoiada pela evidência
+1. **Limite de potência (10%)** — coincide com o limiar de "alta potência" do estudo (THC ≥10%) e actua sobre o factor com aOR mais baixo (1,6). Um produto com exactamente 10% ainda é "alta potência" no EU-GEI: o tecto corta o que está acima, não tira os 18-20 da categoria. Fica nos 10% para coincidir com o modelo alemão; é a parte directamente apoiada pela evidência
 2. **Limite de 30 g/mês** — limita a quantidade, não a frequência: 30 g/mês é compatível com uso diário (~1 g/dia). Este limite segue o modelo alemão e não foi concebido para impedir uso diário; não afirmamos que o faça
 3. **Oficial de Prevenção e educação** — são as únicas medidas do modelo que visam a frequência. A sua eficácia na redução do uso diário não está demonstrada; é um pressuposto a avaliar (ver indicadores no capítulo 8)
 
@@ -215,7 +215,7 @@ Baseada nos três modelos acima descritos [@bundesministerium2024; @bast2024thc;
 #### Limites e Testes
 
 * **Limite legal:** 3,5 ng/ml de THC no soro sanguíneo, ou seja cerca de 2 ng/ml em sangue total (modelo alemão — conservador e equiparado a 0,2‰ de alcoolemia pela BASt)
-* **Limite reduzido para condutores novatos e <21 anos, com ou sem álcool:** 1,0 ng/ml no soro (limiar analítico, em vez de 3,5), para condutores em regime probatório (os três primeiros anos da carta, art. 122.º, n.º 1) e para menores de 21 anos (critério proposto pelos autores, que o Código da Estrada não aplica ao álcool) — paralelo à redução do limite de álcool para 0,2 g/l em regime probatório (art. 81.º, n.os 3 e 7, do Código da Estrada [@codigoestrada2024]). Não é "tolerância zero": abaixo de 1,0 ng/ml não há infracção, tenha ou não bebido. Tal como o 0,2 g/l do álcool, é um limiar de precaução para condutores inexperientes e não um limiar de incapacidade, o que explica a diferença face à crítica acima ao 1,0 ng/ml como limite geral
+* **Limite reduzido para condutores novatos e <21 anos, com ou sem álcool:** 1,0 ng/ml no soro (limiar analítico, em vez de 3,5), para condutores em regime probatório (os três primeiros anos da carta, art. 122.º, n.º 1) e para menores de 21 anos (critério proposto pelos autores, que o Código da Estrada não aplica ao álcool) — paralelo à redução do limite de álcool para 0,2 g/l em regime probatório (art. 81.º, n.os 2 e 7, do Código da Estrada [@codigoestrada2024]). Abaixo de 1,0 ng/ml não há infracção, tenha ou não bebido. Mas 1,0 ng/ml é detectável muito depois do efeito agudo (acima): para quem consome com frequência, equivale na prática a não conduzir durante um período que este documento não sabe quantificar, e isto inclui os consumidores de 18 a 20 anos que os clubes admitem. É uma escolha assumida. Tal como o 0,2 g/l do álcool, é um limiar de precaução para condutores inexperientes e não um limiar de incapacidade, o que explica a diferença face à crítica acima ao 1,0 ng/ml como limite geral
 * **Consumo misto:** Cannabis com álcool ao volante é infracção agravada a partir de THC ≥3,5 ng/ml no soro com qualquer alcoolemia mensurável, para os outros condutores — como no regime alemão, que só agrava a partir de 3,5 ng/ml [@stvg2024para24a]. Para condutores novatos e <21 anos, o limite de 1,0 ng/ml vale com ou sem álcool, e o consumo misto agrava a infracção a partir de 1,0 ng/ml
 * **Testes roadside:** Rastreio por fluido oral (modelo canadiano), sem valor probatório; confirmação por análise de sangue
 * **Testes confirmatórios:** Análise sanguínea laboratorial (gold standard) — apenas estes têm valor evidentiary
