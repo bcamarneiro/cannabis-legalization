@@ -11,6 +11,7 @@ Proposta baseada no modelo alemão (KCanG) [@kcang2024; @bundesministerium2024],
 * 18-20 anos: THC máximo 10% e 30 g/mês; a partir dos 21 anos: 50 g/mês. Uma eventual venda comercial (Fase 3, condicional) seria só para maiores de 21
 * Posse em público: até 25g
 * Posse em casa: até 50g
+* Fora de Portugal vale a lei do país onde se está. Em Espanha, a posse de canábis em via pública é infracção grave, com coima de €601 a €30.000 (LO 4/2015, art. 36.16) [@lo4_2015]. A Convenção de Aplicação do Acordo de Schengen obriga a reprimir a cedência, a venda e a exportação (art. 71.º), não o consumo próprio [@cisa1990]; a regulação portuguesa não tem efeito fora do território
 
 ## Clubes sociais de cannabis {#clubes-sociais-de-cannabis}
 
@@ -82,6 +83,8 @@ Alemanha (§23 KCanG) exige apenas formação certificada em addiction preventio
 - **Formação especializada obrigatória:** Curso certificado em adições (mínimo 40 horas) reconhecido pelo ICAD ou Ordem dos Psicólogos (pago pelo clube ou pelo candidato)
 - **Experiência preferencial:** Trabalho prévio com dependências, harm reduction, ou saúde mental comunitária (mínimo 1 ano)
 - **Competências interpessoais:** Empatia, comunicação não-punitiva, capacidade de estabelecer limites sem estigmatizar
+
+**De onde saem os Oficiais:** são até 92 pessoas com 46 clubes (36 a 74 nos cenários de 18 a 37 clubes). As licenciaturas aceites têm em Portugal cerca de 28 mil psicólogos e 12 mil assistentes sociais inscritos [@dn2026psicologos; @sabado2026assistentes], e cerca de 85 mil enfermeiros em actividade (INE, 2024, citado pela imprensa; por verificar na fonte): 92 pessoas são menos de 0,1% deste universo. O que não existe hoje é o curso de 40 horas, que tem de estar acreditado antes do licenciamento. Os Oficiais são contratados pelos clubes, em lugares novos; nada na proposta os vai buscar ao ICAD nem ao SNS, e a experiência em dependências é preferencial, não obrigatória.
 
 **Justificação requisitos mais rigorosos:** Portugal não tem tradição de Cannabis Social Clubs. Exigir qualificação formal superior (licenciatura + formação especializada) desde o início reduz, na avaliação dos autores, o risco de implementação deficiente. A Alemanha dispensa a licenciatura, possivelmente porque já dispõe de uma rede de centros de prevenção de adições que emite os certificados exigidos.
 
@@ -309,6 +312,8 @@ O regime alemão prevê a revogação da licença após violações repetidas do
 - **Violação de limites de distribuição:** Primeira infração: advertência escrita + auditoria forçada. Reincidência: licença revogada
 - **Falta de transparência financeira:** Recusa de apresentar contas ou auditoria = licença revogada imediatamente
 - **Distribuição a menores:** Revogação permanente da licença + processo criminal contra responsáveis
+
+**Um adulto que cede a um menor:** a regulação não muda nada para menores de 18 anos. Dar ou oferecer canábis a um menor, mesmo sem lucro e em pequena quantidade, continua a ser crime de tráfico (DL 15/93, art. 21.º, 4 a 12 anos de prisão; art. 25.º, 1 a 5 anos, se a ilicitude for consideravelmente diminuída), agravado de um quarto quando a droga é entregue a menores (art. 24.º, al. a)) [@dl15_93]. O que vale para o membro de um clube vale para o cultivador em casa.
 
 **Justificação:** Framework alemão estrutura fiscalização rigorosa + transparência total para modelo non-profit. A rastreabilidade individual é necessária (limites legais), mas dados permanecem privados salvo fiscalização. A evidência sobre deslocação do mercado ilegal vem de modelos comerciais, não de clubes: no Canadá, cerca de 78% da despesa em cannabis ia para fontes legais em 2022 [@hammond2025] e ~30% da despesa continuava não licenciada em 2024 [@statcan2025cannabis]; 3% dos consumidores indicam fonte habitual ilegal [@healthcanada2024]. Na Alemanha, o relatório intercalar oficial conclui que os clubes ainda não deslocaram o mercado ilegal de forma significativa [@ekocan2025], e um inquérito ponderado em painel online encontrou 50,7% de consumidores com alguma fonte legal [@manthey2025germany].
 
@@ -538,6 +543,10 @@ O Código do Trabalho português **não prevê testes de drogas obrigatórios** 
 * Os resultados são **confidenciais**: o empregador recebe apenas a indicação "apto/não apto", comunicada pelo médico do trabalho
 
 **Diferença face aos EUA:** Nos Estados Unidos, o *employment at-will* permite despedimento por teste positivo de cannabis em muitos estados, mesmo onde o consumo é legal. Em Portugal, o Código do Trabalho (Lei n.º 7/2009 e Lei n.º 13/2023) exige justa causa para o despedimento (art. 351.º); entende-se que o consumo fora do horário de trabalho, por si só, não a constitui, salvo se afectar o desempenho ou a segurança — interpretação dos autores, que carece de confirmação jurisprudencial.
+
+#### Responsabilidades parentais
+
+O uso legal de canábis por um pai ou uma mãe não conta, por si, contra eles, como não conta o consumo de álcool. O critério da lei de protecção de crianças e jovens é o perigo concreto para a criança (Lei 147/99, art. 3.º), e nenhuma das situações que a lei enumera é o consumo dos pais [@lei147_1999]. Em dois acórdãos recentes das Relações de Coimbra (2025) e do Porto (2023) em que um progenitor consumia canábis, o consumo não foi fundamento isolado de nenhuma decisão [@trc2025; @trp2023].
 
 #### Proposta de salvaguardas laborais
 
