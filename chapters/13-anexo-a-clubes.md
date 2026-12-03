@@ -185,7 +185,7 @@ O Cannabis Social Club Ganderkesee (Baixa Saxónia), presumivelmente o primeiro 
 
 * **Adesão:** sem taxa de inscrição nem quota anual; quota estatutária simbólica de €1/mês
 * **Contribuições:** de montante livre, funcionam como crédito de compra, com bónus de até 30% de crédito extra consoante a regularidade
-* **Preço efectivo:** a partir de €6,15/g (o modelo deste anexo dá €5,11-6,33/g, com IVA, ao consumo observado de 14-11 g; a diferença não está explicada)
+* **Preço efectivo:** a partir de €6,15/g (dentro do intervalo do modelo deste anexo: €5,11-6,33/g, com IVA, ao consumo observado de 14-11 g)
 
 ## Modelo Económico Detalhado: Estrutura de Custos e Financiamento {#modelo-económico-detalhado-estrutura-de-custos-e-financiamento}
 
@@ -208,7 +208,7 @@ Não são limites: nenhuma coluna usa o valor mais alto das fontes em todas as l
 | **Insumos agrícolas** | €8.000 / €10.000 / €12.000 | Fertilizantes, substratos, nutrientes, controlo de pragas orgânico; batem com o BOTEC (Washington, 2013) para indoor |
 | **Sementes certificadas** | €3.000 / €4.000 / €5.000 | Fornecedores licenciados, variedades testadas (6-10 strains); pressuposto |
 | **Manutenção equipamento** | €4.000 / €5.000 / €6.000 | Reparações, substituição lâmpadas, calibração sistemas; pressuposto |
-| **TOTAL CULTIVO** | **€44.951 / €57.935 / €101.192** | ~€150-340/membro/ano (custos de 400 membros, divididos por 300) |
+| **TOTAL CULTIVO** | **€44.951 / €57.935 / €101.192** | ~€150-340/membro/ano (clube de 400 membros com 300 activos) |
 
 #### 2. Custos de Pessoal (cerca de 43-57% do total)
 
@@ -231,7 +231,7 @@ Nota: Rácio pessoal-membros conservador (1:66-111), garantindo atendimento pers
 | **Auditoria financeira** | €3.000 / €4.000 / €5.000 | Auditor certificado externo, relatório anual; pressuposto |
 | **Sistemas rastreabilidade** | €2.400 / €4.800 / €6.000 | Software de gestão (€0,50-1/membro/mês; €1 na Cannanas) e seed-to-sale, que não tem preço: €6.000 é pressuposto |
 | **Seguros** | €4.000 / €5.000 / €6.000 | Responsabilidade civil, produtos, instalações; pressuposto (só a RC e a D&O têm preço, ~€430/ano). Na Alemanha, a Markel aceita clubes até 500 membros depois de análise prévia (questionário e estatutos), sem sobretaxa salvo na D&O, que parte de €680/ano para €100.000, acima do que aqui se conta [@markel2025cannabisvereine]. Não se encontrou oferta de responsabilidade por produto, nem se sabe se há oferta em Portugal |
-| **TOTAL COMPLIANCE** | **€27.640 / €39.996 / €73.060** | ~€90-245/membro/ano (custos de 400 membros, divididos por 300) |
+| **TOTAL COMPLIANCE** | **€27.640 / €39.996 / €73.060** | ~€90-245/membro/ano (clube de 400 membros com 300 activos) |
 
 Nota: o regime por risco é decisão dos autores (02-12-2026). Os números do regime vêm da Baviera, cuja condição (potência e microbiologia por lote, contaminantes em pelo menos dois lotes por ano) o VG Würzburg anulou a 04-02-2026, com recurso. Com o painel completo em cada lote, como o capítulo 8 tinha, as análises custariam €42.840 / 75.168 / 198.000 por ano.
 
@@ -243,7 +243,7 @@ Nota: o regime por risco é decisão dos autores (02-12-2026). Os números do re
 | **Licenças e taxas** | €2.000 / €2.500 / €3.000 | Renovação licença ICAD/Infarmed, registos; pressuposto (as taxas dos Länder são por acto, €500-3.500) |
 | **Contabilidade e legal** | €3.000 / €4.000 / €5.000 | Serviços externos, consultoria fiscal; fonte fraca |
 | **Comunicação e IT** | €2.000 / €2.500 / €3.000 | Website, plataforma membros, telefone, internet; pressuposto |
-| **TOTAL FIXOS** | **€17.080 / €25.050 / €34.400** | ~€57-115/membro/ano (custos de 400 membros, divididos por 300) |
+| **TOTAL FIXOS** | **€17.080 / €25.050 / €34.400** | ~€57-115/membro/ano (clube de 400 membros com 300 activos) |
 
 #### 5. Reserva Operacional (acumulada até 10% dos custos anuais)
 
@@ -369,7 +369,7 @@ Nota: os extremos de cada linha vêm de cenários diferentes, e por isso as linh
 
 Não há dados publicados sobre taxas de sobrevivência ou estrutura de financiamento destes clubes.
 
-**Lição:** os clubes uruguaios, espanhóis e alemães operam sem subsídio público previsto na lei; a sua estrutura de financiamento não está documentada. Portugal, **com** subsídio e infra-estrutura de cannabis medicinal existente, partiria de condições mais favoráveis.
+**Lição:** os clubes uruguaios, espanhóis e alemães operam sem subsídio público previsto na lei; a sua estrutura de financiamento não está documentada. Portugal, **com** subsídio, partiria de condições mais favoráveis.
 
 ### Modelo de Financiamento Faseado (Proposta Revisada) {#modelo-faseado}
 
@@ -384,7 +384,7 @@ Para mitigar o risco de "pagar antes de ver", propõe-se modelo em 3 fases:
 | Constituição associação (estatutos, registo) | €500-1.000 | Fundadores core (10-20 pessoas) |
 | Elaboração plano segurança/prevenção | €2.000-5.000 | Pro-bono ou fundadores |
 | Candidatura a licença ICAD | €1.000-3.000 | Taxas administrativas |
-| Consultoria legal inicial | €2.000-4.000 | Fundadores ou subsídio |
+| Consultoria legal inicial | €2.000-4.000 | Fundadores |
 | **TOTAL PASSO 1** | **€5.500-13.000** | Núcleo de 10-20 pessoas: €275-650 cada com 20, €550-1.300 com 10 (custo do Passo 1, não quota de fundador) |
 
 **Risco do núcleo:** €275-650/pessoa (com 20 pessoas) — perda aceitável se a licença for rejeitada.
@@ -395,10 +395,10 @@ Para mitigar o risco de "pagar antes de ver", propõe-se modelo em 3 fases:
 
 | Actividade | Custo | Fonte Proposta |
 | :---- | :---- | :---- |
-| Adaptações das instalações e equipamento de cultivo | €60.000-90.000 | Crédito de arranque até à abertura, amortizado pelo subsídio estatal quando o clube abre (o subsídio só se paga à abertura, pelo que o crédito necessário antes de abrir sobe nestes €60.000-90.000) |
+| Adaptações das instalações e equipamento de cultivo | €60.000-90.000 | Crédito de arranque (amortizado pelo subsídio quando o clube abre); o subsídio só chega à abertura, por isso as adaptações pagam-se com este crédito, e o pico de crédito do plano não muda |
 | Salários 6 meses (equipa reduzida: cultivador, meio posto de gestão, um Oficial de Prevenção nos dois últimos meses) | €39.400-49.800 | Quotas de fundadores |
-| Cultivo, renda e custos fixos, conformidade, testes da primeira colheita (6 meses) | €31.300-72.000 | Quotas de fundadores |
-| **TOTAL PASSO 2** | **€130.700-211.700** | Subsídio (€50-100k) + quotas de fundadores (€70-117,5k) |
+| Cultivo, renda e custos fixos, conformidade, testes da primeira colheita (6 meses) | €31.300-71.900 | Quotas de fundadores |
+| **TOTAL PASSO 2** | **€130.700-211.700** | Quotas de fundadores (€70-117,5k) |
 
 **Risco fundadores:** €250-1.000/pessoa (escalões abaixo) **após** licença aprovada — o pré-pagamento fica em risco até o crédito estar contratado. O que sobrar dos fundadores e do subsídio paga o défice do Passo 3; no cenário desfavorável não sobra, e o crédito entra já neste passo.
 
@@ -459,8 +459,6 @@ Para mitigar o risco de "pagar antes de ver", propõe-se modelo em 3 fases:
 
 | Instituição | Tipo | Missão Social | Elegibilidade Clubes |
 | :---- | :---- | :---- | :---- |
-| **Caixa Geral de Depósitos** | Banco público | Apoio economia social | Não consultada |
-| **Crédito Agrícola Mútuo** | Cooperativa | Cooperativas, agricultura | Não consultada |
 | **Montepio** | Mutualista | Economia social/solidária | ⚠️ Média (depende política interna) |
 | **CASES** | Cooperativa de interesse público (economia social); não é um fundo da UE | Economia social | ⚠️ A confirmar com a CASES |
 
@@ -530,7 +528,7 @@ Artigo XX — Acesso a Serviços Financeiros
 | Crédito bancário ou cooperativo | €43.200 (€63.200) | €98.000 (€120.500) | €197.700 (€222.300) | Legislação safe harbor e excepção da dívida de arranque à regra do excedente |
 | **Pico de caixa** | **€250.700 (€270.700)** | **€281.800 (€304.300)** | **€357.700 (€382.300)** | — |
 
-Um crédito de €40.000 não chega em nenhum cenário: no favorável faltam ~€3.000. Cada cenário cobra a quota que cobre o seu custo (€54,7 / 66,7 / 90,9 por mês); com €72 em todos, o desfavorável precisaria de €582.000 de crédito e não o pagaria em dez anos (€762.000, se a amortização ficar guardada). A infra-estrutura é a amortização do equipamento de arranque a cinco anos; os valores entre parênteses supõem que a amortização fica guardada para o substituir e não paga dívida. Que a banca empreste €43.000-222.000 a uma associação sem historial é um pressuposto dos autores; como o subsídio só se paga à abertura, antes de abrir o clube precisa ainda de cobrir as adaptações (€60.000-90.000) até o subsídio chegar. Com metade dos fundadores, o crédito do cenário central sobe para €141.500 (€158.500).
+Um crédito de €40.000 não chega em nenhum cenário: no favorável faltam ~€3.000. Cada cenário cobra a quota que cobre o seu custo (€54,7 / 66,7 / 90,9 por mês); com €72 em todos, o desfavorável precisaria de €582.000 de crédito e não o pagaria em dez anos (€762.000, se a amortização ficar guardada). A infra-estrutura é a amortização do equipamento de arranque a cinco anos; os valores entre parênteses supõem que a amortização fica guardada para o substituir e não paga dívida. Que a banca empreste €43.000-222.000 a uma associação sem historial é um pressuposto dos autores; o subsídio só chega à abertura, por isso as adaptações pagam-se com o crédito de arranque, e o pico de crédito não muda. Com metade dos fundadores, o crédito do cenário central sobe para €141.500 (€158.500).
 
 **Cenário sem subsídio estatal (Alemanha-like):** o crédito necessário sobe para €118.000 / 173.000 / 273.000 (€138.000 / 196.000 / 297.000).
 

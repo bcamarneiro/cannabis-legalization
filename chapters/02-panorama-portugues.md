@@ -100,7 +100,7 @@ Estes dados reforçam a necessidade de:
 
 **Contexto importante:** O consumo de risco moderado/elevado em 15-34 anos foi de 1,3% em 2012 e em 2022 [@carapinha2024icad]; o mesmo relatório mostra que o consumo, sobretudo o frequente, subiu entre 2012 e 2017 e desceu entre 2017 e 2022, enquanto o consumo de risco moderado/elevado se manteve em 1,3%, embora o risco elevado tenha subido de 0,4% em 2012 para 1,0% em 2022 [@balsa2023inpgnota]. Neste período, após os cortes orçamentais da austeridade, o IDT foi extinto e as suas competências passaram em parte para o SICAD [@transform2016pt; @open2013]. A relação entre o desinvestimento e a evolução do consumo não está estabelecida. A leitura dos autores é que a regulação permitiria controlo de potência e programas de prevenção financiados de forma estável.
 
-## A descriminalização de 2001: resultados de 25 anos, com dados até 2019 {#a-descriminalização-de-2001-resultados-comprovados}
+## A descriminalização de 2001: resultados, com dados até 2019 {#a-descriminalização-de-2001-resultados-comprovados}
 A Lei 30/2000 descriminalizou o consumo pessoal. Os indicadores (dados até 2019):
 
 * **Mortes por overdose:** 6 por milhão (15-64 anos, 2019) vs. 23,7 de média UE [@transform2016pt] (briefing de uma organização que defende a reforma; dados primários do EUDA e comparabilidade dos registos entre países por confirmar)

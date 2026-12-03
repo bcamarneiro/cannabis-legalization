@@ -15,7 +15,7 @@ A Lei n.º 33/2018, de 18 de julho, legalizou o uso de medicamentos, preparaçõ
 * Entre 2021 e 2025, as prescrições de preparações e substâncias com ACM aumentaram de 460 para 7.023 por ano (contagem em embalagens; 1.157 em 2023 e 4.143 em 2024), e 5.413 só no 1.º semestre de 2026 [@infarmed2026atividade]. O Infarmed não publica o número de doentes
 * Uma edição anterior do relatório (Novembro de 2024) referia 757 embalagens até ao 3.º trimestre de 2024, valor que versões anteriores deste documento interpretaram como abrandamento; as edições posteriores do Infarmed indicam 4.143 para o ano completo, valor usado aqui [@infarmed2026atividade]
 * Portugal **exportou 79,9 toneladas** de cannabis medicinal em 2025 (31,2 em 2024 e 12,0 em 2023) e 66,3 toneladas só no 1.º semestre de 2026 [@infarmed2026atividade]. As exportações cresceram cerca de 6,7 vezes entre 2023 e 2025 e a prescrição interna cerca de 6 vezes: ambas cresceram a um ritmo semelhante, e o acesso interno não ganhou peso face às exportações
-* Em 2023, apenas cerca de **17 kg** foram vendidos a doentes portugueses — praticamente toda a produção nacional (mais de 99%) foi exportada (segundo uma notícia da Cannabis Law Report, sem fonte nomeada para este número; é uma estimativa e não separa exportação de vendas internas) [@cannabislaw2024export]
+* Em 2023, apenas cerca de **17 kg** foram vendidos a doentes portugueses — praticamente toda a produção nacional (mais de 99%) foi exportada (segundo um blogue sectorial, sem confirmação do Infarmed) [@cannabislaw2024export]
 
 **As causas identificadas:**
 
@@ -111,7 +111,7 @@ A regulamentação da prescrição tem de fixar, para os produtos com THC:
 
 | Situação | O que a regulamentação fixa |
 | :---- | :---- |
-| Psicose pessoal | Critério de exclusão (a revisão do BMJ recomenda evitar em pessoas com perturbação mental [@solmi2023bmj]); o clube recusa apenas a psicose activa não estabilizada (capítulo 8) |
+| Psicose pessoal | Critério de exclusão (a revisão do BMJ recomenda evitar em pessoas com perturbação mental [@solmi2023bmj]) |
 | Psicose familiar | Cautela reforçada |
 | Gravidez | Critério de exclusão (evidência convincente de recém-nascidos pequenos para a idade gestacional e de baixo peso à nascença, e recomendação de evitar [@solmi2023bmj]) |
 | Amamentação | Cautela reforçada |

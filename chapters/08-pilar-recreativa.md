@@ -400,7 +400,7 @@ Modelo alemão KCanG 2024 (adoptado como base para PT): a lei obriga os clubes a
 **Implementação PT:**
 
 - **Laboratórios acreditados:** Apenas laboratórios certificados ISO 17025 podem realizar testes cannabis. **Nota sobre capacidade laboratorial em Portugal:** O IPAC (Instituto Português de Acreditação) acredita laboratórios de ensaio, mas não foi possível confirmar a existência de laboratórios em Portugal **actualmente acreditados especificamente para testes de cannabis recreativa** (potência THC/CBD, pesticidas, metais pesados, micotoxinas). Existem laboratórios com capacidade analítica relevante — nomeadamente os que servem a indústria de cannabis medicinal (34 empresas licenciadas pelo INFARMED até final de 2022, 11 delas com certificação EU-GMP) [@cannareporter2022] e laboratórios de análise alimentar e ambiental acreditados ISO 17025 pelo IPAC. A transição para testes de cannabis recreativa requer: (1) extensão do âmbito de acreditação dos laboratórios existentes, (2) formação específica em matrizes cannabis, e (3) investimento em equipamento (HPLC, GC-MS). **Recomendação:** Mapear capacidade laboratorial existente e planear investimento necessário antes da abertura dos clubes. Considerar subcontratação internacional transitória (Eurofins, Fundación CANNA — Espanha) se necessário nos primeiros 12-18 meses
-- **Frequência testes (regime por risco, proposta dos autores para Portugal):** potência, microbiologia e Salmonella em cada lote antes de distribuição, e o painel de contaminantes (pesticidas, metais pesados, micotoxinas) uma vez por mês. O regime vem de três exemplos: a condição das licenças da Baviera pedia potência e microbiologia por lote e contaminantes em pelo menos dois lotes por ano (o VG Würzburg anulou-a a 04-02-2026, e há recurso); Berlim manda o clube fixar a frequência por risco, sem número; Malta testa a microbiologia em cada lote e a potência só periodicamente (os três exemplos não têm citação neste documento: por verificar). O painel mensal é escolha dos autores, mais apertada do que a condição bávara. O regulamento deve dizer quando um lote leva o painel completo e, se um painel falhar, o que acontece aos lotes entregues desde o último painel aprovado (amostra de retenção de cada lote e retirada aos membros)
+- **Frequência testes (regime por risco, proposta dos autores para Portugal):** potência, microbiologia e Salmonella em cada lote antes de distribuição, e o painel de contaminantes (pesticidas, metais pesados, micotoxinas) uma vez por mês. O painel mensal é escolha dos autores. O regulamento deve dizer quando um lote leva o painel completo e, se um painel falhar, o que acontece aos lotes entregues desde o último painel aprovado (amostra de retenção de cada lote e retirada aos membros)
 - **Rastreabilidade:** Certificado teste acompanha cada lote distribuído (código QR em embalagem)
 - **Rejeição lotes:** Cannabis que falhe qualquer teste **não pode** ser distribuída — deve ser destruída, com supervisão documental e verificação por amostragem
 - **Transparência:** Relatórios agregados testes (% lotes aprovados, tipos contaminantes encontrados) publicados trimestralmente online pelo ICAD
@@ -561,7 +561,7 @@ O uso legal de cannabis por um pai ou uma mãe não conta, por si, contra eles, 
 
 ## Integração da Indústria Licenciada Existente {#integração-da-indústria-licenciada-existente}
 
-**Contexto:** Portugal tem **34 empresas licenciadas pelo INFARMED** para actividades com cannabis (final de 2022, 11 com EU-GMP) [@cannareporter2022], e em 2025 exportaram 79.883 kg [@infarmed2026atividade]. Estas empresas têm infraestrutura, conhecimento técnico e capacidade produtiva já estabelecidos. Não integrar este sector na regulação desperdiçaria essa capacidade e tenderia a gerar oposição.
+**Contexto:** Portugal tem **34 empresas licenciadas pelo INFARMED** para actividades com cannabis (final de 2022, 11 com EU-GMP) [@cannareporter2022], e em 2025 exportaram 79.883 kg [@infarmed2026atividade]. Estas empresas têm infraestrutura, conhecimento técnico e capacidade produtiva já estabelecidos. Como o clube só entrega o que cultiva, os produtores não o abastecem: a resistência do sector mantém-se, e entram por parcerias técnicas e sementes, não pelo produto.
 
 **Problema identificado:** O modelo de clubes sociais auto-cultivando toda a sua cannabis poderia ser visto como competição directa à indústria licenciada, gerando resistência de um sector com investimento significativo (o emprego do sector não está quantificado nas fontes consultadas).
 
@@ -588,11 +588,11 @@ Produtores podem **fornecer assistência técnica** a clubes (mediante pagamento
 - Equipa de licenciamento e fiscalização (ICAD/Infarmed): +8-12 postos
 - **Total indicativo:** ~215-220 postos equivalentes a tempo inteiro (4,5 por clube, como no modelo de custos do Anexo A, mais a fiscalização), sem dedução de eventuais reduções em enforcement (€0,7-2,4M/ano; ver [Financiamento](#financiamento)). Um clube com mais pessoal do que este teria custos por grama acima dos do Anexo A
 
-**Conclusão:** Integrar a indústria licenciada no modelo de clubes tem vantagens (know-how profissional para os clubes; emprego qualificado) e o risco de os produtores ganharem influência sobre eles. A redução da resistência política é uma expectativa dos autores, não um dado. O requisito non-profit e a governance proposta visam impedir que produtores dominem o mercado.
+**Conclusão:** Integrar a indústria licenciada no modelo de clubes tem vantagens (know-how profissional para os clubes; emprego qualificado) e o risco de os produtores ganharem influência sobre eles. A redução da resistência política é uma expectativa dos autores, não um dado. O requisito non-profit e a governance proposta visam impedir que produtores ganhem influência sobre os clubes.
 
 ## Condução {#condução}
 * Limite: 3,5 ng/ml de THC no soro sanguíneo (cerca de 2 ng/ml em sangue total; conversão no capítulo 4)
-* Condutores em regime probatório (os três primeiros anos da carta) e menores de 21 (critério proposto pelos autores): limiar analítico de 1,0 ng/ml no soro, com ou sem álcool (abaixo de 1,0 ng/ml não há infracção; o consumo misto agrava a infracção, a partir de 3,5 ng/ml para os outros condutores e a partir de 1,0 ng/ml para novatos e <21; ver capítulo 4)
+* Condutores em regime probatório (os três primeiros anos da carta) e menores de 21 (como no §24c StVG): limiar analítico de 1,0 ng/ml no soro, com ou sem álcool (abaixo de 1,0 ng/ml não há infracção; o consumo misto agrava a infracção, a partir de 3,5 ng/ml para os outros condutores e a partir de 1,0 ng/ml para novatos e <21; ver capítulo 4)
 * Consumo misto com álcool: infracção agravada acima do limite de THC (ver capítulo 4)
 * Investimento em tecnologia de testagem antes da implementação
 * Fundamentação e fontes: ver capítulo sobre a ciência (secção condução)
@@ -624,7 +624,7 @@ O que as respostas dão é volume, não custo. Em 2025, a PSP fez 3.653 apreens�
 
 * O que o Estado paga: uma equipa fixa de licenciamento e fiscalização (8 a 12 pessoas a tempo inteiro), a base de dados nacional de membros, a avaliação e os relatórios, as amostras de controlo do Estado e o apoio jurídico. As análises obrigatórias e o software de cada clube já estão no custo dos clubes (Anexo A), e a formação contínua dos Oficiais de Prevenção é paga pelo clube (propõe-se o mesmo para a inicial)
 * **Estimativa:** €0,7-1,9M/ano em regime permanente (central ~€1,2M, com 18 a 37 clubes); arranque (2028 de preparação, 2029-2030 de licenciamento) de €2,0-6,4M no total (central ~€3,7M)
-* **Por verificar:** quase todo o custo é fixo, e a equipa (cerca de metade) não tem fonte portuguesa; a base de dados nacional e a avaliação são pressupostos, sem valor publicado. Se o regulador usar pessoal que já existe, o custo em caixa desce, mas o caso do Infarmed mostra que esse pessoal não chegava. As poupanças de enforcement e o IVA das entregas somam €1,1-3,8M/ano nos três cenários, e, com as taxas, cobrem os custos centrais no realista e no optimista; no pessimista ficam à justa (balanço de −€0,015M, 0,0 arredondado)
+* **Por verificar:** quase todo o custo é fixo, e a equipa (cerca de metade) não tem fonte portuguesa; a base de dados nacional e a avaliação são pressupostos, sem valor publicado. Se o regulador usar pessoal que já existe, o custo em caixa desce, mas o caso do Infarmed mostra que esse pessoal não chegava. As poupanças de enforcement e o IVA das entregas somam €1,1-3,8M/ano nos três cenários, e, com as taxas, cobrem os custos centrais no realista e no optimista; no pessimista ficam à justa (balanço de −€0,03M, 0,0 arredondado)
 
 **O que as poupanças dependem de facto:**
 
@@ -857,7 +857,7 @@ Esta secção detalha três cenários para que os decisores avaliem o risco. Tod
 | :---- | :---- | :---- | :---- | :---- |
 | **Taxa operacional clubes** | 40% | 60% | 80% | Alemanha: 337 licenças em 759 pedidos (44%) em Outubro de 2025 (dados dos Länder até 8 de Outubro), cerca de 15 meses após a abertura, com 33 recusas, 59 desistências e as restantes sem decisão registada [@bcav2025]; é a proporção de pedidos já licenciados, não a taxa de aprovação nem clubes a operar; pressuposto |
 | **Clubes operacionais** (de 46) | 18 | 28 | 37 | 46 × taxa |
-| **Membros por clube** (média) | 250 | 350 | 450 | Máximo legal 500; pressuposto. Abaixo de 400 membros, a quota que cobre o custo sobe (Anexo A) e os cenários não refazem o preço |
+| **Membros por clube** (média) | 250 | 350 | 450 | Máximo legal 500; pressuposto. Abaixo de 400 membros, a quota que cobre o custo sobe (Anexo A) e os cenários não refazem o preço: a 14 g, €5,8/g com 350 membros e €8,1/g com 250 (central, com IVA) |
 | **Total membros clubes** | 4.500 | 9.800 | 16.650 | Clubes × membros |
 | **Autocultivo (adicional)** | 5.000 | 7.500 | 15.000 | Pressuposto. O cenário realista usa a proporção uruguaia (10.392 autocultivadores registados em ~250.000 consumidores, cerca de 4%, 31/12/2025 [@ircca2025resumen]); o optimista, o dobro |
 | **Total utilizadores legais** | 9.500 | 17.300 | 31.650 | Clubes + autocultivo |
@@ -995,7 +995,7 @@ Todos os valores acima baseiam-se **exclusivamente no modelo de clubes** sem ven
 
 - **Balanço operacional Fase 2:** 0,0 a +€2,7M/ano (só em caixa, de −€0,7 a +€0,3M/ano)
 - **Receitas fiscais Fase 3:** +€37-60M/ano
-- **TOTAL:** ~+€37-63M/ano (com a Fase 2 só em caixa, ~+€36-61M/ano), e só existe se a Fase 3 se concretizar. A receita da Fase 3 é só a taxa específica: não inclui o IVA de 23% sobre as vendas nem poupanças de enforcement, e sobrepõe-se em parte aos membros da Fase 2 (cujo IVA a Fase 2 já conta); por isso a soma é indicativa
+- **TOTAL:** ~+€37-63M/ano (com a Fase 2 só em caixa, ~+€37-61M/ano), e só existe se a Fase 3 se concretizar. A receita da Fase 3 é só a taxa específica: não inclui o IVA de 23% sobre as vendas nem poupanças de enforcement, e sobrepõe-se em parte aos membros da Fase 2 (cujo IVA a Fase 2 já conta); por isso a soma é indicativa
 
 **A Fase 3 pode nunca acontecer:**
 
@@ -1058,7 +1058,7 @@ Distribuição indicativa dos autores, considerando densidade populacional e ace
 **Critérios de alocação:**
 
 1. **Densidade populacional:** Áreas metropolitanas Lisboa/Porto recebem 17 dos 46 clubes (37%), proporção aproximada do seu peso populacional
-2. **Acessibilidade geográfica:** Interior (Bragança, Guarda, Castelo Branco, Beja) recebe mínimo 1 clube cada; Portalegre fica sem clube e serve-se via Évora, para evitar deslocações >100km
+2. **Acessibilidade geográfica:** Interior (Bragança, Guarda, Castelo Branco, Beja) recebe mínimo 1 clube cada; Portalegre fica sem clube e serve-se via Évora (excepção ao critério 5)
 3. **Prevalência urbana:** Assume-se que o consumo se concentra em áreas urbanas; o V Inquérito Nacional 2022 tem desagregação regional que deve ser usada para calibrar a distribuição [@sicad2022]
 4. **Regiões autónomas:** Madeira e Açores (isolamento geográfico) recebem 1 clube cada independentemente do rácio estrito
 5. **Equidade acesso:** Evitar "desertos" sem clubes num raio >50km
@@ -1110,7 +1110,7 @@ Assumindo 46 clubes × 400 membros activos médios = **18.400 utilizadores** (ne
 1. **Clubes directos:** 10,2% com os 46 clubes a 400 membros activos (18.400 / 180.000; nos cenários, 2,5%, 5,4% e 9,3% com 18, 28 e 37 clubes operacionais); máximo 12,8% com lotação plena
 2. **Autocultivo (3 plantas):** 5.000 a 15.000 pessoas conforme cenário (2,8% a 8,3% dos consumidores; o cenário realista usa a proporção uruguaia) — **sem dados comparáveis fiáveis**; no Uruguai, 10.392 autocultivadores registados [@ircca2025resumen] correspondem a cerca de 4% dos ~250.000 consumidores
 3. **Partilha no agregado familiar:** Membros podem partilhar com o círculo próximo — pressuposto não quantificado nem comprovado; não entra nos cálculos
-4. **Preço:** No modelo de custos do Anexo A (pressupostos dos autores), o clube cobra o preço que cobre o seu custo, com testes e prevenção incluídos: no central, a 20 g/mês por membro, €66,7/mês (€30 de quota e ~€1,84/g) enquanto paga a dívida de arranque, e €60,6 depois. Com os €30 de quota e o IVA de 23% sobre a parte paga por grama (cenário base do capítulo 4), o grama sai a €3,76 a 20 g/mês e a €5,11 a 14 g/mês, contra €5,33/g em média e €4,73 de mediana no mercado ilegal em 2023 [@icad2024anexo]. O consumo observado noutros países anda pelos 11-14 g/mês por membro inscrito (em Dortmund, ~14 g; em Barcelona, 11-14 g, segundo um estudo de 2017-2020, não consultado directamente; em Basileia, até ~11 g; sem fonte citada neste documento, por verificar): a esse consumo, e enquanto paga a dívida, o clube custa o mesmo que o mercado ilegal (€5,11/g a 14 g, entre a mediana e a média) ou mais (€5,86/g a 12 g, acima das duas). Depois da dívida, a 14 g, o grama sai a €4,60. A vantagem dos clubes é a qualidade testada e a segurança jurídica, não o preço; com menos consumo, menos membros ou custos no limite alto, o preço ultrapassa o do mercado ilegal — é esse o risco para a viabilidade dos clubes
+4. **Preço:** No modelo de custos do Anexo A (pressupostos dos autores), o clube cobra o preço que cobre o seu custo, com testes e prevenção incluídos: no central, a 20 g/mês por membro, €66,7/mês (€30 de quota e ~€1,84/g) enquanto paga a dívida de arranque, e €60,6 depois. Com os €30 de quota e o IVA de 23% sobre a parte paga por grama (cenário base do capítulo 4), o grama sai a €3,76 a 20 g/mês e a €5,11 a 14 g/mês, contra €5,33/g em média e €4,73 de mediana no mercado ilegal em 2023 [@icad2024anexo]. O consumo observado noutros países anda pelos 11-14 g/mês por membro inscrito (em Dortmund, ~14 g; em Barcelona, 11-14 g, segundo um estudo de 2017-2020, não consultado directamente): a esse consumo, e enquanto paga a dívida, o clube custa o mesmo que o mercado ilegal (€5,11/g a 14 g, entre a mediana e a média) ou mais (€5,86/g a 12 g, acima das duas). Depois da dívida, a 14 g, o grama sai a €4,60. A vantagem dos clubes é a qualidade testada e a segurança jurídica, não o preço; com menos consumo, menos membros ou custos no limite alto, o preço ultrapassa o do mercado ilegal — é esse o risco para a viabilidade dos clubes
 
 **Incerteza:**
 

@@ -47,6 +47,8 @@ Partidos sem representação parlamentar podem ser acrescentados a pedido, com a
 
 ## Formulação de referência da estratégia em três fases {#formulação-de-referência-da-estratégia-em-três-fases}
 
+<span id="posição-livre-na-assembleiacomunicação-pública"></span>
+
 Texto de referência para quem queira apresentar a estratégia deste documento e for questionado sobre venda comercial futura. É uma formulação do documento, não a posição de nenhum partido.
 
 *"A proposta segue uma estratégia em três fases. **Fase 1 — cânhamo industrial + revisão cannabis medicinal** — tem precedente de votação alargada (Lei 33/2018) e avança imediatamente. **Fase 2 — clubes sociais não-comerciais + autocultivo** — é a prioridade proposta para o recreativo e é apresentada na sequência da aprovação da Fase 1, com risco jurídico declarado (capítulo 10). **Fase 3 — possível venda comercial regulada** — é um horizonte condicional que depende de três condições: (1) dados do modelo de clubes 2029-2032 mostrarem eficácia, (2) parecer jurídico e coordenação europeia sobre a compatibilidade com o art. 71 da Convenção de Aplicação de Schengen, (3) renovação da aprovação parlamentar. **Fase 3 pode nunca acontecer** se o enquadramento europeu não mudar. Mesmo sem Fase 3, os clubes (Fase 2) podem atingir os objectivos principais, se os dados o confirmarem: proteger quem consome, deslocar parte do mercado negro, acabar com as poucas condenações que restam por cultivo para consumo. Cada fase abre a seguinte (a Fase 3 depende da avaliação 2029-2032, na Fase 2, da coordenação europeia e de nova votação parlamentar) — e os ganhos de cada fase não dependem de a próxima avançar."*

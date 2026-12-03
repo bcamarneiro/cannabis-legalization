@@ -84,6 +84,8 @@ Os três cenários não têm probabilidades quantificadas: não existe método n
 
 ### Cenário Optimista (Fase 1: 6-9 meses; Fase 2: 18-24 meses; Fase 3: horizonte 2033+) {#cenário-optimista-fase-1-6-9-meses-fase-2-18-24-meses-fase-3-horizonte-2033}
 
+<span id="cenário-optimista-fase-1-6-9-meses-fase-2-18-24-meses-fase-3-horizonte-2033-probabilidade-20-30"></span>
+
 **Condições necessárias:** maioria parlamentar em 2027, com o voto favorável ou a abstenção do PSD e o PS quase todo a favor (capítulo 10); consenso técnico rápido; sem eleições intercalares.
 
 | Prazo | Acção | Fase |
@@ -102,6 +104,8 @@ Os três cenários não têm probabilidades quantificadas: não existe método n
 
 ### Cenário Intermédio (Fase 1: 9-12 meses; Fase 2: 24-36 meses; Fase 3: horizonte 2033+) {#cenário-realista-fase-1-9-12-meses-fase-2-24-36-meses-fase-3-horizonte-2033}
 
+<span id="cenário-realista-fase-1-9-12-meses-fase-2-24-36-meses-fase-3-horizonte-2034-probabilidade-40-50"></span>
+
 **Condições:** Fase 1 aprovada sem dificuldades; resistência parlamentar ao recreativo; o PS acaba por apoiar uma versão moderada e o PSD vota a favor ou abstém-se (capítulo 10). É o cenário que fixa as datas-âncora do documento.
 
 | Prazo | Acção | Fase |
@@ -116,6 +120,8 @@ Os três cenários não têm probabilidades quantificadas: não existe método n
 | **2033+** | **Decisão sobre venda comercial** (se dados positivos + clarificação jurídica europeia) | **Fase 3** (horizonte) |
 
 ### Cenário Conservador (48-60+ meses) {#cenário-conservador-48-60-meses}
+
+<span id="cenário-conservador-48-60-meses-probabilidade-20-30"></span>
 
 **Condições:** Fase 1 aprovada mas recreativo enfrenta oposição forte PSD/CDS; mudança de governo; bloqueios institucionais. A aprovação, quando vier, depende do voto favorável ou da abstenção do PSD (capítulo 10).
 
@@ -173,6 +179,8 @@ Os três cenários não têm probabilidades quantificadas: não existe método n
 
 ### 1. Regulamentação Secundária (INFARMED/ICAD) {#regulamentação-secundária-infarmedicad}
 
+<span id="regulamentação-secundária-infarmedsicadivv"></span>
+
 **Risco:** Adição de 12-18 meses após aprovação parlamentar (até 24, se houver atrasos).
 
 **Mitigação:**
@@ -219,7 +227,7 @@ Os três cenários não têm probabilidades quantificadas: não existe método n
 
 **Lição da eutanásia:** A legislação sobre eutanásia demorou ~5 anos (2018-2023): duas declarações de inconstitucionalidade do Tribunal Constitucional e quatro vetos presidenciais (dois decorrentes do TC, dois políticos) obrigaram a reformulações sucessivas [@rr2023eutanasia; @rtp2025eutanasia]. O próprio precedente da Lei 30/2000 teve um veto presidencial (Julho de 2000), ultrapassado em menos de três meses com a audição das regiões autónomas e uma alteração ao art. 29.º [@parlamento2000ppl31]. A cannabis recreativa enfrenta objecções de outra natureza (segurança pública, tratados internacionais); não há sondagem citada neste documento que permita comparar o grau de divisão moral dos dois temas.
 
-**Expectativa calibrada:** A Fase 1 pode ser aprovada em **2027**. Para a Fase 2, o cenário intermédio prevê aprovação em **2028** com clubes operacionais em **2029** — uma timeline de 24-36 meses. A Fase 3 depende de dados 2029-2032 e contexto europeu — horizonte **2033+**, se alguma vez acontecer. Apresentar 12-18 meses para o recreativo como expectativa primária seria irrealista e prejudicaria credibilidade da proposta.
+**Expectativa calibrada:** A Fase 1 pode ser aprovada em **2027**. Para a Fase 2, o cenário intermédio prevê aprovação em **2028** com licenciamento em **2029** e primeiras entregas por 2030-2031 — uma timeline de 24-36 meses. A Fase 3 depende de dados 2029-2032 e contexto europeu — horizonte **2033+**, se alguma vez acontecer. Apresentar 12-18 meses para o recreativo como expectativa primária seria irrealista e prejudicaria credibilidade da proposta.
 
 **Vantagem da abordagem faseada em três passos:** Cada fase abre caminho à seguinte. Mesmo que a Fase 2 sofra atrasos ou bloqueios, os ganhos da Fase 1 não dependem da Fase 2 — doentes com acesso medicinal, cânhamo em produção. Mesmo que a Fase 3 nunca aconteça, os objectivos de redução de danos propostos para a Fase 2 podem ser atingidos sem ela. No pior cenário, só a Fase 1 avança.
 
