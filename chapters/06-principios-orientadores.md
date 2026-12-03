@@ -21,7 +21,7 @@ O objectivo da regulação do uso recreativo, tal como aqui proposta, não é pr
 * Não existe mercado legal para uso recreativo: o consumo recreativo abastece-se no mercado ilegal (sem estimativa quantitativa da quota)
 * Mercado ilegal estimado em **36-58 toneladas/ano** (working paper, não revisto por pares) [@ribeiro2024economic]
 
-**Conclusão:** A proibição não elimina o consumo: gera entre cerca de 6 e 12 mil processos administrativos por ano (6.378 em 2021, 48% abaixo do máximo de 2017 [@sicad2021relatorio]), na grande maioria a pessoas sem dependência, mantém o cultivo como crime, e o consumo continua a abastecer-se de produto não regulado.
+**Conclusão:** A proibição não elimina o consumo: gerou, entre 2017 e 2021, entre cerca de 6 e 12 mil processos administrativos por ano (6.378 em 2021, 48% abaixo do máximo de 2017 [@sicad2021relatorio]), na grande maioria a pessoas sem dependência, mantém o cultivo como crime, e o consumo continua a abastecer-se de produto não regulado.
 
 ### Impacto esperado dos clubes sociais no mercado ilegal {#impacto-esperado-dos-clubes-sociais-no-mercado-ilegal}
 
@@ -145,7 +145,7 @@ A política portuguesa de drogas assenta na **redução de danos** (Lei 30/2000)
 - **Reduzir danos:** produtos testados em vez de produtos de composição desconhecida, por vezes adulterados com canabinóides sintéticos potentes [@euda2025nps]
 - **Reduzir processos administrativos:** 75% dos processos CDT envolviam apenas cannabis em 2021 (83% em 2018) [@icad2024anexo; @sicad2021relatorio]
 - **Controlar potência:** THC rotulado vs. produto ilegal não rotulado; a resina apreendida na UE tem em média 24,8% THC (2022) [@euda2024cannabis]
-- **Financiar prevenção e tratamento:** ~€5M/ano do Orçamento do Estado, com linha orçamental dedicada e obrigatória (não financiados por poupanças de enforcement)
+- **Financiar prevenção e tratamento:** ~€5M/ano do Orçamento do Estado, em linha orçamental dedicada, o montante depende da avaliação do modelo de clubes (capítulo 4), a linha não (não financiados por poupanças de enforcement)
 - **Retirar rendimento ao crime:** mercado ilegal estimado em 36-58 toneladas/ano [@ribeiro2024economic]
 
 **Princípio central:** A proibição não eliminou o consumo e retira ao Estado o controlo sobre o produto.
@@ -160,8 +160,8 @@ O modelo proposto segue a restrição alemã de **THC máximo 10%** para idades 
 
 **Justificação:**
 
-- Limitar a exposição a concentrações elevadas enquanto a maturação pré-frontal ainda decorre (a evidência mais robusta de dano refere-se a início antes dos 18 anos; para 18-25 a evidência é observacional e de efeito pequeno — ver capítulo 4)
-- O limite alemão de 10% para 18-20 anos está em vigor desde Abril de 2024; segundo levantamento jornalístico (dados dos ministérios estaduais), 343 associações tinham licença em Outubro de 2025 [@mmjdaily2025]; não há avaliação publicada do efeito do limite de potência
+- Limitar a exposição a concentrações elevadas (o tecto de 10% corta os produtos acima dele, mas deixa os 18-20 no limiar (10%) da categoria de alta potência do EU-GEI, não abaixo dele) enquanto a maturação pré-frontal ainda decorre (a evidência mais robusta de dano refere-se a início antes dos 18 anos; para 18-25 a evidência é observacional e de efeito pequeno — ver capítulo 4)
+- O limite alemão de 10% para 18-20 anos está em vigor desde Abril de 2024; as licenças concedidas estão no capítulo 5; não há avaliação publicada do efeito do limite de potência
 - Nos ensaios-piloto suíços (Züri Can, Zurique, com vendas desde Agosto de 2023; 2.300+ participantes), os resultados intercalares reportam saúde mental estável, sem aumento de perturbações do sono, ansiedade ou sintomas depressivos, e consumo que não aumentou [@srf2025zurican]; a avaliação federal de 2025 regista ausência de incidentes notáveis e que, para a maioria dos participantes, os pontos de venda legais passaram a ser a principal fonte; a mesma avaliação considera ainda prematuro avaliar os efeitos das medidas de saúde e prevenção, não encontra alteração do CUDIT-R aos 6 meses e regista um ligeiro aumento de consumo no grupo de rendimento mais alto [@bag2025pilotversuche]. Nenhum destes ensaios mede efeitos cognitivos
 
 \newpage

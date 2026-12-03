@@ -15,7 +15,7 @@ A Lei n.º 33/2018, de 18 de julho, legalizou o uso de medicamentos, preparaçõ
 * Entre 2021 e 2025, as prescrições de preparações e substâncias com ACM aumentaram de 460 para 7.023 por ano (contagem em embalagens; 1.157 em 2023 e 4.143 em 2024), e 5.413 só no 1.º semestre de 2026 [@infarmed2026atividade]. O Infarmed não publica o número de doentes
 * Uma edição anterior do relatório (Novembro de 2024) referia 757 embalagens até ao 3.º trimestre de 2024, valor que versões anteriores deste documento interpretaram como abrandamento; as edições posteriores do Infarmed indicam 4.143 para o ano completo, valor usado aqui [@infarmed2026atividade]
 * Portugal **exportou 79,9 toneladas** de cannabis medicinal em 2025 (31,2 em 2024 e 12,0 em 2023) e 66,3 toneladas só no 1.º semestre de 2026 [@infarmed2026atividade]. As exportações cresceram cerca de 6,7 vezes entre 2023 e 2025 e a prescrição interna cerca de 6 vezes: ambas cresceram a um ritmo semelhante, e o acesso interno não ganhou peso face às exportações
-* Em 2023, apenas cerca de **17 kg** foram vendidos a doentes portugueses — praticamente toda a produção nacional (mais de 99%) foi exportada [@cannabislaw2024export]
+* Em 2023, apenas cerca de **17 kg** foram vendidos a doentes portugueses — praticamente toda a produção nacional (mais de 99%) foi exportada (segundo um blogue sectorial, sem confirmação do Infarmed) [@cannabislaw2024export]
 
 **As causas identificadas:**
 
@@ -51,11 +51,11 @@ Os passos da comparticipação chamam-se P1 a P3; os do alargamento das indicaç
 
 | Passo | Prazo | Mecanismo |
 |-------|-------|-----------|
-| P1 | 0–6 meses | Comparticipação a 69% (escalão B) dos medicamentos com autorização de introdução no mercado e dados de ensaios, nas três indicações acima. Abrange sobretudo o Sativex e o Epidyolex: em 2025, 146 das 159 embalagens comparticipadas eram do extracto de THC e CBD (a categoria do Sativex, por confirmar com o Infarmed), que tinha 37% em 2019. O grosso das preparações só chega no P2 |
+| P1 | 0–6 meses | Comparticipação a 69% (escalão B) dos medicamentos com autorização de introdução no mercado e dados de ensaios, nas três indicações acima, depois da avaliação económica do Infarmed de cada medicamento. Abrange sobretudo o Sativex e o Epidyolex: em 2025, 146 das 159 embalagens comparticipadas eram do extracto de THC e CBD (a categoria do Sativex, por confirmar com o Infarmed), que tinha 37% em 2019. O grosso das preparações só chega no P2 |
 | P2 | 6–18 meses | Extractos e preparações padronizadas com ACM, sem a flor, nas mesmas três indicações: comparticipação condicionada à inscrição do doente no registo nacional, a avaliação económica do Infarmed por produto antes de entrar na comparticipação e a acordos de partilha de risco (preço-volume) com os titulares; comparticipação reforçada (proposta: 90%) para doentes crónicos com baixos rendimentos, através de regime especial a definir; os escalões A-D da Portaria n.º 195-D/2015 classificam o medicamento, não o doente. Condição do reembolso: falha ou contra-indicação da primeira linha (ver «Propostas de Simplificação») |
 | P3 | 18–36 meses | Inclusão no Formulário Nacional de Medicamentos com revisão anual, com base nos dados do registo |
 
-A distinção segue a evidência: os ensaios mais sólidos são de medicamentos autorizados, não de preparações nem de flor. Para as preparações padronizadas, o registo permite comparticipar e, ao mesmo tempo, produzir os dados que hoje faltam. **A flor fica fora da comparticipação até ao fim do P3**, incluindo as 7 embalagens de flor comparticipadas em 2025, que, seja qual for o regime, deixam de o ser. A decisão de a reavaliar cabe ao Infarmed, no fim do P3, com os dados do registo. Assume-se o custo político e clínico: a meta-análise de Wang et al. (2021) só tem ensaios de cannabis não inalada [@wang2021bmjpain] e a Alemanha tirou a flor do seguro em 2026 (acima), com a fundamentação do risco de dependência da flor inalada e da variação do teor [@btdrs21_6130].
+A distinção segue a evidência: os ensaios mais sólidos são de medicamentos autorizados, não de preparações nem de flor. Para as preparações padronizadas, o registo permite comparticipar e, ao mesmo tempo, produzir os dados que hoje faltam. **A flor fica fora da comparticipação até ao fim do P3**, incluindo as 7 embalagens de flor comparticipadas em 2025, que, seja qual for o regime, deixam de o ser. A decisão de a reavaliar cabe ao Infarmed, no fim do P3, com os dados do registo. Assume-se o custo político e clínico: a meta-análise de Wang et al. (2021) só tem ensaios de cannabis não inalada [@wang2021bmjpain] e a Alemanha tirou a flor do seguro em 2026 (acima), com a fundamentação orçamental (a estabilização das contribuições) e a do risco de dependência da flor inalada e da variação do teor (acima) [@btdrs21_6130].
 
 ### Comparação Internacional de Comparticipação {#comparação-internacional-de-comparticipação}
 
@@ -185,7 +185,7 @@ Paradoxalmente, o mercado interno absorveu em 2023 uma fracção ínfima desta p
 
 | Critério | Portugal | Alemanha | Israel | Reino Unido | Canadá |
 |----------|----------|----------|--------|-------------|--------|
-| Ano de legalização | 2018 | 2017 | 1999 | 2018 | 2001 |
+| Ano de legalização | 2018 | 2017 | n.d. | 2018 | 2001 |
 | Doentes | Sem contagem de doentes; 7.023 embalagens prescritas em 2025 [@infarmed2026atividade] | n.d. (sem número de doentes verificado) | 129.900 licenças/prescrições activas (Mar 2025) [@aviram2025israel] | 60.000-75.000 (estimativa do sector, 2026; quase só privado) [@cicouncil2026patients] | 153.207 registos (Mar 2026), em queda desde Mar 2023 [@healthcanada2025medical] |
 | Comparticipação | 159 embalagens em 2025, 146 do extracto de THC e CBD (farmácias comunitárias do continente, sem hospitais) [@infarmed2026dispensasns] | Seguro público para extractos, dronabinol e nabilona; flor excluída desde Jul 2026 [@kvn2026bstabg] | n.d. | Praticamente nenhuma (NHS muito raro) | Maioria dos planos provinciais não cobre |
 | Quem prescreve | Qualquer médico (na teoria) | Qualquer médico (16 especialidades sem aprovação prévia) | Médicos das HMO; licença IMCU para dor crónica e PTSD [@aviram2025israel] | Especialistas privados | Médicos e *nurse practitioners* |
@@ -198,7 +198,7 @@ Paradoxalmente, o mercado interno absorveu em 2023 uma fracção ínfima desta p
 ## Recomendações Prioritárias {#recomendações-prioritárias}
 
 1. **Curto prazo (0–6 meses):**
-   * Comparticipação a 69% dos medicamentos com autorização de introdução no mercado, nas três indicações escolhidas (sobretudo Sativex e Epidyolex)
+   * Comparticipação a 69% dos medicamentos com autorização de introdução no mercado, nas três indicações escolhidas (sobretudo Sativex e Epidyolex), depois da avaliação económica do Infarmed
    * Registo nacional de doentes e farmacovigilância activa, desde o primeiro dia
    * Substituição do requisito de «último recurso» no acesso pela avaliação fundamentada do médico (mantido como condição do reembolso)
    * Programa de formação para médicos de família

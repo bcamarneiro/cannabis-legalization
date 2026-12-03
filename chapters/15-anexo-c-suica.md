@@ -137,7 +137,7 @@ O anteprojecto não fixa, no comunicado, taxas de imposto nem número de plantas
 | Aspecto | Suíça (2023-2025) | Portugal (Proposta 2026) |
 | :---- | :---- | :---- |
 | **Approach inicial** | Pilotos científicos autorizados pelo BAG, em 7 ensaios | Licenciamento nacional de clubes a partir de 2029, com avaliação em 2029-2032 (sem pilotos recreativos; ver cap. 11) |
-| **Participantes** | Residentes no cantão, consumidores prévios (~10.400 em Jun 2025) | Aberto a todos os adultos (18-20 com limite THC 10%) |
+| **Participantes** | Residentes no cantão, consumidores prévios (~10.400 em Jun 2025) | Adultos residentes em Portugal há pelo menos 6 meses (18-20 com limite THC 10%; capítulo 8) |
 | **Idade mínima** | 18+ (sem restrição de THC por idade) | 18+ (10% THC), 21+ (sem limite) |
 | **Modelos distribuição** | Farmácias, lojas sem fins lucrativos, lojas com fins lucrativos simulados, *social clubs* (só Zurique), DIZ | Clubes sociais não-comerciais como canal primário |
 | **Autocultivo** | Não permitido nos pilotos; previsto no anteprojecto CanPG | Permitido desde o início (3 plantas) |
@@ -155,7 +155,7 @@ O anteprojecto não fixa, no comunicado, taxas de imposto nem número de plantas
 
 **Suíça:** os ensaios são estudos com protocolo científico, avaliação independente encomendada pelo BAG e publicações revistas por pares (p. ex. o rastreio de saúde mental dos participantes do Züri Can [@springer2024zurican]). Isto deslocou parte do debate para os resultados dos ensaios; não eliminou a controvérsia política.
 
-**Aplicação PT:** a proposta portuguesa já inclui avaliação pelo ICAD em 2029-2032 (cap. 11), mas pode reforçar:
+**Aplicação PT:** a proposta portuguesa já inclui avaliação em 2029-2032, por comissão técnica independente (cap. 11), mas pode reforçar:
 
 - Parcerias com universidades portuguesas para protocolos de investigação
 - Publicação dos resultados em revistas internacionais
@@ -167,7 +167,7 @@ O anteprojecto não fixa, no comunicado, taxas de imposto nem número de plantas
 
 **Aplicação PT:** o modelo actual centra-se em clubes sociais. **Sugestão:** dentro dos clubes, testar sub-modelos:
 
-- Clubes "standard" (adesão aberta a residentes)
+- Clubes "standard" (adesão aberta a adultos residentes)
 - Clubes "preventivos" (Oficial de Prevenção com rastreio intensivo)
 - Clubes "comunitários" (espaço social e educação)
 

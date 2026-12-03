@@ -4,7 +4,7 @@
 
 ## Enquadramento Legal {#enquadramento-legal}
 
-**Alemanha.** Desde 1 de Abril de 2024, o KCanG permite a adultos a posse de sementes de cannabis e o autocultivo de até 3 plantas (§9(1)), e permite a aquisição de sementes a partir de outros Estados-membros da UE para cultivo próprio (§4(2)) [@kcang2024]. As associações de cultivo (*Anbauvereinigungen*) podem ceder aos membros material de propagação: no máximo 7 sementes ou 5 estacas por membro e por mês (§20 KCanG) [@kcang2024]. A lei não cria um sistema de certificação nem um registo oficial de vendedores de sementes de cannabis para consumo.
+**Alemanha.** Desde 1 de Abril de 2024, o KCanG permite a adultos a posse de sementes de cannabis e o autocultivo de até 3 plantas (§9(1)), e permite a aquisição de sementes a partir de outros Estados-membros da UE para cultivo próprio (§4(2)) [@kcang2024]. As associações de cultivo (*Anbauvereinigungen*) podem ceder material de propagação, aos membros e também a não membros (ver o quadro abaixo): no máximo 7 sementes ou 5 estacas por pessoa e por mês (§20 KCanG) [@kcang2024]. A lei não cria um sistema de certificação nem um registo oficial de vendedores de sementes de cannabis para consumo.
 
 **União Europeia.** O único regime de certificação de sementes de *Cannabis sativa* existente na UE é o do cânhamo agrícola: a Directiva 2002/57/CE regula a comercialização de sementes de plantas oleaginosas e fibrosas, incluindo o cânhamo, exigindo certificação oficial das categorias de semente [@eurlex2002dir57; @ec2024]; as variedades têm de constar do Catálogo Comum de variedades (Directiva 2002/53/CE); e, para efeitos de apoios da PAC, o teor de THC das variedades não pode exceder 0,3% (art. 4.º, n.º 4, segundo parágrafo, do Regulamento (UE) 2021/2115; em 2024 constavam do catálogo 116 variedades de cânhamo) [@eurlex2021reg2115; @ec2024]. Este regime não cobre sementes de cannabis destinadas a consumo adulto.
 
@@ -27,7 +27,7 @@ Descrição geral da oferta do mercado de sementes (terminologia comercial, sem 
 | Feminizadas | Plantas fêmea (produzem flores) | Cultivadores iniciantes |
 | Autoflorescentes | Floração automática após 2-4 semanas, ciclo de 8-12 semanas | Iniciantes, várias colheitas por ano |
 | Regulares | Proporção aproximada 50% macho/fêmea, requer identificação do sexo | Criadores |
-| CBD-dominantes | Alto CBD, THC baixo; o limite de 0,3% THC aplica-se às variedades de cânhamo do catálogo UE [@eurlex2021reg2115], não a sementes de cannabis para consumo | Fins terapêuticos, uso diurno |
+| CBD-dominantes | Alto CBD, THC baixo; o limite de 0,3% THC aplica-se às variedades de cânhamo do catálogo UE [@eurlex2021reg2115], não a sementes de cannabis para consumo | Alegação comercial de «uso diurno»; não é uma indicação terapêutica |
 
 ## Critérios de Qualidade {#critérios-de-qualidade}
 
@@ -56,7 +56,7 @@ Critérios propostos pelos autores para uma futura certificação, parcialmente 
 * Análise laboratorial completa
 * Rastreabilidade semente-a-venda
 
-A certificação incidiria sobre a variedade e o seu potencial de THC/CBD, não sobre um teor garantido: o teor final depende também das condições de cultivo, e não conhecemos jurisdição de uso adulto que certifique um «THC máximo» por semente; no cânhamo industrial, a UE só certifica semente de variedades com THC ≤0,3% (ver Anexo D). A viabilidade jurídica de certificar sementes de variedades com THC acima de 0,3% depende da lei que criar o regime de clubes e autocultivo; não cabe no actual quadro agrícola da UE.
+A certificação incidiria sobre a variedade e o seu potencial de THC/CBD, não sobre um teor garantido: o teor final depende também das condições de cultivo, e não conhecemos jurisdição de uso adulto que certifique um «THC máximo» por semente; no cânhamo industrial, a UE só certifica semente de variedades com THC ≤0,3%. A viabilidade jurídica de certificar sementes de variedades com THC acima de 0,3% depende da lei que criar o regime de clubes e autocultivo; não cabe no actual quadro agrícola da UE.
 
 ## Oportunidade Económica para Portugal {#oportunidade-económica-para-portugal}
 

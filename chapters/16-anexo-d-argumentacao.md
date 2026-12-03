@@ -10,7 +10,7 @@ Este manual organiza os principais contra-argumentos que enfrentarão em debate,
 2. **Responder com evidência científica e dados internacionais**
 3. **Reforçar que a proposta inclui salvaguardas** (controlo de qualidade, verificação de idade, prevenção)
 
-**Princípio orientador:** A descriminalização portuguesa não produziu aumentos importantes do consumo segundo a avaliação académica de 2010 [@hughes2010portugal] (a prevalência ao longo da vida, aos 15-64 anos, passou de 7,6% em 2001 para 11,7% em 2007, desceu para 9,4% em 2012 e foi de 12,2% em 2022; ver capítulo 2) e, nos países que legalizaram, o consumo juvenil não disparou, embora o consumo no último ano entre maiores de 16 anos tenha subido no Canadá (22% em 2018, 26% em 2024 [@healthcanada2024]; ver capítulo 5); a proibição, por seu lado, elimina a possibilidade de controlo de qualidade, de idade e de informação. A regulação permite proteger quem consome e reduzir danos sociais, mas não é isenta de riscos — e este guia deve reconhecê-los.
+**Princípio orientador:** A descriminalização portuguesa não produziu aumentos importantes do consumo segundo a avaliação académica de 2010, com aumentos pequenos a moderados entre adultos [@hughes2010portugal] (a prevalência ao longo da vida, aos 15-64 anos, passou de 7,6% em 2001 para 11,7% em 2007, desceu para 9,4% em 2012 e foi de 12,2% em 2022; ver capítulo 2) e, nos países que legalizaram, o consumo juvenil não disparou, embora o consumo no último ano entre maiores de 16 anos tenha subido no Canadá (22% em 2018, 26% em 2024 [@healthcanada2024]; ver capítulo 5); a proibição, por seu lado, elimina a possibilidade de controlo de qualidade, de idade e de informação. A regulação permite proteger quem consome e reduzir danos sociais, mas não é isenta de riscos — e este guia deve reconhecê-los.
 
 ## Táctica Geral de Debate {#táctica-geral-de-debate}
 
@@ -44,7 +44,7 @@ Quando atacado, usa esta estrutura:
 
 **Resposta curta (30s):**
 
-"Não ignoramos nada. O nosso documento cita os riscos de psicose e cita a dependência: cerca de 9% de quem experimenta cannabis desenvolve dependência ao longo da vida, mais entre quem consome com frequência [@anthony1994; @lopezquintero2011; @leung2020]. Levamos a ciência a sério — toda ela. E é por isso que propomos limites de THC, escalonamento por idade (ver capítulo 8) e uma linha dedicada do Orçamento do Estado para prevenção e tratamento, com conta de baixo para cima (~€5M/ano; [ver financiamento](#financiamento)). A proibição não oferece nenhuma destas protecções."
+"Não ignoramos nada. O nosso documento cita os riscos de psicose e cita a dependência: cerca de 9% de quem experimenta cannabis desenvolve dependência ao longo da vida, mais entre quem consome com frequência [@anthony1994; @lopezquintero2011]. Levamos a ciência a sério — toda ela. E é por isso que propomos um limite de THC de 10% até aos 20 anos (sem tecto a partir dos 21), escalonamento por idade (ver capítulo 8) e uma linha dedicada do Orçamento do Estado para prevenção e tratamento, com conta de baixo para cima (~€5M/ano; [ver financiamento](#financiamento)). A proibição não oferece nenhuma destas protecções."
 
 **Resposta desenvolvida (2min):**
 
@@ -108,7 +108,7 @@ Em Portugal, cerca de 10,5% da população (15-74 anos) já experimentou cannabi
 * **Espasticidade na esclerose múltipla:** O Sativex (THC+CBD 1:1) está aprovado em vários países europeus apenas para esta indicação; no Canadá, com licença condicional, também para dor neuropática da esclerose múltipla e dor oncológica [@nabiximols2024; @jazzpharma2024sativex], embora a revisão Cochrane de 2023 não encontre benefício na dor oncológica refractária aos opióides [@hauser2023cochrane]; o THC é um dos dois componentes activos
 * **Náuseas e vómitos oncológicos:** Dronabinol (THC sintético) aprovado pela FDA em **1985** [@ncbi2024dronabinol]
 * **Estimulação do apetite (HIV/cancro):** THC é o composto activo, com aprovação FDA posterior para anorexia associada a VIH/SIDA [@ncbi2024dronabinol]
-* **Insónias (evidência limitada e contraditória):** Revisão sistemática de **poucos estudos** (cinco, de baixa qualidade e com amostras pequenas) sugere que canabinóides podem melhorar o sono a curto prazo, mas a evidência é fraca [@bhagavan2020insomnia]. **CONTUDO:** Uma revisão recente (2025) de 102 estudos observacionais associa o **uso recreativo actual de cannabis a PIOR qualidade do sono** e mais sintomas de insónia, embora possa estar afectada por enviesamento e não se observe associação nos 19 estudos experimentais [@sciencedirect2025sleep]. **Risco dependência:** cerca de 33% (IC 22-44%) dos utilizadores com consumo regular (semanal ou diário) desenvolvem dependência de cannabis [@leung2020], e uso crónico cria tolerância (efeito diminui com o tempo). **Conclusão:** Evidência para uso crónico é fraca; uso a curto prazo pode ajudar, mas risco dependência + tolerância não justificam recomendação generalizada
+* **Insónias (evidência limitada e contraditória):** Revisão sistemática de **poucos estudos** (cinco, de baixa qualidade e com amostras pequenas) sugere que canabinóides podem melhorar o sono a curto prazo, mas a evidência é fraca [@bhagavan2020insomnia]. **CONTUDO:** Uma revisão recente (2025) de 102 estudos observacionais associa o **uso recreativo actual de cannabis a PIOR qualidade do sono** e mais sintomas de insónia, embora possa estar afectada por enviesamento e não se observe associação nos 19 estudos experimentais [@sciencedirect2025sleep]. **Risco dependência:** entre jovens com consumo regular (semanal ou diário), cerca de 33% (IC 22-44%) desenvolvem dependência de cannabis (estudos de coorte) [@leung2020], e uso crónico cria tolerância (efeito diminui com o tempo). **Conclusão:** Evidência para uso crónico é fraca; uso a curto prazo pode ajudar, mas risco dependência + tolerância não justificam recomendação generalizada
 
 **Umbrella review BMJ (2023):** Revisão abrangente de benefícios e danos. Encontra eficácia de medicamentos à base de canábis na dor crónica, na espasticidade da esclerose múltipla, na doença inflamatória intestinal e em cuidados paliativos, e do CBD na epilepsia, mas com má tolerabilidade e eventos adversos. A mesma revisão reúne evidência de danos — baixo peso à nascença (convincente só com estimativas não ajustadas), psicose em adolescentes (OR 1,71, muito sugestiva na análise principal, convincente só nas coortes), acidentes de viação (OR 1,27, convincente só em análises de sensibilidade) — e recomenda evitar o consumo na adolescência e no início da idade adulta, em pessoas com ou propensas a perturbação mental, na gravidez e antes de conduzir [@solmi2023bmj]. Meta-análise BMC Medicine (2022): CBD eficaz na epilepsia e (moderada) no parkinsonismo; dronabinol com evidência moderada em dor crónica, apetite e Tourette; nabiximols em dor, espasticidade e sono; para a maioria dos restantes efeitos a evidência é de qualidade baixa ou muito baixa [@hauser2022bmc].
 
@@ -171,14 +171,13 @@ A comparticipação tem de ser selectiva por uma razão simples de escala:
 
 * **Prevalência dor crónica em Portugal:** **37% da população adulta** (36,7%; inquérito de 2007-2008) [@azevedo2012chronic]
 * **Custo por doente:** da ordem de algumas centenas de euros por mês (pressuposto ilustrativo dos autores, sem fonte de preço; os €150 por 15 g da flor Tilray em farmácia [@euronews2024] dão a ordem de grandeza)
-* **Ordem de grandeza:** comparticipar todos os adultos com dor crónica custaria, por hipótese extrema e não realista, um valor da ordem do orçamento da saúde (37% de ~9 milhões de adultos ≈ 3,3 milhões de doentes × €300/mês × 12 ≈ €12 mil milhões/ano, contra €17,3 mil milhões de orçamento da saúde em 2026 [@ine2024pop; @publico2025oe2026]). Ninguém propõe esse cenário; serve apenas para mostrar porque é que a comparticipação tem de ter critérios clínicos
 * **Conclusão:** A comparticipação só é sustentável se for selectiva, com avaliação económica do Infarmed por produto e acordos de partilha de risco (preço-volume)
 
 **Por isso, a proposta é estratificada:**
 
 * **Comparticipação SNS apenas para três das sete indicações do Infarmed:** epilepsia resistente, espasticidade EM, náuseas oncológicas; a dor fica de fora por escolha dos autores, com evidência mista (capítulo 7) — sem poupança com que se conte: os medicamentos destas três somam-se ao tratamento (capítulo 7)
-* **Para quem usa cannabis para stress e sono, como reporta a maioria dos respondentes de um inquérito online não representativo de 2021 (84% e 52%; 40% referem ansiedade ou depressão) [@cannareporter2022stress]:** Acesso legal via autocultivo regulado ou clubes sociais, com acompanhamento médico opcional (recomendado para ansiedade e depressão), **sem custos para o SNS**
-* **Resultado:** Sistema que comparticipa três indicações estreitas, escolhidas pelos autores, enquanto oferece alternativa legal e segura (autocultivo/clubes) para quem usa cannabis para stress e sono
+* **Para quem usa cannabis para stress e sono, como reporta a maioria dos respondentes de um inquérito online não representativo de 2021 (84% e 52%) [@cannareporter2022stress]:** Acesso legal via autocultivo regulado ou clubes sociais, com acompanhamento médico opcional, **sem custos para o SNS**
+* **Resultado:** Sistema que comparticipa três indicações estreitas, escolhidas pelos autores, enquanto oferece alternativa legal (autocultivo/clubes) para quem usa cannabis para stress e sono
 
 Não está quantificado se a comparticipação selectiva seria custo-neutra: nas três indicações os medicamentos somam-se ao tratamento, e as poupanças com emergências não foram estimadas. Por isso propomos uma avaliação económica prévia do Infarmed por produto e acordos de partilha de risco (preço-volume) com os titulares."
 
@@ -198,7 +197,7 @@ Não está quantificado se a comparticipação selectiva seria custo-neutra: nas
 
 **Resposta curta (30s):**
 
-"Não. A comparticipação é exclusivamente para **doentes com prescrição médica** para condições clínicas específicas (epilepsia resistente, espasticidade da esclerose múltipla, náuseas e vómitos da quimioterapia). Não é para uso recreativo. Aliás, Portugal exportou 79,9 toneladas de cannabis medicinal em 2025 [@infarmed2026atividade], mas os doentes a quem é prescrita flor pagam cerca de €150 por 15 g do bolso (preço reportado em 2024) [@euronews2024] — uma incoerência que a comparticipação selectiva não resolve para a flor: a comparticipação cobre extractos e preparações padronizadas, e a flor fica fora até ao fim do P3, quando o Infarmed a reavalia com os dados do registo (capítulo 7)."
+"Não. A comparticipação é exclusivamente para **doentes com prescrição médica** para condições clínicas específicas (epilepsia resistente, espasticidade da esclerose múltipla, náuseas e vómitos da quimioterapia). Não é para uso recreativo. Aliás, Portugal exportou 79,9 toneladas de cannabis medicinal em 2025 [@infarmed2026atividade], mas os doentes a quem é prescrita flor pagam cerca de €150 por 15 g do bolso (preço reportado em 2024) [@euronews2024]: a comparticipação cobre extractos e preparações padronizadas, e a flor fica fora até ao fim do P3, quando o Infarmed a reavalia com os dados do registo (capítulo 7)."
 
 **Resposta desenvolvida (2min):**
 
@@ -209,13 +208,13 @@ Não está quantificado se a comparticipação selectiva seria custo-neutra: nas
 * **Público-alvo:** Doentes com prescrição médica para condições clínicas específicas
 * **Indicações:** Epilepsia resistente a tratamento, espasticidade em esclerose múltipla, náuseas quimioterapia (3 das 7 indicações da Deliberação n.º 11/CD/2019 do Infarmed [@publico2019indicacoes]; a Lei 33/2018 exige falha de tratamentos convencionais [@lei332018]; a proposta tira essa exigência no acesso e mantém-na como condição do reembolso, capítulo 7)
 * **Sistema:** Prescrição médica obrigatória, dispensação em farmácia, seguimento clínico
-* **Custo actual:** ~€150 por 15 g de flor (preço reportado em 2024), **em regra sem comparticipação** [@euronews2024; @infarmed2026dispensasns]
+* **Custo actual:** ~€150 por 15 g de flor (preço reportado em 2024), **em regra sem comparticipação** [@euronews2024; @infarmed2026dispensasns] — uma incoerência que a comparticipação selectiva não resolve para a flor
 * **Situação portuguesa:** Portugal exportou **79.883 kg** em 2025 e foram prescritas **7.023 embalagens de produtos autorizados** [@infarmed2026atividade]; em 2023, 99,86% das quantidades vendidas foram exportadas [@cannabislaw2024export] (unidades e anos diferentes, não comparáveis)
 
 **Uso adulto recreativo (proposta regulação, SEM custos para SNS):**
 
 * **Modelo:** Autocultivo doméstico (3 plantas) ou clubes sociais sem fins lucrativos [@bundesgesundheit2024cannabis]
-* **Financiamento:** Quotas de membros (clubes) ou produção própria (autocultivo), **sem custos para o SNS**
+* **Financiamento:** Quotas de membros (clubes) ou produção própria (autocultivo), **sem custos para o SNS**, e subsídio de arranque do OE aos clubes (€50-100k por clube, Anexo A)
 * **Protecção juvenil:** Sistema semelhante ao alemão — clubes a 200 m de escolas (KCanG), oficial de prevenção, limite THC 10% para 18-20 anos [@bundesgesundheit2024cannabis; @kcang2024]
 
 **O que a evidência mostra sobre consumo juvenil após regulação:**
@@ -334,7 +333,7 @@ Posso concordar que devemos investir mais em prevenção e tratamento — é por
 * **Investimento em tecnologia de testagem adequada** — aprender com os desafios alemães
 * **Formação das forças de segurança** para aplicação efectiva
 
-A Alemanha enfrentou desafios iniciais com os testes rápidos disponíveis — os dispositivos policiais actuais não funcionam adequadamente com o novo limite de 3,5 ng/ml. Estão actualmente a desenvolver melhores testes. Propomos **aprender com essa experiência** e investir na tecnologia certa **antes** de implementar, não depois.
+A Alemanha enfrentou desafios iniciais com os testes rápidos disponíveis — segundo uma fonte comercial (um blog de uma loja de cultivo, não confirmada em fonte oficial; ver capítulo 4), os dispositivos policiais actuais não funcionam adequadamente com o novo limite de 3,5 ng/ml. Estão actualmente a desenvolver melhores testes. Propomos **aprender com essa experiência** e investir na tecnologia certa **antes** de implementar, não depois.
 
 **Quanto aos dados:** O relatório intercalar oficial alemão não mostra, nos primeiros 12-18 meses (avaliação final prevista para 2028), **alterações significativas nos mortos e feridos em acidentes nem na condução sob influência auto-reportada** [@marijuanamoment2025; @businesscannabis2025traffic]. Um ano de dados agregados não permite concluir que não há efeito. Ao nível individual, há evidência de que conduzir sob o efeito de cannabis aumenta o risco de acidente (OR 1,27) [@solmi2023bmj] — razão pela qual propomos limite de THC, limiar reduzido para condutores novatos e testagem (detalhes no capítulo 4)."
 
@@ -347,20 +346,20 @@ A Alemanha enfrentou desafios iniciais com os testes rápidos disponíveis — o
 * Dados alemães preliminares 2024-2025: sem alteração significativa em mortos/feridos nem na condução sob influência auto-reportada; monitorização em curso [@marijuanamoment2025; @businesscannabis2025traffic]
 * Risco individual: conduzir sob efeito de cannabis aumenta o risco de acidente (OR 1,27) [@solmi2023bmj]
 * Desafios alemães: testes rápidos policiais inadequados para novo limite
-* Proposta PT: investir em tecnologia de testagem adequada antes da implementação
+* Proposta PT: investir em tecnologia de testagem adequada antes da implementação (a testagem rodoviária não está orçamentada no capítulo 8)
 * **Objectivo (não resultado demonstrado):** que a regulação, com limite de THC, restrições a condutores novos e testagem, não agrave a sinistralidade; a avaliar com dados portugueses
 
 ### "Espanha tentou clubes sem fins lucrativos. Tornaram-se criminosos. Porque Portugal será diferente?" {#espanha-tentou-clubes-sem-fins-lucrativos.-tornaram-se-criminosos.-porque-portugal-será-diferente}
 
 **Resposta curta (30s):**
 
-"Exactamente por isso aprendemos com os erros espanhóis. Espanha não tem regulação nacional — é zona cinzenta sem auditorias, sem transparência financeira, sem fiscalização. Portugal propõe governance rigorosa: auditorias anuais obrigatórias publicadas online, transparência total de preços e custos de produção, excedentes doados automaticamente ao ICAD, inspecções surpresa trimestrais (10% dos clubes), e whistleblowing protegido. E, ao contrário de Espanha, uma lei nacional: as leis regionais de Navarra e da Catalunha sobre clubes de cannabis foram declaradas inconstitucionais e nulas pelo Tribunal Constitucional espanhol por invadirem a competência penal do Estado [@stc2017navarra; @stc2018cataluna]."
+"Exactamente por isso aprendemos com os erros espanhóis. Espanha não tem regulação nacional — é zona cinzenta sem auditorias, sem transparência financeira, sem regulação nem fiscalização nacional. Portugal propõe governance rigorosa: auditorias anuais obrigatórias publicadas online, transparência total de preços e custos de produção, excedentes transferidos automaticamente para o ICAD, inspecções surpresa trimestrais (10% dos clubes), e whistleblowing protegido. E, ao contrário de Espanha, uma lei nacional: as leis regionais de Navarra e da Catalunha sobre clubes de cannabis foram declaradas inconstitucionais e nulas pelo Tribunal Constitucional espanhol por invadirem a competência penal do Estado [@stc2017navarra; @stc2018cataluna]."
 
 **Resposta desenvolvida (2min):**
 
 "Essa é uma preocupação muito legítima, e é exactamente por isso que a nossa proposta não replica o modelo espanhol. Espanha não legalizou cannabis — tolera centenas de clubes (pelo menos 500 em 2015; 800-1.000 segundo o levantamento de Pardal et al.) numa 'zona cinzenta legal' sem regulação nacional clara [@tni2018; @pardal2020mapping; @transform2018]. As preocupações apontadas incluem a deriva comercial e o turismo cannábico (Barcelona) [@transform2018]. Barcelona tem ordens de encerramento sobre pelo menos 30 clubes [@hightimes2024].
 
-A Alemanha implementa fiscalização através de documentação obrigatória (§26 KCanG) [@kcang2024], inspecções pelas autoridades regionais, e quotas fixadas nos estatutos e cedência de sementes a preço de custo (§§24-25 KCanG). **Mas Portugal deve ir além**, adicionando safeguards específicos ausentes tanto na Alemanha como em Espanha:
+A Alemanha implementa fiscalização através de documentação obrigatória (§26 KCanG) [@kcang2024], inspecções pelas autoridades regionais, e quotas fixadas nos estatutos e cedência de sementes a preço de custo (§§24-25 KCanG). **Mas Portugal deve ir além**, adicionando safeguards específicos ausentes em Espanha (a Alemanha também prevê controlos no local, §27 KCanG):
 
 **Safeguards adicionais propostos para Portugal:**
 
@@ -368,7 +367,7 @@ A Alemanha implementa fiscalização através de documentação obrigatória (§
 
 2. **Transparência de preços obrigatória** — clubes definem preços com base nos custos reais (cultivo, salários, infraestrutura, testes), sem margem comercial. Publicação trimestral obrigatória de custos de produção por grama. Preço de referência indicativo (não vinculativo) publicado anualmente pelo ICAD
 
-3. **Proibição absoluta de retenção de excedentes** — qualquer surplus (receitas > custos + reserva operacional acumulada até 10% dos custos anuais; o serviço da dívida de arranque conta como custo, nas condições do Anexo A) é **automaticamente doado ao ICAD** trimestralmente para financiar prevenção/tratamento. Distribuição de lucros a membros/direcção = revogação permanente da licença
+3. **Proibição absoluta de retenção de excedentes** — qualquer surplus (receitas > custos + reserva operacional acumulada até 10% dos custos anuais; o serviço da dívida de arranque conta como custo, nas condições do Anexo A) é **automaticamente transferido para o ICAD** trimestralmente para financiar prevenção/tratamento. Distribuição de lucros a membros/direcção = revogação permanente da licença
 
 4. **Programa de whistleblowing** — canal confidencial para membros reportarem suspeitas de desvios comerciais (revenda, manipulação preços) anonimamente ao ICAD. Denunciante protegido contra retaliação, denúncias comprovadas que levem a revogação resultam em reembolso de quotas
 
@@ -424,7 +423,7 @@ A proibição da oferta não o fez descer. A nossa proposta inclui escalonamento
 
 **Resposta curta (30s):**
 
-"A proposta assenta na evidência. A avaliação académica da descriminalização portuguesa de 2001 (Hughes e Stevens, *British Journal of Criminology*) concluiu que não houve aumentos importantes do consumo nos anos avaliados (a prevalência ao longo da vida, aos 15-64 anos, segundo o INPG, passou de 7,6% em 2001 para 11,7% em 2007, 9,4% em 2012 e 12,2% em 2022, ver capítulo 2) e que houve reduções no consumo problemático, nos danos e na sobrecarga do sistema judicial [@hughes2010portugal]. Os novos diagnósticos de HIV atribuídos ao uso de drogas injectadas caíram mais de 98% entre 2001 e 2019 [@transform2016pt], e o consumo recente entre jovens adultos (15-34 anos) é de 4,9% contra 15% na UE [@euda2024gps; @euda2024cannabis]. Queremos continuar esse caminho, não voltar atrás."
+"A proposta assenta na evidência. A avaliação académica da descriminalização portuguesa de 2001 (Hughes e Stevens, *British Journal of Criminology*) concluiu que não houve aumentos importantes do consumo nos anos avaliados, com aumentos pequenos a moderados entre adultos (a prevalência ao longo da vida, aos 15-64 anos, segundo o INPG, passou de 7,6% em 2001 para 11,7% em 2007, 9,4% em 2012 e 12,2% em 2022, ver capítulo 2) e que houve reduções no consumo problemático, nos danos e na sobrecarga do sistema judicial [@hughes2010portugal]. Os novos diagnósticos de HIV atribuídos ao uso de drogas injectadas caíram mais de 98% entre 2001 e 2019 [@transform2016pt], e o consumo recente entre jovens adultos (15-34 anos) é de 4,9% contra 15% na UE [@euda2024gps; @euda2024cannabis]. Queremos continuar esse caminho, não voltar atrás."
 
 **Resposta desenvolvida (2min):**
 
@@ -432,7 +431,7 @@ A proibição da oferta não o fez descer. A nossa proposta inclui escalonamento
 
 * A mortalidade relacionada com drogas era, em 2019, de **6 por milhão (15-64 anos)**, contra 23,7 de média da UE [@transform2016pt]
 * Os novos diagnósticos de HIV atribuídos ao uso de drogas injectadas caíram **mais de 98%** — de 1.287 (2001) para 16 (2019) [@transform2016pt]
-* E o consumo manteve-se baixo — a prevalência de consumo recente de cannabis entre os 15-34 anos é de 4,9% em Portugal (2022) contra cerca de 15% na média UE estimada pela EUDA a partir dos inquéritos nacionais mais recentes [@euda2024gps; @euda2024cannabis]. Não podemos provar que a descriminalização *causou* isso (muitos factores envolvidos), mas certamente **não causou a epidemia** que os críticos previam
+* E o consumo manteve-se baixo — a prevalência de consumo recente de cannabis entre os 15-34 anos é de 4,9% em Portugal (2022) contra cerca de 15% na média UE estimada pela EUDA a partir dos inquéritos nacionais mais recentes [@euda2024gps; @euda2024cannabis]. Não podemos provar que a descriminalização *causou* isso (muitos factores envolvidos), mas **não causou a epidemia** que os críticos previam
 
 A avaliação académica mais citada (Hughes e Stevens, 2010) é cautelosa: resultados globalmente positivos, sem aumentos importantes do consumo e com reduções nos danos, mas com factores de confusão e dados a interpretar com cuidado [@hughes2010portugal]. O white paper do Cato Institute (think tank libertário americano, autor Glenn Greenwald) foi mais longe, falando de 'sucesso retumbante' [@greenwald2009]; preferimos a leitura académica.
 
@@ -469,7 +468,7 @@ A 'normalização' que preocupa não se traduziu, até agora, numa explosão de 
 **Dados de suporte:**
 
 * Prevalência PT: 10,5% já experimentaram cannabis (15-74 anos) [@sicad2022]
-* A descriminalização PT não produziu aumentos importantes do consumo segundo a avaliação de 2010 (a prevalência ao longo da vida, aos 15-64 anos, segundo o INPG, passou de 7,6% em 2001 para 11,7% em 2007, 9,4% em 2012 e 12,2% em 2022, ver capítulo 2) [@hughes2010portugal]; nos países que legalizaram, a evidência sobre a prevalência é mista (ver capítulo 5); a proibição impede o controlo de qualidade, idade e informação
+* A descriminalização PT não produziu aumentos importantes do consumo segundo a avaliação de 2010, com aumentos pequenos a moderados entre adultos (a prevalência ao longo da vida, aos 15-64 anos, segundo o INPG, passou de 7,6% em 2001 para 11,7% em 2007, 9,4% em 2012 e 12,2% em 2022, ver capítulo 2) [@hughes2010portugal]; nos países que legalizaram, a evidência sobre a prevalência é mista (ver capítulo 5); a proibição impede o controlo de qualidade, idade e informação
 * Colorado: consumo juvenil 19,7% → 12,8% (2013-2023), em linha com a descida nacional [@cdphe2024]
 * Alemanha: consumo juvenil continuou a descer (dados preliminares) [@marijuanamoment2025]
 * Canadá 16-19 anos: 36% (2018) → 37-44% nos anos seguintes, 41% em 2024 [@healthcanada2024]; frequência de consumo mais alta entre consumidores em estados legais [@coley2024; @zellers2023addiction]
@@ -491,7 +490,7 @@ Em Dezembro de 2020, a cannabis foi removida do Anexo IV da Convenção de 1961 
 
 **Resposta curta (30s):**
 
-"Concordo plenamente. E é exactamente por isso que a nossa proposta se baseia em evidência científica, não em ideologia. Propomos criar uma comissão científica independente para avaliar os resultados. Mas a decisão de regular ou proibir é sempre uma decisão política — e deve basear-se nos dados."
+"Concordo plenamente. E é exactamente por isso que a nossa proposta se baseia em evidência científica, não em ideologia. Propomos criar uma comissão técnica independente para avaliar os resultados. Mas a decisão de regular ou proibir é sempre uma decisão política — e deve basear-se nos dados."
 
 **Resposta desenvolvida (2min):**
 
@@ -499,7 +498,7 @@ Em Dezembro de 2020, a cannabis foi removida do Anexo IV da Convenção de 1961 
 
 Mas permita-me ser directo: a decisão de manter a proibição também é uma decisão política. E essa decisão não está a ser informada pela ciência. Os dados disponíveis são consistentes com a descriminalização não ter causado aumento importante de consumo nos anos avaliados em 2010 [@hughes2010portugal; @transform2016pt]. No Canadá, a quota de consumidores que compram em fontes legais subiu para 72% [@healthcanada2024]; na Alemanha o relatório intercalar diz que o mercado negro ainda não foi deslocado de forma significativa [@marijuanamoment2025]. Sobre consumo juvenil a evidência é mista: descida nos EUA e na Alemanha (sem causalidade demonstrada), subida no Canadá aos 16-19 anos [@healthcanada2024; @marijuanamoment2025].
 
-Estamos de acordo que isto deve ser técnico-científico? Então propomos uma comissão científica independente para avaliar os resultados após implementação. Mas olhemos para a ciência e tiremos as conclusões lógicas."
+Estamos de acordo que isto deve ser técnico-científico? Então propomos uma comissão técnica independente para avaliar os resultados após implementação. Mas olhemos para a ciência e tiremos as conclusões lógicas."
 
 **Dados de suporte:**
 
@@ -507,14 +506,14 @@ Estamos de acordo que isto deve ser técnico-científico? Então propomos uma co
 * Estudos sobre danos: Lancet 2010 [@nutt2010], psicose [@marconi2016; @di2019], umbrella review BMJ [@solmi2023bmj]
 * Riscos reconhecidos com salvaguardas propostas (escalonamento por idade e limites de THC, ver capítulo 8; financiamento da prevenção)
 * Evidência internacional: descriminalização PT [@hughes2010portugal; @transform2016pt], Canadá [@healthcanada2024], Alemanha (dados preliminares, mercado negro ainda não deslocado) [@marijuanamoment2025]
-* Proposta: comissão científica independente para monitorização e avaliação contínua
+* Proposta: comissão técnica independente para monitorização e avaliação contínua
 * **Princípio:** Decisões políticas devem ser informadas pela melhor evidência disponível
 
 ### "Precisamos primeiro de estudar mais" {#precisamos-primeiro-de-estudar-mais}
 
 **Resposta curta (30s):**
 
-"Temos 25 anos de descriminalização portuguesa, oito anos de legalização no Canadá (com dados de inquérito até 2024) [@healthcanada2024], dados de vários estados americanos. A Alemanha tem uma avaliação independente em curso, com avaliação final prevista quatro anos após a entrada em vigor (c. 2028) [@bundesministerium2024]. É legítimo querer esperar pela avaliação alemã de 2028. Propomos, em alternativa, uma fase-piloto com avaliação própria, para que Portugal gere os seus dados em vez de esperar pelos dos outros."
+"Temos 25 anos de descriminalização portuguesa, oito anos de legalização no Canadá (com dados de inquérito até 2024) [@healthcanada2024], dados de vários estados americanos. A Alemanha tem uma avaliação independente em curso, com avaliação final prevista quatro anos após a entrada em vigor (c. 2028) [@bundesministerium2024]. É legítimo querer esperar pela avaliação alemã de 2028. Propomos, em alternativa, uma fase de clubes com avaliação em 2029-2032 (capítulo 11), para que Portugal gere os seus dados em vez de esperar pelos dos outros."
 
 **Resposta desenvolvida (2min):**
 
@@ -522,7 +521,7 @@ Estamos de acordo que isto deve ser técnico-científico? Então propomos uma co
 
 'Estudar mais' é uma objecção razoável: o relatório final alemão só sai em 2028, e a evidência sobre deslocação do mercado negro e consumo juvenil é, como reconhecemos neste guia, mista. O custo de esperar também existe: entretanto o mercado ilegal continua a vender produto de potência desconhecida, sem verificar idades e sem pagar impostos.
 
-As iniciativas parlamentares para legalizar o uso adulto existem pelo menos desde 2009, quando o BE apresentou um projecto para legalizar o consumo e o cultivo pessoal [@esquerda2009cannabis], e repetiram-se desde 2018 (projectos do BE e do PAN chumbados em Janeiro de 2019 [@rtp2019chumbo]); nenhuma produziu, que saibamos, um estudo oficial — do Parlamento ou do Governo — sobre os efeitos de uma regulação em Portugal (o único estudo português que conhecemos é um working paper académico, não revisto por pares, sobre o impacto fiscal [@ribeiro2024economic]). Em vez de escolher entre 'agir já' e 'esperar por 2028', propomos uma fase-piloto com avaliação independente, à maneira alemã e suíça, que gere dados portugueses e permita decidir com base neles."
+As iniciativas parlamentares para legalizar o uso adulto existem pelo menos desde 2009, quando o BE apresentou um projecto para legalizar o consumo e o cultivo pessoal [@esquerda2009cannabis], e repetiram-se desde 2018 (projectos do BE e do PAN chumbados em Janeiro de 2019 [@rtp2019chumbo]); nenhuma produziu, que saibamos, um estudo oficial — do Parlamento ou do Governo — sobre os efeitos de uma regulação em Portugal (o único estudo português que conhecemos é um working paper académico, não revisto por pares, sobre o impacto fiscal [@ribeiro2024economic]). Em vez de escolher entre 'agir já' e 'esperar por 2028', propomos uma fase de clubes com avaliação independente em 2029-2032 (capítulo 11), que gere dados portugueses e permita decidir com base neles."
 
 **Dados de suporte:**
 
@@ -531,7 +530,7 @@ As iniciativas parlamentares para legalizar o uso adulto existem pelo menos desd
 * EUA: vários estados com cannabis legal, dados de múltiplos anos
 * Alemanha: avaliação independente, final prevista c. 2028 [@bundesministerium2024]
 * Custo da inação: mercado negro estimado em 36-58 t/ano em PT sem controlo (estimativa de um working paper não revisto por pares) [@ribeiro2024economic]
-* Proposta: fase-piloto com avaliação independente (comissão científica), em vez de esperar pela avaliação alemã de 2028
+* Proposta: fase de clubes com avaliação independente em 2029-2032 (comissão técnica, capítulo 11), em vez de esperar pela avaliação alemã de 2028
 * **Princípio:** Há evidência suficiente para um piloto avaliado, não para prometer resultados; esperar também tem custos, que devem ser pesados
 
 ### "A prioridade deve ser educação e prevenção" {#a-prioridade-deve-ser-educação-e-prevenção}
@@ -544,7 +543,7 @@ As iniciativas parlamentares para legalizar o uso adulto existem pelo menos desd
 
 "Estamos de acordo na importância da prevenção. A questão é como financiá-la de forma sustentável. Actualmente, a prevenção e o tratamento competem com hospitais, escolas e pensões pelo Orçamento de Estado. E os serviços de saúde mental e tratamento de dependências têm historicamente um financiamento limitado face às necessidades.
 
-A nossa proposta não resolve essa concorrência — torna-a explícita: **~€5 milhões/ano** (entre €2M e €11M) para prevenção, tratamento e investigação, em linha orçamental dedicada do Orçamento do Estado ([ver detalhes](#financiamento)), com a conta à vista: os preços são pressupostos nossos e podem ser trocados linha a linha. A continuação depende da avaliação prevista no cronograma (ver capítulo 11). Não contamos com poupanças de enforcement para a financiar: com os pressupostos do capítulo 8, essas poupanças (€0,7-2,4M/ano conforme a captura), mesmo somadas ao IVA das entregas (€0,4-1,4M/ano), só cobrem, no centro, os custos regulatórios (~€1,2M/ano; €0,7-1,9M/ano; ver [docs/base-custos-regulatorios.md](../docs/base-custos-regulatorios.md); com os custos altos, e contando as poupanças, o pessimista fica em −€0,8M/ano) e deixam um balanço operacional de 0,0 a +€2,7M/ano (só em caixa, de −€0,7 a +€0,3M/ano), abaixo da dotação no centro; o modelo de clubes fica perto do equilíbrio orçamental, sem a dotação de prevenção. **Crítico:** Se os clubes falharem, o enforcement mantém-se com os custos actuais e o Estado perde o arranque do licenciamento e da supervisão (€2,0-6,4M em 2028-2030) e o subsídio aos clubes licenciados (€0,9-3,7M); o período de avaliação existe para detectar isso cedo e suspender novas licenças.
+A nossa proposta não resolve essa concorrência — torna-a explícita: **~€5 milhões/ano** (entre €2M e €11M) para prevenção, tratamento e investigação, em linha orçamental dedicada do Orçamento do Estado ([ver detalhes](#financiamento)), com a conta à vista: os preços são pressupostos nossos e podem ser trocados linha a linha. A continuação depende da avaliação prevista no cronograma (ver capítulo 11). Não contamos com poupanças de enforcement para a financiar: com os pressupostos do capítulo 8, essas poupanças (€0,7-2,4M/ano conforme a captura), mesmo somadas ao IVA das entregas (€0,4-1,4M/ano), só cobrem, no centro, os custos regulatórios (~€1,2M/ano; €0,7-1,9M/ano; ver [docs/base-custos-regulatorios.md](../docs/base-custos-regulatorios.md); com os custos altos, e contando as poupanças, o pessimista fica em −€0,8M/ano) e deixam um balanço operacional de 0,0 a +€2,7M/ano (só em caixa, de −€0,7 a +€0,3M/ano), abaixo da dotação no centro; o modelo de clubes fica perto do equilíbrio orçamental, sem a dotação de prevenção. **Crítico:** Se os clubes falharem, o enforcement mantém-se com os custos actuais e o Estado perde o arranque do licenciamento e da supervisão (€2,0-6,4M em 2028-2030) e o subsídio aos clubes licenciados e a operar (€0,9-3,7M); o período de avaliação existe para detectar isso cedo e suspender novas licenças.
 
 Propomos afetar estes fundos a:
 * Reforço do ICAD (tratamento de quem os clubes encaminham)
@@ -558,9 +557,9 @@ Prevenção e regulação não são opostos — são complementares. A regulaç�
 
 **Dados de suporte:**
 
-* Custos actuais de enforcement estimados em €30-98M/ano (valor central ~€56M), dos quais a captura pelos clubes pode tirar €2-48M (valor central €13,6M); poupanças de €0,7M / €1,3M / €2,4M por ano para capturas de 5,3% / 9,6% / 17,6%, e IVA das entregas de €0,38M / €0,83M / €1,42M, contra custos regulatórios de ~€1,2M por ano nos três cenários (€0,7-1,9M entre o baixo e o alto; ver [docs/base-custos-regulatorios.md](../docs/base-custos-regulatorios.md)) — balanço operacional de 0,0 / +€1,0M / +€2,7M/ano (só em caixa, −€0,7M / −€0,3M / +€0,3M), sem a dotação de prevenção; estimativa própria dos autores, a partir de fontes publicadas mas sem dados orçamentais oficiais por substância ([ver método no capítulo de financiamento](#financiamento))
+* Custos actuais de enforcement estimados em €30-98M/ano (valor central ~€56M), dos quais a captura pelos clubes, a 100%, pode tirar €2-48M (valor central €13,6M); poupanças de €0,7M / €1,3M / €2,4M por ano para capturas de 5,3% / 9,6% / 17,6%, e IVA das entregas de €0,38M / €0,83M / €1,42M, contra custos regulatórios de ~€1,2M por ano nos três cenários (€0,7-1,9M entre o baixo e o alto; ver [docs/base-custos-regulatorios.md](../docs/base-custos-regulatorios.md)) — balanço operacional de 0,0 / +€1,0M / +€2,7M/ano (só em caixa, −€0,7M / −€0,3M / +€0,3M), sem a dotação de prevenção; estimativa própria dos autores, a partir de fontes publicadas mas sem dados orçamentais oficiais por substância ([ver método no capítulo de financiamento](#financiamento))
 * Proposta: ~€5M/ano (€2-11M), sempre via Orçamento do Estado, condicionada à avaliação; até 01-12-2026 o documento propunha €10-15M/ano nos anos 1-2 e €20-40M/ano depois, valores que vinham de uma parte das poupanças de enforcement então estimadas e ficaram sem base quando estas foram revistas
-* Risco limitado: a 10 anos, já com o arranque (€2,0-6,4M) e o subsídio de arranque aos clubes licenciados (€1,35 / 2,1 / 2,8M), o balanço vai, com as poupanças de enforcement, de −€9M a +€3M com [captura gradual](#sensitivity-roi) e de −€5M a +€17M com captura plena, e só em caixa de −€12M a −€8M e de −€11M a −€2M, até ~−€25M no pior caso, sem a dotação de prevenção (ver capítulo 8); em caixa, depende da equipa fixa de regulação, por verificar, e do IVA; com as poupanças, sobretudo da base c; o cenário optimista tem o melhor balanço, porque os custos regulatórios são quase todos fixos; se os clubes falharem, o enforcement mantém-se com os custos actuais
+* Risco limitado: a 10 anos, já com o arranque (€2,0-6,4M) e o subsídio de arranque aos clubes licenciados e a operar (€1,35 / 2,1 / 2,8M), o balanço vai, com as poupanças de enforcement, de −€9M a +€3M com [captura gradual](#sensitivity-roi) e de −€5M a +€17M com captura plena, e só em caixa de −€12M a −€8M e de −€11M a −€2M, até ~−€25M no pior caso, sem a dotação de prevenção (ver capítulo 8); em caixa, depende da equipa fixa de regulação, por verificar, e do IVA; com as poupanças, sobretudo da base c; o cenário optimista tem o melhor balanço, porque os custos regulatórios são quase todos fixos; se os clubes falharem, o enforcement mantém-se com os custos actuais
 * Consumo de risco jovens 15-34 anos (consumo descriminalizado, oferta proibida): 1,3%, estável entre 2012 e 2022; dependência entre os consumidores: 24% para 29% [@carapinha2024icad]
 * Modelo actual: prevenção compete com hospitais/escolas/pensões por Orçamento de Estado, sem dotação obrigatória
 * Modelo proposto: dotação obrigatória do OE, com oficiais de prevenção nos clubes; possíveis taxas de licenciamento, ainda não estimadas
@@ -586,7 +585,7 @@ Agora não estamos a ser pioneiros. Estamos a **seguir** países que já têm an
 
 Temos **mais evidência disponível hoje** do que tínhamos em 2001 sobre descriminalização. Não é toda num só sentido — o Canadá mostra subida do consumo juvenil, a Alemanha ainda não deslocou o mercado negro — mas a maior parte aponta para que a regulação com salvaguardas é gerível e avaliável.
 
-Portugal é hoje um dos maiores exportadores mundiais de cannabis medicinal — a imprensa especializada, com base nos dados de exportação do Infarmed, aponta-o (em 2024) como o 2.º, a seguir ao Canadá, embora não exista um ranking internacional oficial [@eco2024; @cannareporter2024]. Quando mais países europeus legalizarem, a indústria exportadora terá concorrência directa. Regular o mercado interno poderia dar aos produtores licenciados um mercado doméstico (ver capítulo 8, integração da indústria), mas o efeito na posição exportadora não está estimado."
+Portugal é hoje um dos maiores exportadores mundiais de cannabis medicinal — a imprensa especializada, com base nos dados de exportação do Infarmed, aponta-o (em 2024) como o 2.º, a seguir ao Canadá, embora não exista um ranking internacional oficial [@eco2024; @cannareporter2024]. Quando mais países europeus legalizarem, a indústria exportadora terá concorrência directa. Regular o mercado interno poderia dar aos produtores licenciados um mercado doméstico de sementes e de assistência técnica aos clubes (ver capítulo 8, integração da indústria), mas o efeito na posição exportadora não está estimado."
 
 **Dados de suporte:**
 

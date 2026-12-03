@@ -10,7 +10,7 @@ Proposta baseada no modelo alemão (KCanG) [@kcang2024; @bundesministerium2024],
 * Idade mínima: **18 anos** (clubes sociais e autocultivo); não há venda comercial nesta fase
 * 18-20 anos: THC máximo 10% e 30 g/mês; a partir dos 21 anos: 50 g/mês. Uma eventual venda comercial (Fase 3, condicional) seria só para maiores de 21
 * Posse em público: até 25g
-* Posse em casa: até 50g
+* Posse em casa: até 50g; quem cultiva as suas 3 plantas pode ter em casa o que elas derem (a colheita da própria pessoa), sem a ceder a ninguém. Fora de casa o limite é o de posse em público
 * **Aviso a quem viaja:** fora de Portugal vale a lei do país onde se está. Em Espanha, o consumo ou a posse de cannabis em via pública é infracção grave, com coima a partir de €601 (LO 4/2015, arts. 36.16 e 39.1) [@lo4_2015]. A regulação portuguesa não tem efeito fora do território; o que o art. 71 da Convenção de Aplicação do Acordo de Schengen exige está no capítulo 10
 
 ## Clubes sociais de cannabis {#clubes-sociais-de-cannabis}
@@ -52,11 +52,11 @@ Cada clube deve ter um **Präventionsbeauftragter** (Oficial de Prevenção) —
 
 2. **Monitorização contínua das quantidades levantadas** (o Oficial vê gramas levantadas, não a frequência de consumo)
    - Revisão mensal de registos de distribuição (membros com aumento >30% vs. baseline)
-   - Identificação de sinais preocupantes: quantidades levantadas a aumentar rapidamente, isolamento social, pedidos THC cada vez mais elevado
+   - Identificação de sinais preocupantes: quantidades levantadas a aumentar rapidamente, pedidos THC cada vez mais elevado
    - **Conversas proactivas** com membros identificados (não punitivas, harm reduction)
 
 3. **Referenciação e encaminhamento SNS**
-   - Encaminhamento para consulta psiquiatria/psicologia do SNS quando: uso diário persistente, sinais psicose (paranóia, desrealização), depressão/ansiedade severa
+   - Encaminhamento para consulta psiquiatria/psicologia do SNS quando: uso diário declarado no rastreio ou quantidades compatíveis com uso diário, sinais psicose (paranóia, desrealização), depressão/ansiedade severa
    - Manter lista actualizada de contactos SNS locais (hospitais, centros de saúde mental, linhas apoio)
    - **Seguimento:** Contactar membro 2 semanas após referenciação (verificar se acedeu a cuidados)
 
@@ -86,13 +86,13 @@ Alemanha (§23 KCanG) exige apenas formação certificada em addiction preventio
 
 **De onde saem os Oficiais:** são até 92 postos a tempo inteiro com 46 clubes (36 a 74 nos cenários de 18 a 37 clubes). Saem sobretudo das ordens dos psicólogos, dos assistentes sociais e dos enfermeiros. Não há estimativa de quantos destes profissionais aceitariam o lugar num clube, com o salário que o Anexo A prevê; é um risco de recrutamento que só o licenciamento mostra. O que também não existe hoje é o curso de 40 horas, que tem de estar acreditado antes do licenciamento. Os Oficiais são contratados pelos clubes, em lugares novos; nada na proposta os vai buscar ao ICAD nem ao SNS, e a experiência em dependências é preferencial, não obrigatória.
 
-**Justificação requisitos mais rigorosos:** Portugal não tem tradição de Cannabis Social Clubs. Exigir qualificação formal superior (licenciatura + formação especializada) desde o início reduz, na avaliação dos autores, o risco de implementação deficiente. A Alemanha dispensa a licenciatura, possivelmente porque já dispõe de uma rede de centros de prevenção de adições que emite os certificados exigidos.
+**Justificação requisitos mais rigorosos:** Portugal não tem tradição de Cannabis Social Clubs. Exigir qualificação formal superior (licenciatura + formação especializada) desde o início reduz, na avaliação dos autores, o risco de implementação deficiente. A Alemanha dispensa a licenciatura.
 
 **Rácio e carga de trabalho:**
 
 A lei alemã exige **um** responsável de prevenção por clube, que tem de ser membro da associação e possuir certificado de formação em prevenção de adições (§23(4) KCanG [@kcang2024]); não fixa rácio por membro. Portugal propõe ir além da lei alemã (proposta própria):
 
-- **2 oficiais de prevenção por clube** (obrigatório, independentemente do tamanho; rácio máximo 1:250 com 500 membros)
+- **2 oficiais de prevenção por clube** (obrigatório; rácio máximo 1:250 com 500 membros)
 - Clubes >300 membros: ambos oficiais a tempo inteiro (40h/semana cada)
 - Clubes 150-300 membros: 1 oficial tempo inteiro + 1 oficial tempo parcial (20h/semana)
 - Clubes <150 membros: ambos oficiais podem ser tempo parcial (mínimo 20h/semana cada), ou partilhar com outro clube próximo (mediante aprovação ICAD)
@@ -107,7 +107,7 @@ A lei alemã exige **um** responsável de prevenção por clube, que tem de ser 
 **Linha de reporting e independência:**
 
 - Reporta à direcção do clube (questões administrativas, orçamento)
-- **Independência funcional:** Decisões de referenciação e negação de acesso a menores **não podem** ser vetadas pela direcção
+- **Independência funcional:** Decisões de referenciação e os dois vetos (menores e psicose activa) **não podem** ser vetadas pela direcção
 - ICAD pode contactar directamente o Oficial para auditorias (confidencialidade protegida)
 - Demissão do Oficial requer justificação documentada + notificação ICAD (prevenir retaliação por referenciações "excessivas")
 
@@ -125,7 +125,7 @@ Para uma descrição detalhada do funcionamento deste modelo, ver Anexo A.
 
 **Prevalência de poliuso em Portugal:**
 
-Os dados portugueses disponíveis sobre poliuso vêm do inquérito aos jovens de 18 anos participantes no Dia da Defesa Nacional (2022): 8% dos inquiridos e **36% dos consumidores de cannabis** consumiram cannabis e álcool na mesma ocasião nos últimos 12 meses; 3% dos inquiridos (24% dos consumidores) tinham consumo diário de cannabis [@sicad2022prevalence]. Não dispomos de um valor equivalente para a população adulta em geral (o V Inquérito Nacional 2022 não publica, no sumário, a taxa de co-uso), nem de um valor específico para o co-uso com tabaco.
+Os dados portugueses disponíveis sobre poliuso vêm do inquérito aos jovens de 18 anos participantes no Dia da Defesa Nacional (2022): 8% dos inquiridos e **36% dos consumidores de cannabis** consumiram cannabis e álcool na mesma ocasião nos últimos 12 meses; 3% dos inquiridos (24% dos consumidores) tinham consumo diário de cannabis [@sicad2022prevalence]. Os denominadores não coincidem: 8% / 36% implica ~22% de consumidores entre os inquiridos, e 3% / 24% implica ~12,5%; o período de cada um não está dito no resumo consultado. Não dispomos de um valor equivalente para a população adulta em geral (o V Inquérito Nacional 2022 não publica, no sumário, a taxa de co-uso), nem de um valor específico para o co-uso com tabaco.
 
 No mesmo inquérito, 27% dos jovens de 18 anos tinham consumido pelo menos uma substância ilícita (principalmente cannabis) nos 12 meses anteriores [@sicad2022prevalence].
 
@@ -158,8 +158,8 @@ O Oficial de Prevenção implementa screening obrigatório na admissão:
 
 **Critérios para referenciação SNS (dual diagnosis/poliuso):**
 
-- **Uso problemático álcool:** AUDIT-C ≥4 (homens) ou ≥3 (mulheres) + cannabis regular → referenciação CAT (Centro de Apoio a Toxicodependentes) ou consulta adições SNS
-- **Dependência tabaco severa + cannabis:** Fumador diário tabaco (>10 cigarros/dia) + cannabis diária → oferecer referenciação consulta cessação tabágica + screening CUD
+- **Uso problemático álcool:** AUDIT-C ≥4 (homens) ou ≥3 (mulheres) + cannabis regular → referenciação para consulta de adições do SNS
+- **Dependência tabaco severa + cannabis:** Fumador diário tabaco (>10 cigarros/dia) + cannabis diária declarada ou quantidades compatíveis com uso diário → oferecer referenciação consulta cessação tabágica + screening CUD
 - **Triplo uso frequente:** Quantidades levantadas compatíveis com uso semanal ou mais + álcool >2x/semana + tabaco diário → conversa proactiva Oficial Prevenção, monitorização mensal, referenciação se padrão persistir
 - **Sintomas depressão/ansiedade + poliuso:** PHQ-2 ≥3 ou GAD-2 ≥3 + consumo múltiplas substâncias → referenciação psiquiatria/psicologia SNS com indicação de dual diagnosis
 
@@ -170,7 +170,7 @@ Sessões de grupo trimestrais do Oficial de Prevenção devem incluir:
 - Riscos específicos de misturar cannabis com álcool (nunca ao volante, evitar álcool quando consumo THC elevado)
 - Alternativas ao fumar tabaco+cannabis (vaporização, uso de filtros, evitar "blunts")
 - Sinais de dependência cruzada (necessitar de uma substância para "equilibrar" outra)
-- Recursos disponíveis: Linha SNS Saúde 24 (808 24 24 24), CAT locais, consultas cessação tabágica, grupos Alcoólicos Anónimos
+- Recursos disponíveis: Linha SNS Saúde 24 (808 24 24 24), consultas de adições locais, consultas cessação tabágica, grupos Alcoólicos Anónimos
 
 **Justificação:** Entre os jovens consumidores de cannabis, mais de um terço combina cannabis e álcool na mesma ocasião [@sicad2022prevalence]. Screening proactivo nos clubes permite identificação precoce e referenciação antes do desenvolvimento de dependências múltiplas. O modelo difere do mercado negro (sem screening) e dos dispensários comerciais (sem obrigação de prevenção). A capacidade dos serviços portugueses para dual diagnosis não foi avaliada neste documento.
 
@@ -240,13 +240,12 @@ Os pontos acima são raciocínio dos autores sobre dinâmicas de grupo, não res
 7. **Mecanismo de denúncia anónima:**
    - Membros podem reportar ao Oficial de Prevenção (anonimamente) se sentirem pressão social de outros membros
    - Oficial pode intervir discretamente com membros problemáticos
-   - Casos graves de coerção = expulsão do clube
+   - Casos graves de coerção = expulsão pela direcção, nos termos dos estatutos
 
 **Comparação com outros modelos** (avaliação qualitativa dos autores, não medida empiricamente):
 
 | Modelo | Ambiente social | Risco peer influence | Mitigações |
 | ------ | --------------- | -------------------- | ---------- |
-| **Mercado negro** | Transacção rápida, sem grupo | Baixo (sem ambiente social) | Nenhuma (mas zero controlo qualidade/idade) |
 | **Dispensários comerciais (EUA/Canadá)** | "Budtenders" encorajam vendas, lounges em alguns estados | Médio-Alto (lounges, cultura comercial pro-consumo) | Variável — alguns estados proíbem lounges, outros permitem |
 | **Coffee shops (Holanda)** | Consumo no local, ambiente social explícito | Alto (normalização forte, turismo) | Limitadas (foco comercial, não prevenção) |
 | **Clubes sociais (Espanha)** | Consumo no local comum em muitos clubes | Alto (ambiente social sem Oficial Prevenção obrigatório) | Limitadas (regulação fraca, sem obrigatoriedade prevenção) |
@@ -286,9 +285,9 @@ Os clubes devem implementar **rastreabilidade completa** da cannabis cultivada, 
 Em Espanha, sem regulação nacional e com fiscalização desigual, os clubes são muito heterogéneos; no inquérito europeu de Pardal et al. (81 clubes em 13 países), o mais pequeno tinha 6 membros e o maior 5.000 [@pardal2020mapping]. Para reduzir o risco de funcionamento de facto comercial, Portugal deve adicionar mecanismos ausentes na Alemanha e em Espanha:
 
 - **Auditoria externa independente anual:** Obrigatória para todos os clubes, conduzida por auditor certificado não-membro, relatório publicado online e submetido ao ICAD — recusa de publicação resulta em suspensão imediata da licença
-- **Transparência de preços:** Clubes definem preços com base nos custos reais de produção, qualidade do produto e situação financeira — sem tecto rígido. Obrigatória a publicação de custos de produção por grama e a afixação visível de preços. Preço de referência indicativo (não vinculativo) publicado anualmente pelo ICAD com base em custos médios dos clubes licenciados. Objectivo: competitividade com o mercado ilegal (preço médio da liamba em Portugal: €5,33/g em 2023, entre €5,27 e €5,64 em 2019-2023, segundo os dados policiais compilados pelo ICAD [@icad2024anexo]) sem impor rigidez que comprometa viabilidade
+- **Transparência de preços:** Clubes definem preços com base nos custos reais de produção, qualidade do produto e situação financeira — sem tecto rígido. Obrigatória a publicação de custos de produção por grama e a afixação visível de preços. Preço de referência indicativo (não vinculativo) publicado anualmente pelo ICAD com base em custos médios dos clubes licenciados. Objectivo: aproximar-se do preço do mercado ilegal, o que depende do consumo por membro (ver «Premissas», ponto 4) (preço médio da liamba em Portugal: €5,33/g em 2023, entre €5,27 e €5,64 em 2019-2023, segundo os dados policiais compilados pelo ICAD [@icad2024anexo]) sem impor rigidez que comprometa viabilidade
 - **Proibição absoluta retenção excedentes:** Qualquer surplus (receitas > custos + reserva operacional acumulada até 10% dos custos anuais; o serviço da dívida de arranque conta como custo, nas condições do Anexo A) é automaticamente doado ao ICAD trimestralmente para financiar prevenção/tratamento — distribuição de lucros a membros/direcção resulta em revogação permanente
-- **Dashboard mensal online público:** Divulgação a membros + ICAD de vendas totais (€), custos operacionais agregados, pagamentos direcção/funcionários, número membros activos
+- **Dashboard mensal online público:** Divulgação a membros + ICAD de entregas totais (€), custos operacionais agregados, pagamentos direcção/funcionários, número membros activos
 
 **Fiscalizações estatais — Modelo alemão:**
 
@@ -302,7 +301,7 @@ As autoridades regionais (Länder) conduzem [@cannabis420eu2024]:
 **Safeguards adicionais propostos para Portugal:**
 
 - **Meta específica de inspecções:** Mínimo 10% dos clubes auditados por trimestre (selecção aleatória) — cria previsibilidade estatística de fiscalização que desincentiva desvios
-- **Programa de whistleblowing:** Canal confidencial para membros reportarem suspeitas de desvios comerciais (revenda, manipulação preços, não-compliance) anonimamente ao ICAD — denunciante protegido contra retaliação, denúncias comprovadas que levem a revogação resultam em reembolso de quotas ao denunciante
+- **Programa de whistleblowing:** Canal confidencial para membros reportarem suspeitas de desvios comerciais (revenda, manipulação preços, não-compliance) anonimamente ao ICAD — denunciante protegido contra retaliação
 
 **Consequências por incumprimento** [@bundesgesundheit2024cannabis]:
 
@@ -388,7 +387,7 @@ O mesmo preprint (50 amostras ilícitas e 50 licenciadas) refere também que 20%
 
 Modelo alemão KCanG 2024 (adoptado como base para PT): a lei obriga os clubes a recolher e analisar amostras regularmente (§18(2) KCanG) e a indicar em cada entrega o teor médio de THC e de CBD (§21(2)) [@kcang2024], mas não fixa a lista de testes; a lista abaixo segue a descrição do laboratório Eurofins [@eurofins2024] e é proposta para Portugal:
 
-**Testes obrigatórios antes de distribuição aos membros:**
+**Testes antes de distribuição aos membros (potência e microbiologia em cada lote; contaminantes uma vez por mês):**
 
 | Contaminante | Método Teste | Limites de referência (a fixar em regulamento PT) |
 | :---- | :---- | :---- |
@@ -401,7 +400,7 @@ Modelo alemão KCanG 2024 (adoptado como base para PT): a lei obriga os clubes a
 **Implementação PT:**
 
 - **Laboratórios acreditados:** Apenas laboratórios certificados ISO 17025 podem realizar testes cannabis. **Nota sobre capacidade laboratorial em Portugal:** O IPAC (Instituto Português de Acreditação) acredita laboratórios de ensaio, mas não foi possível confirmar a existência de laboratórios em Portugal **actualmente acreditados especificamente para testes de cannabis recreativa** (potência THC/CBD, pesticidas, metais pesados, micotoxinas). Existem laboratórios com capacidade analítica relevante — nomeadamente os que servem a indústria de cannabis medicinal (34 empresas licenciadas pelo INFARMED até final de 2022, 11 delas com certificação EU-GMP) [@cannareporter2022] e laboratórios de análise alimentar e ambiental acreditados ISO 17025 pelo IPAC. A transição para testes de cannabis recreativa requer: (1) extensão do âmbito de acreditação dos laboratórios existentes, (2) formação específica em matrizes cannabis, e (3) investimento em equipamento (HPLC, GC-MS). **Recomendação:** Mapear capacidade laboratorial existente e planear investimento necessário antes da abertura dos clubes. Considerar subcontratação internacional transitória (Eurofins, Fundación CANNA — Espanha) se necessário nos primeiros 12-18 meses
-- **Frequência testes (regime por risco, proposta dos autores para Portugal):** potência, microbiologia e Salmonella em cada lote antes de distribuição, e o painel de contaminantes (pesticidas, metais pesados, micotoxinas) uma vez por mês. O regime vem de três exemplos: a condição das licenças da Baviera pedia potência e microbiologia por lote e contaminantes em pelo menos dois lotes por ano (o VG Würzburg anulou-a a 04-02-2026, e há recurso); Berlim manda o clube fixar a frequência por risco, sem número; Malta testa a microbiologia em cada lote e a potência só periodicamente. O painel mensal é escolha dos autores, mais apertada do que a condição bávara. O regulamento deve dizer quando um lote leva o painel completo e, se um painel falhar, o que acontece aos lotes entregues desde o último painel aprovado (amostra de retenção de cada lote e retirada aos membros)
+- **Frequência testes (regime por risco, proposta dos autores para Portugal):** potência, microbiologia e Salmonella em cada lote antes de distribuição, e o painel de contaminantes (pesticidas, metais pesados, micotoxinas) uma vez por mês. O painel mensal é escolha dos autores. O regulamento deve dizer quando um lote leva o painel completo e, se um painel falhar, o que acontece aos lotes entregues desde o último painel aprovado (amostra de retenção de cada lote e retirada aos membros)
 - **Rastreabilidade:** Certificado teste acompanha cada lote distribuído (código QR em embalagem)
 - **Rejeição lotes:** Cannabis que falhe qualquer teste **não pode** ser distribuída — deve ser destruída, com supervisão documental e verificação por amostragem
 - **Transparência:** Relatórios agregados testes (% lotes aprovados, tipos contaminantes encontrados) publicados trimestralmente online pelo ICAD
@@ -416,9 +415,9 @@ Modelo alemão KCanG 2024 (adoptado como base para PT): a lei obriga os clubes a
 
 | Aspecto | Mercado Negro | Clubes Sociais (proposta PT) |
 | :---- | :---- | :---- |
-| **Testes pesticidas** | Nenhum (94% das amostras ilícitas com pesticidas detectados [@sciety2025illicit]) | Obrigatórios (multi-resíduo) |
-| **Testes metais pesados** | Nenhum (As, Cd, Pb, Hg mais prevalentes nas amostras ilícitas; percentagem não quantificada no resumo [@sciety2025illicit]) | Obrigatórios (ICP-MS) |
-| **Testes micotoxinas** | Nenhum (12-16% das amostras com micotoxinas [@sciety2025illicit; @pmc2024fusarium]) | Obrigatórios (LC-MS/MS) |
+| **Testes pesticidas** | Nenhum (94% das amostras ilícitas canadianas do preprint com pesticidas detectados [@sciety2025illicit]) | Obrigatórios (painel mensal, multi-resíduo) |
+| **Testes metais pesados** | Nenhum (As, Cd, Pb, Hg mais prevalentes nas amostras ilícitas; percentagem não quantificada no resumo [@sciety2025illicit]) | Obrigatórios (painel mensal, ICP-MS) |
+| **Testes micotoxinas** | Nenhum (12-16% das amostras com micotoxinas [@sciety2025illicit; @pmc2024fusarium]) | Obrigatórios (painel mensal, LC-MS/MS) |
 | **Rastreabilidade** | Inexistente (origem desconhecida) | Seed-to-sale completa |
 | **Responsabilização** | Inexistente (mercado clandestino) | Auditorias ICAD/Infarmed + relatórios públicos |
 
@@ -430,10 +429,10 @@ Cannabis de autocultivo (3 plantas) com **sementes de origem e genética conheci
 - **Cultivo biológico:** Nos pilotos suíços, a cannabis tem de ser cultivada na Suíça (art. 7.º BetmPV) segundo as normas da agricultura biológica e as boas práticas agrícolas GACP (art. 8.º, n.º 1); só a título excepcional, quando não há produção biológica suficiente, se admite cultivo convencional ou importação (arts. 7.º, n.º 2, e 8.º, n.º 2), e mesmo então apenas com produtos fitofarmacêuticos admitidos em agricultura biológica; o art. 9.º fixa os requisitos de qualidade do produto [@bag2025pilotversuche; @bagch2024pilots]
 - **Potência esperada:** Sementes de genética estabilizada permitem antecipar a gama de THC (variedades ≤10% para 18-20 anos); o THC final depende também das condições de cultivo, pelo que a potência real só se conhece com teste ao produto
 
-**Conclusão:** A regulação com testes obrigatórios transforma a cannabis de substância de composição desconhecida (mercado negro: 94% das amostras com pesticidas, 73% com fungos acima dos limites, metais pesados mais prevalentes [@sciety2025illicit]) em produto testado, com falhas residuais documentadas mesmo em mercados regulados (20% das amostras legais acima dos limites microbianos no mesmo preprint). Esta é uma das justificações de saúde pública para a regulação — não é possível garantir a segurança de produtos ilícitos.
+**Conclusão:** A regulação com testes obrigatórios transforma a cannabis de substância de composição desconhecida (nas amostras ilícitas canadianas do preprint: 94% com pesticidas, 73% com fungos acima dos limites, metais pesados mais prevalentes [@sciety2025illicit]) em produto testado (potência e microbiologia em cada lote, contaminantes uma vez por mês), com falhas residuais documentadas mesmo em mercados regulados (20% das amostras legais acima dos limites microbianos no mesmo preprint). Esta é uma das justificações de saúde pública para a regulação — não é possível garantir a segurança de produtos ilícitos.
 
 ## Autocultivo regulado *(proposta de compromisso)* {#autocultivo-regulado-proposta-de-compromisso}
-* Até 3 plantas por adulto
+* Até 3 plantas por adulto; em casa, a colheita dessas plantas não conta para o limite de 50 g, e não pode ser cedida
 * **Sementes apenas de fornecedores autorizados** (potencial de THC da variedade conhecido; o teor final depende do cultivo — não conhecemos jurisdição de uso adulto que certifique um "THC máximo" por semente)
 * Plantas seguras e inacessíveis a menores
 * Proibida venda ou cedência
@@ -450,7 +449,7 @@ Portugal permite produção doméstica de vinho para consumo familiar; segundo o
 
 Segundo estudo 2024 publicado no PMC, 12 países da UE isentam a produção doméstica de álcool de impostos, sendo vinho o segundo tipo mais comum (8/12 países) [@pmc2024alcohol]. Exemplos de limites estabelecidos:
 
-| País | Limite Vinho Caseiro | Fiscalização |
+| País | Limite / isenção (vinho caseiro) | Fiscalização |
 | :---- | :---- | :---- |
 | **Portugal** | <10 hl para consumo doméstico (isenção de declaração só para associados de cooperativas) [@ivv2025]; pequenos produtores <1.000 hl/ano dispensados do controlo de produção e circulação (CIEC, art. 81.º [@ciec2010]) | Reactiva (sem inspecções domiciliárias de rotina) |
 | **Eslovénia** | 600 litros/ano | Isento de impostos |
@@ -472,19 +471,19 @@ O autocultivo de cannabis seguirá o mesmo modelo de enforcement reactivo, com u
 
 | Aspecto | Vinho Caseiro | Autocultivo Cannabis (proposta) |
 | :---- | :---- | :---- |
-| **Limite quantidade** | <10 hl para consumo doméstico (ver acima) | 3 plantas (~90-450g/ano) |
+| **Limite quantidade** | <10 hl (isenção de declaração só para associados de cooperativas; ver acima) | 3 plantas (~90-450g/ano) |
 | **Fiscalização** | Reactiva | Reactiva (sem inspecções porta-a-porta) |
 | **Controlo potência** | Nenhum — teor alcoólico varia sem controlo | Parcial — genética conhecida permite antecipar a gama de THC; a potência final depende do cultivo |
 | **Rastreabilidade** | Inexistente — uvas de qualquer origem | Da semente ao clube licenciado |
 | **Testes qualidade** | Nenhum obrigatório (pesticidas, metais) | Testes obrigatórios às sementes (ver sistema certificação); o produto cultivado em casa não é testado |
-| **Enforcement comercial** | Venda ilegal = infracção fiscal | Venda/cedência proibida; >20 plantas = presunção de tráfico (escalões propostos pelos autores, ver abaixo) |
+| **Enforcement comercial** | Venda ilegal = infracção fiscal | Venda/cedência proibida; > 20 plantas = indício que justifica investigação (escalões propostos pelos autores, ver abaixo) |
 
 **Modelo de enforcement cannabis:**
 
-* **Enforcement reactivo:** Autoridades actuam mediante denúncias (queixas vizinhos por odor, suspeita de venda) ou indícios de cultivo comercial (consumo eléctrico anómalo, publicidade online)
+* **Enforcement reactivo:** Autoridades actuam mediante denúncias (queixas vizinhos por odor, suspeita de venda) ou indícios de cultivo comercial (publicidade online)
 * **Sem fiscalização porta-a-porta:** Não haverá inspecções domiciliares aleatórias para verificar número de plantas
 * **Foco em tráfico, não consumo pessoal:** 3 plantas (rendimento ~90-450 g/ano, estimativa dos autores) são uso pessoal; mais de 20 plantas indicia fins comerciais
-* **Proporcionalidade (escalões propostos pelos autores; a lei actual não fixa limiares de plantas):** 4-20 plantas = contra-ordenação graduada (coima proporcional ao excesso), não crime; mais de 20 plantas = presunção de tráfico (investigação criminal)
+* **Proporcionalidade (escalões propostos pelos autores; a lei actual não fixa limiares de plantas):** 4-20 plantas = contra-ordenação graduada (coima proporcional ao excesso), não crime; mais de 20 plantas = indício que justifica investigação criminal
 
 **Justificação:** Portugal tolera a produção doméstica de vinho (substância psicoactiva cujo risco de transição para dependência ao longo da vida entre utilizadores é de ~15-23%, contra ~9% para a cannabis [@lopezquintero2011; @anthony1994]) sem fiscalização proactiva. Aplicar enforcement proactivo a 3 plantas de cannabis seria, na avaliação dos autores, incoerente com esse tratamento. O modelo reactivo focado no tráfico de grande escala protege a privacidade, e a cannabis tem a vantagem adicional de sementes de origem rastreável.
 
@@ -508,7 +507,7 @@ O autocultivo de cannabis seguirá o mesmo modelo de enforcement reactivo, com u
 
 Fornecedores de sementes devem obter licença de Infarmed/DGAV com os seguintes requisitos:
 
-- **Testes obrigatórios:** Testes a pesticidas, metais pesados, micotoxinas, microorganismos (segundo o laboratório Eurofins, na Alemanha são agora obrigatórios [@eurofins2024]; a frequência por lote é proposta para Portugal)
+- **Testes obrigatórios:** Testes a pesticidas, metais pesados, micotoxinas, microorganismos (a frequência por lote é proposta para Portugal)
 - **Rastreabilidade seed-to-sale:** Documentação completa da origem genética ao clube
 - **Cultivo biológico certificado:** Sem pesticidas sintéticos ou fertilizantes químicos (como nos pilotos suíços, onde o cultivo segundo as normas biológicas é a regra — art. 8.º BetmPV, ver acima; a certificação formal é proposta PT)
 - **Auditoria anual:** Inspecção de instalações, verificação conformidade, testes aleatórios
@@ -562,41 +561,13 @@ O uso legal de cannabis por um pai ou uma mãe não conta, por si, contra eles, 
 
 ## Integração da Indústria Licenciada Existente {#integração-da-indústria-licenciada-existente}
 
-**Contexto:** Portugal tem **34 empresas licenciadas pelo INFARMED** para actividades com cannabis (final de 2022, 11 com EU-GMP) [@cannareporter2022], e em 2025 exportaram 79.883 kg [@infarmed2026atividade]. Estas empresas têm infraestrutura, conhecimento técnico e capacidade produtiva já estabelecidos. Não integrar este sector na regulação desperdiçaria essa capacidade e tenderia a gerar oposição.
+**Contexto:** Portugal tem **34 empresas licenciadas pelo INFARMED** para actividades com cannabis (final de 2022, 11 com EU-GMP) [@cannareporter2022], e em 2025 exportaram 79.883 kg [@infarmed2026atividade]. Estas empresas têm infraestrutura, conhecimento técnico e capacidade produtiva já estabelecidos. Como o clube só entrega o que cultiva, os produtores não o abastecem: a resistência do sector mantém-se, e entram por parcerias técnicas e sementes, não pelo produto.
 
 **Problema identificado:** O modelo de clubes sociais auto-cultivando toda a sua cannabis poderia ser visto como competição directa à indústria licenciada, gerando resistência de um sector com investimento significativo (o emprego do sector não está quantificado nas fontes consultadas).
 
-**Solução proposta — Modelo híbrido de fornecimento:**
+**Solução proposta — parcerias técnicas, sem fornecimento de cannabis.** O clube só entrega aos membros o que ele próprio cultiva, como no §19(1) KCanG; os produtores licenciados não lhe vendem cannabis nem operam clubes.
 
-#### Opção 1: Fornecimento wholesale a clubes sociais
-
-Produtores licenciados podem **fornecer cannabis a clubes** que optem por não cultivar (ou cultivar apenas parcialmente):
-
-- **Preço wholesale regulado:** Custo de produção + margem máxima 20% (valor proposto pelos autores)
-- **Requisitos de qualidade:** Produto deve cumprir padrões EU-GMP já exigidos para exportação
-- **Rastreabilidade:** Sistema seed-to-sale integrado com rastreamento de clubes (§26 KCanG)
-- **Variedades:** Catálogo aprovado com THC conhecido (10% para 18-20 anos, sem limite 21+)
-- **Clubes decidem:** Cada clube escolhe entre auto-cultivo, fornecimento externo, ou mix
-
-**Vantagens:**
-
-- Clubes sem capital inicial para instalações de cultivo podem operar mais rapidamente
-- Produtores mantêm mercado doméstico (além de exportação)
-- Qualidade consistente (produtores profissionais vs. cultivo amador)
-- Diversificação económica: indústria menos dependente de exportação
-
-#### Opção 2: Produtores podem operar clubes sociais (limitado)
-
-Para evitar concentração de mercado, permitir **máximo 1-2 clubes por produtor licenciado**:
-
-- **Requisito non-profit mantém-se:** Clube opera a custo real (cost-recovery), sem distribuir lucros
-- **Separação contabilística:** Clube é entidade separada do produtor (auditoria independente)
-- **Transparência de preços aplica-se:** Publicação obrigatória de custos de produção e preços, excedentes doados ao ICAD, salvo o serviço da dívida de arranque, Anexo A (como todos os clubes)
-- **Governance rigorosa:** Mesmas obrigações que clubes independentes (auditoria, transparência, whistleblowing)
-
-**Justificação:** No piloto suíço Züri Can (vendas desde Agosto de 2023), os pontos de venda são 10 farmácias, 10 clubes sociais (9 activos) e o centro municipal de informação sobre drogas (DIZ), com um máximo de 3.000 participantes [@zurican2026stand]; as fontes não referem pontos de venda operados por produtores. Permitir que produtores licenciados operem clubes é, portanto, proposta própria. Limitar a 1-2 clubes/produtor previne oligopólio, mantendo diversidade de clubes independentes.
-
-#### Opção 3: Parcerias técnicas
+#### Parcerias técnicas
 
 Produtores podem **fornecer assistência técnica** a clubes (mediante pagamento):
 
@@ -617,13 +588,11 @@ Produtores podem **fornecer assistência técnica** a clubes (mediante pagamento
 - Equipa de licenciamento e fiscalização (ICAD/Infarmed): +8-12 postos
 - **Total indicativo:** ~215-220 postos equivalentes a tempo inteiro (4,5 por clube, como no modelo de custos do Anexo A, mais a fiscalização), sem dedução de eventuais reduções em enforcement (€0,7-2,4M/ano; ver [Financiamento](#financiamento)). Um clube com mais pessoal do que este teria custos por grama acima dos do Anexo A
 
-**Nota:** A transição deve incluir formação profissional para agentes de PSP/GNR afectados (reconversão para fiscalização de clubes, ICAD, ou outros sectores).
-
-**Conclusão:** Integrar a indústria licenciada no modelo de clubes tem vantagens (produtores mantêm mercado doméstico; clubes acedem a produto de qualidade controlada; emprego qualificado) e riscos (concentração). A redução da resistência política é uma expectativa dos autores, não um dado. O requisito non-profit e a governance proposta visam impedir que produtores dominem o mercado.
+**Conclusão:** Integrar a indústria licenciada no modelo de clubes tem vantagens (know-how profissional para os clubes; emprego qualificado) e o risco de os produtores ganharem influência sobre eles. A redução da resistência política é uma expectativa dos autores, não um dado. O requisito non-profit e a governance proposta visam impedir que produtores ganhem influência sobre os clubes.
 
 ## Condução {#condução}
 * Limite: 3,5 ng/ml de THC no soro sanguíneo (cerca de 2 ng/ml em sangue total; conversão no capítulo 4)
-* Condutores em regime probatório (os três primeiros anos da carta) e menores de 21 (critério proposto pelos autores): limiar analítico de 1,0 ng/ml no soro, com ou sem álcool (abaixo de 1,0 ng/ml não há infracção; o consumo misto agrava a infracção, a partir de 3,5 ng/ml para os outros condutores e a partir de 1,0 ng/ml para novatos e <21; ver capítulo 4)
+* Condutores em regime probatório (os três primeiros anos da carta) e menores de 21 (como no §24c StVG): limiar analítico de 1,0 ng/ml no soro, com ou sem álcool (abaixo de 1,0 ng/ml não há infracção; o consumo misto agrava a infracção, a partir de 3,5 ng/ml para os outros condutores e a partir de 1,0 ng/ml para novatos e <21; ver capítulo 4)
 * Consumo misto com álcool: infracção agravada acima do limite de THC (ver capítulo 4)
 * Investimento em tecnologia de testagem antes da implementação
 * Fundamentação e fontes: ver capítulo sobre a ciência (secção condução)
@@ -687,11 +656,11 @@ As poupanças que não dependem da captura já aconteceram em grande parte. Depo
 * **Anos 6-10 (2034-2038, valores plenos, ver as duas leituras do ROI):**
   * Dotação de ~€5M/ano (€2-11M), dependente da avaliação de 2029-2032
   * As poupanças de enforcement, o IVA e as taxas cobrem, no centro, os custos regulatórios (~€1,2M/ano; com os custos altos, e contando as poupanças, o pessimista fica em −€0,8M/ano); a dotação vem toda do OE
-  * **Se os clubes falharem:** o enforcement mantém-se e os seus custos também; o Estado perde o arranque do licenciamento e da supervisão (€2,0-6,4M, central ~€3,7M, em 2028-2030) e o subsídio de arranque aos clubes que tenham sido licenciados (€0,9-3,7M), e continua a gastar como actualmente. O período de avaliação (2029-2032) permite identificar falhas cedo
+  * **Se os clubes falharem:** o enforcement mantém-se e os seus custos também; o Estado perde o arranque do licenciamento e da supervisão (€2,0-6,4M, central ~€3,7M, em 2028-2030) e o subsídio de arranque aos clubes que tenham sido licenciados e abram (€0,9-3,7M), e continua a gastar como actualmente. O período de avaliação (2029-2032) permite identificar falhas cedo
 
 **Reversibilidade:**
 
-* O investimento inicial (custos regulatórios de arranque, €2,0-6,4M no total, mais o subsídio de arranque aos clubes licenciados) e a dotação inicial são experimentais e reversíveis
+* O investimento inicial (custos regulatórios de arranque, €2,0-6,4M no total, mais o subsídio de arranque aos clubes licenciados e a operar) e a dotação inicial são experimentais e reversíveis
 * A expansão só acontece se os dados mostrarem eficácia (consumo juvenil, mercado ilegal, custos)
 
 **Nota:** Os valores desta secção são estimativas e pressupostos dos autores. Compromisso: publicar uma análise custo-benefício com dados orçamentais oficiais antes da implementação dos clubes.
@@ -730,9 +699,9 @@ A ausência de uma estratégia media pode comprometer a viabilidade política da
 
 **Síntese balanço fiscal modelo não-comercial português:**
 
-Diferentemente de modelos comerciais (Colorado, Canadá), Portugal propõe clubes **sem fins lucrativos** (cost-recovery). O impacto fiscal baseia-se em **poupanças**, **custos** e no **IVA** das entregas de cannabis aos membros (as quotas estatutárias estão isentas, leitura dos autores, salvo parecer da AT); não há impostos específicos sobre a cannabis. Os valores abaixo são estimativas e pressupostos dos autores; não há dados orçamentais por substância do Ministério da Justiça nem da Saúde. Ficam fora dos custos regulatórios o licenciamento dos produtores de sementes (Anexo B) e a auditoria do preço grossista da Opção 1, que somariam €0,06-0,15M/ano (1-2 pessoas) e deixariam o balanço operacional do pessimista em −€0,1 a −€0,2M/ano, e, sem número, a testagem rodoviária, a capacidade laboratorial e a acreditação, e a formação da PSP e da GNR (ver [docs/base-custos-regulatorios.md](../docs/base-custos-regulatorios.md)).
+Diferentemente de modelos comerciais (Colorado, Canadá), Portugal propõe clubes **sem fins lucrativos** (cost-recovery). O impacto fiscal baseia-se em **poupanças**, **custos** e no **IVA** das entregas de cannabis aos membros (as quotas estatutárias estão isentas, leitura dos autores, salvo parecer da AT); não há impostos específicos sobre a cannabis. Os valores abaixo são estimativas e pressupostos dos autores; não há dados orçamentais por substância do Ministério da Justiça nem da Saúde. Ficam fora dos custos regulatórios o licenciamento dos produtores de sementes (Anexo B), que somaria €0,06-0,15M/ano (1-2 pessoas) e deixaria o balanço operacional do pessimista em −€0,1 a −€0,2M/ano, e, sem número, a testagem rodoviária, a capacidade laboratorial e a acreditação, e a formação da PSP e da GNR (ver [docs/base-custos-regulatorios.md](../docs/base-custos-regulatorios.md)).
 
-![Balanço fiscal do modelo português (valores assumidos neste capítulo): com ~180.000 consumidores no último ano e 46 clubes, as poupanças de enforcement estimadas (€0,7-2,4M/ano) e o IVA das entregas aos membros (€0,4-1,4M/ano) cobrem, no centro, os custos regulatórios (~€1,2M/ano; €0,7-1,9M/ano; no pessimista com os custos altos, não) e deixam um balanço operacional perto do equilíbrio, de 0,0 a +€2,7M/ano (só em caixa, de −€0,7 a +€0,3M/ano); a prevenção e o tratamento (~€5M/ano) são pagos pelo Orçamento do Estado; uma Fase 3 (condicional e especulativa) daria €37-60M/ano de receitas fiscais.](assets/diagrams/balanco-fiscal.png){width=70%}
+![Balanço fiscal do modelo português (valores assumidos neste capítulo): com ~180.000 consumidores no último ano e 46 clubes, as poupanças de enforcement estimadas (€0,7-2,4M/ano) e o IVA das entregas aos membros (€0,4-1,4M/ano) cobrem, no centro, os custos regulatórios (~€1,2M/ano; €0,7-1,9M/ano; no pessimista com os custos altos, não) e deixam um balanço operacional perto do equilíbrio, de 0,0 a +€2,7M/ano (só em caixa, de −€0,7 a +€0,3M/ano); a prevenção e o tratamento (~€5M/ano) são pagos pelo Orçamento do Estado; a Fase 3 é condicional e especulativa.](assets/diagrams/balanco-fiscal.png){width=70%}
 
 ##### Situação Actual (2026) — Proibição
 
@@ -767,7 +736,7 @@ Captura de mercado por cenário (ver [análise de sensibilidade](#sensitivity-ro
 | **Dotação prevenção** | +~€5M (€2-11M) | Linha orçamental OE dedicada ([docs/base-dotacao-prevencao.md](../docs/base-dotacao-prevencao.md)) |
 | **BALANÇO LÍQUIDO ANOS 1-2** | **Dotação de ~€5M/ano (€2-11M), mais o arranque regulatório (€2,0-6,4M no total)** | **Aumento gasto OE** (dotação ~€5M/ano − poupanças €0-1M, mais o arranque regulatório acima) |
 
-A estes valores acresce o subsídio de arranque aos clubes licenciados (€1,35 / 2,1 / 2,8M nos três cenários, €0,9-3,7M; Anexo A), que não entra no balanço acima.
+A estes valores acresce o subsídio de arranque aos clubes licenciados e a operar (€1,35 / 2,1 / 2,8M nos três cenários, €0,9-3,7M; Anexo A), que não entra no balanço acima.
 
 **Anos 3-5 (Expansão Gradual 2031-2033):**
 
@@ -797,7 +766,7 @@ A estes valores acresce o subsídio de arranque aos clubes licenciados (€1,35 
 
 ##### Retorno sobre Investimento (ROI) — Análise 10 anos
 
-**Arranque (2028 de preparação, 2029-2030 de licenciamento):** €2,0-6,4M, central ~€3,7M (dois anos de custos de regime permanente, a construção da base de dados nacional e a preparação, contados sem receitas; ver [docs/base-custos-regulatorios.md](../docs/base-custos-regulatorios.md)); exclui a dotação de prevenção, que é despesa de política e não investimento no modelo. A isto soma-se o subsídio de arranque aos clubes licenciados de cada cenário (€1,35 / 2,1 / 2,8M; Anexo A), que **já entra** nos balanços a 10 anos abaixo e não se soma outra vez. Nos cálculos usam-se os valores centrais.
+**Arranque (2028 de preparação, 2029-2030 de licenciamento):** €2,0-6,4M, central ~€3,7M (dois anos de custos de regime permanente, a construção da base de dados nacional e a preparação, contados sem receitas; ver [docs/base-custos-regulatorios.md](../docs/base-custos-regulatorios.md)); exclui a dotação de prevenção, que é despesa de política e não investimento no modelo. A isto soma-se o subsídio de arranque aos clubes licenciados e a operar de cada cenário (€1,35 / 2,1 / 2,8M; Anexo A), que **já entra** nos balanços a 10 anos abaixo e não se soma outra vez. Nos cálculos usam-se os valores centrais.
 
 **Poupanças e receitas acumuladas (Anos 3-10), com captura plena (com captura gradual, ~56% destes valores: poupança €3-11M, IVA €2-7M):**
 
@@ -823,7 +792,7 @@ A estes valores acresce o subsídio de arranque aos clubes licenciados (€1,35 
 
 **De que depende o resultado:** as poupanças de enforcement e o IVA somam €1,1-3,8M/ano, e os custos regulatórios centrais são de ~€1,2M/ano. O sinal do balanço depende por isso da equipa fixa (a maior linha, cerca de metade do custo, sem fonte portuguesa), do IVA (se a AT tratar as entregas como isentas, desce a zero; no pior caso, o balanço anual é de −€1,9M), de quanto da poupança chega à caixa, do tamanho da base c (com a base c baixa, o pessimista fica em −€0,6M/ano; ver a sensibilidade) e das taxas de licença. Uma taxa de €65 / 42 / 32 mil por clube cobriria o custo central; em Malta, a ARUC recebeu €345 mil das associações em 2024, quando 8 estavam a operar no fim do ano: ~€43 mil por associação; o artigo não diz que taxas são ([MaltaToday, 18-11-2026](https://www.maltatoday.com.mt/news/national/145809/)). Ver [docs/base-custos-regulatorios.md](../docs/base-custos-regulatorios.md).
 
-**Leitura:** com os custos regulatórios estimados, a regulação fica perto do equilíbrio orçamental e não é uma fonte de poupança. A Lei n.º 55/2023 já tirou dos tribunais quase todos os casos de consumo, e o que resta do gasto com a cannabis é sobretudo combate ao tráfico, que os clubes não eliminam. A justificação do modelo de clubes não é fiscal. Assenta na saúde pública e na redução de danos (prevenção obrigatória, referenciação para tratamento), nos direitos (fim da criminalização do autocultivo), na qualidade do produto (testes de contaminantes, limites e rotulagem do THC) e na parte do mercado que sai do circuito ilegal. O balanço operacional (de 0,0 a +€2,7M/ano com as poupanças de enforcement, de −€0,7 a +€0,3M/ano só em caixa) é pequeno, num sentido ou no outro. A dotação de prevenção e tratamento (~€5M/ano, €2-11M) é o que torna a Fase 2 um gasto líquido do Orçamento do Estado, de ~€2 a ~€5M/ano conforme o cenário e a leitura (no realista, ~€4M com as poupanças e ~€5M só em caixa).
+**Leitura:** com os custos regulatórios estimados, a regulação fica perto do equilíbrio orçamental e não é uma fonte de poupança. A Lei n.º 55/2023 já tirou dos tribunais quase todos os casos de consumo, e o que resta do gasto com a cannabis é sobretudo combate ao tráfico, que os clubes não eliminam. A justificação do modelo de clubes não é fiscal. Assenta na saúde pública e na redução de danos (prevenção obrigatória, referenciação para tratamento), nos direitos (fim da criminalização do autocultivo), na qualidade do produto (testes de contaminantes, limites e rotulagem do THC) e na parte do mercado que sai do circuito ilegal. O balanço operacional (de 0,0 a +€2,7M/ano com as poupanças de enforcement, de −€0,7 a +€0,3M/ano só em caixa) é pequeno, num sentido ou no outro. A dotação de prevenção e tratamento (~€5M/ano, €2-11M) é o que torna a Fase 2 um gasto líquido do Orçamento do Estado, de ~€2 a ~€6M/ano (até ~€12M com a dotação alta) conforme o cenário e a leitura (no realista, ~€4M com as poupanças e ~€5M só em caixa).
 
 ##### Benefícios Não-Quantificados (qualitativos)
 
@@ -856,7 +825,7 @@ Impactos positivos **não incluídos** no balanço fiscal acima:
 **Cenário pessimista: Clubes falham a captar mercado ilegal**
 
 - **Impacto:** O Estado continua a gastar o que gasta hoje em enforcement (base b: €30-98M/ano, central ~€56M) e suporta custos regulatórios de ~€1,2M/ano com poupanças de ~€0,7M/ano, ~€0,4M/ano de IVA e as taxas de licença
-- **Perda:** o arranque do licenciamento e da supervisão (€2,0-6,4M, central ~€3,7M) e o subsídio de arranque aos clubes licenciados (€1,35M), sem poupança de enforcement em caixa. O balanço operacional é de 0,0M/ano (só em caixa, −€0,7M/ano) e o balanço a 10 anos de −€9M com captura gradual e −€5M com captura plena (só em caixa, −€12M e −€11M), sem a dotação de prevenção
+- **Perda:** o arranque do licenciamento e da supervisão (€2,0-6,4M, central ~€3,7M) e o subsídio de arranque aos clubes licenciados e a operar (€1,35M), sem poupança de enforcement em caixa. O balanço operacional é de 0,0M/ano (só em caixa, −€0,7M/ano) e o balanço a 10 anos de −€9M com captura gradual e −€5M com captura plena (só em caixa, −€12M e −€11M), sem a dotação de prevenção
 - **Mitigação:** O próprio modelo de clubes funciona como fase de avaliação — a monitorização no período de avaliação (2029-2032) permite identificar falhas e ajustar antes de considerar expansão comercial
 - **Decisão reversível:** Após a avaliação de 2029-2032, se os dados mostrarem ineficácia, suspender novas licenças e não avançar para modelo comercial
 
@@ -880,7 +849,7 @@ Esta secção detalha três cenários para que os decisores avaliem o risco. Tod
 - **IVA das entregas:** 23% sobre a parte paga por grama. O clube cobre o seu custo (`docs/base-custos-clube.md`): a 20 g por mês, €30 de quota e ~€1,84/g enquanto paga a dívida de arranque, ~€1,53/g depois, com a reserva no tecto. O IVA é de ~€101 por membro e por ano enquanto há dívida e de ~€85 depois (~€77 a 14 g). O balanço anual usa os €85, do regime permanente; o de 10 anos, a linha mista, €101 por membro até 2035 e €85 de 2036 a 2038. No entendimento dos autores, as quotas estatutárias ficam isentas (art. 9.º n.º 19 do CIVA) [@civa2024] na parte em que pagam serviços de interesse colectivo, salvo parecer da AT; a AT pode tratá-las como parte do preço da entrega, e nesse caso o IVA sobe para cerca de €0,8 / 1,6 / 2,8M/ano (23% sobre ~€61/mês, o custo por membro depois da dívida, com a quota), pelo que as contas usadas ficam do lado prudente quanto à quota; se a AT tratar as entregas como conexas e isentas, o IVA desce a zero e o balanço piora €0,4-1,4M/ano. O autocultivo não paga
 - **Custos regulatórios:** €1,16 / 1,17 / 1,17M/ano (central; €0,68-1,95M entre o baixo e o alto), estimativa de baixo para cima com equipa fixa, base de dados nacional, avaliação, amostras de controlo e apoio jurídico; parte são pressupostos sem valor publicado (ver [docs/base-custos-regulatorios.md](../docs/base-custos-regulatorios.md))
 - **Taxas de licença:** €2.500 por clube (Anexo A, €2-3 mil)
-- **Arranque e subsídio de arranque:** arranque central de €3,7M (€2,0-6,4M); subsídio de €75 mil por clube licenciado (€50-100 mil, Anexo A), ou €1,35 / 2,1 / 2,8M nos três cenários
+- **Arranque e subsídio de arranque:** arranque central de €3,7M (€2,0-6,4M); subsídio de €75 mil por clube operacional (€50-100 mil, Anexo A), ou €1,35 / 2,1 / 2,8M nos três cenários (18, 28 e 37 clubes; os 46 são o máximo previsto)
 
 **Variáveis-chave e intervalos:**
 
@@ -888,7 +857,7 @@ Esta secção detalha três cenários para que os decisores avaliem o risco. Tod
 | :---- | :---- | :---- | :---- | :---- |
 | **Taxa operacional clubes** | 40% | 60% | 80% | Alemanha: 337 licenças em 759 pedidos (44%) em Outubro de 2025 (dados dos Länder até 8 de Outubro), cerca de 15 meses após a abertura, com 33 recusas, 59 desistências e as restantes sem decisão registada [@bcav2025]; é a proporção de pedidos já licenciados, não a taxa de aprovação nem clubes a operar; pressuposto |
 | **Clubes operacionais** (de 46) | 18 | 28 | 37 | 46 × taxa |
-| **Membros por clube** (média) | 250 | 350 | 450 | Máximo legal 500; pressuposto |
+| **Membros por clube** (média) | 250 | 350 | 450 | Máximo legal 500; pressuposto. Abaixo de 400 membros, a quota que cobre o custo sobe (Anexo A) e os cenários não refazem o preço: a 14 g, €5,8/g com 350 membros e €8,1/g com 250 (central, com IVA) |
 | **Total membros clubes** | 4.500 | 9.800 | 16.650 | Clubes × membros |
 | **Autocultivo (adicional)** | 5.000 | 7.500 | 15.000 | Pressuposto. O cenário realista usa a proporção uruguaia (10.392 autocultivadores registados em ~250.000 consumidores, cerca de 4%, 31/12/2025 [@ircca2025resumen]); o optimista, o dobro |
 | **Total utilizadores legais** | 9.500 | 17.300 | 31.650 | Clubes + autocultivo |
@@ -917,7 +886,7 @@ Esta secção detalha três cenários para que os decisores avaliem o risco. Tod
 | Custos regulatórios/ano | €1,16M | Equipa fixa, escala reduzida |
 | **Balanço operacional/ano** | **0,0M** | Poupança + IVA + taxas − custos (só em caixa: −€0,7M) |
 | Arranque (central) | €3,7M | — |
-| Subsídio de arranque | €1,35M | 18 clubes licenciados |
+| Subsídio de arranque | €1,35M | 18 clubes operacionais (46 × 40%) |
 | **Balanço 10 anos** (8 anos de operação) | **−€9M** com captura gradual, **−€5M** com captura plena (só em caixa: −€12M e −€11M) | Plena: soma dos balanços operacionais dos 8 anos (IVA a €101 por membro até 2035 e a €85 depois) − arranque − subsídio; gradual: poupança e IVA a subir em linha recta até 2038, taxas inteiras (rampa prudente: mais lenta do que as tabelas dos Anos 3-5 e 6-10 e, no pessimista, do que o gap de mercado; no optimista coincide com ele, e aí o resultado provável é a leitura gradual); sem a dotação de prevenção |
 | **ROI** | **negativo** | Arranque e subsídio não recuperados em 10 anos |
 
@@ -938,7 +907,7 @@ Esta secção detalha três cenários para que os decisores avaliem o risco. Tod
 | Custos regulatórios/ano | €1,17M | — |
 | **Balanço operacional/ano** | **+€1,0M** | Poupança + IVA + taxas − custos (só em caixa: −€0,3M) |
 | Arranque (central) | €3,7M | — |
-| Subsídio de arranque | €2,1M | 28 clubes licenciados |
+| Subsídio de arranque | €2,1M | 28 clubes operacionais (46 × 60%) |
 | **Balanço 10 anos** | **−€5M** com captura gradual, **+€3M** com captura plena (só em caixa: −€11M e −€7M) | Como no cenário 1 |
 | **ROI** | **negativo** com captura gradual; com captura plena, **positivo** com poupanças e negativo só em caixa | — |
 
@@ -959,7 +928,7 @@ Esta secção detalha três cenários para que os decisores avaliem o risco. Tod
 | Custos regulatórios/ano | €1,17M | Quase igual ao realista: custos fixos |
 | **Balanço operacional/ano** | **+€2,7M** | Poupança + IVA + taxas − custos (só em caixa: +€0,3M) |
 | Arranque (central) | €3,7M | — |
-| Subsídio de arranque | €2,8M | 37 clubes licenciados |
+| Subsídio de arranque | €2,8M | 37 clubes operacionais (46 × 80%) |
 | **Balanço 10 anos** | **+€3M** com captura gradual, **+€17M** com captura plena (só em caixa: −€8M e −€2M) | Como no cenário 1; no optimista a rampa coincide com o gap de mercado (~18% em 10 anos) |
 | **ROI** | **positivo** com poupanças nas duas leituras; só em caixa, negativo nas duas leituras | — |
 
@@ -977,13 +946,13 @@ Esta secção detalha três cenários para que os decisores avaliem o risco. Tod
 | **Realista** | 9,6% | +€1,0M (só em caixa: −€0,3M) | −€5M / +€3M (só em caixa: −€11M / −€7M) |
 | **Optimista** | 17,6% | +€2,7M (só em caixa: +€0,3M) | +€3M / +€17M (só em caixa: −€8M / −€2M) |
 
-Sem a dotação de prevenção (~€5M/ano, €2-11M). O balanço a 10 anos já inclui o arranque e o subsídio de arranque aos clubes licenciados. Com captura gradual, a poupança e o IVA sobem em linha recta até ao valor do cenário em 2038 (rampa prudente: mais lenta do que as tabelas dos Anos 3-5 e 6-10 e, no pessimista, do que o gap de mercado; no optimista coincide com ele, e aí o resultado provável é a leitura gradual) e as taxas contam inteiras; com captura plena, cada cenário tem a sua captura desde 2031.
+Sem a dotação de prevenção (~€5M/ano, €2-11M). O balanço a 10 anos já inclui o arranque e o subsídio de arranque aos clubes licenciados e a operar. Com captura gradual, a poupança e o IVA sobem em linha recta até ao valor do cenário em 2038 (rampa prudente: mais lenta do que as tabelas dos Anos 3-5 e 6-10 e, no pessimista, do que o gap de mercado; no optimista coincide com ele, e aí o resultado provável é a leitura gradual) e as taxas contam inteiras; com captura plena, cada cenário tem a sua captura desde 2031.
 
 Não atribuímos probabilidades aos cenários nem calculamos um valor "esperado": não há base empírica para o fazer.
 
 **Leitura dos resultados:**
 
-1. **O risco fiscal é pequeno:** o balanço a 10 anos, já com o arranque e o subsídio de arranque aos clubes licenciados (€1,35 / 2,1 / 2,8M), vai, com as poupanças de enforcement, de −€9M a +€3M com captura gradual e de −€5M a +€17M com captura plena, e só em caixa de −€12M a −€8M e de −€11M a −€2M (a poupança de enforcement é custo económico marginal, e não se sabe quanto sai do Orçamento do Estado). No pior caso plausível (custos altos, IVA zero, sem poupança em caixa) fica em −€20 a −€25M. O melhor balanço é o do cenário optimista, porque os custos regulatórios são quase todos fixos. A dotação de prevenção (~€5M/ano, €2-11M; no máximo ~€50M a 10 anos, porque o tratamento só chega ao regime perto de 2038) é despesa à parte, em bruto, e não está incluída
+1. **O risco fiscal é pequeno:** o balanço a 10 anos, já com o arranque e o subsídio de arranque aos clubes licenciados e a operar (€1,35 / 2,1 / 2,8M), vai, com as poupanças de enforcement, de −€9M a +€3M com captura gradual e de −€5M a +€17M com captura plena, e só em caixa de −€12M a −€8M e de −€11M a −€2M (a poupança de enforcement é custo económico marginal, e não se sabe quanto sai do Orçamento do Estado). No pior caso plausível (custos altos, IVA zero, sem poupança em caixa) fica em −€20 a −€25M. O melhor balanço é o do cenário optimista, porque os custos regulatórios são quase todos fixos. A dotação de prevenção (~€5M/ano, €2-11M; no máximo ~€50M a 10 anos, porque o tratamento só chega ao regime perto de 2038) é despesa à parte, em bruto, e não está incluída
 2. **Em caixa, o balanço anual fica perto do equilíbrio** (−€0,7 a +€0,3M/ano): o modelo de clubes é uma política de saúde pública perto do equilíbrio orçamental, e o que a torna um gasto líquido é a dotação de prevenção e tratamento (~€5M/ano)
 3. **O que mudaria o resultado:** com as poupanças, sobretudo a parte do gasto actual que a captura tira (base c de €2-48M; ver a sensibilidade acima); em caixa, sobretudo a equipa fixa de regulação, a maior linha dos custos regulatórios e sem fonte portuguesa (poupanças e IVA somam €1,1-3,8M/ano, e os custos centrais são ~€1,2M/ano); o IVA, que desce a zero se a AT tratar as entregas como isentas (pior caso: −€1,9M/ano); e as taxas de licença. Um gasto actual total (base b) mais alto, com a mesma base c, pesa pouco, porque é sobretudo combate ao tráfico, e as poupanças independentes da captura (fim dos processos por consumo) já aconteceram com a Lei n.º 55/2023. Estas hipóteses devem ser testadas com dados reais na avaliação de 2029-2032
 4. **A decisão de prosseguir** deve ser tomada pelos objectivos de saúde pública, de direitos, de qualidade do produto e de redução do mercado ilegal, com este balanço perto do equilíbrio orçamental (0,0 a +€2,7M/ano com as poupanças de enforcement, −€0,7 a +€0,3M/ano só em caixa), e não por uma expectativa de poupança
@@ -1005,7 +974,7 @@ Todos os valores acima baseiam-se **exclusivamente no modelo de clubes** sem ven
 | **Balanço 10 anos** (captura gradual / plena) | −€9M / −€5M (só em caixa: −€12M / −€11M) | +€3M / +€17M (só em caixa: −€8M / −€2M) | Gradual: poupança e IVA a subir em linha recta até 2038, taxas inteiras (rampa prudente; no pessimista e no realista o resultado provável fica entre as duas leituras, no optimista é a gradual); plena: soma dos balanços operacionais dos 8 anos (IVA a €101 por membro até 2035 e a €85 depois) − arranque − subsídio de arranque (já incluído); sem a dotação de prevenção |
 | **Payback** | não ocorre | com as poupanças de enforcement, nas duas leituras; em caixa, não ocorre | — |
 
-**Viabilidade standalone:** A Fase 2 visa os objectivos de redução de danos (produto testado, fim do crime de cultivo para consumo, para os membros e autocultivadores registados (o consumo já é contra-ordenação desde a Lei n.º 55/2023), prevenção obrigatória) independentemente de uma Fase 3. A quota de mercado que consegue deslocar é limitada pela escala (46 clubes) e é um pressuposto a validar.
+**Viabilidade standalone:** A Fase 2 visa os objectivos de redução de danos (produto testado, fim do crime de cultivo para consumo, para os membros e autocultivadores (a detenção para consumo é contra-ordenação independentemente da quantidade desde a Lei n.º 55/2023; o consumo, desde a Lei n.º 30/2000), prevenção obrigatória) independentemente de uma Fase 3. A quota de mercado que consegue deslocar é limitada pela escala (46 clubes) e é um pressuposto a validar.
 
 **Fase 3: Venda Comercial Regulada (horizonte condicional, 2033+)**
 
@@ -1015,9 +984,9 @@ Todos os valores acima baseiam-se **exclusivamente no modelo de clubes** sem ven
 
 | Parâmetro | Cálculo | Valor Estimado | Notas |
 | :---- | :---- | :---- | :---- |
-| **Volume do mercado ilegal** | 36-58 t/ano | — | Estimativa de Ribeiro [@ribeiro2024economic], working paper não revisto por pares; equivale a 200-320 g por ano por cada um dos ~180.000 consumidores do último ano, pelo que os valores desta tabela herdam essa incerteza |
+| **Volume do mercado ilegal** | 36-58 t/ano | — | Estimativa de Ribeiro [@ribeiro2024economic], working paper não revisto por pares; equivale a 200-320 g por ano por cada um dos ~180.000 consumidores do último ano, ou seja, 17-27 g por mês, acima dos 11-14 g observados nos clubes (ver «Premissas», ponto 4); os valores desta tabela herdam essa incerteza |
 | **Valor a preços de rua** | 36-58 t × €5,33/g | **€192-309M/ano** | Preço médio da liamba em Portugal em 2023 (€5,27-5,64 em 2019-2023), segundo os dados policiais compilados pelo ICAD [@icad2024anexo]; cálculo dos autores |
-| **Captura comercial** | 78% (Canadá, despesa, 2022) [@hammond2025] | ~78% | Principal ponto de referência comparável; modelo comercial com rede ampla |
+| **Captura comercial** | 78% (Canadá, despesa, 2022) [@hammond2025] | ~78% | Principal ponto de referência comparável; modelo comercial com rede ampla. Esta Fase 3 seria só para maiores de 21 anos, pelo que 78% é um limite superior |
 | **Vendas legais tributáveis** | €192-309M × 78% | €150-241M/ano | — |
 | **Taxa fiscal específica** | 25% (pressuposto dos autores) | 25% | Colorado: 15% excise grossista + 15% imposto especial de venda a retalho, mais impostos locais [@colorado2022tax] |
 | **RECEITAS FISCAIS** | €150-241M × 25% | **€37-60M/ano** | €37-64M/ano com o preço entre €5,27 e €5,64; Ribeiro projecta €52,7-70,8M (conservador) a €151,3M (optimista) [@ribeiro2024economic] |
@@ -1026,7 +995,7 @@ Todos os valores acima baseiam-se **exclusivamente no modelo de clubes** sem ven
 
 - **Balanço operacional Fase 2:** 0,0 a +€2,7M/ano (só em caixa, de −€0,7 a +€0,3M/ano)
 - **Receitas fiscais Fase 3:** +€37-60M/ano
-- **TOTAL:** ~+€37-63M/ano (com a Fase 2 só em caixa, ~+€36-60M/ano), e só existe se a Fase 3 se concretizar. A receita da Fase 3 é só a taxa específica: não inclui o IVA de 23% sobre as vendas nem poupanças de enforcement, e sobrepõe-se em parte aos membros da Fase 2 (cujo IVA a Fase 2 já conta); por isso a soma é indicativa
+- **TOTAL:** ~+€37-63M/ano (com a Fase 2 só em caixa, ~+€37-61M/ano), e só existe se a Fase 3 se concretizar. A receita da Fase 3 é só a taxa específica: não inclui o IVA de 23% sobre as vendas nem poupanças de enforcement, e sobrepõe-se em parte aos membros da Fase 2 (cujo IVA a Fase 2 já conta); por isso a soma é indicativa
 
 **A Fase 3 pode nunca acontecer:**
 
@@ -1042,7 +1011,7 @@ Todos os valores acima baseiam-se **exclusivamente no modelo de clubes** sem ven
 
 **Mensagem política:**
 
-*"O modelo de clubes (Fase 2) é uma política de saúde pública com um balanço operacional pequeno (de −€0,7 a +€2,7 milhões/ano, sem a dotação de prevenção), dependente de uma equipa fixa de regulação ainda por verificar, não uma fonte de poupança. Testa produto, acaba com o crime de cultivo para consumo (o consumo já é contra-ordenação desde a Lei n.º 55/2023), e impõe prevenção obrigatória. Não depende de venda comercial futura (Fase 3), e não prometemos receitas que não controlamos."*
+*"O modelo de clubes (Fase 2) é uma política de saúde pública com um balanço operacional pequeno (de −€0,7 a +€2,7 milhões/ano, sem a dotação de prevenção), dependente de uma equipa fixa de regulação ainda por verificar, não uma fonte de poupança. Testa produto, acaba com o crime de cultivo para consumo (a detenção para consumo já é contra-ordenação em qualquer quantidade desde a Lei n.º 55/2023), e impõe prevenção obrigatória. Não depende de venda comercial futura (Fase 3), e não prometemos receitas que não controlamos."*
 
 #### Estimativa de Clubes Necessários: Distribuição Geográfica Nacional
 
@@ -1062,7 +1031,7 @@ Distribuição indicativa dos autores, considerando densidade populacional e ace
 
 | Região/Distrito | População aprox. | Clubes Estimados | Distribuição Proposta |
 | :---- | :---- | :---- | :---- |
-| **Lisboa (AML)** | ~2.100.000 (20,1%) | 9 clubes | Lisboa cidade (4), Amadora (1), Oeiras (1), Cascais (1), Sintra (1), Loures (1) |
+| **Lisboa (AML)** | ~2.100.000 (19,5%) | 9 clubes | Lisboa cidade (4), Amadora (1), Oeiras (1), Cascais (1), Sintra (1), Loures (1) |
 | **Porto (AMP)** | ~1.800.000 (17%) | 8 clubes | Porto cidade (3), Vila Nova Gaia (2), Matosinhos (1), Gondomar (1), Maia (1) |
 | **Setúbal** | ~850.000 (7,9%) | 4 clubes | Setúbal cidade (2), Almada (1), Barreiro (1) |
 | **Braga** | ~867.000 (8,1%) | 4 clubes | Braga cidade (2), Guimarães (1), Barcelos (1) |
@@ -1070,7 +1039,7 @@ Distribuição indicativa dos autores, considerando densidade populacional e ace
 | **Coimbra** | ~423.000 (3,9%) | 2 clubes | Coimbra cidade (2) |
 | **Faro (Algarve)** | ~467.000 (4,3%) | 2 clubes | Faro/Loulé (1), Portimão/Lagoa (1) |
 | **Leiria** | ~470.000 (4,4%) | 2 clubes | Leiria cidade (1), Marinha Grande (1) |
-| **Viseu** | ~342.000 (3,2%) | 1-2 clubes | Viseu cidade (1), Lamego ou Tondela (1) |
+| **Viseu** | ~342.000 (3,2%) | 1 clube | Viseu cidade (1) |
 | **Santarém** | ~432.000 (4,0%) | 2 clubes | Santarém (1), Torres Novas ou Entroncamento (1) |
 | **Viana do Castelo** | ~224.000 (2,1%) | 1 clube | Viana cidade (1) |
 | **Vila Real** | ~191.000 (1,8%) | 1 clube | Vila Real cidade (1) |
@@ -1078,7 +1047,7 @@ Distribuição indicativa dos autores, considerando densidade populacional e ace
 | **Beja** | ~141.000 (1,3%) | 1 clube | Beja cidade (1) |
 | **Castelo Branco** | ~177.000 (1,6%) | 1 clube | Castelo Branco cidade (1) |
 | **Bragança** | ~120.000 (1,1%) | 1 clube | Bragança cidade (1) |
-| **Portalegre** | ~106.000 (1,0%) | 0-1 clube | Portalegre cidade (1) ou acesso via Évora |
+| **Portalegre** | ~106.000 (1,0%) | 0 clubes | Acesso via Évora |
 | **Guarda** | ~150.000 (1,4%) | 1 clube | Guarda cidade (1) |
 | **Madeira** | ~252.000 (2,3%) | 1 clube | Funchal (1) |
 | **Açores** | ~237.000 (2,2%) | 1 clube | Ponta Delgada (1) |
@@ -1089,7 +1058,7 @@ Distribuição indicativa dos autores, considerando densidade populacional e ace
 **Critérios de alocação:**
 
 1. **Densidade populacional:** Áreas metropolitanas Lisboa/Porto recebem 17 dos 46 clubes (37%), proporção aproximada do seu peso populacional
-2. **Acessibilidade geográfica:** Interior (Bragança, Guarda, Castelo Branco, Portalegre, Beja) recebe mínimo 1 clube cada para evitar deslocações >100km
+2. **Acessibilidade geográfica:** Interior (Bragança, Guarda, Castelo Branco, Beja) recebe mínimo 1 clube cada; Portalegre fica sem clube e serve-se via Évora (excepção ao critério 5)
 3. **Prevalência urbana:** Assume-se que o consumo se concentra em áreas urbanas; o V Inquérito Nacional 2022 tem desagregação regional que deve ser usada para calibrar a distribuição [@sicad2022]
 4. **Regiões autónomas:** Madeira e Açores (isolamento geográfico) recebem 1 clube cada independentemente do rácio estrito
 5. **Equidade acesso:** Evitar "desertos" sem clubes num raio >50km
@@ -1101,7 +1070,7 @@ O licenciamento de clubes sociais é aberto a nível nacional desde o início, e
 - **Fase Licenciamento (2029-2030):** Abertura de candidaturas a nível nacional — clubes licenciados à medida que cumprem critérios (cobertura geográfica equilibrada conforme tabela de distribuição acima)
 - **Fase Consolidação (2031-2033):** Expansão orgânica até ~46 clubes, saturação progressiva de distritos com menor densidade — prioridade a regiões sem cobertura
 - **Fase Avaliação (2029-2032):** Avaliação rigorosa do modelo de clubes — dados de impacto no mercado negro, consumo juvenil, saúde pública
-- **Decisão Comercial (2033+):** Com base em dados positivos da avaliação, considerar transição para modelo comercial regulado (Fase 3, equivalente ao 2.º pilar alemão). Se dados negativos, ajustar modelo de clubes sem expandir para venda comercial
+- **Decisão Comercial (2033+):** Com base em dados positivos da avaliação, considerar transição para modelo comercial regulado (Fase 3). Se dados negativos, ajustar modelo de clubes sem expandir para venda comercial
 
 **Escala:** 46 clubes × 500 membros máx. = **23.000 utilizadores registados** (0,21% da população total; 23.000 / 180.000 = **12,8%** dos consumidores no último ano [@carapinha2024icad])
 
@@ -1121,7 +1090,7 @@ O licenciamento de clubes sociais é aberto a nível nacional desde o início, e
 Assumindo 46 clubes × 400 membros activos médios = **18.400 utilizadores** (nem todos os 500 membros são activos):
 
 - **Consumidores no último ano em Portugal (15-74 anos):** ~180.000 (179.856; 2% da população) [@carapinha2024icad]
-- **Captura directa dos clubes:** 18.400 / 180.000 = **10,2%** dos consumidores no último ano
+- **Captura directa dos clubes, com os 46 clubes a 400 membros activos:** 18.400 / 180.000 = **10,2%** dos consumidores no último ano (os cenários usam 18, 28 e 37 clubes operacionais: 2,5%, 5,4% e 9,3%)
 - **Captura com autocultivo (Anos 5-10):** 5-18% conforme cenário ([ver análise de sensibilidade](#sensitivity-roi) e abaixo)
 
 **Limitação:** A captura directa dos 46 clubes está limitada pela sua capacidade (máximo 12,8%). Qualquer valor superior depende do autocultivo, cuja adesão não tem dados comparáveis fiáveis:
@@ -1138,10 +1107,10 @@ Assumindo 46 clubes × 400 membros activos médios = **18.400 utilizadores** (ne
 
 **Premissas da projecção de captura (clubes + autocultivo):**
 
-1. **Clubes directos:** 10,2% (18.400 membros activos / 180.000 consumidores); máximo 12,8% com lotação plena
+1. **Clubes directos:** 10,2% com os 46 clubes a 400 membros activos (18.400 / 180.000; nos cenários, 2,5%, 5,4% e 9,3% com 18, 28 e 37 clubes operacionais); máximo 12,8% com lotação plena
 2. **Autocultivo (3 plantas):** 5.000 a 15.000 pessoas conforme cenário (2,8% a 8,3% dos consumidores; o cenário realista usa a proporção uruguaia) — **sem dados comparáveis fiáveis**; no Uruguai, 10.392 autocultivadores registados [@ircca2025resumen] correspondem a cerca de 4% dos ~250.000 consumidores
 3. **Partilha no agregado familiar:** Membros podem partilhar com o círculo próximo — pressuposto não quantificado nem comprovado; não entra nos cálculos
-4. **Preço:** No modelo de custos do Anexo A (pressupostos dos autores), o clube cobra o preço que cobre o seu custo, com testes e prevenção incluídos: no central, a 20 g/mês por membro, €66,7/mês (€30 de quota e ~€1,84/g) enquanto paga a dívida de arranque, e €60,6 depois. Com os €30 de quota e o IVA de 23% sobre a parte paga por grama (cenário base do capítulo 4), o grama sai a €3,76 a 20 g/mês e a €5,11 a 14 g/mês, contra €5,33/g em média e €4,73 de mediana no mercado ilegal em 2023 [@icad2024anexo]. O consumo observado noutros países anda pelos 11-14 g/mês por membro inscrito (em Dortmund, ~14 g; em Barcelona, 11-14 g, segundo um estudo de 2017-2020, não consultado directamente; em Basileia, até ~11 g): a esse consumo, e enquanto paga a dívida, o clube custa o mesmo que o mercado ilegal (€5,11/g a 14 g, entre a mediana e a média) ou mais (€5,86/g a 12 g, acima das duas). Depois da dívida, a 14 g, o grama sai a €4,60. A vantagem dos clubes é a qualidade testada e a segurança jurídica, não o preço; com menos consumo, menos membros ou custos no limite alto, o preço ultrapassa o do mercado ilegal — é esse o risco para a viabilidade dos clubes
+4. **Preço:** No modelo de custos do Anexo A (pressupostos dos autores), o clube cobra o preço que cobre o seu custo, com testes e prevenção incluídos: no central, a 20 g/mês por membro, €66,7/mês (€30 de quota e ~€1,84/g) enquanto paga a dívida de arranque, e €60,6 depois. Com os €30 de quota e o IVA de 23% sobre a parte paga por grama (cenário base do capítulo 4), o grama sai a €3,76 a 20 g/mês e a €5,11 a 14 g/mês, contra €5,33/g em média e €4,73 de mediana no mercado ilegal em 2023 [@icad2024anexo]. O consumo observado noutros países anda pelos 11-14 g/mês por membro inscrito (em Dortmund, ~14 g; em Barcelona, 11-14 g, segundo um estudo de 2017-2020, não consultado directamente): a esse consumo, e enquanto paga a dívida, o clube custa o mesmo que o mercado ilegal (€5,11/g a 14 g, entre a mediana e a média) ou mais (€5,86/g a 12 g, acima das duas). Depois da dívida, a 14 g, o grama sai a €4,60. A vantagem dos clubes é a qualidade testada e a segurança jurídica, não o preço; com menos consumo, menos membros ou custos no limite alto, o preço ultrapassa o do mercado ilegal — é esse o risco para a viabilidade dos clubes
 
 **Incerteza:**
 
@@ -1153,7 +1122,7 @@ Assumindo 46 clubes × 400 membros activos médios = **18.400 utilizadores** (ne
 
 **Factores que podem ampliar a captura (PT vs Uruguai):**
 
-- Qualidade testada a um preço ao nível do mercado ilegal (ver ponto 4 acima; abaixo da mediana só acima de ~15 g/mês por membro)
+- Qualidade testada; o preço fica abaixo da mediana do mercado ilegal só acima de ~15 g/mês por membro (ver ponto 4 acima)
 - Sem limite de THC para maiores de 21 anos (limite de 10% para 18-20 anos, como no KCanG §19); no Uruguai as farmácias começaram com variedades de baixo THC
 - Autocultivo legal de 3 plantas (Uruguai: 6)
 

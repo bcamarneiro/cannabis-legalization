@@ -130,7 +130,7 @@ As medidas seguintes visam mitigar as dificuldades alemãs; a sua eficácia ter�
 
 **Cenário para Portugal — análise de sensibilidade (cenários ilustrativos):**
 
-Os parâmetros seguintes são pressupostos dos autores (os mesmos da [análise de sensibilidade](#sensitivity-roi) do capítulo 8): 46 clubes licenciados na primeira vaga e 250-450 membros por clube activo. A única referência externa é a proporção de pedidos já licenciados na Alemanha — 337 licenças em 759 pedidos (44%) cerca de 15 meses após a abertura, com 33 recusas, 59 desistências e as restantes sem decisão registada [@bcav2025] —, que mede o ritmo do licenciamento, não clubes a operar nem a taxa de aprovação.
+Os parâmetros seguintes são pressupostos dos autores (os mesmos da [análise de sensibilidade](#sensitivity-roi) do capítulo 8): 46 clubes previstos na primeira vaga, dos quais 40-80% chegam a licença e a operar e 250-450 membros por clube activo. A única referência externa é a proporção de pedidos já licenciados na Alemanha — 337 licenças em 759 pedidos (44%) cerca de 15 meses após a abertura, com 33 recusas, 59 desistências e as restantes sem decisão registada [@bcav2025] —, que mede o ritmo do licenciamento, não clubes a operar nem a taxa de aprovação.
 
 | Cenário | Taxa operacional (pressuposto) | Clubes activos (de 46) | Membros servidos | Captura (com autocultivo, de ~180.000 consumidores) |
 | :---- | :---- | :---- | :---- | :---- |
