@@ -34,7 +34,7 @@ Os pilares descrevem a substância de cada proposta. As fases descrevem a sequê
 #### Pilar 1: Cannabis Medicinal
 
 * **Objectivo:** Garantir acesso efectivo para doentes com prescrição médica
-* **Medidas:** Comparticipação SNS (sem a flor), simplificação da prescrição, alargamento de indicações, formação médicos família
+* **Medidas:** Comparticipação SNS em três indicações (sem a dor nem a flor), simplificação da prescrição, alargamento de indicações, formação médicos família
 * **Urgência:** Em 2025 Portugal exportou 79.883 kg e foram prescritas internamente 7.023 embalagens [@infarmed2026atividade]; o acesso dos doentes continua limitado: nesse ano, as farmácias comunitárias do continente dispensaram com comparticipação do SNS 159 embalagens, 146 delas do extracto de THC e CBD (a categoria do Sativex, por confirmar com o Infarmed) [@infarmed2026dispensasns]
 
 #### Pilar 2: Cannabis Recreativa
