@@ -395,7 +395,7 @@ Para mitigar o risco de "pagar antes de ver", propõe-se modelo em 3 fases:
 
 | Actividade | Custo | Fonte Proposta |
 | :---- | :---- | :---- |
-| Adaptações das instalações e equipamento de cultivo | €60.000-90.000 | Subsídio estatal |
+| Adaptações das instalações e equipamento de cultivo | €60.000-90.000 | Crédito de arranque até à abertura, amortizado pelo subsídio estatal quando o clube abre (o subsídio só se paga à abertura, pelo que o crédito necessário antes de abrir sobe nestes €60.000-90.000) |
 | Salários 6 meses (equipa reduzida: cultivador, meio posto de gestão, um Oficial de Prevenção nos dois últimos meses) | €39.400-49.800 | Quotas de fundadores |
 | Cultivo, renda e custos fixos, conformidade, testes da primeira colheita (6 meses) | €31.300-72.000 | Quotas de fundadores |
 | **TOTAL PASSO 2** | **€130.700-211.700** | Subsídio (€50-100k) + quotas de fundadores (€70-117,5k) |
@@ -427,15 +427,15 @@ Para mitigar o risco de "pagar antes de ver", propõe-se modelo em 3 fases:
 **Justificação política:**
 
 * **O subsídio financia infra-estrutura de redução de riscos:** produto testado, monitorização, dados para avaliação e referenciação para tratamento
-* **Custos e subsídio:** segundo a estimativa do capítulo 8, Portugal gasta hoje €30-98M/ano (valor central ~€56M) em enforcement de cannabis. É um custo actual, não uma poupança: a parte que os clubes podem tirar a esse gasto é muito menor (cap. 8). Custos de licenciamento e supervisão são quase todos fixos (ver [docs/base-custos-regulatorios.md](../docs/base-custos-regulatorios.md)); o subsídio de arranque (€50-100k por clube, pago uma vez) está contado só para os clubes que operam em cada cenário (18 / 28 / 37 dos 46 previstos): €1,35 / 2,1 / 2,8M (€0,9-3,7M); a base não inclui licenciados que não cheguem a abrir
+* **Custos e subsídio:** segundo a estimativa do capítulo 8, Portugal gasta hoje €30-98M/ano (valor central ~€56M) em enforcement de cannabis. É um custo actual, não uma poupança: a parte que os clubes podem tirar a esse gasto é muito menor (cap. 8). Custos de licenciamento e supervisão são quase todos fixos (ver [docs/base-custos-regulatorios.md](../docs/base-custos-regulatorios.md)); o subsídio de arranque (€50-100k por clube, pago uma vez, quando o clube abre) está contado só para os clubes que operam em cada cenário (18 / 28 / 37 dos 46 previstos): €1,35 / 2,1 / 2,8M (€0,9-3,7M); a base não inclui licenciados que não cheguem a abrir
 * **Contrapartida:** Dados detalhados para avaliação (tracking anonimizado, relatórios ICAD, auditorias)
 
 **Mecanismo proposto:**
 
 * **Entidade gestora:** ICAD (via regime de clubes sociais aprovado por AR)
-* **Elegibilidade:** Clubes com licença aprovada + plano negócios validado
-* **Desembolso:** 50% na aprovação, 50% após 6 meses (condicionado a milestones)
-* **Reembolso:** Não obrigatório se clube cumprir objectivos saúde pública
+* **Elegibilidade:** Clubes licenciados e a operar + plano negócios validado
+* **Desembolso:** só quando o clube abre (licenciado e a operar), não na aprovação
+* **Reembolso:** nada a reembolsar
 
 #### 2. Quotas de Fundadores (€70.000-117.500)
 
@@ -513,7 +513,6 @@ Artigo XX — Acesso a Serviços Financeiros
 | Tipo Parceria | Descrição | Benefício Clube | Benefício Produtor |
 | :---- | :---- | :---- | :---- |
 | **Consultoria técnica** | Produtores assessoram setup cultivo | Know-how profissional | Fee consultoria |
-| **Fornecimento wholesale** | Produtor fornece cannabis a clubes | Reduz necessidade capital cultivo próprio | Mercado doméstico novo |
 | **Sementes certificadas** | Produtores fornecem genéticas testadas | Qualidade garantida | Diversificação receitas |
 | **Partilha instalações** | Clube usa espaço não-utilizado produtor | Reduz custo instalações | Rentabilizar excess capacity |
 
@@ -525,13 +524,13 @@ Artigo XX — Acesso a Serviços Financeiros
 
 | Fonte | Favorável | Central | Desfavorável | Condições |
 | :---- | :---- | :---- | :---- | :---- |
-| Subsídio estatal | €75.000 | €75.000 | €75.000 | Regime de clubes aprovado por AR; €50-100k desloca o crédito €25k para cada lado |
+| Subsídio estatal | €75.000 | €75.000 | €75.000 | Paga quando o clube abre (licenciado e a operar); €50-100k desloca o crédito €25k para cada lado |
 | Quotas de fundadores | €117.500 | €93.750 | €70.000 | 270 / 220 / 170 fundadores nos escalões acima (pré-pagamentos devolvidos em crédito) |
 | Crowdfunding (PPL) | €15.000 | €15.000 | €15.000 | Campanha comunidade |
 | Crédito bancário ou cooperativo | €43.200 (€63.200) | €98.000 (€120.500) | €197.700 (€222.300) | Legislação safe harbor e excepção da dívida de arranque à regra do excedente |
 | **Pico de caixa** | **€250.700 (€270.700)** | **€281.800 (€304.300)** | **€357.700 (€382.300)** | — |
 
-Um crédito de €40.000 não chega em nenhum cenário: no favorável faltam ~€3.000. Cada cenário cobra a quota que cobre o seu custo (€54,7 / 66,7 / 90,9 por mês); com €72 em todos, o desfavorável precisaria de €582.000 de crédito e não o pagaria em dez anos (€762.000, se a amortização ficar guardada). A infra-estrutura é a amortização do equipamento de arranque a cinco anos; os valores entre parênteses supõem que a amortização fica guardada para o substituir e não paga dívida. Que a banca empreste €43.000-222.000 a uma associação sem historial é um pressuposto dos autores. Com metade dos fundadores, o crédito do cenário central sobe para €141.500 (€158.500).
+Um crédito de €40.000 não chega em nenhum cenário: no favorável faltam ~€3.000. Cada cenário cobra a quota que cobre o seu custo (€54,7 / 66,7 / 90,9 por mês); com €72 em todos, o desfavorável precisaria de €582.000 de crédito e não o pagaria em dez anos (€762.000, se a amortização ficar guardada). A infra-estrutura é a amortização do equipamento de arranque a cinco anos; os valores entre parênteses supõem que a amortização fica guardada para o substituir e não paga dívida. Que a banca empreste €43.000-222.000 a uma associação sem historial é um pressuposto dos autores; como o subsídio só se paga à abertura, antes de abrir o clube precisa ainda de cobrir as adaptações (€60.000-90.000) até o subsídio chegar. Com metade dos fundadores, o crédito do cenário central sobe para €141.500 (€158.500).
 
 **Cenário sem subsídio estatal (Alemanha-like):** o crédito necessário sobe para €118.000 / 173.000 / 273.000 (€138.000 / 196.000 / 297.000).
 

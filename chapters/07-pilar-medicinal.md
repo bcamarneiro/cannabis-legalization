@@ -51,7 +51,7 @@ Os passos da comparticipação chamam-se P1 a P3; os do alargamento das indicaç
 
 | Passo | Prazo | Mecanismo |
 |-------|-------|-----------|
-| P1 | 0–6 meses | Comparticipação a 69% (escalão B) dos medicamentos com autorização de introdução no mercado e dados de ensaios, nas três indicações acima. Abrange sobretudo o Sativex e o Epidyolex: em 2025, 146 das 159 embalagens comparticipadas eram do extracto de THC e CBD (a categoria do Sativex, por confirmar com o Infarmed), que tinha 37% em 2019. O grosso das preparações só chega no P2 |
+| P1 | 0–6 meses | Comparticipação a 69% (escalão B) dos medicamentos com autorização de introdução no mercado e dados de ensaios, nas três indicações acima, depois da avaliação económica do Infarmed de cada medicamento. Abrange sobretudo o Sativex e o Epidyolex: em 2025, 146 das 159 embalagens comparticipadas eram do extracto de THC e CBD (a categoria do Sativex, por confirmar com o Infarmed), que tinha 37% em 2019. O grosso das preparações só chega no P2 |
 | P2 | 6–18 meses | Extractos e preparações padronizadas com ACM, sem a flor, nas mesmas três indicações: comparticipação condicionada à inscrição do doente no registo nacional, a avaliação económica do Infarmed por produto antes de entrar na comparticipação e a acordos de partilha de risco (preço-volume) com os titulares; comparticipação reforçada (proposta: 90%) para doentes crónicos com baixos rendimentos, através de regime especial a definir; os escalões A-D da Portaria n.º 195-D/2015 classificam o medicamento, não o doente. Condição do reembolso: falha ou contra-indicação da primeira linha (ver «Propostas de Simplificação») |
 | P3 | 18–36 meses | Inclusão no Formulário Nacional de Medicamentos com revisão anual, com base nos dados do registo |
 
@@ -198,7 +198,7 @@ Paradoxalmente, o mercado interno absorveu em 2023 uma fracção ínfima desta p
 ## Recomendações Prioritárias {#recomendações-prioritárias}
 
 1. **Curto prazo (0–6 meses):**
-   * Comparticipação a 69% dos medicamentos com autorização de introdução no mercado, nas três indicações escolhidas (sobretudo Sativex e Epidyolex)
+   * Comparticipação a 69% dos medicamentos com autorização de introdução no mercado, nas três indicações escolhidas (sobretudo Sativex e Epidyolex), depois da avaliação económica do Infarmed
    * Registo nacional de doentes e farmacovigilância activa, desde o primeiro dia
    * Substituição do requisito de «último recurso» no acesso pela avaliação fundamentada do médico (mantido como condição do reembolso)
    * Programa de formação para médicos de família

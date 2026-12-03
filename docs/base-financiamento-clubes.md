@@ -54,7 +54,7 @@ Os meses contam-se desde a primeira distribuição. Cada mês de atraso entre a 
 
 | Fonte | Favorável | Central | Desfavorável | Devolve-se? |
 | :---- | :---- | :---- | :---- | :---- |
-| Subsídio de arranque | €75.000 | €75.000 | €75.000 | Não (se cumprir os objectivos). O anexo paga-o em duas metades, na aprovação e seis meses depois; a segunda chega por volta da primeira distribuição, antes do pico |
+| Subsídio de arranque | €75.000 | €75.000 | €75.000 | Não (se cumprir os objectivos). O anexo paga-o de uma vez, quando o clube abre (licenciado e a operar), por volta da primeira distribuição e antes do pico; nada a reembolsar |
 | Fundadores (pré-pagamentos) | €117.500 | €93.750 | €70.000 | Em crédito no clube, já descontado na caixa |
 | Crowdfunding (donativo) | €15.000 | €15.000 | €15.000 | Não |
 | **Crédito necessário, leitura A** | **€43.200** | **€98.000** | **€197.700** | Sim |

@@ -5,7 +5,7 @@ Fonte Mermaid (`.mmd`) mais PNG pré-renderizado, que é o que PDF, DOCX e site 
 | Ficheiro | Capítulo | O que mostra |
 | :---- | :---- | :---- |
 | `estrutura-proposta` | 01 Sumário executivo | Três pilares (o que) e três fases (quando); a Fase 3 é condicional |
-| `cronograma-implementacao` | 11 Cronograma | Gantt do cenário base (realista) |
+| `cronograma-implementacao` | 11 Cronograma | Gantt do cenário base (intermédio) |
 | `modelo-alemao-pillars` | 05 Modelos internacionais | CanG: Pillar 1 em vigor, Pillar 2 sem lei habilitante; correspondência com as fases portuguesas |
 | `balanco-fiscal` | 08 Pilar recreativo | Fase 2: poupanças de enforcement e IVA a par dos custos regulatórios (balanço pequeno, sem a dotação de prevenção); Fase 3: receitas fiscais especulativas |
 

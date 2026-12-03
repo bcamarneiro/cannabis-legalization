@@ -57,7 +57,6 @@ O script está no fim. Cada linha tem três pontos: baixo, central e alto.
 - a auditoria trimestral de preços contra custos declarados;
 - a investigação das denúncias em 30 dias;
 - a supervisão documental da destruição de lotes;
-- a auditoria do preço grossista dos produtores que forneçam clubes (custo + 20%, cap. 8);
 - o subsídio de arranque.
 
 Âncoras:
@@ -81,7 +80,7 @@ O script está no fim. Cada linha tem três pontos: baixo, central e alto.
 **6. Antes da abertura.** Formação dos inspectores, regulamentação e acreditação do curso dos Oficiais de Prevenção: **€0,1 / 0,3 / 0,5M, uma vez** (pressuposto). Para comparar, a Alemanha estimou €140 mil de formação para o país inteiro. Propõe-se que o clube pague a formação inicial dos Oficiais de Prevenção, como já paga a contínua. Se for o Estado a pagá-la, são 92 cursos de 40 horas: menos de €0,1M, uma vez.
 
 **Fica de fora, com a razão dita:**
-- **A Opção 1 do cap. 8 (produtores licenciados a abastecer clubes) e a certificação de sementes (Anexo B)** não estão orçadas. Se avançarem, são mais 1-2 pessoas (€0,06-0,15M/ano), e o seed-to-sale do lado do Estado (cap. 8) entra na base de dados.
+- **A certificação de sementes (Anexo B)** não está orçada. Se avançarem, são mais 1-2 pessoas (€0,06-0,15M/ano), e o seed-to-sale do lado do Estado (cap. 8) entra na base de dados.
 - **O policiamento de clubes que desviem produto** já está no gasto actual de repressão.
 - **Sem número:** a testagem rodoviária, as campanhas de comunicação, a capacidade laboratorial e a acreditação ISO 17025 (cap. 11), a formação de agentes da PSP e da GNR, as contra-ordenações do autocultivo e as Regiões Autónomas. A comunicação cabe na dotação de prevenção.
 - **A prevenção e o tratamento** estão na dotação.

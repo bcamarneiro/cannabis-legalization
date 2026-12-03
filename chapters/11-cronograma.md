@@ -56,9 +56,6 @@ A proposta segue uma lógica pragmática: **cada fase abre caminho à seguinte**
 ### Fase 2 (após a aprovação da Fase 1): Clubes Sociais + Autocultivo Recreativo {#fase-2-após-fase-1-mostrar-resultados-clubes-sociais-autocultivo-recreativo}
 
 **Porquê sequenciar:**
-- A Fase 1 demonstra capacidade regulatória e gera resultados tangíveis (emprego rural, acesso a doentes)
-- Constrói confiança institucional e pública para o debate mais difícil
-- Permite a quem apresente a regulação recreativa fazê-lo com track record de competência
 - **O que inclui:** Licenciamento nacional de clubes sociais e autocultivo para adultos (idade mínima, plantas, quantidades e THC: ver capítulo 8)
 - **Período de avaliação:** 2029-2032 — do arranque do licenciamento à avaliação formal, com 2-3 anos de dados completos sobre impacto no mercado negro, consumo juvenil e saúde pública
 - **Condição:** Fase 1 aprovada e em execução; a votação final da Fase 2 tem em conta os resultados da Fase 1 já disponíveis (os do piloto de cânhamo só existirão a partir de 2029)
@@ -81,7 +78,7 @@ A proposta segue uma lógica pragmática: **cada fase abre caminho à seguinte**
 
 ## Cronograma Proposto — Três Cenários {#cronograma-cenarios}
 
-Os três cenários não têm probabilidades quantificadas: não existe método nem base empírica para as estimar. A designação "realista" para o cenário intermédio é um juízo dos autores, não uma previsão.
+Os três cenários não têm probabilidades quantificadas: não existe método nem base empírica para as estimar. Em todos os três, a aprovação depende do voto favorável ou da abstenção do PSD (capítulo 10). O cenário intermédio é o que fixa as datas-âncora: é um juízo dos autores, não uma previsão.
 
 **Datas-âncora do documento.** Este capítulo é a referência para todas as datas: aprovação do regime de clubes em **2028**, clubes licenciados a partir de **2029**, avaliação em **2029-2032** e decisão condicional sobre a Fase 3 a partir de **2033**. Os outros capítulos remetem para aqui em vez de repetir datas. As datas da Fase 1 (Q4 2026–2027) contam a partir da adopção da proposta por um grupo parlamentar e deslocam-se se a adopção atrasar. A data de licenciamento (2029) pressupõe aprovação até ao fim de 2028 e regulamentação no prazo mais curto (12 meses), o que só dá 2029 à justa; com 18 meses ou mais, o licenciamento pode passar para 2030. Coincide, além disso, com o ano das eleições legislativas previstas (2029).
 
@@ -103,7 +100,7 @@ Os três cenários não têm probabilidades quantificadas: não existe método n
 | 2029-2032 | Período de avaliação: recolha de dados sobre clubes | **Fase 2** |
 | **2033+** | **Decisão sobre venda comercial regulada** (condicional a dados positivos + clarificação jurídica europeia) | **Fase 3** (horizonte) |
 
-### Cenário Realista (Fase 1: 9-12 meses; Fase 2: 24-36 meses; Fase 3: horizonte 2033+) {#cenário-realista-fase-1-9-12-meses-fase-2-24-36-meses-fase-3-horizonte-2033}
+### Cenário Intermédio (Fase 1: 9-12 meses; Fase 2: 24-36 meses; Fase 3: horizonte 2033+) {#cenário-realista-fase-1-9-12-meses-fase-2-24-36-meses-fase-3-horizonte-2033}
 
 **Condições:** Fase 1 aprovada sem dificuldades; resistência parlamentar ao recreativo; o PS acaba por apoiar uma versão moderada e o PSD vota a favor ou abstém-se (capítulo 10). É o cenário que fixa as datas-âncora do documento.
 
@@ -120,7 +117,7 @@ Os três cenários não têm probabilidades quantificadas: não existe método n
 
 ### Cenário Conservador (48-60+ meses) {#cenário-conservador-48-60-meses}
 
-**Condições:** Fase 1 aprovada mas recreativo enfrenta oposição forte PSD/CDS; mudança de governo; bloqueios institucionais.
+**Condições:** Fase 1 aprovada mas recreativo enfrenta oposição forte PSD/CDS; mudança de governo; bloqueios institucionais. A aprovação, quando vier, depende do voto favorável ou da abstenção do PSD (capítulo 10).
 
 | Prazo | Acção | Fase |
 | :---- | :---- | :---- |
@@ -135,9 +132,9 @@ Os três cenários não têm probabilidades quantificadas: não existe método n
 
 **Nota importante:** Mesmo no cenário conservador, a **Fase 1 avança e produz resultados** (cânhamo em produção, doentes com acesso medicinal). O bloqueio do recreativo não invalida os ganhos da Fase 1. E mesmo que a Fase 3 nunca aconteça, os objectivos de redução de danos propostos para a Fase 2 não dependem dela.
 
-## Cronograma Base (Cenário Realista) {#cronograma-base-cenário-realista}
+## Cronograma Base (Cenário Intermédio) {#cronograma-base-cenário-realista}
 
-![Cronograma base no cenário realista: Fase 1 entre o final de 2026 e 2027, aprovação do regime de clubes em 2028, clubes licenciados em 2029, avaliação em 2029-2032 e decisão sobre venda comercial em 2033 ou depois.](assets/diagrams/cronograma-implementacao.png){width=100%}
+![Cronograma base no cenário intermédio: Fase 1 entre o final de 2026 e 2027, aprovação do regime de clubes em 2028, clubes licenciados em 2029, avaliação em 2029-2032 e decisão sobre venda comercial em 2033 ou depois.](assets/diagrams/cronograma-implementacao.png){width=100%}
 
 ### Fase 1: Cânhamo Industrial + Revisão Cannabis Medicinal (imediata) {#fase-1-cânhamo-industrial-revisão-cannabis-medicinal-imediata}
 
@@ -224,7 +221,7 @@ Os três cenários não têm probabilidades quantificadas: não existe método n
 
 **Expectativa calibrada:** A Fase 1 pode ser aprovada em **2027**. Para a Fase 2, o cenário intermédio prevê aprovação em **2028** com clubes operacionais em **2029** — uma timeline de 24-36 meses. A Fase 3 depende de dados 2029-2032 e contexto europeu — horizonte **2033+**, se alguma vez acontecer. Apresentar 12-18 meses para o recreativo como expectativa primária seria irrealista e prejudicaria credibilidade da proposta.
 
-**Vantagem da abordagem faseada em três passos:** Cada fase abre caminho à seguinte. Mesmo que a Fase 2 sofra atrasos ou bloqueios, os ganhos da Fase 1 não dependem da Fase 2 — doentes com acesso medicinal, cânhamo em produção, credibilidade regulatória construída. Mesmo que a Fase 3 nunca aconteça, os objectivos de redução de danos propostos para a Fase 2 podem ser atingidos sem ela. No pior cenário, só a Fase 1 avança.
+**Vantagem da abordagem faseada em três passos:** Cada fase abre caminho à seguinte. Mesmo que a Fase 2 sofra atrasos ou bloqueios, os ganhos da Fase 1 não dependem da Fase 2 — doentes com acesso medicinal, cânhamo em produção. Mesmo que a Fase 3 nunca aconteça, os objectivos de redução de danos propostos para a Fase 2 podem ser atingidos sem ela. No pior cenário, só a Fase 1 avança.
 
 **O precedente alemão:** O Bundestag aprovou o CanG a 23 de Fevereiro de 2024 (coligação SPD, Verdes e FDP, mais o grupo Die Linke; 404 votos a favor, 226 contra, 4 abstenções) [@bundestag2024cang], em vigor desde 1 de Abril de 2024 [@kcang2024]. O "pilar 2" (venda comercial em projectos-piloto) nunca chegou a ter projecto de lei: o anteprojecto anunciado pelo Ministério da Saúde não foi publicado e só existiu um projecto de regulamento de competências do Ministério da Agricultura (KCanWV) para o uso científico de cannabis [@lto2024saeule2]; a coligação caiu a 6-11-2024 [@mitmischen2024ampel] e, em Setembro de 2025, a autoridade federal (BLE) recusou o primeiro projecto-piloto municipal (Frankfurt/Hanôver) por falta de base legal no KCanG, segundo os requerentes [@sanitygroup2025ble]. O acordo de coligação CDU/CSU–SPD de 2025 manteve a lei e previu uma avaliação sem resultado pré-definido; o primeiro relatório intercalar (publicado a 29-9-2025 e entregue a 1-10-2025) não identificou necessidade urgente de alteração, mas concluiu que as associações de cultivo ainda não contribuem de forma relevante para deslocar o mercado negro; o relatório final é devido até 1 de Abril de 2028 [@bundestag2025hib; @ekocan2025]. O segundo relatório intercalar (1-4-2026) levou os ministérios federais da Saúde, do Interior e da Família e o comissário para as drogas a falar em «necessidade urgente de acção» [@bmg2026evaluation]: a ministra da Saúde disse que a legalização parcial «foi um erro» e o ministro do Interior chamou à lei «prejudicial para os jovens e promotora de criminalidade»; o responsável do projecto EKOCAN fala de uma deslocação «parcial» do mercado negro, que o título da notícia descreve como lenta, mas em curso [@zdf2026zwischenbericht]. A separação alemã entre clubes (implementados) e venda comercial (nunca legislada) corresponde à lógica das nossas Fases 2 e 3. Portugal, sem maioria, precisará de mais tempo para construir consenso — daí a lógica de começar pelo que não precisa de maioria difícil.
 
