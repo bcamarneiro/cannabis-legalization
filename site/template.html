@@ -17,12 +17,6 @@ $if(description-meta)$
   <meta name="description" content="$description-meta$" />
 $endif$
   <title>$if(title-prefix)$$title-prefix$ – $endif$$pagetitle$</title>
-  <style>
-    div.sitenav { display: flex; flex-direction: row; flex-wrap: wrap; }
-    span.navlink { flex: 1; }
-    span.navlink-label { display: inline-block; min-width: 4em; }
-    $styles.html()$
-  </style>
 $for(css)$
   <link rel="stylesheet" href="$css$" />
 $endfor$
@@ -35,83 +29,77 @@ $endif$
 <link rel="stylesheet" href="site.css">
 <link href="pagefind/pagefind-ui.css" rel="stylesheet">
 </head>
-<body>
+<body class="$if(top)$page-chapter$else$page-home$endif$">
+<a class="skip" href="#content">Saltar para o conteúdo</a>
 <header class="site-header">
+  <button class="menu-btn" type="button" aria-controls="sidebar" aria-expanded="false">Índice</button>
   <a class="site-title" href="index.html">Regulação da Cannabis em Portugal</a>
   <div id="search"></div>
 </header>
 $for(include-before)$
 $include-before$
 $endfor$
-<nav id="sitenav">
-<div class="sitenav">
-<span class="navlink">
-$if(up.url)$
-<span class="navlink-label">Up:</span> <a href="$up.url$" accesskey="u" rel="up">$up.title$</a>
-$endif$
-</span>
-<span class="navlink">
+<div class="layout">
 $if(top)$
-<span class="navlink-label">Top:</span> <a href="$top.url$" accesskey="t" rel="top">$top.title$</a>
+<!--SIDEBAR-->
 $endif$
-</span>
-</div>
-<div class="sitenav">
-<span class="navlink">
-$if(next.url)$
-<span class="navlink-label">Next:</span> <a href="$next.url$" accesskey="n" rel="next">$next.title$</a>
-$endif$
-</span>
-<span class="navlink">
-$if(previous.url)$
-<span class="navlink-label">Previous:</span> <a href="$previous.url$" accesskey="p" rel="previous">$previous.title$</a>
-$endif$
-</span>
-</div>
+<div class="col">
+$if(top)$
+<nav class="pager pager-top" aria-label="Navegação entre capítulos">
+$if(previous.url)$<a class="prev" href="$previous.url$" rel="previous" accesskey="p"><small>Anterior</small>$previous.title$</a>$else$<a class="prev" href="$top.url$" rel="top"><small>Índice</small>Página inicial</a>$endif$
+$if(next.url)$<a class="next" href="$next.url$" rel="next" accesskey="n"><small>Seguinte</small>$next.title$</a>$endif$
 </nav>
-$if(top)$
-$-- only print title block if this is NOT the top page
 $else$
-$if(title)$
-<header id="title-block-header">
+<section class="hero">
+<p class="eyebrow">Proposta aberta e independente</p>
 <h1 class="title">$title$</h1>
 $if(subtitle)$
 <p class="subtitle">$subtitle$</p>
 $endif$
-$for(author)$
-<p class="author">$author$</p>
-$endfor$
-$if(date)$
-<p class="date">$date$</p>
+$if(description-meta)$
+<p class="lede">$description-meta$</p>
 $endif$
-$if(abstract)$
-<div class="abstract">
-<div class="abstract-title">$abstract-title$</div>
-$abstract$
-</div>
-$endif$
-$endif$
-</header>
-$endif$
+<p class="byline">$for(author)$$author$$sep$, $endfor$$if(date)$ · $date$$endif$</p>
+<ul class="cards">
+<li><a href="nota-fase1.pdf"><strong>Nota de 2 páginas (PDF)</strong></a></li>
+<li><a href="$next.url$"><strong>Documento completo</strong></a></li>
+<li><a href="https://github.com/bcamarneiro/cannabis-legalization/blob/main/docs/pedidos-de-dados.md"><strong>Dados pedidos às entidades</strong></a></li>
+<li><a href="https://github.com/bcamarneiro/cannabis-legalization/blob/main/docs/contactos.md"><strong>Registo de contactos</strong></a></li>
+</ul>
+</section>
 $if(toc)$
-<nav id="$idprefix$TOC" role="doc-toc">
-$if(toc-title)$
-<h2 id="$idprefix$toc-title">$toc-title$</h2>
-$endif$
+<nav id="$idprefix$TOC" role="doc-toc" aria-label="Índice">
+<h2 id="indice">Índice</h2>
 $table-of-contents$
 </nav>
+$endif$
 $endif$
 <main id="content" data-pagefind-body>
 $body$
 </main>
+$if(top)$
+<nav class="pager pager-bottom" aria-label="Navegação entre capítulos">
+$if(previous.url)$<a class="prev" href="$previous.url$" rel="previous"><small>Anterior</small>$previous.title$</a>$else$<a class="prev" href="$top.url$" rel="top"><small>Índice</small>Página inicial</a>$endif$
+$if(next.url)$<a class="next" href="$next.url$" rel="next"><small>Seguinte</small>$next.title$</a>$endif$
+</nav>
+$endif$
 $for(include-after)$
 $include-after$
 $endfor$
+</div>
+</div>
 <footer class="site-footer">
   <p>Versão $version$ · construída em $builddate$ ·
   <a href="https://github.com/bcamarneiro/cannabis-legalization">Código e histórico</a></p>
 </footer>
 <script src="pagefind/pagefind-ui.js"></script>
+<script>(function () {
+  var b = document.querySelector(".menu-btn");
+  b.addEventListener("click", function () {
+    var open = document.body.classList.toggle("menu-open");
+    b.setAttribute("aria-expanded", open);
+  });
+})();</script>
 <script>window.addEventListener("DOMContentLoaded", function () {
   if (window.PagefindUI) { new PagefindUI({ element: "#search", showSubResults: true }); }
 });</script>
