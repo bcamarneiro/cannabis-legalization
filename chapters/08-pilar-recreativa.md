@@ -68,7 +68,7 @@ Cada clube deve ter um **Präventionsbeauftragter** (Oficial de Prevenção) —
 5. **Protecção de populações vulneráveis**
    - Identificar grávidas/lactantes e oferecer referenciação obstetrícia (ver secção Protecção Materno-Infantil)
    - Negar acesso a menores (verificação ID) — um dos **dois únicos poderes de veto do Oficial**
-   - Recusar admissão a candidatos com psicose activa não estabilizada — o outro poder de veto; decide o Oficial, e não lhe cabe nenhum outro. O veto assenta em diagnóstico conhecido (declarado pelo candidato ou informação clínica que ele traga), não no rastreio (PHQ-2, GAD-2, AUDIT-C, história familiar), que não detecta psicose. O clube não aplica os critérios de exclusão da prescrição de THC (gravidez, psicose pessoal estabilizada, capítulo 7): a receita é um acto médico pelo qual o médico responde, e a admissão num clube é uma escolha de adulto, como a compra de álcool. A assimetria é deliberada; a uma grávida, o clube referencia para a obstetrícia.
+   - Recusar admissão a candidatos com psicose activa não estabilizada — o outro poder de veto; decide o Oficial, e não lhe cabe nenhum outro. O veto assenta em diagnóstico conhecido (declarado pelo candidato ou informação clínica que ele traga), não no rastreio (PHQ-2, GAD-2, AUDIT-C, história familiar), que não detecta psicose. O clube não aplica os critérios de exclusão da prescrição de THC (gravidez, psicose pessoal, capítulo 7; o clube só recusa a psicose activa não estabilizada): a receita é um acto médico pelo qual o médico responde, e a admissão num clube é uma escolha de adulto, como a compra de álcool. A assimetria é deliberada; a uma grávida, o clube referencia para a obstetrícia.
 
 6. **Relatórios e responsabilização**
    - Relatório trimestral ao ICAD: número de referenciações, padrões identificados, taxa de follow-up bem-sucedido
@@ -160,7 +160,7 @@ O Oficial de Prevenção implementa screening obrigatório na admissão:
 
 - **Uso problemático álcool:** AUDIT-C ≥4 (homens) ou ≥3 (mulheres) + cannabis regular → referenciação CAT (Centro de Apoio a Toxicodependentes) ou consulta adições SNS
 - **Dependência tabaco severa + cannabis:** Fumador diário tabaco (>10 cigarros/dia) + cannabis diária → oferecer referenciação consulta cessação tabágica + screening CUD
-- **Triplo uso frequente:** Cannabis semanal + álcool >2x/semana + tabaco diário → conversa proactiva Oficial Prevenção, monitorização mensal, referenciação se padrão persistir
+- **Triplo uso frequente:** Quantidades levantadas compatíveis com uso semanal ou mais + álcool >2x/semana + tabaco diário → conversa proactiva Oficial Prevenção, monitorização mensal, referenciação se padrão persistir
 - **Sintomas depressão/ansiedade + poliuso:** PHQ-2 ≥3 ou GAD-2 ≥3 + consumo múltiplas substâncias → referenciação psiquiatria/psicologia SNS com indicação de dual diagnosis
 
 **Educação e harm reduction:**
@@ -270,7 +270,7 @@ Os clubes devem implementar **rastreabilidade completa** da cannabis cultivada, 
 - **Rastreio "da semente à distribuição":** Documentação de todas as fases (sementeira, cultivo, colheita, armazenamento, entrega)
 - **Privacidade e protecção de dados (RGPD):** O rastreio de admissão (PHQ-2, GAD-2, AUDIT-C, história familiar de psicose) é informação de saúde, na categoria especial do art. 9.º do RGPD. A filiação e as quantidades levantadas não o são por si (ver «Protecção Laboral»), mas tratam-se com protecção equivalente. Propõe-se separar os dados em dois níveis:
   - **No clube:** a identificação do membro, o rastreio, as notas do Oficial de Prevenção e as quantidades levantadas por membro, com o nome (é por elas que o clube aplica os limites). O rastreio fica no clube, com acesso do Oficial de Prevenção e só do que a regulamentação permitir à inspecção, e não é enviado ao Estado nem a outro clube.
-  - **Na base de dados nacional:** um pseudónimo por membro (para verificar a inscrição num único clube e o limite mensal) e as quantidades levantadas, sem nome nem dados de saúde. Um pseudónimo continua a ser dado pessoal; quem o gera e quem o pode reverter fica na regulamentação. O ICAD é responsável pela base nacional; cada clube, pelos dados que guarda, e os dois alimentam-na, pelo que a regulamentação define as responsabilidades de cada um (art. 26.º do RGPD).
+  - **Na base de dados nacional:** um pseudónimo por membro (para verificar a inscrição num único clube e o limite mensal) e as quantidades levantadas, sem nome nem dados de saúde. Um pseudónimo continua a ser dado pessoal; quem o gera e quem o pode reverter fica na regulamentação. O ICAD gere a base nacional, e o ICAD e os clubes que a alimentam são responsáveis conjuntos por ela, com as responsabilidades de cada um fixadas na regulamentação (art. 26.º do RGPD); cada clube responde sozinho pelos dados que só ele guarda.
   - **Antes de a base de dados funcionar:** avaliação de impacto sobre a protecção de dados (art. 35.º do RGPD) e parecer da CNPD sobre o diploma que a cria (art. 36.º, n.º 4). Prazos de conservação, regras de acesso das autoridades em fiscalização e direitos dos membros ficam na regulamentação, sujeitos a esse parecer.
 
 **Transparência financeira — Modelo base alemão (§1 Nr. 13, §§24 e 26 KCanG) [@kcang2024]:**
