@@ -53,6 +53,7 @@ pandoc "$TEMP_MD" \
 python3 -c 'import sys, zipfile; zipfile.ZipFile(sys.argv[1]).extractall(sys.argv[2])' "$ZIP" "$SITE_DIR"
 rm -f "$ZIP"
 cp "$SITE_SRC/site.css" "$SITE_DIR/site.css"
+python3 "$SITE_SRC/postprocess.py" "$SITE_DIR"
 
 if [[ -d "$PROJECT_DIR/assets/diagrams" ]]; then
     mkdir -p "$SITE_DIR/assets/diagrams"
