@@ -11,7 +11,7 @@ Proposta baseada no modelo alemão (KCanG) [@kcang2024; @bundesministerium2024],
 * 18-20 anos: THC máximo 10% e 30 g/mês; a partir dos 21 anos: 50 g/mês. Uma eventual venda comercial (Fase 3, condicional) seria só para maiores de 21
 * Posse em público: até 25g
 * Posse em casa: até 50g
-* Fora de Portugal vale a lei do país onde se está. Em Espanha, a posse de canábis em via pública é infracção grave, com coima de €601 a €30.000 (LO 4/2015, art. 36.16) [@lo4_2015]. A Convenção de Aplicação do Acordo de Schengen obriga a reprimir a cedência, a venda e a exportação (art. 71.º), não o consumo próprio [@cisa1990]; a regulação portuguesa não tem efeito fora do território
+* **Aviso a quem viaja:** fora de Portugal vale a lei do país onde se está. Em Espanha, o consumo ou a posse de cannabis em via pública é infracção grave, com coima a partir de €601 (LO 4/2015, arts. 36.16 e 39.1) [@lo4_2015]. A regulação portuguesa não tem efeito fora do território; o que o art. 71 da Convenção de Aplicação do Acordo de Schengen exige está no capítulo 10
 
 ## Clubes sociais de cannabis {#clubes-sociais-de-cannabis}
 
@@ -84,7 +84,7 @@ Alemanha (§23 KCanG) exige apenas formação certificada em addiction preventio
 - **Experiência preferencial:** Trabalho prévio com dependências, harm reduction, ou saúde mental comunitária (mínimo 1 ano)
 - **Competências interpessoais:** Empatia, comunicação não-punitiva, capacidade de estabelecer limites sem estigmatizar
 
-**De onde saem os Oficiais:** são até 92 pessoas com 46 clubes (36 a 74 nos cenários de 18 a 37 clubes). As licenciaturas aceites têm em Portugal cerca de 28 mil psicólogos e 12 mil assistentes sociais inscritos [@dn2026psicologos; @sabado2026assistentes], e cerca de 85 mil enfermeiros em actividade (INE, 2024, citado pela imprensa; por verificar na fonte): 92 pessoas são menos de 0,1% deste universo. O que não existe hoje é o curso de 40 horas, que tem de estar acreditado antes do licenciamento. Os Oficiais são contratados pelos clubes, em lugares novos; nada na proposta os vai buscar ao ICAD nem ao SNS, e a experiência em dependências é preferencial, não obrigatória.
+**De onde saem os Oficiais:** são até 92 postos a tempo inteiro com 46 clubes (36 a 74 nos cenários de 18 a 37 clubes). Só entre psicólogos e assistentes sociais há em Portugal cerca de 40 mil inscritos (cerca de 28 mil e 12 mil) [@dn2026psicologos; @sabado2026assistentes]: 92 postos são menos de 0,3% deles, sem contar os enfermeiros. O que não existe hoje é o curso de 40 horas, que tem de estar acreditado antes do licenciamento. Os Oficiais são contratados pelos clubes, em lugares novos; nada na proposta os vai buscar ao ICAD nem ao SNS, e a experiência em dependências é preferencial, não obrigatória.
 
 **Justificação requisitos mais rigorosos:** Portugal não tem tradição de Cannabis Social Clubs. Exigir qualificação formal superior (licenciatura + formação especializada) desde o início reduz, na avaliação dos autores, o risco de implementação deficiente. A Alemanha dispensa a licenciatura, possivelmente porque já dispõe de uma rede de centros de prevenção de adições que emite os certificados exigidos.
 
@@ -268,9 +268,9 @@ Os clubes devem implementar **rastreabilidade completa** da cannabis cultivada, 
 - **Registo individual de distribuições:** Cada entrega a um membro é documentada com data, quantidade e tipo de produto
 - **Objectivo:** Garantir cumprimento de limites mensais (50g/mês por membro) e prevenir revenda
 - **Rastreio "da semente à distribuição":** Documentação de todas as fases (sementeira, cultivo, colheita, armazenamento, entrega)
-- **Privacidade e protecção de dados (RGPD):** Ser membro de um clube e as quantidades levantadas dizem respeito ao consumo de uma substância, e o rastreio de admissão (PHQ-2, GAD-2, AUDIT-C, história familiar de psicose) é informação de saúde: o tratamento cai na categoria especial do art. 9.º do RGPD. Propõe-se separar os dados em dois níveis:
-  - **No clube:** a identificação do membro, o rastreio e as notas do Oficial de Prevenção. O rastreio fica no clube, com acesso só do Oficial de Prevenção, e não é enviado ao Estado nem a outro clube.
-  - **Na base de dados nacional:** só um pseudónimo por membro (para verificar a inscrição num único clube e o limite mensal) e as quantidades levantadas, sem nome nem dados de saúde. O responsável pelo tratamento é o ICAD.
+- **Privacidade e protecção de dados (RGPD):** O rastreio de admissão (PHQ-2, GAD-2, AUDIT-C, história familiar de psicose) é informação de saúde, na categoria especial do art. 9.º do RGPD. A filiação e as quantidades levantadas não o são por si (ver «Protecção Laboral»), mas tratam-se com protecção equivalente. Propõe-se separar os dados em dois níveis:
+  - **No clube:** a identificação do membro, o rastreio e as notas do Oficial de Prevenção. O rastreio fica no clube, com acesso do Oficial de Prevenção e só do que a regulamentação permitir à inspecção, e não é enviado ao Estado nem a outro clube.
+  - **Na base de dados nacional:** um pseudónimo por membro (para verificar a inscrição num único clube e o limite mensal) e as quantidades levantadas, sem nome nem dados de saúde. Um pseudónimo continua a ser dado pessoal; quem o gera e quem o pode reverter fica na regulamentação. O responsável pelo tratamento é o ICAD.
   - **Antes de a base de dados funcionar:** avaliação de impacto sobre a protecção de dados (art. 35.º do RGPD) e parecer da CNPD sobre o diploma que a cria (art. 36.º, n.º 4). Prazos de conservação, regras de acesso das autoridades em fiscalização e direitos dos membros ficam na regulamentação, sujeitos a esse parecer.
 
 **Transparência financeira — Modelo base alemão (§1 Nr. 13, §§24 e 26 KCanG) [@kcang2024]:**
@@ -313,7 +313,7 @@ O regime alemão prevê a revogação da licença após violações repetidas do
 - **Falta de transparência financeira:** Recusa de apresentar contas ou auditoria = licença revogada imediatamente
 - **Distribuição a menores:** Revogação permanente da licença + processo criminal contra responsáveis
 
-**Um adulto que cede a um menor:** a regulação não muda nada para menores de 18 anos. Dar ou oferecer canábis a um menor, mesmo sem lucro e em pequena quantidade, continua a ser crime de tráfico (DL 15/93, art. 21.º, 4 a 12 anos de prisão; art. 25.º, 1 a 5 anos, se a ilicitude for consideravelmente diminuída), agravado de um quarto quando a droga é entregue a menores (art. 24.º, al. a)) [@dl15_93]. O que vale para o membro de um clube vale para o cultivador em casa.
+**Um adulto que cede a um menor:** a regulação não muda nada para menores de 18 anos. Dar ou oferecer cannabis a um menor, mesmo sem lucro e em pequena quantidade, continua a ser crime de tráfico (DL 15/93, art. 21.º, 4 a 12 anos de prisão; art. 25.º, 1 a 5 anos, se a ilicitude for consideravelmente diminuída), agravado de um quarto quando a droga é entregue a menores (art. 24.º, al. a)) [@dl15_93]. O que vale para o membro de um clube vale para o cultivador em casa.
 
 **Justificação:** Framework alemão estrutura fiscalização rigorosa + transparência total para modelo non-profit. A rastreabilidade individual é necessária (limites legais), mas dados permanecem privados salvo fiscalização. A evidência sobre deslocação do mercado ilegal vem de modelos comerciais, não de clubes: no Canadá, cerca de 78% da despesa em cannabis ia para fontes legais em 2022 [@hammond2025] e ~30% da despesa continuava não licenciada em 2024 [@statcan2025cannabis]; 3% dos consumidores indicam fonte habitual ilegal [@healthcanada2024]. Na Alemanha, o relatório intercalar oficial conclui que os clubes ainda não deslocaram o mercado ilegal de forma significativa [@ekocan2025], e um inquérito ponderado em painel online encontrou 50,7% de consumidores com alguma fonte legal [@manthey2025germany].
 
@@ -437,7 +437,7 @@ Cannabis de autocultivo (3 plantas) com **sementes de origem e genética conheci
 * Plantas seguras e inacessíveis a menores
 * Proibida venda ou cedência
 
-**A objecção de João Goulão ao autocultivo** (capítulo 2): o autocultivo impede controlar a concentração e os contaminantes e cobrar impostos. É verdade, e esta proposta aceita-o. Com 3 plantas por adulto não há teste ao produto nem receita fiscal, e as sementes de fornecedores autorizados só dão a gama esperada de THC, não o teor final. O que se propõe em troca é informação: cada semente vendida leva a gama de THC da variedade e um guia de cultivo e de consumo de menor risco. O limite de 3 plantas mantém a escala pequena, de consumo próprio.
+**A objecção de João Goulão ao autocultivo** (capítulo 2): o autocultivo impede controlar a concentração e os contaminantes e cobrar impostos. Concede-se. Com 3 plantas por adulto não há teste ao produto nem receita fiscal, e as sementes de fornecedores autorizados só dão a gama esperada de THC, não o teor final. O que se propõe em troca é informação: cada embalagem de sementes distribuída leva a gama de THC esperada da variedade, como já prevê o rótulo, e informação de consumo de menor risco do ICAD. O limite de 3 plantas mantém a escala pequena, de consumo próprio.
 
 #### Modelo de Enforcement (reactivo, não proactivo)
 
@@ -544,10 +544,6 @@ O Código do Trabalho português **não prevê testes de drogas obrigatórios** 
 
 **Diferença face aos EUA:** Nos Estados Unidos, o *employment at-will* permite despedimento por teste positivo de cannabis em muitos estados, mesmo onde o consumo é legal. Em Portugal, o Código do Trabalho (Lei n.º 7/2009 e Lei n.º 13/2023) exige justa causa para o despedimento (art. 351.º); entende-se que o consumo fora do horário de trabalho, por si só, não a constitui, salvo se afectar o desempenho ou a segurança — interpretação dos autores, que carece de confirmação jurisprudencial.
 
-#### Responsabilidades parentais
-
-O uso legal de canábis por um pai ou uma mãe não conta, por si, contra eles, como não conta o consumo de álcool. O critério da lei de protecção de crianças e jovens é o perigo concreto para a criança (Lei 147/99, art. 3.º), e nenhuma das situações que a lei enumera é o consumo dos pais [@lei147_1999]. Em dois acórdãos recentes das Relações de Coimbra (2025) e do Porto (2023) em que um progenitor consumia canábis, o consumo não foi fundamento isolado de nenhuma decisão [@trc2025; @trp2023].
-
 #### Proposta de salvaguardas laborais
 
 Com a regulação do consumo recreativo, propõe-se clarificação legislativa:
@@ -558,6 +554,10 @@ Com a regulação do consumo recreativo, propõe-se clarificação legislativa:
 4. **Protecção de dados:** Propõe-se norma expressa, no quadro do art. 88.º do RGPD (tratamento no contexto laboral) e do art. 28.º da Lei n.º 58/2019 (relações laborais), que concretize para a filiação em clubes a proibição geral do art. 17.º, n.º 1, alínea a), do Código do Trabalho, e proíba o empregador de pedir ou tratar dados de filiação em clubes, com protecção equivalente à das categorias especiais — empregadores **não podem** aceder a esta informação. Os dados de filiação não são, por si, "dados relativos à saúde" na definição do RGPD, e a lei nacional não pode alargar a lista de categorias especiais do art. 9.º (o n.º 4 só deixa os Estados-membros pôr condições a mais aos dados genéticos, biométricos e de saúde)
 
 **Nota:** Esta é uma área que necessita de desenvolvimento legislativo específico, idealmente em coordenação com parceiros sociais (sindicatos, associações patronais) e a Autoridade para as Condições do Trabalho (ACT). A experiência canadiana e alemã pode informar o processo, mas o enquadramento laboral português (mais protector que o anglo-saxónico) oferece base sólida.
+
+#### Responsabilidades parentais
+
+O uso legal de cannabis por um pai ou uma mãe não conta, por si, contra eles, como não conta o consumo de álcool. O critério da lei de protecção de crianças e jovens é o perigo concreto para a criança (Lei 147/99, art. 3.º), e o consumo dos pais não está entre as situações que a lei enumera [@lei147_1999]; quando põe a criança em perigo, conta, como conta o álcool.
 
 ## Integração da Indústria Licenciada Existente {#integração-da-indústria-licenciada-existente}
 

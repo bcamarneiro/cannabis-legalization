@@ -200,7 +200,7 @@ Os três cenários não têm probabilidades quantificadas: não existe método n
 - Construir consenso mais amplo possível (não depender de um partido)
 - Documentar processo de forma que novo governo possa continuar
 - Versão "mínima viável" pronta para aprovação rápida se janela política surgir
-- **Se uma maioria posterior revogar a lei:** propõe-se uma norma transitória na própria lei. As licenças em vigor à data da revogação continuam válidas até ao fim do seu prazo (7 anos, Anexo A), sem renovação, e os membros mantêm o acesso ao seu clube até lá. Isto não impede a revogação, mas dá aos clubes, que se endividaram para abrir, e aos membros um fim previsível, e evita que uns e outros voltem de um dia para o outro ao mercado ilegal. Uma norma destas pode ser ela própria revogada pela mesma maioria; o que protege é o custo político de fechar clubes a funcionar, não a norma.
+- **Se uma maioria posterior revogar a lei:** propõe-se uma norma transitória na própria lei. As licenças em vigor à data da revogação continuam válidas até ao fim do seu prazo (7 anos, Anexo A), sem renovação, e os membros mantêm o acesso ao seu clube até lá. Isto não impede a revogação nem garante que um clube acabe de pagar a dívida de arranque (38 a 88 meses depois da primeira distribuição, Anexo A), sobretudo se a licença já for a meio. Dá aos clubes e aos membros um fim previsível e evita que voltem de um dia para o outro ao mercado ilegal.
 
 ### 4. Resistência Municipal {#resistência-municipal}
 
