@@ -139,7 +139,7 @@ Em Portugal, cerca de 10,5% da população (15-74 anos) já experimentou cannabi
 
 **Resposta curta (30s):**
 
-"Pode haver poupanças, mas não estão quantificadas: a evidência de que a cannabis reduz o uso de opiáceos é mista — estudos observacionais com resultados contraditórios e uma coorte prospectiva sem efeito poupador [@bradford2018opioids; @shover2019opioids; @campbell2018lancet] —, e o risco de morte por toxicidade directa é negligenciável [@rock2022deaths]. Por isso propomos comparticipação selectiva, avaliação económica prévia e limite orçamental anual. A questão não é se as pessoas vão usar — é se usam produto regulado com acompanhamento médico, ou continuam no mercado negro."
+"Pode haver poupanças, mas não estão quantificadas: a evidência de que a cannabis reduz o uso de opiáceos é mista — estudos observacionais com resultados contraditórios e uma coorte prospectiva sem efeito poupador [@bradford2018opioids; @shover2019opioids; @campbell2018lancet] —, e o risco de morte por toxicidade directa é negligenciável [@rock2022deaths]. Por isso propomos comparticipação selectiva, avaliação económica prévia do Infarmed e acordos de partilha de risco (preço-volume) com os titulares. A questão não é se as pessoas vão usar — é se usam produto regulado com acompanhamento médico, ou continuam no mercado negro."
 
 **Resposta desenvolvida (2min):**
 
@@ -172,7 +172,7 @@ A comparticipação tem de ser selectiva por uma razão simples de escala:
 * **Prevalência dor crónica em Portugal:** **37% da população adulta** (36,7%; inquérito de 2007-2008) [@azevedo2012chronic]
 * **Custo por doente:** da ordem de algumas centenas de euros por mês (pressuposto ilustrativo dos autores, sem fonte de preço; os €150 por 15 g da flor Tilray em farmácia [@euronews2024] dão a ordem de grandeza)
 * **Ordem de grandeza:** comparticipar todos os adultos com dor crónica custaria, por hipótese extrema e não realista, um valor da ordem do orçamento da saúde (37% de ~9 milhões de adultos ≈ 3,3 milhões de doentes × €300/mês × 12 ≈ €12 mil milhões/ano, contra €17,3 mil milhões de orçamento da saúde em 2026 [@ine2024pop; @publico2025oe2026]). Ninguém propõe esse cenário; serve apenas para mostrar porque é que a comparticipação tem de ter critérios clínicos
-* **Conclusão:** A comparticipação só é sustentável se for selectiva e com limite orçamental anual
+* **Conclusão:** A comparticipação só é sustentável se for selectiva, com avaliação económica do Infarmed por produto e acordos de partilha de risco (preço-volume)
 
 **Por isso, a proposta é estratificada:**
 
@@ -187,7 +187,7 @@ A pergunta não é se a comparticipação custa dinheiro — é se custa **mais 
 * Perdemos oportunidade de poupar em medicação mais cara
 * Não geramos impostos específicos sobre cannabis (regime de IVA dos clubes: ver capítulo 4)
 
-Não está quantificado se a comparticipação selectiva seria custo-neutra: a substituição de medicação cara é incerta e as poupanças com emergências não foram estimadas. Por isso propomos uma avaliação económica prévia e um limite orçamental anual."
+Não está quantificado se a comparticipação selectiva seria custo-neutra: a substituição de medicação cara é incerta e as poupanças com emergências não foram estimadas. Por isso propomos uma avaliação económica prévia do Infarmed por produto e acordos de partilha de risco (preço-volume) com os titulares."
 
 **Dados de suporte:**
 
@@ -205,7 +205,7 @@ Não está quantificado se a comparticipação selectiva seria custo-neutra: a s
 
 **Resposta curta (30s):**
 
-"Não. A comparticipação é exclusivamente para **doentes com prescrição médica** para condições clínicas específicas (dor oncológica, epilepsia resistente, espasticidade). Não é para uso recreativo. Aliás, Portugal exportou 79,9 toneladas de cannabis medicinal em 2025 [@infarmed2026atividade], mas os doentes a quem é prescrita flor pagam cerca de €150 por 15 g do bolso (preço reportado em 2024) [@euronews2024] — uma incoerência que a comparticipação selectiva não resolve para a flor: a comparticipação cobre extractos e preparações padronizadas, e a flor fica para depois da avaliação da comissão técnica."
+"Não. A comparticipação é exclusivamente para **doentes com prescrição médica** para condições clínicas específicas (dor oncológica, epilepsia resistente, espasticidade da esclerose múltipla, náuseas e vómitos da quimioterapia). Não é para uso recreativo. Aliás, Portugal exportou 79,9 toneladas de cannabis medicinal em 2025 [@infarmed2026atividade], mas os doentes a quem é prescrita flor pagam cerca de €150 por 15 g do bolso (preço reportado em 2024) [@euronews2024] — uma incoerência que a comparticipação selectiva não resolve para a flor: a comparticipação cobre extractos e preparações padronizadas, e a flor fica para depois da avaliação da comissão técnica."
 
 **Resposta desenvolvida (2min):**
 

@@ -68,7 +68,7 @@ Cada clube deve ter um **Präventionsbeauftragter** (Oficial de Prevenção) —
 5. **Protecção de populações vulneráveis**
    - Identificar grávidas/lactantes e oferecer referenciação obstetrícia (ver secção Protecção Materno-Infantil)
    - Negar acesso a menores (verificação ID) — um dos **dois únicos poderes de veto do Oficial**
-   - Recusar admissão a candidatos com psicose activa não estabilizada — o outro poder de veto; decide o Oficial, e não lhe cabe nenhum outro
+   - Recusar admissão a candidatos com psicose activa não estabilizada — o outro poder de veto; decide o Oficial, e não lhe cabe nenhum outro. O veto assenta em diagnóstico conhecido (declarado pelo candidato ou informação clínica que ele traga), não no rastreio (PHQ-2, GAD-2, AUDIT-C, história familiar), que não detecta psicose
 
 6. **Relatórios e responsabilização**
    - Relatório trimestral ao ICAD: número de referenciações, padrões identificados, taxa de follow-up bem-sucedido
@@ -84,7 +84,7 @@ Alemanha (§23 KCanG) exige apenas formação certificada em addiction preventio
 - **Experiência preferencial:** Trabalho prévio com dependências, harm reduction, ou saúde mental comunitária (mínimo 1 ano)
 - **Competências interpessoais:** Empatia, comunicação não-punitiva, capacidade de estabelecer limites sem estigmatizar
 
-**De onde saem os Oficiais:** são até 92 postos a tempo inteiro com 46 clubes (36 a 74 nos cenários de 18 a 37 clubes). Só entre psicólogos e assistentes sociais há em Portugal cerca de 40 mil inscritos (cerca de 28 mil e 12 mil) [@dn2026psicologos; @sabado2026assistentes]: 92 postos são menos de 0,3% deles, sem contar os enfermeiros. O que não existe hoje é o curso de 40 horas, que tem de estar acreditado antes do licenciamento. Os Oficiais são contratados pelos clubes, em lugares novos; nada na proposta os vai buscar ao ICAD nem ao SNS, e a experiência em dependências é preferencial, não obrigatória.
+**De onde saem os Oficiais:** são até 92 postos a tempo inteiro com 46 clubes (36 a 74 nos cenários de 18 a 37 clubes). Só entre psicólogos e assistentes sociais há em Portugal cerca de 40 mil inscritos nas ordens, incluindo estagiários (cerca de 28 mil e 12 mil) [@dn2026psicologos; @sabado2026assistentes]: 92 postos são menos de 0,3% deles, sem contar os enfermeiros. O que não existe hoje é o curso de 40 horas, que tem de estar acreditado antes do licenciamento. Os Oficiais são contratados pelos clubes, em lugares novos; nada na proposta os vai buscar ao ICAD nem ao SNS, e a experiência em dependências é preferencial, não obrigatória.
 
 **Justificação requisitos mais rigorosos:** Portugal não tem tradição de Cannabis Social Clubs. Exigir qualificação formal superior (licenciatura + formação especializada) desde o início reduz, na avaliação dos autores, o risco de implementação deficiente. A Alemanha dispensa a licenciatura, possivelmente porque já dispõe de uma rede de centros de prevenção de adições que emite os certificados exigidos.
 
@@ -218,9 +218,9 @@ Os pontos acima são raciocínio dos autores sobre dinâmicas de grupo, não res
    - Normalizar redução ou pausa: "muitos membros fazem pausas regulares (tolerance breaks)"
 
 3. **Monitorização individual (não comparações grupais):**
-   - Oficial de Prevenção analisa padrões de cada membro individualmente vs. seu próprio baseline
+   - Oficial de Prevenção compara as quantidades levantadas de cada membro com o seu próprio histórico
    - Evita rankings, comparações, ou estatísticas grupais que possam criar competição
-   - Conversas privadas com membros cujo uso está a aumentar — sem exposição ao grupo
+   - Conversas privadas com membros cujas quantidades levantadas estão a aumentar — sem exposição ao grupo
 
 4. **Limite de tamanho do clube (máximo 500 membros):**
    - Previne mega-clubes onde anonimato facilitaria normalização descontrolada
@@ -269,7 +269,7 @@ Os clubes devem implementar **rastreabilidade completa** da cannabis cultivada, 
 - **Objectivo:** Garantir cumprimento de limites mensais (50g/mês por membro) e prevenir revenda
 - **Rastreio "da semente à distribuição":** Documentação de todas as fases (sementeira, cultivo, colheita, armazenamento, entrega)
 - **Privacidade e protecção de dados (RGPD):** O rastreio de admissão (PHQ-2, GAD-2, AUDIT-C, história familiar de psicose) é informação de saúde, na categoria especial do art. 9.º do RGPD. A filiação e as quantidades levantadas não o são por si (ver «Protecção Laboral»), mas tratam-se com protecção equivalente. Propõe-se separar os dados em dois níveis:
-  - **No clube:** a identificação do membro, o rastreio e as notas do Oficial de Prevenção. O rastreio fica no clube, com acesso do Oficial de Prevenção e só do que a regulamentação permitir à inspecção, e não é enviado ao Estado nem a outro clube.
+  - **No clube:** a identificação do membro, o rastreio, as notas do Oficial de Prevenção e as quantidades levantadas por membro, com o nome (é por elas que o clube aplica os limites). O rastreio fica no clube, com acesso do Oficial de Prevenção e só do que a regulamentação permitir à inspecção, e não é enviado ao Estado nem a outro clube.
   - **Na base de dados nacional:** um pseudónimo por membro (para verificar a inscrição num único clube e o limite mensal) e as quantidades levantadas, sem nome nem dados de saúde. Um pseudónimo continua a ser dado pessoal; quem o gera e quem o pode reverter fica na regulamentação. O responsável pelo tratamento é o ICAD.
   - **Antes de a base de dados funcionar:** avaliação de impacto sobre a protecção de dados (art. 35.º do RGPD) e parecer da CNPD sobre o diploma que a cria (art. 36.º, n.º 4). Prazos de conservação, regras de acesso das autoridades em fiscalização e direitos dos membros ficam na regulamentação, sujeitos a esse parecer.
 
@@ -317,7 +317,7 @@ O regime alemão prevê a revogação da licença após violações repetidas do
 
 **Justificação:** Framework alemão estrutura fiscalização rigorosa + transparência total para modelo non-profit. A rastreabilidade individual é necessária (limites legais), mas dados permanecem privados salvo fiscalização. A evidência sobre deslocação do mercado ilegal vem de modelos comerciais, não de clubes: no Canadá, cerca de 78% da despesa em cannabis ia para fontes legais em 2022 [@hammond2025] e ~30% da despesa continuava não licenciada em 2024 [@statcan2025cannabis]; 3% dos consumidores indicam fonte habitual ilegal [@healthcanada2024]. Na Alemanha, o relatório intercalar oficial conclui que os clubes ainda não deslocaram o mercado ilegal de forma significativa [@ekocan2025], e um inquérito ponderado em painel online encontrou 50,7% de consumidores com alguma fonte legal [@manthey2025germany].
 
-#### Proteção Materno-Infantil
+#### Protecção Materno-Infantil
 
 **Avisos obrigatórios e rotulagem (proposta para Portugal; a ACOG não trata de rotulagem de produtos):**
 
@@ -438,7 +438,7 @@ Cannabis de autocultivo (3 plantas) com **sementes de origem e genética conheci
 * Plantas seguras e inacessíveis a menores
 * Proibida venda ou cedência
 
-**A objecção de João Goulão ao autocultivo** (capítulo 2): o autocultivo impede controlar a concentração e os contaminantes e cobrar impostos. Concede-se. Com 3 plantas por adulto não há teste ao produto nem receita fiscal, e as sementes de fornecedores autorizados só dão a gama esperada de THC, não o teor final. O que se propõe em troca é informação: cada embalagem de sementes distribuída leva a gama de THC esperada da variedade, como já prevê o rótulo, e informação de consumo de menor risco do ICAD. O limite de 3 plantas mantém a escala pequena, de consumo próprio.
+**A objecção de João Goulão ao autocultivo** (capítulo 2): o autocultivo impede controlar a concentração e os contaminantes e cobrar impostos. Reconhece-se. Com 3 plantas por adulto não há teste ao produto nem receita fiscal, e as sementes de fornecedores autorizados só dão a gama esperada de THC, não o teor final. O que se propõe em troca é informação: cada embalagem de sementes distribuída leva a gama de THC esperada da variedade, como já prevê o rótulo, e informação de consumo de menor risco do ICAD. O limite de 3 plantas mantém a escala pequena, de consumo próprio.
 
 #### Modelo de Enforcement (reactivo, não proactivo)
 
@@ -558,7 +558,7 @@ Com a regulação do consumo recreativo, propõe-se clarificação legislativa:
 
 #### Responsabilidades parentais
 
-O uso legal de cannabis por um pai ou uma mãe não conta, por si, contra eles, como não conta o consumo de álcool. O critério da lei de protecção de crianças e jovens é o perigo concreto para a criança (Lei 147/99, art. 3.º), e o consumo dos pais não está entre as situações que a lei enumera [@lei147_1999]; quando põe a criança em perigo, conta, como conta o álcool.
+O uso legal de cannabis por um pai ou uma mãe não conta, por si, contra eles, como não conta o consumo de álcool. O critério da lei de protecção de crianças e jovens é o perigo concreto para a criança (Lei 147/99, art. 3.º), e a lei não faz do consumo dos pais uma situação de perigo por si (a lista do n.º 2 é exemplificativa) [@lei147_1999]; quando põe a criança em perigo, conta, como conta o álcool.
 
 ## Integração da Indústria Licenciada Existente {#integração-da-indústria-licenciada-existente}
 
@@ -623,7 +623,7 @@ Produtores podem **fornecer assistência técnica** a clubes (mediante pagamento
 
 ## Condução {#condução}
 * Limite: 3,5 ng/ml de THC no soro sanguíneo (cerca de 2 ng/ml em sangue total; conversão no capítulo 4)
-* Condutores em regime probatório (os três primeiros anos da carta) e menores de 21 (critério proposto pelos autores): limiar analítico de 1,0 ng/ml no soro, sem álcool (abaixo de 1,0 ng/ml não há infracção; o consumo misto segue os 3,5 ng/ml; ver capítulo 4)
+* Condutores em regime probatório (os três primeiros anos da carta) e menores de 21 (critério proposto pelos autores): limiar analítico de 1,0 ng/ml no soro, com ou sem álcool (abaixo de 1,0 ng/ml não há infracção; o consumo misto agrava a infracção, a partir de 3,5 ng/ml para os outros condutores e a partir de 1,0 ng/ml para novatos e <21; ver capítulo 4)
 * Proibição absoluta: mistura cannabis + álcool
 * Investimento em tecnologia de testagem antes da implementação
 * Fundamentação e fontes: ver capítulo sobre a ciência (secção condução)

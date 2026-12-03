@@ -358,7 +358,7 @@ Nota: os extremos de cada linha vêm de cenários diferentes, e por isso as linh
 
 **Crítica legítima:** Assumir que 200-300 pessoas pagam €500-1.000 **antes do clube existir** é irrealista — fundadores precisam ver licença aprovada antes de investir quantias significativas.
 
-**Sem crédito não há clube.** Mesmo com o subsídio e os fundadores, todos os cenários precisam de crédito, e nenhum banco se comprometeu a dá-lo: a circular do Banco de Portugal, a CGD, o Crédito Agrícola e a cooperativa de crédito (ver «Desafio Bancário») são propostas, não garantias. Este documento não propõe garantia pública aos empréstimos, que poria o risco do clube no Orçamento do Estado. O risco fica dito: se os bancos recusarem, o clube não abre, e o número de clubes a funcionar pode ficar abaixo do cenário pessimista.
+**Sem crédito não há clube.** Mesmo com o subsídio e os fundadores, todos os cenários precisam de crédito, e nenhum banco se comprometeu a dá-lo: a circular proposta ao Banco de Portugal, a CGD, o Crédito Agrícola e a cooperativa de crédito (ver «Desafio Bancário») são propostas, não garantias. Este documento não propõe garantia pública aos empréstimos, que poria o risco do clube no Orçamento do Estado. O risco fica dito: se os bancos recusarem, o clube não abre, e o número de clubes a funcionar pode ficar abaixo do cenário pessimista.
 
 **Precedentes internacionais:**
 
