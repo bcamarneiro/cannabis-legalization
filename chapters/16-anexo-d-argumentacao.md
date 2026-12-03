@@ -105,7 +105,7 @@ Em Portugal, cerca de 10,5% da população (15-74 anos) já experimentou cannabi
 
 **Evidência científica do THC medicinal:**
 
-* **Espasticidade na esclerose múltipla:** O Sativex (THC+CBD 1:1) está aprovado em vários países europeus apenas para esta indicação; no Canadá, com licença condicional, também para dor neuropática da esclerose múltipla e dor oncológica [@nabiximols2024; @jazzpharma2024sativex]; o THC é um dos dois componentes activos
+* **Espasticidade na esclerose múltipla:** O Sativex (THC+CBD 1:1) está aprovado em vários países europeus apenas para esta indicação; no Canadá, com licença condicional, também para dor neuropática da esclerose múltipla e dor oncológica [@nabiximols2024; @jazzpharma2024sativex], embora a revisão Cochrane de 2023 não encontre benefício na dor oncológica refractária aos opióides [@hauser2023cochrane]; o THC é um dos dois componentes activos
 * **Náuseas e vómitos oncológicos:** Dronabinol (THC sintético) aprovado pela FDA em **1985** [@ncbi2024dronabinol]
 * **Estimulação do apetite (HIV/cancro):** THC é o composto activo, com aprovação FDA posterior para anorexia associada a VIH/SIDA [@ncbi2024dronabinol]
 * **Insónias (evidência limitada e contraditória):** Revisão sistemática de **poucos estudos** (cinco, de baixa qualidade e com amostras pequenas) sugere que canabinóides podem melhorar o sono a curto prazo, mas a evidência é fraca [@bhagavan2020insomnia]. **CONTUDO:** Uma revisão recente (2025) de 102 estudos observacionais associa o **uso recreativo actual de cannabis a PIOR qualidade do sono** e mais sintomas de insónia, embora possa estar afectada por enviesamento e não se observe associação nos 19 estudos experimentais [@sciencedirect2025sleep]. **Risco dependência:** cerca de 33% (IC 22-44%) dos utilizadores com consumo regular (semanal ou diário) desenvolvem dependência de cannabis [@leung2020], e uso crónico cria tolerância (efeito diminui com o tempo). **Conclusão:** Evidência para uso crónico é fraca; uso a curto prazo pode ajudar, mas risco dependência + tolerância não justificam recomendação generalizada
@@ -114,38 +114,38 @@ Em Portugal, cerca de 10,5% da população (15-74 anos) já experimentou cannabi
 
 **O problema português — acesso interno limitado:**
 
-* Em 2023, Portugal **exportou 99,85% das quantidades vendidas**: 11.973 kg exportados vs. apenas **17 kg vendidos localmente** [@cannabislaw2024export; @cannabisesaude2024portugal; @infarmed2024]
+* Em 2023, Portugal **exportou 99,86% das quantidades vendidas**: 11.973 kg exportados vs. apenas **17 kg vendidos localmente** [@cannabislaw2024export; @cannabisesaude2024portugal; @infarmed2024]
 * **79.883 kg exportados em 2025** (31.188 kg em 2024; 66.305 kg só no 1.º semestre de 2026) [@infarmed2026atividade] — um dos maiores exportadores mundiais, apontado pela imprensa especializada, em 2024 e a partir dos dados de exportação publicados pelo Infarmed, como 2.º a seguir ao Canadá; não existe um ranking internacional oficial [@eco2024; @cannareporter2024]
 * **7.023 embalagens de produtos autorizados prescritas em 2025** (1.157 em 2023; 4.143 em 2024; 5.413 no 1.º semestre de 2026): o acesso cresce, mas a par das exportações; o Infarmed não publica o número de doentes [@infarmed2026atividade]
 * **Custo elevado:** ~€150 por 15 g de flor (preço reportado em 2024), **em regra sem comparticipação** (159 embalagens comparticipadas nas farmácias em 2025, 7 delas de flor) [@euronews2024; @infarmed2026dispensasns]
 * Prescrição **só após falha de tratamentos convencionais** [@lei332018]
 * Limitado a **7 indicações específicas** (Deliberação n.º 11/CD/2019 do Infarmed) [@publico2019indicacoes]: espasticidade (esclerose múltipla ou lesão medular), náuseas e vómitos, estimulação do apetite em cuidados paliativos, dor crónica (oncológica ou do sistema nervoso), epilepsias graves infantis, glaucoma resistente ao tratamento, Tourette
 
-**Conclusão:** A prioridade no medicinal não é apenas comparticipação. É o **alargamento das indicações**, a **simplificação da prescrição** (sem exigir falha prévia de outros tratamentos), e a **disponibilização de produtos com THC** adequados a preços acessíveis. Dizer que 'CBD é suficiente' é ignorar indicações em que o THC tem evidência moderada (dor crónica, espasticidade, náuseas, apetite), com os limites de tolerabilidade que a literatura reconhece."
+**Conclusão:** A prioridade no medicinal não é apenas comparticipação. É o **alargamento das indicações**, a **simplificação da prescrição** (sem exigir falha prévia de outros tratamentos para prescrever; a falha ou contra-indicação da primeira linha mantém-se como condição do reembolso, capítulo 7), e a **disponibilização de produtos com THC** adequados a preços acessíveis. Dizer que 'CBD é suficiente' é ignorar indicações em que o THC tem evidência moderada (dor crónica, espasticidade, náuseas, apetite; na dor oncológica refractária, a Cochrane de 2023 é negativa, capítulo 7), com os limites de tolerabilidade que a literatura reconhece."
 
 **Dados de suporte:**
 
-* Sativex (THC:CBD 1:1): aprovado em múltiplos países europeus só para espasticidade na esclerose múltipla; no Canadá, licença condicional também para dor neuropática da EM e dor oncológica [@nabiximols2024; @jazzpharma2024sativex]
+* Sativex (THC:CBD 1:1): aprovado em múltiplos países europeus só para espasticidade na esclerose múltipla; no Canadá, licença condicional também para dor neuropática da EM e dor oncológica [@nabiximols2024; @jazzpharma2024sativex]; na dor oncológica refractária, a Cochrane de 2023 não encontra benefício [@hauser2023cochrane]
 * Dronabinol (THC sintético): FDA 1985 (náuseas/vómitos), 1992 (anorexia HIV/AIDS) [@ncbi2024dronabinol]
 * Sono: evidência LIMITADA — poucos estudos de baixa qualidade sugerem melhoria a curto prazo; estudos observacionais associam o uso recreativo a pior sono (possível enviesamento) [@bhagavan2020insomnia; @sciencedirect2025sleep]
-* Portugal 2023: 11.973 kg exportados vs 17 kg vendidos localmente (99,85% exportação) [@cannabislaw2024export; @infarmed2024]
+* Portugal 2023: 11.973 kg exportados vs 17 kg vendidos localmente (99,86% exportação) [@cannabislaw2024export; @infarmed2024]
 * Portugal 2025: 79.883 kg exportados (+156% face a 2024) [@infarmed2026atividade]
 * 7.023 embalagens de produtos autorizados prescritas em 2025 (1.157 em 2023) [@infarmed2026atividade]
 * Lei 33/2018: prescrição só após falha de convencionais [@lei332018]; Deliberação 11/CD/2019 do Infarmed: 7 indicações [@publico2019indicacoes]
-* Umbrella review BMJ 2023 + meta-análise BMC Medicine 2022: evidência para canabinóides em indicações específicas (sobretudo CBD na epilepsia; dor crónica e espasticidade com evidência moderada), de qualidade variável e com má tolerabilidade; evidência de danos (baixo peso à nascença, psicose em adolescentes, acidentes de viação) e recomendação de evitar o consumo na adolescência [@solmi2023bmj; @hauser2022bmc]
+* Umbrella review BMJ 2023 + meta-análise BMC Medicine 2022: evidência para canabinóides em indicações específicas (sobretudo CBD na epilepsia; dor crónica e espasticidade com evidência moderada), de qualidade variável e com má tolerabilidade; evidência de danos (baixo peso à nascença, psicose em adolescentes, acidentes de viação) e recomendação de evitar o consumo na adolescência e no início da idade adulta, em pessoas com ou propensas a perturbação mental, na gravidez e antes de conduzir [@solmi2023bmj; @hauser2022bmc]
 * **Princípio:** CBD e THC têm aplicações terapêuticas distintas; 'CBD é suficiente' ignora indicações com evidência moderada para o THC
 
 ### "A comparticipação vai custar muito ao SNS" {#a-comparticipação-vai-custar-muito-ao-sns}
 
 **Resposta curta (30s):**
 
-"Pode haver poupanças, mas não estão quantificadas: a evidência de que a cannabis reduz o uso de opiáceos é mista — estudos observacionais com resultados contraditórios e uma coorte prospectiva sem efeito poupador [@bradford2018opioids; @shover2019opioids; @campbell2018lancet] —, e o risco de morte por toxicidade directa é negligenciável [@rock2022deaths]. Por isso propomos comparticipação selectiva, avaliação económica prévia e limite orçamental anual. A questão não é se as pessoas vão usar — é se usam produto regulado com acompanhamento médico, ou continuam no mercado negro."
+"Não contamos com poupanças. A comparticipação deixa a dor de fora, e os medicamentos autorizados do primeiro passo (Sativex e Epidyolex) somam-se ao tratamento em curso (capítulo 7). Fora dela, a evidência de que a cannabis reduz o uso de opiáceos é mista — estudos observacionais com resultados contraditórios e uma coorte prospectiva sem efeito poupador [@bradford2018opioids; @shover2019opioids; @campbell2018lancet] —, e o risco de morte por toxicidade directa é negligenciável [@rock2022deaths]. Por isso propomos comparticipação selectiva, avaliação económica prévia do Infarmed e acordos de partilha de risco (preço-volume) com os titulares. A questão não é se as pessoas vão usar — é se usam produto regulado com acompanhamento médico, ou continuam no mercado negro."
 
 **Resposta desenvolvida (2min):**
 
-"A comparticipação selectiva pode gerar poupanças ao SNS através de três mecanismos:
+"A comparticipação selectiva, que deixa a dor de fora, não poupa opiáceos ao SNS; os mecanismos abaixo valem para a cannabis medicinal em geral:
 
-**1. Redução de prescrições de medicação mais cara:**
+**1. Redução de prescrições de medicação mais cara (fora das três indicações comparticipadas):**
 
 * **Substituição de opiáceos:** Evidência mista. Estudos observacionais e inquéritos sugerem redução do uso de opiáceos em doentes com dor crónica, mas a coorte prospectiva POINT (Austrália, 4 anos, n=1.514) não encontrou evidência de que o consumo de cannabis reduzisse os opiáceos prescritos ou melhorasse a dor [@campbell2018lancet]; a revisão sistemática de Nugent et al. encontrou evidência limitada para dor neuropática e insuficiente para outros tipos de dor [@nugent2017]; em perturbação por uso de opiáceos a evidência é inconsistente e de qualidade baixa a moderada [@rock2024opioids; @ncbi2024opioids]
 * **Segurança superior:** O risco de morte por toxicidade directa da cannabis é **negligenciável (não nulo)**: um caso em 3.455 mortes com canabinóides detectados em Inglaterra; pode contribuir indirectamente, por exemplo em trauma ou doença cardíaca; a evidência é insuficiente para excluir casos raros [@rock2022deaths; @ncbi2017deaths]. Os opiáceos, pelo contrário, têm toxicidade letal em sobredosagem
@@ -172,22 +172,15 @@ A comparticipação tem de ser selectiva por uma razão simples de escala:
 * **Prevalência dor crónica em Portugal:** **37% da população adulta** (36,7%; inquérito de 2007-2008) [@azevedo2012chronic]
 * **Custo por doente:** da ordem de algumas centenas de euros por mês (pressuposto ilustrativo dos autores, sem fonte de preço; os €150 por 15 g da flor Tilray em farmácia [@euronews2024] dão a ordem de grandeza)
 * **Ordem de grandeza:** comparticipar todos os adultos com dor crónica custaria, por hipótese extrema e não realista, um valor da ordem do orçamento da saúde (37% de ~9 milhões de adultos ≈ 3,3 milhões de doentes × €300/mês × 12 ≈ €12 mil milhões/ano, contra €17,3 mil milhões de orçamento da saúde em 2026 [@ine2024pop; @publico2025oe2026]). Ninguém propõe esse cenário; serve apenas para mostrar porque é que a comparticipação tem de ter critérios clínicos
-* **Conclusão:** A comparticipação só é sustentável se for selectiva e com limite orçamental anual
+* **Conclusão:** A comparticipação só é sustentável se for selectiva, com avaliação económica do Infarmed por produto e acordos de partilha de risco (preço-volume)
 
 **Por isso, a proposta é estratificada:**
 
-* **Comparticipação SNS apenas para indicações com evidência robusta:** Dor oncológica, epilepsia resistente, espasticidade EM, náuseas oncológicas — onde existe um potencial, não quantificado, de substituir medicação mais cara ou reduzir internamentos
+* **Comparticipação SNS apenas para três das sete indicações do Infarmed:** epilepsia resistente, espasticidade EM, náuseas oncológicas; a dor fica de fora por escolha dos autores, com evidência mista (capítulo 7) — sem poupança com que se conte: os medicamentos destas três somam-se ao tratamento (capítulo 7)
 * **Para quem usa cannabis para stress e sono, como reporta a maioria dos respondentes de um inquérito online não representativo de 2021 (84% e 52%; 40% referem ansiedade ou depressão) [@cannareporter2022stress]:** Acesso legal via autocultivo regulado ou clubes sociais, com acompanhamento médico opcional (recomendado para ansiedade e depressão), **sem custos para o SNS**
-* **Resultado:** Sistema sustentável que protege os casos mais graves com comparticipação, enquanto oferece alternativa legal e segura (autocultivo/clubes) para quem usa cannabis para stress e sono
+* **Resultado:** Sistema que comparticipa três indicações estreitas, escolhidas pelos autores, enquanto oferece alternativa legal e segura (autocultivo/clubes) para quem usa cannabis para stress e sono
 
-A pergunta não é se a comparticipação custa dinheiro — é se custa **mais ou menos** que manter o status quo, onde:
-
-* Os doentes com prescrição de flor pagam ~€150 por 15 g (preço reportado em 2024) na farmácia, em regra sem comparticipação — mais do que no mercado negro, para onde muitos acabam por recorrer, aí sem controlo de qualidade [@euronews2024]
-* Não existe acesso legal para o consumo recreativo
-* Perdemos oportunidade de poupar em medicação mais cara
-* Não geramos impostos específicos sobre cannabis (regime de IVA dos clubes: ver capítulo 4)
-
-Não está quantificado se a comparticipação selectiva seria custo-neutra: a substituição de medicação cara é incerta e as poupanças com emergências não foram estimadas. Por isso propomos uma avaliação económica prévia e um limite orçamental anual."
+Não está quantificado se a comparticipação selectiva seria custo-neutra: nas três indicações os medicamentos somam-se ao tratamento, e as poupanças com emergências não foram estimadas. Por isso propomos uma avaliação económica prévia do Infarmed por produto e acordos de partilha de risco (preço-volume) com os titulares."
 
 **Dados de suporte:**
 
@@ -195,8 +188,8 @@ Não está quantificado se a comparticipação selectiva seria custo-neutra: a s
 * Overdose fatal cannabis: risco negligenciável, um caso com toxicidade da cannabis referida em 3.455 mortes com canabinóides detectados em Inglaterra, mas evidência insuficiente (NASEM 2017) [@rock2022deaths; @ncbi2017deaths]
 * Inquérito online do SICAD, 2021 (amostra A, n=3.188): 84% stress/relaxar, 52% sono, 40% ansiedade/depressão [@cannareporter2022stress; @publico2022depressao]; amostra B (produtos CBD, n=928): 71%, 51%, 38% [@publico2023consumidor; @sicnoticias2023consumidor]
 * Apenas 2 inquiridos (0,1%) usaram cannabis prescrita, 95% consumiram cannabis ilegal (amostra online) [@cannareporter2022stress]
-* Proposta: comparticipação selectiva (evidência robusta) + acesso regulado sem custos SNS (autocultivo/clubes)
-* Poupanças potenciais, não quantificadas: substituição de opiáceos (incerta), redução de emergências
+* Proposta: comparticipação selectiva (três das sete indicações do Infarmed, capítulo 7) + acesso regulado sem custos SNS (autocultivo/clubes)
+* Poupanças potenciais, não quantificadas: substituição de opiáceos (incerta, e fora das três indicações comparticipadas), redução de emergências
 * **Princípio:** A comparticipação selectiva tem de ser avaliada economicamente antes de ser alargada; a hipótese de neutralidade de custos está por demonstrar
 
 ### "A proposta quer comparticipação para quem fuma canábis recreativamente em cafés" {#a-proposta-quer-comparticipação-para-quem-fuma-canábis-recreativamente-em-cafés}
@@ -205,7 +198,7 @@ Não está quantificado se a comparticipação selectiva seria custo-neutra: a s
 
 **Resposta curta (30s):**
 
-"Não. A comparticipação é exclusivamente para **doentes com prescrição médica** para condições clínicas específicas (dor oncológica, epilepsia resistente, espasticidade). Não é para uso recreativo. Aliás, Portugal exportou 79,9 toneladas de cannabis medicinal em 2025 [@infarmed2026atividade], mas os doentes a quem é prescrita flor pagam cerca de €150 por 15 g do bolso (preço reportado em 2024) [@euronews2024] — uma incoerência que a comparticipação selectiva procura corrigir."
+"Não. A comparticipação é exclusivamente para **doentes com prescrição médica** para condições clínicas específicas (epilepsia resistente, espasticidade da esclerose múltipla, náuseas e vómitos da quimioterapia). Não é para uso recreativo. Aliás, Portugal exportou 79,9 toneladas de cannabis medicinal em 2025 [@infarmed2026atividade], mas os doentes a quem é prescrita flor pagam cerca de €150 por 15 g do bolso (preço reportado em 2024) [@euronews2024] — uma incoerência que a comparticipação selectiva não resolve para a flor: a comparticipação cobre extractos e preparações padronizadas, e a flor fica fora até ao fim do P3, quando o Infarmed a reavalia com os dados do registo (capítulo 7)."
 
 **Resposta desenvolvida (2min):**
 
@@ -214,10 +207,10 @@ Não está quantificado se a comparticipação selectiva seria custo-neutra: a s
 **Cannabis medicinal (comparticipação SNS):**
 
 * **Público-alvo:** Doentes com prescrição médica para condições clínicas específicas
-* **Indicações:** Dor oncológica, epilepsia resistente a tratamento, espasticidade em esclerose múltipla, náuseas quimioterapia (4 das 7 indicações da Deliberação n.º 11/CD/2019 do Infarmed [@publico2019indicacoes]; a Lei 33/2018 exige falha de tratamentos convencionais [@lei332018])
+* **Indicações:** Epilepsia resistente a tratamento, espasticidade em esclerose múltipla, náuseas quimioterapia (3 das 7 indicações da Deliberação n.º 11/CD/2019 do Infarmed [@publico2019indicacoes]; a Lei 33/2018 exige falha de tratamentos convencionais [@lei332018]; a proposta tira essa exigência no acesso e mantém-na como condição do reembolso, capítulo 7)
 * **Sistema:** Prescrição médica obrigatória, dispensação em farmácia, seguimento clínico
 * **Custo actual:** ~€150 por 15 g de flor (preço reportado em 2024), **em regra sem comparticipação** [@euronews2024; @infarmed2026dispensasns]
-* **Situação portuguesa:** Portugal exportou **79.883 kg** em 2025 e foram prescritas **7.023 embalagens de produtos autorizados** [@infarmed2026atividade]; em 2023, 99,85% das quantidades vendidas foram exportadas [@cannabislaw2024export] (unidades e anos diferentes, não comparáveis)
+* **Situação portuguesa:** Portugal exportou **79.883 kg** em 2025 e foram prescritas **7.023 embalagens de produtos autorizados** [@infarmed2026atividade]; em 2023, 99,86% das quantidades vendidas foram exportadas [@cannabislaw2024export] (unidades e anos diferentes, não comparáveis)
 
 **Uso adulto recreativo (proposta regulação, SEM custos para SNS):**
 
@@ -239,7 +232,7 @@ Não está quantificado se a comparticipação selectiva seria custo-neutra: a s
 **Dados de suporte:**
 
 * Comparticipação destina-se a **doentes com prescrição**, não uso recreativo
-* Em 2023, 99,85% das quantidades vendidas de cannabis medicinal foram exportadas [@cannabislaw2024export]; em 2025 exportaram-se 79.883 kg [@infarmed2026atividade]
+* Em 2023, 99,86% das quantidades vendidas de cannabis medicinal foram exportadas [@cannabislaw2024export]; em 2025 exportaram-se 79.883 kg [@infarmed2026atividade]
 * Doentes a quem é prescrita flor pagam ~€150 por 15 g (preço reportado em 2024), em regra sem comparticipação [@euronews2024; @infarmed2026dispensasns]
 * 7.023 embalagens de produtos autorizados prescritas em 2025, 1.157 em 2023 [@infarmed2026atividade] (não comparável com os kg exportados)
 * Clubes sociais (modelo alemão): sem fins lucrativos, 200 m escolas, oficial de prevenção [@kcang2024], THC limitado [@bundesgesundheit2024cannabis]
@@ -337,7 +330,7 @@ Posso concordar que devemos investir mais em prevenção e tratamento — é por
 
 * **Limite de 3,5 ng/ml de THC no soro sanguíneo** (não comparável com limites em sangue total; ver capítulo 4) — estabelecido com base em recomendação de um grupo interdisciplinar de peritos liderado pelo Ministério dos Transportes alemão [@bundesministerium2024]
 * **Limiar reduzido para condutores novatos e menores de 21 anos** (ver capítulo 4); a Alemanha proíbe a cannabis ao volante aos condutores em período probatório e aos menores de 21 anos (§24c StVG) [@bundesministerium2024; @stvg2024para24c]
-* **Proibição absoluta** de mistura cannabis + álcool [@bundesministerium2024]
+* **Consumo misto agravado:** cannabis com álcool é infracção agravada acima do limite de THC, como na Alemanha (ver capítulo 4) [@stvg2024para24a]
 * **Investimento em tecnologia de testagem adequada** — aprender com os desafios alemães
 * **Formação das forças de segurança** para aplicação efectiva
 
@@ -350,7 +343,7 @@ A Alemanha enfrentou desafios iniciais com os testes rápidos disponíveis — o
 * Limite alemão: 3,5 ng/ml THC no soro sanguíneo [@bundesministerium2024]
 * Limite no trânsito em vigor desde 22/08/2024 (Lei da cannabis desde 1/04/2024) [@bundesministerium2024]
 * Alemanha: proibição de cannabis ao volante para condutores em período probatório e menores de 21 anos (§24c StVG) [@bundesministerium2024; @stvg2024para24c]; proposta PT: limiar reduzido de 1,0 ng/ml para os mesmos grupos (ver capítulo 4)
-* Proibição: cannabis + álcool [@bundesministerium2024]
+* Cannabis + álcool: infracção agravada a partir de 3,5 ng/ml de THC (§24a(2a) StVG) [@stvg2024para24a]
 * Dados alemães preliminares 2024-2025: sem alteração significativa em mortos/feridos nem na condução sob influência auto-reportada; monitorização em curso [@marijuanamoment2025; @businesscannabis2025traffic]
 * Risco individual: conduzir sob efeito de cannabis aumenta o risco de acidente (OR 1,27) [@solmi2023bmj]
 * Desafios alemães: testes rápidos policiais inadequados para novo limite
@@ -490,9 +483,9 @@ A 'normalização' que preocupa não se traduziu, até agora, numa explosão de 
 
 ### "Viola tratados internacionais" {#viola-tratados-internacionais}
 
-**Resposta:** É verdade que há um conflito jurídico, e não vale a pena negá-lo. O Órgão Internacional de Controlo de Estupefacientes (INCB) declarou que a legalização canadiana do uso não médico 'é incompatível com as obrigações jurídicas' dos Estados Partes e 'uma violação de disposições fundamentais da Convenção Única de 1961' [@incb2018canada], e reiterou-a no relatório anual de 2023, considerando as medidas que permitem o uso não médico de cannabis incompatíveis com as convenções de 1961, 1971 e 1988 [@incb2024report]. Não houve sanções, mas houve declarações públicas reiteradas de incumprimento. Canadá, Uruguai, Malta, Luxemburgo e Alemanha regularam apesar disso; a Alemanha abandonou o plano inicial de venda em lojas licenciadas e limitou-se a posse, autocultivo e clubes, porque o comércio de cannabis para uso recreativo poderia violar os tratados internacionais e europeus [@lancet2024germany].
+**Resposta:** É verdade que há um conflito jurídico, e não vale a pena negá-lo. O Órgão Internacional de Controlo de Estupefacientes (INCB) declarou que a legalização canadiana do uso não médico 'é incompatível com as obrigações jurídicas' dos Estados Partes e 'uma violação de disposições fundamentais da Convenção Única de 1961' [@incb2018canada], e reiterou-a no relatório anual de 2023, considerando as medidas que permitem o uso não médico de cannabis incompatíveis com as convenções de 1961, 1971 e 1988 [@incb2024report]. Não houve sanções, mas houve declarações públicas reiteradas de incumprimento. Canadá, Uruguai, Malta, Luxemburgo e Alemanha regularam apesar disso; a Alemanha abandonou o plano inicial de venda em lojas licenciadas e limitou-se a posse, autocultivo e clubes, porque o comércio de cannabis para uso recreativo poderia violar os tratados internacionais e europeus [@lancet2024germany]. As preocupações da Comissão Europeia, em consultas informais, levaram a esse redesenho em 2022-23; não houve decisão formal, e o que travou o pilar 2 depois foi a falta de lei habilitante e o fim da coligação (capítulo 10).
 
-Em Dezembro de 2020, a cannabis foi removida do Anexo IV da Convenção de 1961 da ONU (27-25-1), por recomendação da OMS, reconhecendo o seu potencial terapêutico [@unnews2020]. A cannabis permanece no Anexo I: a remoção do Anexo IV (reservado a drogas "sem vantagens terapêuticas substanciais") facilita o uso medicinal, mas não resolve a questão do uso adulto. A compatibilidade de uma venda comercial com o art. 71.º da Convenção de Aplicação de Schengen e com as convenções da ONU é contestada — o risco de violar os tratados internacionais e europeus pesou na decisão alemã de deixar cair a venda em lojas [@lancet2024germany], embora nenhuma decisão europeia a tenha bloqueado (capítulo 10) — e carece de parecer jurídico; é também por isso que a proposta privilegia autocultivo e clubes sem fins lucrativos.
+Em Dezembro de 2020, a cannabis foi removida do Anexo IV da Convenção de 1961 da ONU (27-25-1), por recomendação da OMS, reconhecendo o seu potencial terapêutico [@unnews2020]. A cannabis permanece no Anexo I: a remoção do Anexo IV (reservado a drogas "sem vantagens terapêuticas substanciais") facilita o uso medicinal, mas não resolve a questão do uso adulto. A compatibilidade de uma venda comercial com o art. 71.º da Convenção de Aplicação de Schengen e com as convenções da ONU é contestada — o risco de violar os tratados internacionais e europeus pesou na decisão alemã de deixar cair a venda em lojas [@lancet2024germany], embora nenhuma decisão europeia a tenha bloqueado (capítulo 10) — e carece de parecer jurídico; é também por isso que a proposta privilegia o autocultivo (o caso mais defensável) e os clubes sem fins lucrativos, cuja compatibilidade também pede parecer (capítulo 10).
 
 ### "Isto deveria ser tratado como questão técnico-científica, não política" {#isto-deveria-ser-tratado-como-questão-técnico-científica-não-política}
 

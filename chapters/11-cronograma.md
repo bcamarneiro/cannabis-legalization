@@ -71,9 +71,10 @@ A proposta segue uma lógica pragmática: **cada fase abre caminho à seguinte**
   1. Sem aumento do consumo no último ano entre os jovens (inquéritos nacionais ao consumo e em meio escolar), face à linha de base medida antes do licenciamento
   2. Sem aumento dos internamentos e dos episódios de urgência atribuíveis à cannabis, incluindo psicose, nem dos pedidos de tratamento por dependência, face à mesma linha de base
   3. Deslocação medida do mercado ilegal pelos canais legais (clubes e autocultivo, dados 2029-2032); os cenários do capítulo 8 dão 5-18%
-  4. Parecer jurídico e coordenação europeia sobre a compatibilidade da venda comercial com o art. 71 da Convenção de Aplicação de Schengen (ver capítulo 10)
+  4. Parecer jurídico e coordenação europeia sobre a compatibilidade dos clubes (pedido logo no início, capítulo 10) e da venda comercial com o art. 71 da Convenção de Aplicação de Schengen (ver capítulo 10)
   5. Renovação de aprovação parlamentar (nova votação, não automatismo)
 - **Regra de recuo:** se um dos indicadores de dano (1 ou 2) ultrapassar o limiar durante a Fase 2, suspendem-se as novas licenças de clubes até nova avaliação
+- **Limite do teste:** os indicadores 1 e 2 são nacionais e os canais legais (clubes e autocultivo) captam 5-18% do mercado (cenários do capítulo 8); por isso, não ultrapassar o limiar não prova que o modelo seja inócuo
 - **Se os dados da Fase 2 forem negativos:** Permanecer na Fase 2 e ajustar o modelo — não avançar para venda comercial
 - **Porquê os danos e não só a captura:** no Canadá, os internamentos atribuíveis à cannabis só subiram no período de comercialização (Mar 2020-Mar 2021), não no de legalização com restrições; como esse período coincidiu com a COVID-19, o estudo associa o aumento aos dois em conjunto [@myran2023hospitalizations]
 - **Fase 3 pode nunca acontecer** — os objectivos principais de redução de danos são os que a Fase 2 se propõe atingir
@@ -200,6 +201,7 @@ Os três cenários não têm probabilidades quantificadas: não existe método n
 - Construir consenso mais amplo possível (não depender de um partido)
 - Documentar processo de forma que novo governo possa continuar
 - Versão "mínima viável" pronta para aprovação rápida se janela política surgir
+- **Se uma maioria posterior revogar a lei:** propõe-se uma norma transitória na própria lei. As licenças em vigor à data da revogação continuam válidas até ao fim do seu prazo (7 anos, Anexo A), sem renovação, e os membros mantêm o acesso ao seu clube até lá. Isto não impede a revogação nem garante que um clube acabe de pagar a dívida de arranque. A dívida paga-se em 38 a 88 meses contados da primeira distribuição (Anexo A), e os 7 anos contam-se da licença, uns meses antes: no cenário desfavorável, com a amortização guardada (88 meses, sem juros, Anexo A), a dívida não cabe nos 7 anos, nem numa licença nova, e, mesmo sem revogação, depende da renovação. A norma transitória é lei ordinária e uma maioria posterior pode revogá-la também; a proposta não prevê indemnizações. Dá aos clubes e aos membros um fim previsível e procura evitar que voltem de um dia para o outro ao mercado ilegal.
 
 ### 4. Resistência Municipal {#resistência-municipal}
 

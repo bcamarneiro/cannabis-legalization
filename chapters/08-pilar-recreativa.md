@@ -11,6 +11,7 @@ Proposta baseada no modelo alemão (KCanG) [@kcang2024; @bundesministerium2024],
 * 18-20 anos: THC máximo 10% e 30 g/mês; a partir dos 21 anos: 50 g/mês. Uma eventual venda comercial (Fase 3, condicional) seria só para maiores de 21
 * Posse em público: até 25g
 * Posse em casa: até 50g
+* **Aviso a quem viaja:** fora de Portugal vale a lei do país onde se está. Em Espanha, o consumo ou a posse de cannabis em via pública é infracção grave, com coima a partir de €601 (LO 4/2015, arts. 36.16 e 39.1) [@lo4_2015]. A regulação portuguesa não tem efeito fora do território; o que o art. 71 da Convenção de Aplicação do Acordo de Schengen exige está no capítulo 10
 
 ## Clubes sociais de cannabis {#clubes-sociais-de-cannabis}
 
@@ -44,14 +45,14 @@ Cada clube deve ter um **Präventionsbeauftragter** (Oficial de Prevenção) —
 
 1. **Educação na admissão (obrigatória)**
    - Sessão individual 30-45 minutos antes do primeiro acesso
-   - Tópicos obrigatórios: riscos de dependência (transição para dependência ~9% dos utilizadores ao longo da vida, mais elevada em quem consome diariamente [@lopezquintero2011]), psicose (aOR 3,2 para uso diário; aOR 4,8 para uso diário de cannabis com THC ≥10% [@di2019]), impacto cognitivo 18-25 anos, **riscos poliuso cannabis+álcool/tabaco**
+   - Tópicos obrigatórios: riscos de dependência (transição para dependência de ~9% de quem alguma vez consumiu, ao longo da vida (probabilidade cumulativa desde o primeiro consumo), mais elevada em quem consome diariamente [@lopezquintero2011]; entre as pessoas que consomem, ~22% preenchem critérios de CUD e 13% de dependência (prevalência entre utilizadores, não risco vitalício), e ~33% dos jovens com consumo regular desenvolvem dependência [@leung2020]), psicose (aOR 3,2 para uso diário; aOR 4,8 para uso diário de cannabis com THC ≥10% [@di2019]), impacto cognitivo 18-25 anos, **riscos poliuso cannabis+álcool/tabaco**
    - **Screening rápido saúde mental:** PHQ-2 (depressão), GAD-2 (ansiedade), histórico psicose familiar
    - **Screening poliuso:** AUDIT-C (álcool, 3 questões), consumo tabaco (sim/não, frequência), outras substâncias (últimos 12 meses)
    - Documentação assinada pelo membro confirmando compreensão dos riscos
 
-2. **Monitorização contínua de padrões de uso**
+2. **Monitorização contínua das quantidades levantadas** (o Oficial vê gramas levantadas, não a frequência de consumo)
    - Revisão mensal de registos de distribuição (membros com aumento >30% vs. baseline)
-   - Identificação de sinais preocupantes: frequência a aumentar rapidamente, isolamento social, pedidos THC cada vez mais elevado
+   - Identificação de sinais preocupantes: quantidades levantadas a aumentar rapidamente, isolamento social, pedidos THC cada vez mais elevado
    - **Conversas proactivas** com membros identificados (não punitivas, harm reduction)
 
 3. **Referenciação e encaminhamento SNS**
@@ -66,8 +67,8 @@ Cada clube deve ter um **Präventionsbeauftragter** (Oficial de Prevenção) —
 
 5. **Protecção de populações vulneráveis**
    - Identificar grávidas/lactantes e oferecer referenciação obstetrícia (ver secção Protecção Materno-Infantil)
-   - Negar acesso a menores (verificação ID) — **único poder de veto do Oficial**
-   - Recusar admissão a candidatos com psicose activa não estabilizada
+   - Negar acesso a menores (verificação ID) — um dos **dois únicos poderes de veto do Oficial**
+   - Recusar admissão a candidatos com psicose activa não estabilizada — o outro poder de veto; decide o Oficial, e não lhe cabe nenhum outro. O veto assenta em diagnóstico conhecido (declarado pelo candidato ou informação clínica que ele traga), não no rastreio (PHQ-2, GAD-2, AUDIT-C, história familiar), que não detecta psicose. O clube não aplica os critérios de exclusão da prescrição de THC (gravidez, psicose pessoal, capítulo 7; o clube só recusa a psicose activa não estabilizada): a receita é um acto médico pelo qual o médico responde, e a admissão num clube é uma escolha de adulto, como a compra de álcool. A assimetria é deliberada; a uma grávida, o clube referencia para a obstetrícia.
 
 6. **Relatórios e responsabilização**
    - Relatório trimestral ao ICAD: número de referenciações, padrões identificados, taxa de follow-up bem-sucedido
@@ -82,6 +83,8 @@ Alemanha (§23 KCanG) exige apenas formação certificada em addiction preventio
 - **Formação especializada obrigatória:** Curso certificado em adições (mínimo 40 horas) reconhecido pelo ICAD ou Ordem dos Psicólogos (pago pelo clube ou pelo candidato)
 - **Experiência preferencial:** Trabalho prévio com dependências, harm reduction, ou saúde mental comunitária (mínimo 1 ano)
 - **Competências interpessoais:** Empatia, comunicação não-punitiva, capacidade de estabelecer limites sem estigmatizar
+
+**De onde saem os Oficiais:** são até 92 postos a tempo inteiro com 46 clubes (36 a 74 nos cenários de 18 a 37 clubes). Saem sobretudo das ordens dos psicólogos, dos assistentes sociais e dos enfermeiros. Não há estimativa de quantos destes profissionais aceitariam o lugar num clube, com o salário que o Anexo A prevê; é um risco de recrutamento que só o licenciamento mostra. O que também não existe hoje é o curso de 40 horas, que tem de estar acreditado antes do licenciamento. Os Oficiais são contratados pelos clubes, em lugares novos; nada na proposta os vai buscar ao ICAD nem ao SNS, e a experiência em dependências é preferencial, não obrigatória.
 
 **Justificação requisitos mais rigorosos:** Portugal não tem tradição de Cannabis Social Clubs. Exigir qualificação formal superior (licenciatura + formação especializada) desde o início reduz, na avaliação dos autores, o risco de implementação deficiente. A Alemanha dispensa a licenciatura, possivelmente porque já dispõe de uma rede de centros de prevenção de adições que emite os certificados exigidos.
 
@@ -132,7 +135,7 @@ No mesmo inquérito, 27% dos jovens de 18 anos tinham consumido pelo menos uma s
    - Efeito sinérgico prejudicando coordenação motora, tempo de reação, julgamento (risco acrescido acidentes)
    - Potenciação de náuseas, vómitos, desorientação ("crossfade")
    - Maior risco comportamentos de risco (condução sob influência, relações sexuais não protegidas)
-   - Proibição absoluta ao volante (ver secção Cannabis e Condução)
+   - Infracção agravada ao volante acima do limite de THC (ver secção Cannabis e Condução)
 
 2. **Cannabis + Tabaco:**
    - Agravamento de problemas respiratórios (bronquite crónica, tosse persistente)
@@ -157,7 +160,7 @@ O Oficial de Prevenção implementa screening obrigatório na admissão:
 
 - **Uso problemático álcool:** AUDIT-C ≥4 (homens) ou ≥3 (mulheres) + cannabis regular → referenciação CAT (Centro de Apoio a Toxicodependentes) ou consulta adições SNS
 - **Dependência tabaco severa + cannabis:** Fumador diário tabaco (>10 cigarros/dia) + cannabis diária → oferecer referenciação consulta cessação tabágica + screening CUD
-- **Triplo uso frequente:** Cannabis semanal + álcool >2x/semana + tabaco diário → conversa proactiva Oficial Prevenção, monitorização mensal, referenciação se padrão persistir
+- **Triplo uso frequente:** Quantidades levantadas compatíveis com uso semanal ou mais + álcool >2x/semana + tabaco diário → conversa proactiva Oficial Prevenção, monitorização mensal, referenciação se padrão persistir
 - **Sintomas depressão/ansiedade + poliuso:** PHQ-2 ≥3 ou GAD-2 ≥3 + consumo múltiplas substâncias → referenciação psiquiatria/psicologia SNS com indicação de dual diagnosis
 
 **Educação e harm reduction:**
@@ -215,9 +218,9 @@ Os pontos acima são raciocínio dos autores sobre dinâmicas de grupo, não res
    - Normalizar redução ou pausa: "muitos membros fazem pausas regulares (tolerance breaks)"
 
 3. **Monitorização individual (não comparações grupais):**
-   - Oficial de Prevenção analisa padrões de cada membro individualmente vs. seu próprio baseline
+   - Oficial de Prevenção compara as quantidades levantadas de cada membro com o seu próprio histórico
    - Evita rankings, comparações, ou estatísticas grupais que possam criar competição
-   - Conversas privadas com membros cujo uso está a aumentar — sem exposição ao grupo
+   - Conversas privadas com membros cujas quantidades levantadas estão a aumentar — sem exposição ao grupo
 
 4. **Limite de tamanho do clube (máximo 500 membros):**
    - Previne mega-clubes onde anonimato facilitaria normalização descontrolada
@@ -232,7 +235,7 @@ Os pontos acima são raciocínio dos autores sobre dinâmicas de grupo, não res
 6. **Cultura de harm reduction (não "cultura stoner"):**
    - Oficial de Prevenção modela tom: clubes são sobre **acesso seguro**, não celebração de consumo
    - Desencorajar linguagem que glamoriza uso pesado ("estou sempre pedrado", "não consigo passar sem")
-   - Promover diversidade de padrões: "alguns membros consomem diariamente, outros apenas mensalmente — ambos são válidos"
+   - Reconhecer que os padrões diferem ("alguns membros consomem diariamente, outros apenas mensalmente") e que o uso diário é o que mais pesa no risco de psicose e de dependência (capítulo 4)
 
 7. **Mecanismo de denúncia anónima:**
    - Membros podem reportar ao Oficial de Prevenção (anonimamente) se sentirem pressão social de outros membros
@@ -265,7 +268,10 @@ Os clubes devem implementar **rastreabilidade completa** da cannabis cultivada, 
 - **Registo individual de distribuições:** Cada entrega a um membro é documentada com data, quantidade e tipo de produto
 - **Objectivo:** Garantir cumprimento de limites mensais (50g/mês por membro) e prevenir revenda
 - **Rastreio "da semente à distribuição":** Documentação de todas as fases (sementeira, cultivo, colheita, armazenamento, entrega)
-- **Privacidade:** Dados de membros apenas acessíveis a autoridades em fiscalização oficial, não são públicos
+- **Privacidade e protecção de dados (RGPD):** O rastreio de admissão (PHQ-2, GAD-2, AUDIT-C, história familiar de psicose) é informação de saúde, na categoria especial do art. 9.º do RGPD. A filiação e as quantidades levantadas não o são por si (ver «Protecção Laboral»), mas tratam-se com protecção equivalente. Propõe-se separar os dados em dois níveis:
+  - **No clube:** a identificação do membro, o rastreio, as notas do Oficial de Prevenção e as quantidades levantadas por membro, com o nome (é por elas que o clube aplica os limites). O rastreio fica no clube, com acesso do Oficial de Prevenção e só do que a regulamentação permitir à inspecção, e não é enviado ao Estado nem a outro clube.
+  - **Na base de dados nacional:** um pseudónimo por membro (para verificar a inscrição num único clube e o limite mensal) e as quantidades levantadas, sem nome nem dados de saúde. Um pseudónimo continua a ser dado pessoal; quem o gera e quem o pode reverter fica na regulamentação. O ICAD gere a base nacional, e o ICAD e os clubes que a alimentam são responsáveis conjuntos por ela, com as responsabilidades de cada um fixadas na regulamentação (art. 26.º do RGPD); cada clube responde sozinho pelos dados que só ele guarda.
+  - **Antes de a base de dados funcionar:** avaliação de impacto sobre a protecção de dados (art. 35.º do RGPD) e parecer da CNPD sobre o diploma que a cria (art. 36.º, n.º 4). Prazos de conservação, regras de acesso das autoridades em fiscalização e direitos dos membros ficam na regulamentação, sujeitos a esse parecer.
 
 **Transparência financeira — Modelo base alemão (§1 Nr. 13, §§24 e 26 KCanG) [@kcang2024]:**
 
@@ -307,9 +313,11 @@ O regime alemão prevê a revogação da licença após violações repetidas do
 - **Falta de transparência financeira:** Recusa de apresentar contas ou auditoria = licença revogada imediatamente
 - **Distribuição a menores:** Revogação permanente da licença + processo criminal contra responsáveis
 
+**Um adulto que cede a um menor:** a regulação não muda nada para menores de 18 anos. Dar ou oferecer cannabis a um menor, mesmo sem lucro e em pequena quantidade, continua a ser crime de tráfico (DL 15/93, art. 21.º, 4 a 12 anos de prisão; art. 25.º, 1 a 5 anos, se a ilicitude for consideravelmente diminuída), agravado de um quarto quando a droga é entregue a menores (art. 24.º, al. a)) [@dl15_93]. O que vale para o membro de um clube vale para o cultivador em casa.
+
 **Justificação:** Framework alemão estrutura fiscalização rigorosa + transparência total para modelo non-profit. A rastreabilidade individual é necessária (limites legais), mas dados permanecem privados salvo fiscalização. A evidência sobre deslocação do mercado ilegal vem de modelos comerciais, não de clubes: no Canadá, cerca de 78% da despesa em cannabis ia para fontes legais em 2022 [@hammond2025] e ~30% da despesa continuava não licenciada em 2024 [@statcan2025cannabis]; 3% dos consumidores indicam fonte habitual ilegal [@healthcanada2024]. Na Alemanha, o relatório intercalar oficial conclui que os clubes ainda não deslocaram o mercado ilegal de forma significativa [@ekocan2025], e um inquérito ponderado em painel online encontrou 50,7% de consumidores com alguma fonte legal [@manthey2025germany].
 
-#### Proteção Materno-Infantil
+#### Protecção Materno-Infantil
 
 **Avisos obrigatórios e rotulagem (proposta para Portugal; a ACOG não trata de rotulagem de produtos):**
 
@@ -317,6 +325,7 @@ Todos os produtos de cannabis (flores, edibles, extratos) devem conter **avisos 
 
 - **"Cannabis durante a gravidez pode causar baixo peso ao nascer e danos ao desenvolvimento fetal"**
 - **"THC passa para o leite materno. Evite durante a amamentação; fale com o seu médico"**
+- **Aviso forte nos produtos com THC acima de 15%**, para todos os maiores de 21, sobre os riscos para a saúde mental, em particular abaixo dos 25 anos (capítulo 4)
 - **Símbolos gráficos:** Pictograma universal de gravidez (barrado) obrigatório em embalagens
 - **Tamanho mínimo:** a definir; para referência, as advertências combinadas do tabaco na UE cobrem 65% das faces anterior e posterior da embalagem (art. 10.º da Directiva 2014/40/UE [@dir2014tabaco])
 
@@ -429,9 +438,9 @@ Cannabis de autocultivo (3 plantas) com **sementes de origem e genética conheci
 * Plantas seguras e inacessíveis a menores
 * Proibida venda ou cedência
 
-#### Modelo de Enforcement (reactivo, não proactivo)
+**A objecção de João Goulão ao autocultivo** (capítulo 2): o autocultivo impede controlar a concentração e os contaminantes e cobrar impostos. Reconhece-se. Com 3 plantas por adulto não há teste ao produto nem receita fiscal, e as sementes de fornecedores autorizados só dão a gama esperada de THC, não o teor final. O que se propõe em troca é informação: cada embalagem de sementes distribuída leva a gama de THC esperada da variedade, como já prevê o rótulo, e informação de consumo de menor risco do ICAD. O limite de 3 plantas mantém a escala pequena, de consumo próprio.
 
-**Como é fiscalizado o limite de 3 plantas:**
+#### Modelo de Enforcement (reactivo, não proactivo)
 
 ##### Comparação com Produção Doméstica de Vinho
 
@@ -547,6 +556,10 @@ Com a regulação do consumo recreativo, propõe-se clarificação legislativa:
 
 **Nota:** Esta é uma área que necessita de desenvolvimento legislativo específico, idealmente em coordenação com parceiros sociais (sindicatos, associações patronais) e a Autoridade para as Condições do Trabalho (ACT). A experiência canadiana e alemã pode informar o processo, mas o enquadramento laboral português (mais protector que o anglo-saxónico) oferece base sólida.
 
+#### Responsabilidades parentais
+
+O uso legal de cannabis por um pai ou uma mãe não conta, por si, contra eles, como não conta o consumo de álcool. O critério da lei de protecção de crianças e jovens é o perigo concreto para a criança (Lei 147/99, art. 3.º), e a lei não faz do consumo dos pais uma situação de perigo por si (a lista do n.º 2 é exemplificativa) [@lei147_1999]; quando põe a criança em perigo, conta, como conta o álcool.
+
 ## Integração da Indústria Licenciada Existente {#integração-da-indústria-licenciada-existente}
 
 **Contexto:** Portugal tem **34 empresas licenciadas pelo INFARMED** para actividades com cannabis (final de 2022, 11 com EU-GMP) [@cannareporter2022], e em 2025 exportaram 79.883 kg [@infarmed2026atividade]. Estas empresas têm infraestrutura, conhecimento técnico e capacidade produtiva já estabelecidos. Não integrar este sector na regulação desperdiçaria essa capacidade e tenderia a gerar oposição.
@@ -610,8 +623,8 @@ Produtores podem **fornecer assistência técnica** a clubes (mediante pagamento
 
 ## Condução {#condução}
 * Limite: 3,5 ng/ml de THC no soro sanguíneo (cerca de 2 ng/ml em sangue total; conversão no capítulo 4)
-* Condutores em regime probatório (os três primeiros anos da carta) e menores de 21 (critério proposto pelos autores): limiar analítico de 1,0 ng/ml no soro (abaixo de 1,0 ng/ml não há infracção; ver capítulo 4)
-* Proibição absoluta: mistura cannabis + álcool
+* Condutores em regime probatório (os três primeiros anos da carta) e menores de 21 (critério proposto pelos autores): limiar analítico de 1,0 ng/ml no soro, com ou sem álcool (abaixo de 1,0 ng/ml não há infracção; o consumo misto agrava a infracção, a partir de 3,5 ng/ml para os outros condutores e a partir de 1,0 ng/ml para novatos e <21; ver capítulo 4)
+* Consumo misto com álcool: infracção agravada acima do limite de THC (ver capítulo 4)
 * Investimento em tecnologia de testagem antes da implementação
 * Fundamentação e fontes: ver capítulo sobre a ciência (secção condução)
 

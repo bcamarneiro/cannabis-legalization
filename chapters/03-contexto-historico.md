@@ -29,7 +29,7 @@ O regime internacional de controlo da cannabis remonta à Convenção de Genebra
 * **Convenção sobre Substâncias Psicotrópicas (1971)** — reforçou o controlo sobre substâncias sintéticas e sobre o THC isolado
 * **Convenção contra o Tráfico Ilícito (1988)** — obrigou os Estados a criminalizar produção, distribuição e posse, incluindo para consumo, sem prejuízo dos seus princípios constitucionais
 
-Estes tratados estabeleceram um **regime vinculativo** para os Estados signatários, que os transpuseram para legislação nacional.
+Estes tratados estabeleceram um **regime vinculativo** para os Estados signatários, que os aplicam na ordem interna (em Portugal, as convenções ratificadas vigoram enquanto vincularem o Estado, art. 8.º, n.º 2, da Constituição [@crp1976]).
 
 ## A Proibição em Portugal: Decreto-Lei 420/70 (1970-1983) {#a-proibição-em-portugal-decreto-lei-42070-1970-1983}
 
@@ -63,7 +63,7 @@ Em **2000-2001**, Portugal **descriminalizou** (não legalizou) o consumo e a po
 
 * **Oposição do CDS-PP e do PSD**, que votaram contra. O CDS-PP fez campanha contra a "legalização das drogas" (termo incorrecto — a lei descriminalizava o consumo pessoal, não legalizava qualquer substância)
 * **Basílio Horta (CDS-PP)** exigiu um referendo: "não admitiremos a introdução desse sistema sem um referendo aos portugueses sobre se o consumo de drogas é ou não socialmente tolerável" [@tsf2000horta]
-* **Votação:** a Proposta de Lei n.º 31/VIII, do Governo (datada de 1 de Junho de 2000), que deu entrada na Assembleia a 6 de Junho, teve votação final global a 6 de Julho de 2000, com os votos do PS, PCP, PEV e BE contra PSD e CDS-PP; o Presidente da República, Jorge Sampaio, devolveu o decreto sem o promulgar (veto lido em plenário a 27 de Julho) e, depois de ouvidas as assembleias legislativas regionais, a lei foi novamente aprovada a 19 de Outubro com o mesmo sentido de voto, promulgada a 14 de Novembro e publicada a 29 de Novembro [@parlamento2000ppl31; @parlamento2000lei30; @tsf2000lei]; o PS não tinha votos suficientes sozinho
+* **Votação:** a Proposta de Lei n.º 31/VIII, do Governo (datada de 1 de Junho de 2000), que deu entrada na Assembleia a 6 de Junho, teve votação final global a 6 de Julho de 2000, com os votos do PS, PCP, PEV e BE contra PSD e CDS-PP; o Presidente da República, Jorge Sampaio, devolveu o decreto sem o promulgar (veto lido em plenário a 27 de Julho) e, depois de ouvidas as assembleias legislativas regionais, a lei foi novamente aprovada a 19 de Outubro com o mesmo sentido de voto, promulgada a 14 de Novembro e publicada a 29 de Novembro [@parlamento2000ppl31; @parlamento2000lei30; @tsf2000lei]; a segunda aprovação foi de um decreto novo, com alteração ao art. 29.º (Decreto n.º 39/VIII), e não a confirmação do vetado sem alterações [@parlamento2000ppl31]
 
 **Fundamentação da mudança:**
 
@@ -74,10 +74,10 @@ Em **2000-2001**, Portugal **descriminalizou** (não legalizou) o consumo e a po
 **Resultado:** a lei entrou em vigor em **Julho de 2001** [@parlamento2000lei30]. Vinte e cinco anos depois (2026), o modelo português é **internacionalmente reconhecido**, com contradições e limites apontados na literatura [@springer2021pt; @transform2016pt]:
 
 * A prevalência de cannabis ao longo da vida (15-64 anos) subiu 61% (de 7,6% em 2001 para 12,2% em 2022, com 11,7% já em 2007 e 9,4% em 2012) [@balsa2023inpgnota] (10,5% na faixa 15-74 anos usada no capítulo anterior); o consumo recente mantém-se abaixo da média europeia (ver capítulo [*O panorama português em números*](#o-panorama-português-em-números))
-* Mortes relacionadas com drogas: 6 por milhão (15-64 anos, 2019) contra 23,7 na UE [@transform2016pt]
-* VIH associado a consumo injectado: de 1.287 novos diagnósticos em 2001 para 16 em 2019 [@transform2016pt]
+* Mortes relacionadas com drogas: 6 por milhão (15-64 anos, 2019) contra 23,7 na UE, segundo a Transform Drug Policy Foundation, organização que defende a reforma [@transform2016pt]
+* VIH associado a consumo injectado: de 1.287 novos diagnósticos em 2001 para 16 em 2019, segundo a mesma fonte [@transform2016pt]
 
-**Lição para 2026:** Portugal já adoptou uma vez uma política de drogas que contrariava a prática dominante. A descriminalização de 2000 foi controversa, enfrentou oposição semelhante à actual e mostrou que uma abordagem de saúde pública pode funcionar; a causalidade exacta de cada indicador não é demonstrável (ver nota metodológica no capítulo [*O panorama português em números*](#o-panorama-português-em-números)).
+**Lição para 2026:** Portugal já adoptou uma vez uma política de drogas que contrariava a prática dominante. Mas a descriminalização manteve o consumo ilícito (passou a contra-ordenação) e cabe nas convenções da ONU; regular o abastecimento é de outra natureza jurídica, e é isso que o capítulo 10 discute. A descriminalização de 2000 foi controversa, enfrentou oposição semelhante à actual e mostrou que uma abordagem de saúde pública pode funcionar; a causalidade exacta de cada indicador não é demonstrável (ver nota metodológica no capítulo [*O panorama português em números*](#o-panorama-português-em-números)).
 
 ## Cannabis Medicinal 2018: O Paradoxo Moderno {#cannabis-medicinal-2018-o-paradoxo-moderno}
 
@@ -118,14 +118,14 @@ A história recente pode resumir-se em **quatro momentos datados**:
 
 2. **1923-1970:** os estupefacientes passaram a estar sob controlo comercial e fiscal (1923, 1926) e, em 1970, o consumo foi incriminado pelo DL 420/70, antes da ratificação da Convenção de 1961 por Portugal (Dezembro de 1971) [@cej2020punibilidade; @coelho2023jurismat; @untc1961]
 
-3. **2000:** Portugal descriminalizou o consumo de todas as drogas; o forte aumento de consumo previsto pela oposição não se verificou, e o modelo tornou-se um caso de estudo internacional, com limites documentados [@transform2016pt; @springer2021pt]
+3. **2000:** Portugal descriminalizou o consumo de todas as drogas; o consumo recente continua abaixo da média europeia; a prevalência ao longo da vida subiu de 7,6% para 12,2% entre 2001 e 2022, com oscilações (11,7% em 2007, 9,4% em 2012, ver acima), e o modelo tornou-se um caso de estudo internacional, com limites documentados [@transform2016pt; @springer2021pt]
 
 4. **2018:** Portugal legalizou a cannabis medicinal mas manteve o uso adulto sem mercado legal: exportou 79.883 kg em 2025 [@infarmed2026atividade], enquanto milhares de processos administrativos (CDT) por ano — três quartos deles só por cannabis em 2021 — e condenações em tribunal (747 condenados na categoria «consumo» em 2021, antes da Lei n.º 55/2023) recaíram sobre consumidores [@icad2024anexo; @sicad2021relatorio; @dgpj2026estupefacientes]
 
 **A proposta de regulação do uso adulto em 2026 continua este percurso:**
 
 * **Estatuto internacional:** a ONU retirou a cannabis da Lista IV em 2020, reconhecendo-lhe valor médico [@unnews2020]; a Lista I não impede regulação médica, e o enquadramento do uso adulto nas convenções é discutido no capítulo sobre modelos internacionais
-* **Precedente:** a descriminalização de 2000 foi acompanhada de reduções mensuráveis de dano (mortes, VIH, população prisional) [@transform2016pt], sem que a causalidade esteja demonstrada; é razoável testar, com avaliação, se a regulação do abastecimento acrescenta ganhos
+* **Precedente:** a descriminalização de 2000 foi acompanhada de reduções de dano (mortes relacionadas com drogas e VIH, segundo a Transform [@transform2016pt]), sem que a causalidade esteja demonstrada; é razoável testar, com avaliação, se a regulação do abastecimento acrescenta ganhos
 * **Assimetria económica:** em 2023 Portugal exportou cerca de 99,9% da cannabis medicinal que vendeu [@cannabislaw2024export]; o acesso medicinal é pequeno (7.023 embalagens prescritas em 2025 [@infarmed2026atividade]) e o acesso adulto não existe
 * **Saúde pública:** quem consome só tem o mercado ilegal, sem controlo de potência, contaminantes ou idade
 

@@ -231,7 +231,7 @@ Nota: Rácio pessoal-membros conservador (1:66-111), garantindo atendimento pers
 | **Testes laboratoriais** | €18.240 / €26.196 / €56.060 | Por risco: potência e microbiologia (com Salmonella) em cada lote, 72 / 96 / 200 lotes × €185 / 200 / 235, mais 12 painéis mensais de contaminantes (metais, pesticidas, micotoxinas) × €410 / 583 / 755. Preços de laboratórios alemães (Miraculix, Vericann), sem IVA; a Salmonella (~€40) é pressuposto, sem preço |
 | **Auditoria financeira** | €3.000 / €4.000 / €5.000 | Auditor certificado externo, relatório anual; pressuposto |
 | **Sistemas rastreabilidade** | €2.400 / €4.800 / €6.000 | Software de gestão (€0,50-1/membro/mês; €1 na Cannanas) e seed-to-sale, que não tem preço: €6.000 é pressuposto |
-| **Seguros** | €4.000 / €5.000 / €6.000 | Responsabilidade civil, produtos, instalações; pressuposto (só a RC e a D&O têm preço, ~€430/ano) |
+| **Seguros** | €4.000 / €5.000 / €6.000 | Responsabilidade civil, produtos, instalações; pressuposto (só a RC e a D&O têm preço, ~€430/ano). Na Alemanha, a Markel aceita clubes até 500 membros depois de análise prévia (questionário e estatutos), sem sobretaxa salvo na D&O, que parte de €680/ano para €100.000, acima do que aqui se conta [@markel2025cannabisvereine]. Não se encontrou oferta de responsabilidade por produto, nem se sabe se há oferta em Portugal |
 | **TOTAL COMPLIANCE** | **€27.640 / €39.996 / €73.060** | ~€90-245/membro/ano (clube de 300) |
 
 Nota: o regime por risco é decisão dos autores (02-12-2026). Os números do regime vêm da Baviera, cuja condição (potência e microbiologia por lote, contaminantes em pelo menos dois lotes por ano) o VG Würzburg anulou a 04-02-2026, com recurso. Com o painel completo em cada lote, como o capítulo 8 tinha, as análises custariam €42.840 / 75.168 / 198.000 por ano.
@@ -358,6 +358,8 @@ Nota: os extremos de cada linha vêm de cenários diferentes, e por isso as linh
 
 **Crítica legítima:** Assumir que 200-300 pessoas pagam €500-1.000 **antes do clube existir** é irrealista — fundadores precisam ver licença aprovada antes de investir quantias significativas.
 
+**Sem crédito não há clube.** Mesmo com o subsídio e os fundadores, todos os cenários precisam de crédito, e nenhum banco se comprometeu a dá-lo: a circular proposta ao Banco de Portugal, a CGD, o Crédito Agrícola e a cooperativa de crédito (ver «Desafio Bancário») são propostas, não garantias. Este documento não propõe garantia pública aos empréstimos, que poria o risco do clube no Orçamento do Estado. O risco fica dito: se os bancos recusarem, o clube não abre, e o número de clubes a funcionar pode ficar abaixo do cenário pessimista.
+
 **Precedentes internacionais:**
 
 | País | Nº Clubes | Subsídio Estatal | Fonte |
@@ -412,7 +414,7 @@ Para mitigar o risco de "pagar antes de ver", propõe-se modelo em 3 fases:
 | Quota mensal necessária a 400 membros | €54,7-90,9 (€66,7 no central) |
 | Tempo até ao equilíbrio mensal | 16-24 meses depois da primeira distribuição, com a rampa de membros de 12-18 meses |
 | Tempo até pagar a dívida de arranque | 38-61 meses depois da primeira distribuição (56-88 se a amortização da infra-estrutura ficar guardada para substituir o equipamento), com todo o excedente para a dívida |
-| Churn esperado | 15-25%/ano (necessário recrutar novos membros) |
+| Saída de membros (churn) | 15-25%/ano (pressuposto): para manter 400, o clube recruta 60-100 membros por ano, cada um com o rastreio de admissão do Oficial de Prevenção. O recrutamento não tem custo próprio no modelo. Se o clube ficar abaixo de 400, a quota que cobre o custo sobe: no central, €73,1 a 360 membros, €81,2 a 320 e €86,0 a 300 (€66,7 a 400), porque a equipa e as instalações não descem com os membros ([docs/base-financiamento-clubes.py](../docs/base-financiamento-clubes.py), `custo_n`) |
 
 **Vantagem do modelo faseado:**
 
