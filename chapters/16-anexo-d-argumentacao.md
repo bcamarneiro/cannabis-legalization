@@ -121,7 +121,7 @@ Em Portugal, cerca de 10,5% da população (15-74 anos) já experimentou cannabi
 * Prescrição **só após falha de tratamentos convencionais** [@lei332018]
 * Limitado a **7 indicações específicas** (Deliberação n.º 11/CD/2019 do Infarmed) [@publico2019indicacoes]: espasticidade (esclerose múltipla ou lesão medular), náuseas e vómitos, estimulação do apetite em cuidados paliativos, dor crónica (oncológica ou do sistema nervoso), epilepsias graves infantis, glaucoma resistente ao tratamento, Tourette
 
-**Conclusão:** A prioridade no medicinal não é apenas comparticipação. É o **alargamento das indicações**, a **simplificação da prescrição** (sem exigir falha prévia de outros tratamentos), e a **disponibilização de produtos com THC** adequados a preços acessíveis. Dizer que 'CBD é suficiente' é ignorar indicações em que o THC tem evidência moderada (dor crónica, espasticidade, náuseas, apetite), com os limites de tolerabilidade que a literatura reconhece."
+**Conclusão:** A prioridade no medicinal não é apenas comparticipação. É o **alargamento das indicações**, a **simplificação da prescrição** (sem exigir falha prévia de outros tratamentos para prescrever; a falha ou contra-indicação da primeira linha mantém-se como condição do reembolso, capítulo 7), e a **disponibilização de produtos com THC** adequados a preços acessíveis. Dizer que 'CBD é suficiente' é ignorar indicações em que o THC tem evidência moderada (dor crónica, espasticidade, náuseas, apetite), com os limites de tolerabilidade que a literatura reconhece."
 
 **Dados de suporte:**
 
@@ -205,7 +205,7 @@ Não está quantificado se a comparticipação selectiva seria custo-neutra: a s
 
 **Resposta curta (30s):**
 
-"Não. A comparticipação é exclusivamente para **doentes com prescrição médica** para condições clínicas específicas (dor oncológica, epilepsia resistente, espasticidade da esclerose múltipla, náuseas e vómitos da quimioterapia). Não é para uso recreativo. Aliás, Portugal exportou 79,9 toneladas de cannabis medicinal em 2025 [@infarmed2026atividade], mas os doentes a quem é prescrita flor pagam cerca de €150 por 15 g do bolso (preço reportado em 2024) [@euronews2024] — uma incoerência que a comparticipação selectiva não resolve para a flor: a comparticipação cobre extractos e preparações padronizadas, e a flor fica para depois da avaliação da comissão técnica."
+"Não. A comparticipação é exclusivamente para **doentes com prescrição médica** para condições clínicas específicas (dor oncológica, epilepsia resistente, espasticidade da esclerose múltipla, náuseas e vómitos da quimioterapia). Não é para uso recreativo. Aliás, Portugal exportou 79,9 toneladas de cannabis medicinal em 2025 [@infarmed2026atividade], mas os doentes a quem é prescrita flor pagam cerca de €150 por 15 g do bolso (preço reportado em 2024) [@euronews2024] — uma incoerência que a comparticipação selectiva não resolve para a flor: a comparticipação cobre extractos e preparações padronizadas, e a flor fica fora até ao fim do Passo 3, quando o Infarmed a reavalia com os dados do registo (capítulo 7)."
 
 **Resposta desenvolvida (2min):**
 
