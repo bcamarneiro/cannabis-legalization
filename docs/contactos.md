@@ -50,6 +50,6 @@ Contactadas a 16/11/2026, por email, com a nota da Fase 1 e uma pergunta a cada 
 
 ## Partidos
 
-Nenhum partido foi contactado desde que a iniciativa é independente. Quando for, todos recebem o mesmo texto no mesmo dia, e as respostas são publicadas no [anexo E](../chapters/17-anexo-e-posicoes-oficiais.md).
+A 3 de Dezembro de 2026 os 24 partidos inscritos no Tribunal Constitucional (10 com representação parlamentar e 14 sem) receberam o mesmo email, com as sete perguntas-padrão, a nota técnica da Fase 1 em anexo e prazo de 30 dias (até 2 de Janeiro de 2027). Os endereços dos grupos parlamentares são os da página de contactos da Assembleia da República; os dos restantes, os da lista da CNE ou do site do partido. As respostas são publicadas no [anexo E](../chapters/17-anexo-e-posicoes-oficiais.md).
 
 Antes disso, em Fevereiro de 2026, ainda no contexto do LIVRE, foi pedido ao respectivo Grupo de Contacto que distribuísse uma sondagem interna. Não houve resposta por email.
