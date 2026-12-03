@@ -15,7 +15,7 @@ Pedidos enviados a 12-13/10/2026. Prazo de resposta: 10 dias úteis. Cada entida
 | DGPJ | **Respondido** | 20/10/2026 | Processos, arguidos, condenados e duração média, 2019-2025, com o consumo separado do cultivo. | Custo por processo: não o detém nem conhece quem o tenha. Nada a pedir. | Nenhum |
 | ICAD | **Em curso** | 26/10/2026 | Ponto 1: sem documento na forma pedida (remete para «Instrumentos de gestão»). Ponto 3: recusado, seria elaborar um estudo. Ponto 4: não existem estudos de custos. | Ponto 2 (contra-ordenações por substância, 2024-2025). | Aguardar até 11/12/2026 (prorrogação do art. 15.º, n.º 4) |
 | PSP | **Respondido** | 12/11/2026 | Pontos 1 a 3: apreensões, detidos e inquéritos por substância, 2019-2025. Ponto 4: a PSP não tem uma contabilização específica dos recursos e custos (horas, efectivos, encargos). Tratado como pedido de imprensa. | Nada a pedir. | Nenhum |
-| Infarmed | **Resposta parcial** | 20/11/2026 | Ponto 1 (19/10): embalagens comparticipadas dispensadas, 2019 a Julho de 2026. Pontos 2 a 4 (20/11): os dados de prescritores e doentes estão na Base de Dados Nacional de Prescrição, a pedir à SPMS; segundo o Infarmed, o quadro legal em vigor não prevê comparticipação das preparações e substâncias à base da planta, o que não explica as embalagens de flor comparticipadas em 2025 no quadro do ponto 1; os relatórios de avaliação remetem para o documento de evolução da actividade. | Identificação das linhas de CBD e de flor (pedida a 11/11, sem resposta). Prescritores e doentes (SPMS, entidade diferente). | Nenhum envio novo por agora |
+| Infarmed | **Resposta parcial** | 20/11/2026 | Ponto 1 (19/10): embalagens comparticipadas dispensadas, 2019 a Julho de 2026. Pontos 2 a 4 (20/11): os dados de prescritores e doentes estão na Base de Dados Nacional de Prescrição, a pedir à SPMS; segundo o Infarmed, o quadro legal em vigor não prevê comparticipação das preparações e substâncias à base da planta, o que não explica as embalagens de flor comparticipadas em 2025 no quadro do ponto 1; os relatórios de avaliação remetem para o documento de evolução da actividade. | Identificação das linhas de CBD e de flor (pedida a 11/11, sem resposta). Prescritores e doentes (SPMS, entidade diferente). | A 3/12, no mesmo pedido, perguntou-se a que produtos correspondem as linhas de CBD e de flor e ao abrigo de que decisão foram comparticipadas; aguarda |
 | PJ / LPC | **Respondido** | 25/11/2026 | Pontos 1 e 2 (11/11): remete para as estatísticas públicas da UNCTE. Pontos 3 e 4 (25/11): teor médio, mediano e modal de THC da canábis herbácea e da resina por ano, 2019-2025 (herbácea, média de 7,5% para 11,1%; resina, de 15,4% para 27,8%); o custo das análises segue a tabela da Portaria n.º 175/2011. Um valor do quadro (mediana da resina em 2021) vem com gralha no original. | Nada a pedir. | Nenhum |
 | GNR | **Respondido** | 06/11/2026 | Pontos 1 a 3: remete para relatórios públicos (UNCTE 2025 da PJ, relatório anual do ICAD de 2024, RASI 2025). Ponto 4: a GNR não elabora estatística com esses dados. Fora do prazo de 10 dias úteis. | Dados da própria GNR, se os relatórios não os separarem por força policial. | Ver se os relatórios indicados cobrem os pontos 1 a 3 |
 | DGRSP | **Sem resposta** | 11/11/2026 | Nada. A 11/11 o Responsável pelo Acesso à Informação reencaminhou o pedido para o centro de competências de comunicação e relações públicas; não houve resposta de fundo até 26/11/2026. | Todo o pedido. | Nenhum: fica registado como sem resposta |
@@ -34,19 +34,19 @@ Contactadas a 16/11/2026, por email, com a nota da Fase 1 e uma pergunta a cada 
 
 | Entidade | Sobre o quê | Estado |
 | :---- | :---- | :---- |
-| Sociedade Portuguesa de Esclerose Múltipla (SPEM) | Porque desceram as embalagens comparticipadas de extracto de THC e CBD, a substância do Sativex (336 em 2021, 146 em 2025) | Enviado a 16/11; aguarda |
-| Associação Portuguesa para o Estudo da Dor (APED) | Se a nota resume bem a revisão Cochrane de 2026 sobre dor neuropática | Enviado a 16/11; aguarda |
-| Liga Portuguesa Contra a Epilepsia (LPCE) | Se a nota descreve bem o que se sabe sobre canabidiol em epilepsias raras | **Respondido** a 19/11/2026: a descrição da nota sobre o CBD em epilepsia está correcta |
-| Associação Síndrome de Dravet Portugal | Que produtos são as embalagens de CBD comparticipadas em 2025 | Enviado a 16/11; aguarda |
+| Sociedade Portuguesa de Esclerose Múltipla (SPEM) | Porque desceram as embalagens comparticipadas de extracto de THC e CBD, a substância do Sativex (336 em 2021, 146 em 2025) | Enviado a 16/11; lembrete a 3/12; aguarda |
+| Associação Portuguesa para o Estudo da Dor (APED) | Se a nota resume bem a revisão Cochrane de 2026 sobre dor neuropática | Enviado a 16/11; lembrete a 3/12; aguarda |
+| Liga Portuguesa Contra a Epilepsia (LPCE) | Se a nota descreve bem o que se sabe sobre canabidiol em epilepsias raras | **Respondido** a 19/11/2026: a descrição da nota sobre o CBD em epilepsia está correcta. A 3/12 perguntou-se se o canabidiol dos doentes é dispensado nas farmácias com comparticipação ou só no hospital; aguarda |
+| Associação Síndrome de Dravet Portugal | Que produtos são as embalagens de CBD comparticipadas em 2025 | Enviado a 16/11; lembrete a 3/12; aguarda |
 | Observatório Português da Canábis Medicinal (OPCM) | Que produtos são as embalagens de CBD e de flor comparticipadas em 2025 | **Respondido** a 22/11/2026: nos doentes que acompanha, nenhum teve comparticipação de canábis medicinal pelo SNS, salvo os tratados com o extracto de THC e CBD (Sativex). Pediu a nota num formato editável para a apreciar; enviada em Word a 03/12/2026, revista |
-| Ordem dos Farmacêuticos | Onde há ganho de segurança no circuito de dispensa | Enviado a 16/11; aguarda |
-| Associação Nacional das Farmácias (ANF) | Que produtos são as 13 embalagens comparticipadas em 2025 | Enviado a 16/11; aguarda |
-| Associação Portuguesa de Economia da Saúde (APES) | Como estimar o número de doentes elegíveis | Enviado a 16/11; aguarda |
-| Conselho Nacional de Ética para as Ciências da Vida (CNECV) | Se há trabalho posterior ao Parecer 103/CNECV/2018 | Enviado a 16/11; aguarda |
+| Ordem dos Farmacêuticos | Onde há ganho de segurança no circuito de dispensa | Enviado a 16/11; lembrete a 3/12; aguarda |
+| Associação Nacional das Farmácias (ANF) | Que produtos são as 13 embalagens comparticipadas em 2025 | Enviado a 16/11; lembrete a 3/12; aguarda |
+| Associação Portuguesa de Economia da Saúde (APES) | Como estimar o número de doentes elegíveis | Enviado a 16/11; lembrete a 3/12; aguarda |
+| Conselho Nacional de Ética para as Ciências da Vida (CNECV) | Se há trabalho posterior ao Parecer 103/CNECV/2018 | Enviado a 16/11; lembrete a 3/12; aguarda |
 | Centro de Direito Biomédico (Universidade de Coimbra) | Se a Lei n.º 33/2018 e o Decreto-Lei n.º 8/2019 impedem simplificar a prescrição e a dispensa | **Respondido** a 16/11/2026: é um centro de formação e não trata de questões jurídicas nem dá aconselhamento |
-| Confederação dos Agricultores de Portugal (CAP) | Quanto demora a autorização da DGAV para cultivar cânhamo | Enviado a 16/11; aguarda |
-| Associação dos Jovens Agricultores de Portugal (AJAP) | Se a autorização da DGAV fez adiar ou desistir do cânhamo | Enviado a 16/11; aguarda |
-| Cânhamor | De onde vem o cânhamo que usa e se a autorização pesa nessa escolha | Enviado a 16/11; aguarda |
+| Confederação dos Agricultores de Portugal (CAP) | Quanto demora a autorização da DGAV para cultivar cânhamo | Enviado a 16/11; lembrete a 3/12; aguarda |
+| Associação dos Jovens Agricultores de Portugal (AJAP) | Se a autorização da DGAV fez adiar ou desistir do cânhamo | Enviado a 16/11; lembrete a 3/12; aguarda |
+| Cânhamor | De onde vem o cânhamo que usa e se a autorização pesa nessa escolha | Enviado a 16/11; lembrete a 3/12; aguarda |
 
 ## Partidos
 
