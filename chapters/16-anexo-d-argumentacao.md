@@ -139,7 +139,7 @@ Em Portugal, cerca de 10,5% da população (15-74 anos) já experimentou cannabi
 
 **Resposta curta (30s):**
 
-"Não contamos com poupanças. A comparticipação deixa a dor de fora, e os medicamentos das três indicações somam-se ao tratamento em curso (capítulo 7). Fora dela, a evidência de que a cannabis reduz o uso de opiáceos é mista — estudos observacionais com resultados contraditórios e uma coorte prospectiva sem efeito poupador [@bradford2018opioids; @shover2019opioids; @campbell2018lancet] —, e o risco de morte por toxicidade directa é negligenciável [@rock2022deaths]. Por isso propomos comparticipação selectiva, avaliação económica prévia do Infarmed e acordos de partilha de risco (preço-volume) com os titulares. A questão não é se as pessoas vão usar — é se usam produto regulado com acompanhamento médico, ou continuam no mercado negro."
+"Não contamos com poupanças. A comparticipação deixa a dor de fora, e os medicamentos autorizados do primeiro passo (Sativex e Epidyolex) somam-se ao tratamento em curso (capítulo 7). Fora dela, a evidência de que a cannabis reduz o uso de opiáceos é mista — estudos observacionais com resultados contraditórios e uma coorte prospectiva sem efeito poupador [@bradford2018opioids; @shover2019opioids; @campbell2018lancet] —, e o risco de morte por toxicidade directa é negligenciável [@rock2022deaths]. Por isso propomos comparticipação selectiva, avaliação económica prévia do Infarmed e acordos de partilha de risco (preço-volume) com os titulares. A questão não é se as pessoas vão usar — é se usam produto regulado com acompanhamento médico, ou continuam no mercado negro."
 
 **Resposta desenvolvida (2min):**
 
@@ -178,16 +178,15 @@ A comparticipação tem de ser selectiva por uma razão simples de escala:
 
 * **Comparticipação SNS apenas para três das sete indicações do Infarmed:** epilepsia resistente, espasticidade EM, náuseas oncológicas; a dor fica de fora (na oncológica, a revisão Cochrane de 2023 não encontra benefício do nabiximols nem do THC por via oromucosa, capítulo 7) — sem poupança com que se conte: os medicamentos destas três somam-se ao tratamento (capítulo 7)
 * **Para quem usa cannabis para stress e sono, como reporta a maioria dos respondentes de um inquérito online não representativo de 2021 (84% e 52%; 40% referem ansiedade ou depressão) [@cannareporter2022stress]:** Acesso legal via autocultivo regulado ou clubes sociais, com acompanhamento médico opcional (recomendado para ansiedade e depressão), **sem custos para o SNS**
-* **Resultado:** Sistema sustentável que comparticipa três indicações estreitas, escolhidas pelos autores, enquanto oferece alternativa legal e segura (autocultivo/clubes) para quem usa cannabis para stress e sono
+* **Resultado:** Sistema que comparticipa três indicações estreitas, escolhidas pelos autores, enquanto oferece alternativa legal e segura (autocultivo/clubes) para quem usa cannabis para stress e sono
 
 A pergunta não é se a comparticipação custa dinheiro — é se custa **mais ou menos** que manter o status quo, onde:
 
 * Os doentes com prescrição de flor pagam ~€150 por 15 g (preço reportado em 2024) na farmácia, em regra sem comparticipação — mais do que no mercado negro, para onde muitos acabam por recorrer, aí sem controlo de qualidade [@euronews2024]
 * Não existe acesso legal para o consumo recreativo
-* Perdemos oportunidade de poupar em medicação mais cara
 * Não geramos impostos específicos sobre cannabis (regime de IVA dos clubes: ver capítulo 4)
 
-Não está quantificado se a comparticipação selectiva seria custo-neutra: a substituição de medicação cara é incerta e as poupanças com emergências não foram estimadas. Por isso propomos uma avaliação económica prévia do Infarmed por produto e acordos de partilha de risco (preço-volume) com os titulares."
+Não está quantificado se a comparticipação selectiva seria custo-neutra: nas três indicações os medicamentos somam-se ao tratamento, e as poupanças com emergências não foram estimadas. Por isso propomos uma avaliação económica prévia do Infarmed por produto e acordos de partilha de risco (preço-volume) com os titulares."
 
 **Dados de suporte:**
 
