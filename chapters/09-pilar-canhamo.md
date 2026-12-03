@@ -14,7 +14,7 @@ O cânhamo industrial (*Cannabis sativa* L. com THC<0,3%) representa uma oportun
 
 O mercado global de cânhamo industrial foi avaliado em **USD 11,4 mil milhões** em 2025, com projecção de atingir **USD 71,5 mil milhões em 2034** (CAGR 22,8% em 2026-2034), segundo a edição consultada em Outubro de 2026 [@fortunebusinessinsights2025]. A procura é impulsionada por:
 
-* **Têxteis sustentáveis:** Alternativa ao algodão, com menor consumo de água e sem necessidade de pesticidas
+* **Têxteis sustentáveis:** Alternativa ao algodão, com menor consumo de água e, a confirmar nos ensaios piloto, menos pesticidas
 * **Materiais de construção:** O *hempcrete* (betão de cânhamo) é um material carbono-negativo que, segundo o artigo citado, pode sequestrar **mais de 100 kg CO₂/m²** de parede construída; o valor depende do ligante e da fronteira do sistema considerada [@anthropocene2022]
 * **Alimentação e suplementos:** Sementes de cânhamo ricas em ómega-3, ómega-6 e proteínas completas
 * **Bioplásticos:** Alternativa biodegradável aos plásticos derivados do petróleo
@@ -71,12 +71,12 @@ Atualmente, o cultivo de cânhamo em Portugal exige:
    * Fiscalização focada no teor de THC, não na segurança física das explorações
 
 2. **Licença diferenciada:**
-   * **Tipo A — Fibra e semente:** Licença automática para variedades com THC<0,3%, sujeita a notificação e inspeção aleatória
+   * **Tipo A — Fibra e semente:** Licença automática para variedades com THC<0,3% se o pedido estiver completo e sem decisão em 30 dias, sujeita a inspeção aleatória
    * **Tipo B — Extração de CBD e outros canabinóides:** Licença específica com requisitos adicionais de rastreabilidade
    * **Tipo C — Investigação:** Licença académica para universidades e centros de investigação
 
 3. **Harmonização com a PAC:**
-   * Garantir que todos os agricultores de cânhamo accedem automaticamente aos pagamentos diretos da PAC
+   * Garantir que os agricultores de cânhamo acedem aos pagamentos diretos da PAC a que tenham direito
    * Incentivar a conversão de culturas através de pagamentos eco-*scheme* adicionais
 
 ## Benefícios Ambientais {#benefícios-ambientais}
@@ -186,9 +186,9 @@ Itália ilustra o potencial de recuperação de uma indústria histórica:
 | Indicador | Ano 1 | Ano 3 | Ano 5 | Pressuposto |
 |-----------|-------|-------|-------|-------------|
 | Hectares cultivados | 1.000 | 3.000 | 5.000 | Programa piloto e expansão (secção anterior) |
-| Palha produzida (t) | 6.000–8.000 | 18.000–24.000 | 30.000–40.000 | 6–8 t/ha de palha, a gama da FranceAgriMer (a média realizada em França em 2024 foi ~6,2 t/ha; o topo da gama fica acima dela e não entra nas contas seguintes) [@franceagrimer2026chanvre] |
+| Palha produzida (t) | 6.000–8.000 | 18.000–24.000 | 30.000–40.000 | 6–8 t/ha de palha (7–8 t/ha é o testemunho de produtor da InterChanvre; a FranceAgriMer dá só a média realizada em França em 2024, ~6,2 t/ha; o topo da gama fica acima dela e não entra nas contas seguintes) [@franceagrimer2026chanvre] |
 | Fibra após transformação industrial (t) | ~1.200 | ~3.600 | ~6.000 | ~1,2 t de fibra/ha, pressuposto dos autores, cerca de 30 % abaixo do realizado em França por prudência; sobre a palha da linha anterior equivale a 15–20 % de fibra, contra os 25–28 % franceses, o que cobre perdas de arranque da fileira e uma curva de aprendizagem: a FranceAgriMer dá 28 % de fibra sobre 140.000 t de palha em 22.600 ha, isto é, ~1,7 t/ha já à saída da primeira transformação [@franceagrimer2026chanvre] |
-| Receita bruta ao agricultor (M€) | 0,6–1,2 | 1,8–3,6 | 3–6 | €600–1.200/ha (valor da linha «Fibra» da tabela acima, usado como aproximação da receita da palha; exclui a semente; pressuposto dos autores) |
+| Valor da fibra (M€; aproximação, não é a receita do agricultor, que vende palha) | 0,6–1,2 | 1,8–3,6 | 3–6 | €600–1.200/ha (valor da linha «Fibra» da tabela acima, usado como aproximação da receita da palha, que é o que o agricultor vende; exclui a semente; pressuposto dos autores) |
 | Postos de trabalho (proxy: 1 por 10–20 ha; não são empregos a tempo inteiro) | 50–100 | 150–300 | 250–500 | 1 emprego por 10–20 ha, pressuposto dos autores; é quase uma exploração por emprego (a média francesa é 14,6 ha por produtor: 22.600 ha / 1.550), pelo que a linha não mede empregos a tempo inteiro, que dependem da transformação |
 
 *Nota: cenário ilustrativo dos autores, não uma previsão. Não inclui a semente, o CBD nem o valor acrescentado na transformação, que dependem de fileira industrial ainda inexistente em Portugal; o rendimento de fibra é o parâmetro menos seguro (a FranceAgriMer implica ~1,7 t/ha à saída da primeira transformação; o valor usado fica cerca de 30 % abaixo, por prudência). Todos os parâmetros devem ser substituídos pelos dados dos ensaios piloto.*
@@ -208,7 +208,6 @@ Com 5.000 hectares em produção:
 
 * Sequestro estimado no cultivo: **45.000–75.000 toneladas CO₂ por campanha** (5.000 ha × 9–15 t CO₂/ha, valor da Comissão Europeia [@ec2024]); parte deste carbono regressa à atmosfera se a biomassa for queimada ou se decompuser
 * Se utilizado em *hempcrete*: sequestro adicional de longo prazo nos edifícios
-* Contribuição para as metas do PNEC (Plano Nacional Energia e Clima) 2030
 
 ## Proposta Legislativa Resumida {#proposta-legislativa-resumida}
 
