@@ -50,10 +50,10 @@ Propomos um modelo de comparticipação faseado:
 | Passo | Prazo | Mecanismo |
 |-------|-------|-----------|
 | Passo 1 | 0–6 meses | Comparticipação a 69% (escalão B) dos medicamentos com autorização de introdução no mercado e ensaios clínicos, nas indicações aprovadas pelo Infarmed |
-| Passo 2 | 6–18 meses | Preparações e substâncias com ACM, incluindo a flor: comparticipação condicionada à inscrição do doente no registo nacional e a avaliação do Infarmed por produto e indicação; comparticipação reforçada (proposta: 90%) para doentes crónicos com baixos rendimentos, através de regime especial a definir; os escalões A-D da Portaria n.º 195-D/2015 classificam o medicamento, não o doente |
+| Passo 2 | 6–18 meses | Extractos e preparações padronizadas com ACM, sem a flor: comparticipação condicionada à inscrição do doente no registo nacional e a avaliação do Infarmed por produto e indicação; comparticipação reforçada (proposta: 90%) para doentes crónicos com baixos rendimentos, através de regime especial a definir; os escalões A-D da Portaria n.º 195-D/2015 classificam o medicamento, não o doente |
 | Passo 3 | 18–36 meses | Inclusão no Formulário Nacional de Medicamentos com revisão anual, com base nos dados do registo |
 
-A distinção segue a evidência: os ensaios mais sólidos são de medicamentos autorizados, não de preparações nem de flor. Para estas, o registo permite comparticipar e, ao mesmo tempo, produzir os dados que hoje faltam.
+A distinção segue a evidência: os ensaios mais sólidos são de medicamentos autorizados, não de preparações nem de flor. Para as preparações padronizadas, o registo permite comparticipar e, ao mesmo tempo, produzir os dados que hoje faltam. A flor não é comparticipada neste passo, como no seguro alemão desde 30 de Julho de 2026 (acima); fica para depois da avaliação da comissão técnica do Passo 3 do alargamento das indicações (abaixo).
 
 ### Comparação Internacional de Comparticipação {#comparação-internacional-de-comparticipação}
 
@@ -97,9 +97,22 @@ A distinção segue a evidência: os ensaios mais sólidos são de medicamentos 
    * Sistema de encomenda centralizada para farmácias sem *stock* permanente
 
 4. **Eliminação do requisito de «último recurso»:**
-   * Substituir por critério de "benefício clínico comprovado" a par de outras opções terapêuticas
+   * Substituir pela avaliação fundamentada do médico
    * Aproximação à regra alemã na parte em que deixa a decisão ao médico: o seguro comparticipa quando a alternativa reconhecida não existe ou, «segundo a avaliação fundamentada» do médico assistente, não pode ser aplicada no caso concreto, ponderados os efeitos adversos e o estado do doente (*nach der begründeten Einschätzung der behandelnden Vertragsärztin oder des behandelnden Vertragsarztes*), e quando existe "uma perspectiva não remota de efeito positivo perceptível" sobre a doença ou sintomas graves (*nicht ganz entfernt liegende Aussicht auf eine spürbare positive Einwirkung*, §31(6) SGB V [@sgbv2026])
    * Não se propõe copiar o resto da regra alemã: a lei exige que o tratamento comece por um medicamento autorizado, num ensaio terapêutico de seis meses, e a aprovação da seguradora na primeira receita, que só pode ser recusada em casos excepcionais fundamentados e de que estão dispensadas as especialidades designadas pelo G-BA [@sgbv2026]
+
+#### Contra-indicações e vigilância (produtos com THC)
+
+A regulamentação da prescrição tem de fixar, para os produtos com THC:
+
+| Situação | O que a regulamentação fixa |
+| :---- | :---- |
+| Psicose, pessoal ou familiar | Critério de exclusão ou de cautela reforçada |
+| Gravidez e amamentação | Critério de exclusão ou de cautela reforçada |
+| Doença cardiovascular instável | Critério de exclusão ou de cautela reforçada |
+| Idade | Limite ou cautela por faixa etária |
+| Via de administração | Preferência pela via oral ou vaporizada |
+| Condução | Avaliação da aptidão para conduzir pelo prescritor (ver o ponto sobre doentes e condução no capítulo 4) |
 
 ## Indicações Terapêuticas {#indicações-terapêuticas}
 
@@ -186,7 +199,7 @@ Paradoxalmente, o mercado interno absorveu em 2023 uma fracção ínfima desta p
    * Simplificação do processo de ACM
 
 2. **Médio prazo (6–18 meses):**
-   * Comparticipação condicionada das preparações e substâncias com ACM (registo de doentes e avaliação do Infarmed por produto e indicação), reforçada (proposta: 90%) para doentes crónicos de baixos rendimentos, através de regime especial a definir
+   * Comparticipação condicionada dos extractos e preparações padronizadas com ACM, sem a flor (registo de doentes e avaliação do Infarmed por produto e indicação), reforçada (proposta: 90%) para doentes crónicos de baixos rendimentos, através de regime especial a definir
    * Alargamento das indicações terapêuticas após revisão da evidência por comissão técnica
    * Obrigação de fornecimento contínuo ao mercado nacional para os titulares de ACM
 

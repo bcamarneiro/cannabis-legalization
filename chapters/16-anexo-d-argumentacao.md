@@ -205,7 +205,7 @@ Não está quantificado se a comparticipação selectiva seria custo-neutra: a s
 
 **Resposta curta (30s):**
 
-"Não. A comparticipação é exclusivamente para **doentes com prescrição médica** para condições clínicas específicas (dor oncológica, epilepsia resistente, espasticidade). Não é para uso recreativo. Aliás, Portugal exportou 79,9 toneladas de cannabis medicinal em 2025 [@infarmed2026atividade], mas os doentes a quem é prescrita flor pagam cerca de €150 por 15 g do bolso (preço reportado em 2024) [@euronews2024] — uma incoerência que a comparticipação selectiva procura corrigir."
+"Não. A comparticipação é exclusivamente para **doentes com prescrição médica** para condições clínicas específicas (dor oncológica, epilepsia resistente, espasticidade). Não é para uso recreativo. Aliás, Portugal exportou 79,9 toneladas de cannabis medicinal em 2025 [@infarmed2026atividade], mas os doentes a quem é prescrita flor pagam cerca de €150 por 15 g do bolso (preço reportado em 2024) [@euronews2024] — uma incoerência que a comparticipação selectiva não resolve para a flor: a comparticipação cobre extractos e preparações padronizadas, e a flor fica para depois da avaliação da comissão técnica."
 
 **Resposta desenvolvida (2min):**
 

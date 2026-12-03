@@ -50,9 +50,9 @@ Cada clube deve ter um **Präventionsbeauftragter** (Oficial de Prevenção) —
    - **Screening poliuso:** AUDIT-C (álcool, 3 questões), consumo tabaco (sim/não, frequência), outras substâncias (últimos 12 meses)
    - Documentação assinada pelo membro confirmando compreensão dos riscos
 
-2. **Monitorização contínua de padrões de uso**
+2. **Monitorização contínua das quantidades levantadas** (o Oficial vê gramas levantadas, não a frequência de consumo)
    - Revisão mensal de registos de distribuição (membros com aumento >30% vs. baseline)
-   - Identificação de sinais preocupantes: frequência a aumentar rapidamente, isolamento social, pedidos THC cada vez mais elevado
+   - Identificação de sinais preocupantes: quantidades levantadas a aumentar rapidamente, isolamento social, pedidos THC cada vez mais elevado
    - **Conversas proactivas** com membros identificados (não punitivas, harm reduction)
 
 3. **Referenciação e encaminhamento SNS**
@@ -67,8 +67,8 @@ Cada clube deve ter um **Präventionsbeauftragter** (Oficial de Prevenção) —
 
 5. **Protecção de populações vulneráveis**
    - Identificar grávidas/lactantes e oferecer referenciação obstetrícia (ver secção Protecção Materno-Infantil)
-   - Negar acesso a menores (verificação ID) — **único poder de veto do Oficial**
-   - Recusar admissão a candidatos com psicose activa não estabilizada
+   - Negar acesso a menores (verificação ID) — um dos **dois únicos poderes de veto do Oficial**
+   - Recusar admissão a candidatos com psicose activa não estabilizada — o outro poder de veto; decide o Oficial, e não lhe cabe nenhum outro
 
 6. **Relatórios e responsabilização**
    - Relatório trimestral ao ICAD: número de referenciações, padrões identificados, taxa de follow-up bem-sucedido
@@ -235,7 +235,7 @@ Os pontos acima são raciocínio dos autores sobre dinâmicas de grupo, não res
 6. **Cultura de harm reduction (não "cultura stoner"):**
    - Oficial de Prevenção modela tom: clubes são sobre **acesso seguro**, não celebração de consumo
    - Desencorajar linguagem que glamoriza uso pesado ("estou sempre pedrado", "não consigo passar sem")
-   - Promover diversidade de padrões: "alguns membros consomem diariamente, outros apenas mensalmente — ambos são válidos"
+   - Reconhecer que os padrões diferem ("alguns membros consomem diariamente, outros apenas mensalmente") e que o uso diário é o que mais pesa no risco de psicose e de dependência (capítulo 4)
 
 7. **Mecanismo de denúncia anónima:**
    - Membros podem reportar ao Oficial de Prevenção (anonimamente) se sentirem pressão social de outros membros
@@ -325,6 +325,7 @@ Todos os produtos de cannabis (flores, edibles, extratos) devem conter **avisos 
 
 - **"Cannabis durante a gravidez pode causar baixo peso ao nascer e danos ao desenvolvimento fetal"**
 - **"THC passa para o leite materno. Evite durante a amamentação; fale com o seu médico"**
+- **Aviso forte nos produtos com THC acima de 15%**, para todos os maiores de 21, sobre os riscos para a saúde mental, em particular abaixo dos 25 anos (capítulo 4)
 - **Símbolos gráficos:** Pictograma universal de gravidez (barrado) obrigatório em embalagens
 - **Tamanho mínimo:** a definir; para referência, as advertências combinadas do tabaco na UE cobrem 65% das faces anterior e posterior da embalagem (art. 10.º da Directiva 2014/40/UE [@dir2014tabaco])
 
@@ -622,7 +623,7 @@ Produtores podem **fornecer assistência técnica** a clubes (mediante pagamento
 
 ## Condução {#condução}
 * Limite: 3,5 ng/ml de THC no soro sanguíneo (cerca de 2 ng/ml em sangue total; conversão no capítulo 4)
-* Condutores em regime probatório (os três primeiros anos da carta) e menores de 21 (critério proposto pelos autores): limiar analítico de 1,0 ng/ml no soro (abaixo de 1,0 ng/ml não há infracção; ver capítulo 4)
+* Condutores em regime probatório (os três primeiros anos da carta) e menores de 21 (critério proposto pelos autores): limiar analítico de 1,0 ng/ml no soro, sem álcool (abaixo de 1,0 ng/ml não há infracção; o consumo misto segue os 3,5 ng/ml; ver capítulo 4)
 * Proibição absoluta: mistura cannabis + álcool
 * Investimento em tecnologia de testagem antes da implementação
 * Fundamentação e fontes: ver capítulo sobre a ciência (secção condução)

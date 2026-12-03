@@ -37,13 +37,13 @@ Reconhecemos os riscos e por isso propomos medidas específicas, inspiradas em m
 
 | Risco | Medida de Mitigação |
 | :---- | :---- |
-| **Psicose (aOR 3,2 para uso diário; 4,8 para uso diário + THC ≥10%; adultos 18-64)** | Clubes a partir dos 18 anos; 18-20 anos com THC ≤10% e limite de 30 g/mês (limita a quantidade, não a frequência); venda comercial (Fase 3, condicional) só a partir dos 21 (ver capítulo 8) + Oficial de Prevenção a monitorizar padrões + referenciação SNS |
-| **Alta potência isolada** | Limites de THC obrigatórios (10% para 18-20, sem limite 21+); rotulagem clara da potência; educação sobre dosagem |
-| **Dependência (CUD)** | Sistema de monitorização de padrões de consumo; Oficial de Prevenção identifica uso problemático; encaminhamento SNS para apoio |
+| **Psicose (aOR 3,2 para uso diário; 4,8 para uso diário + THC ≥10%; adultos 18-64)** | Clubes a partir dos 18 anos; 18-20 anos com THC ≤10% e limite de 30 g/mês (limita a quantidade, não a frequência); venda comercial (Fase 3, condicional) só a partir dos 21 (ver capítulo 8) + Oficial de Prevenção (vê quantidades levantadas, não a frequência) + referenciação SNS |
+| **Alta potência isolada** | Limites de THC obrigatórios (10% para 18-20, sem limite 21+); rotulagem clara da potência, com aviso forte acima de 15% de THC para todos os maiores de 21; educação sobre dosagem |
+| **Dependência (CUD)** | Oficial de Prevenção, que vê as quantidades levantadas e não a frequência, identifica uso problemático; encaminhamento SNS para apoio |
 | **Falta de informação** | Folhetos obrigatórios em todos os produtos; campanhas educativas; sessões trimestrais nos clubes sobre "consumo consciente" |
 | **Acesso juvenil (<18 anos)** | Verificação rigorosa de idade nos clubes; proibição de publicidade; 200m distância escolas |
 | **Consumo problemático** | Financiamento de tratamento e prevenção via Orçamento do Estado, com conta de baixo para cima (~€5M/ano; [ver estimativas](#financiamento)) |
-| **Uso frequente/diário** | Limites mensais (30g/mês para 18-20, 50g/mês para 21+) e limite de plantas (3) em autocultivo, que limitam a quantidade mas não impedem o uso diário; a única medida dirigida à frequência é o Oficial de Prevenção (monitorização de padrões + encaminhamento proactivo), cuja eficácia não está demonstrada |
+| **Uso frequente/diário** | Limites mensais (30g/mês para 18-20, 50g/mês para 21+) e limite de plantas (3) em autocultivo, que limitam a quantidade mas não impedem o uso diário; a única medida dirigida à frequência é o Oficial de Prevenção (que vê as quantidades levantadas, não a frequência, e encaminha), cuja eficácia não está demonstrada |
 | **Riscos cardiovasculares** | Informação obrigatória sobre riscos cardíacos na sessão de admissão; screening cardiovascular no PHQ inicial; aviso em rotulagem; recomendação de vaporização vs combustão (redução exposição a produtos de combustão); encaminhamento médico para utilizadores >50 anos ou com patologia cardíaca conhecida |
 | **Vulnerabilidades específicas de género** | Programas de prevenção sensíveis ao género; formação de Oficiais de Prevenção em trauma-informed care; rastreio de trauma em admissão; referenciação prioritária para mulheres em situação vulnerável (ICAD: entre as consumidoras internadas em Centros Educativos, 100% com consumo de risco elevado vs 49% dos rapazes consumidores; amostra institucional, não generalizável; as medidas são propostas deste documento, não da fonte) [@carapinha2024icad; @observador2026cannabis] |
 
@@ -59,7 +59,7 @@ O que o nosso modelo para 18-20 anos faz com isso:
 
 A revisão *umbrella* do BMJ (2023; 101 meta-análises) conclui que a evidência apoia evitar o consumo na adolescência e no início da idade adulta, em pessoas com ou propensas a perturbação mental, na gravidez e antes de conduzir [@solmi2023bmj].
 
-A escolha de permitir acesso aos 18-20 anos em clubes, em vez de uma idade mínima absoluta de 21, é uma **opção política** dos autores, baseada no modelo alemão e no juízo de que parte desta faixa etária continuaria a abastecer-se no mercado ilegal; não é uma conclusão do EU-GEI.
+A escolha de permitir acesso aos 18-20 anos em clubes, em vez de uma idade mínima absoluta de 21, é uma **opção política** dos autores, baseada no modelo alemão e no juízo de que parte desta faixa etária continuaria a abastecer-se no mercado ilegal; não é uma conclusão do EU-GEI. A proposta diverge, portanto, da recomendação do BMJ aos 18-20, por causa do mercado ilegal. O tecto de 10% de THC só é aplicável nos clubes (teste ao lote); no autocultivo aos 18-20 a semente só dá a gama esperada de THC, e esse buraco assume-se. O argumento do mercado ilegal pesa nos dois sentidos: justifica o acesso aos 18-20 e justifica não limitar o THC aos 21-24 (ver abaixo).
 
 ### Idade 21 vs. Desenvolvimento Cerebral até 25 — Transparência sobre Trade-offs {#idade-21-vs-25}
 
@@ -102,7 +102,7 @@ Reconhecendo que o desenvolvimento cerebral não termina aos 21, propomos medida
 | **Módulo específico sobre neurodesenvolvimento** nas sessões educativas trimestrais dos clubes, para membros de 21-24 anos | Reforçar mensagens sobre neurodesenvolvimento (o limite mensal mantém-se em 50 g, como para os restantes membros 21+; um limite inferior para 21-24 foi considerado e não adoptado) |
 | **Screening PHQ-2/GAD-2** anual obrigatório | Identificação precoce de problemas saúde mental |
 | **Informação explícita na admissão:** "O seu cérebro ainda se desenvolve até ~25 anos. THC elevado pode afectar este processo" | Consentimento verdadeiramente informado |
-| **Rotulagem específica:** Aviso adicional em produtos THC >15% sobre riscos <25 anos | Harm reduction na escolha de produtos |
+| **Rotulagem específica:** Aviso forte em produtos THC >15% sobre riscos <25 anos, para todos os maiores de 21 (não só os de 21-24) | Harm reduction na escolha de produtos |
 
 **Opção alternativa considerada (não adoptada): Limite THC 15% até 25 anos**
 
@@ -118,7 +118,7 @@ Poderíamos propor THC máximo 15% (em vez de ilimitado) para utilizadores de 21
 A política proposta **não maximiza protecção cerebral** — maximiza *redução de danos líquidos* considerando alternativas reais (mercado ilegal). Utilizadores de 21-24 anos terão acesso a THC elevado, mas num sistema com:
 - Produto testado e rotulado, em vez de produto de composição desconhecida
 - Potência conhecida
-- Monitorização de padrões no ponto de acesso
+- Acompanhamento das quantidades levantadas no ponto de acesso
 - Referenciação a tratamento sem processo contra-ordenacional
 - Informação sobre riscos no ponto de acesso
 
@@ -215,8 +215,8 @@ Baseada nos três modelos acima descritos [@bundesministerium2024; @bast2024thc;
 #### Limites e Testes
 
 * **Limite legal:** 3,5 ng/ml de THC no soro sanguíneo, ou seja cerca de 2 ng/ml em sangue total (modelo alemão — conservador e equiparado a 0,2‰ de alcoolemia pela BASt)
-* **Limite reduzido para condutores novatos e <21 anos:** 1,0 ng/ml no soro (limiar analítico, em vez de 3,5), para condutores em regime probatório (os três primeiros anos da carta, art. 122.º, n.º 1) e para menores de 21 anos (critério proposto pelos autores, que o Código da Estrada não aplica ao álcool) — paralelo à redução do limite de álcool para 0,2 g/l em regime probatório (art. 81.º, n.os 3 e 7, do Código da Estrada [@codigoestrada2024]). Não é "tolerância zero": abaixo de 1,0 ng/ml não há infracção. Tal como o 0,2 g/l do álcool, é um limiar de precaução para condutores inexperientes e não um limiar de incapacidade, o que explica a diferença face à crítica acima ao 1,0 ng/ml como limite geral
-* **Consumo misto:** Cannabis com álcool ao volante é infracção agravada a partir de THC ≥1,0 ng/ml no soro com qualquer alcoolemia mensurável — mais exigente do que o regime alemão, que só agrava a partir de 3,5 ng/ml [@stvg2024para24a]
+* **Limite reduzido para condutores novatos e <21 anos, sem álcool:** 1,0 ng/ml no soro (limiar analítico, em vez de 3,5), para condutores em regime probatório (os três primeiros anos da carta, art. 122.º, n.º 1) e para menores de 21 anos (critério proposto pelos autores, que o Código da Estrada não aplica ao álcool) — paralelo à redução do limite de álcool para 0,2 g/l em regime probatório (art. 81.º, n.os 3 e 7, do Código da Estrada [@codigoestrada2024]). Não é "tolerância zero": abaixo de 1,0 ng/ml não há infracção. Tal como o 0,2 g/l do álcool, é um limiar de precaução para condutores inexperientes e não um limiar de incapacidade, o que explica a diferença face à crítica acima ao 1,0 ng/ml como limite geral
+* **Consumo misto:** Cannabis com álcool ao volante é infracção agravada a partir de THC ≥3,5 ng/ml no soro com qualquer alcoolemia mensurável — como no regime alemão, que só agrava a partir de 3,5 ng/ml [@stvg2024para24a]
 * **Testes roadside:** Rastreio por fluido oral (modelo canadiano), sem valor probatório; confirmação por análise de sangue
 * **Testes confirmatórios:** Análise sanguínea laboratorial (gold standard) — apenas estes têm valor evidentiary
 * **Investimento em tecnologia:** Financiar, antes da implementação, a aquisição de testes de fluido oral cujo limiar de rastreio esteja validado contra o limite de 3,5 ng/ml no soro. As concentrações em fluido oral não se convertem nas do soro; o que se valida é a probabilidade de um positivo no rastreio corresponder a ≥3,5 ng/ml na análise de sangue (lição alemã: evitar positivos de rastreio não confirmados)
@@ -229,7 +229,7 @@ Alinhamento com o Código da Estrada: em Portugal, a condução com alcoolemia d
 | :---- | :---- | :---- |
 | **THC ≥3,5 ng/ml, sem álcool** | Contra-ordenação grave: coima €250-1250 + 1-12 meses de inibição de conduzir | Contra-ordenação muito grave: coima €500-2500 + 2-24 meses de inibição |
 | **THC 1,0-3,5 ng/ml em condutor novato ou <21 anos, sem álcool** | Contra-ordenação grave: coima €250-1250 + 1-12 meses de inibição | Contra-ordenação muito grave: coima €500-2500 + 2-24 meses de inibição |
-| **THC ≥1,0 ng/ml com alcoolemia mensurável (consumo misto)** | Contra-ordenação muito grave: coima €500-2500 + 2-24 meses de inibição | Coima €1000-5000 + inibição; eventual patamar criminal a definir por analogia com 1,2 g/l |
+| **THC ≥3,5 ng/ml com alcoolemia mensurável (consumo misto)** | Contra-ordenação muito grave: coima €500-2500 + 2-24 meses de inibição | Coima €1000-5000 + inibição; eventual patamar criminal a definir por analogia com 1,2 g/l |
 | **Acidente com feridos** | Regime penal vigente (condução perigosa, art. 291.º CP) | Regime penal vigente |
 
 **Nota sobre o escalão:** o regime vigente já sanciona a condução sob psicotrópicos com a coima de €500-2500 do escalão muito grave (art. 81.º, n.º 6, al. b), do Código da Estrada [@codigoestrada2024]); a tabela fixa para THC ≥3,5 ng/ml sem álcool o escalão grave (€250-1250), mais leve. É escolha dos autores, a confirmar; o rótulo abaixo deve acompanhar o escalão que vier a ser fixado.
