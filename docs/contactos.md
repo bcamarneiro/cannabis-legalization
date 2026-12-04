@@ -1,6 +1,6 @@
 # Registo de contactos
 
-Quem foi contactado, quando, o que respondeu, o que deu e o que falta. **Última actualização: 03-12-2026.**
+Quem foi contactado, quando, o que respondeu, o que deu e o que falta. **Última actualização: 04-12-2026.**
 
 As regras são as do resto do documento: contam os factos e as datas, a falta de resposta também se regista, e cada linha muda no mesmo dia em que o contacto muda. Só entra aqui quem já foi contactado. O texto integral de cada pedido e o detalhe de cada resposta estão em [pedidos-de-dados.md](pedidos-de-dados.md), e os ficheiros recebidos em [dados/](dados/).
 
@@ -20,6 +20,7 @@ Pedidos enviados a 12-13/10/2026. Prazo de resposta: 10 dias úteis. Cada entida
 | GNR | **Respondido** | 06/11/2026 | Pontos 1 a 3: remete para relatórios públicos (UNCTE 2025 da PJ, relatório anual do ICAD de 2024, RASI 2025). Ponto 4: a GNR não elabora estatística com esses dados. Fora do prazo de 10 dias úteis. | Dados da própria GNR, se os relatórios não os separarem por força policial. | Ver se os relatórios indicados cobrem os pontos 1 a 3 |
 | DGRSP | **Sem resposta** | 11/11/2026 | Nada. A 11/11 o Responsável pelo Acesso à Informação reencaminhou o pedido para o centro de competências de comunicação e relações públicas; não houve resposta de fundo até 26/11/2026. | Todo o pedido. | Nenhum: fica registado como sem resposta |
 | DGAV | **Sem resposta** | 12/11/2026 | Nada. A 12/11 pediu os elementos à Direção de Serviços de Sanidade Vegetal e previa responder na semana seguinte; não houve resposta de fundo até 26/11/2026, dez dias úteis depois. | Todo o pedido. | Nenhum: fica registado como sem resposta |
+| SPMS | **Enviado** a 4/12/2026 | — | — | Médicos prescritores e doentes com prescrição de canábis medicinal, por ano, 2019-2025, e por substância se registado (Base de Dados Nacional de Prescrição, para onde o Infarmed remeteu a 20/11). Enviado ao apoio técnico, com pedido de encaminhamento, porque a SPMS não publica um canal para estes pedidos. | Aguardar 10 dias úteis |
 | INMLCF | **Respondido** | 02/12/2026 | Quadro das análises de THC em amostras de sangue, 2019-2025 (a mesma informação que remete à ANSR), em folha de cálculo. | Nada a pedir. Transcrito em `dados/inmlcf-2026-12-02-thc-sangue.csv`. | Nenhum |
 
 ## Investigadores e revisores
@@ -47,6 +48,10 @@ Contactadas a 16/11/2026, por email, com a nota da Fase 1 e uma pergunta a cada 
 | Confederação dos Agricultores de Portugal (CAP) | Quanto demora a autorização da DGAV para cultivar cânhamo | Enviado a 16/11; lembrete a 3/12; aguarda |
 | Associação dos Jovens Agricultores de Portugal (AJAP) | Se a autorização da DGAV fez adiar ou desistir do cânhamo | Enviado a 16/11; lembrete a 3/12; aguarda |
 | Cânhamor | De onde vem o cânhamo que usa e se a autorização pesa nessa escolha | Enviado a 16/11; lembrete a 3/12; aguarda |
+
+## Comunicação social
+
+A 4/12/2026 foi enviado um email a seis redacções (Público, Expresso, Sábado, Jornal de Notícias, Observador e Renascença), dirigido aos jornalistas que tinham escrito sobre canábis medicinal ou sobre consumo, com os dados recebidos e a ligação para este documento.
 
 ## Partidos
 
