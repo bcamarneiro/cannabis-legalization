@@ -9,7 +9,7 @@ Proposta de enquadramento legal e regulatório da cannabis em Portugal, abrangen
 
 ## Como foi feito
 
-A investigação, a recolha de dados e a redacção deste documento foram feitas com apoio de ferramentas de inteligência artificial: procurar e ler fontes, preparar os pedidos de dados às entidades, escrever rascunhos e procurar erros no texto. As propostas, as decisões e a revisão são do autor. Cada afirmação tem a fonte citada, e o estado da prova das afirmações centrais está publicado no [registo de afirmações](docs/registo-afirmacoes.md), incluindo o que ainda é pressuposto. Quem encontrar um erro pode apontá-lo, e a correcção fica pública e datada.
+A investigação, a recolha de dados e a redacção deste documento foram feitas com apoio de ferramentas de inteligência artificial: procurar e ler fontes, preparar os pedidos de dados às entidades, escrever rascunhos e procurar erros no texto. As propostas, as decisões e a revisão são dos autores. Cada afirmação tem a fonte citada, e o estado da prova das afirmações centrais está publicado no [registo de afirmações](docs/registo-afirmacoes.md), incluindo o que ainda é pressuposto. Quem encontrar um erro pode apontá-lo, e a correcção fica pública e datada.
 
 Licença: o ficheiro [LICENSE](LICENSE) indica CC BY-SA 4.0; a licença definitiva do conteúdo está por decidir (ver [ADR 0001](docs/adr/0001-fonte-unica-pdf-e-site.md), perguntas em aberto).
 
