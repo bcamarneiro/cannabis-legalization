@@ -53,6 +53,8 @@ Contactadas a 16/11/2026, por email, com a nota da Fase 1 e uma pergunta a cada 
 
 A 4/12/2026 foi enviado um email a seis redacções (Público, Expresso, Sábado, Jornal de Notícias, Observador e Renascença), dirigido aos jornalistas que tinham escrito sobre canábis medicinal ou sobre consumo, com os dados recebidos e a ligação para este documento.
 
+No mesmo dia o Expresso respondeu com perguntas: em que casos há comparticipação, a posição do LIVRE e o que quer dizer «positivo» a THC nos condutores mortos. A resposta, também a 4/12, corrigiu um erro do email inicial: as 7.023 embalagens receitadas e as 159 comparticipadas são contagens diferentes e não se comparam. Sobre o LIVRE, a resposta foi que o autor não fala pelo partido e que as mesmas perguntas foram enviadas a todos os partidos a 3/12.
+
 ## Partidos
 
 A 3 de Dezembro de 2026 os 24 partidos inscritos no Tribunal Constitucional (10 com representação parlamentar e 14 sem) receberam o mesmo email, com as sete perguntas-padrão, a nota técnica da Fase 1 em anexo e prazo de 30 dias (até 2 de Janeiro de 2027). Os endereços dos grupos parlamentares são os da página de contactos da Assembleia da República; os dos restantes, os da lista da CNE ou do site do partido. As respostas são publicadas no [anexo E](../chapters/17-anexo-e-posicoes-oficiais.md).
