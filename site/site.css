@@ -8,11 +8,18 @@
   --cabecalho: 3.5rem; --lateral: 17.5rem;
 }
 @media (prefers-color-scheme: dark) {
-  :root {
+  :root:not([data-theme="light"]) {
     --texto: #e6e3dc; --fundo: #15181b; --painel: #1d2125; --linha: #333940;
     --suave: #9aa1a9; --acento: #7fb4c6; --acento-2: #a6cdda; --ligacao: #8cc0d2;
   }
 }
+:root[data-theme="dark"] {
+  --texto: #e6e3dc; --fundo: #15181b; --painel: #1d2125; --linha: #333940;
+  --suave: #9aa1a9; --acento: #7fb4c6; --acento-2: #a6cdda; --ligacao: #8cc0d2;
+}
+:root { color-scheme: light dark; }
+:root[data-theme="light"] { color-scheme: light; }
+:root[data-theme="dark"] { color-scheme: dark; }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: calc(var(--cabecalho) + 1rem); -webkit-text-size-adjust: 100%; }
 body { margin: 0; font: 1.125rem/1.7 var(--serif); color: var(--texto); background: var(--fundo); overflow-wrap: break-word; }
@@ -25,6 +32,10 @@ a:hover { color: var(--acento-2); }
 .site-header { position: sticky; top: 0; z-index: 20; height: var(--cabecalho); display: flex; align-items: center; gap: 1rem;
   padding: 0 1.25rem; background: var(--fundo); border-bottom: 1px solid var(--linha); font-family: var(--sans); }
 .site-title { font-weight: 650; font-size: 0.95rem; letter-spacing: 0.01em; text-decoration: none; color: var(--texto); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+.theme-btn { flex: none; width: 2.1rem; height: 2.1rem; display: grid; place-items: center; padding: 0; border: 1px solid var(--linha); border-radius: 6px;
+  background: var(--painel); color: var(--texto); cursor: pointer; font-size: 1rem; line-height: 1; }
+.theme-btn:hover { border-color: var(--acento); }
+.theme-btn:focus-visible { outline: 2px solid var(--acento); outline-offset: 2px; }
 #search { margin-left: auto; width: min(22rem, 40vw); position: relative; }
 .menu-btn { display: none; font: 600 0.85rem var(--sans); padding: 0.4rem 0.8rem; border: 1px solid var(--linha); border-radius: 6px; background: var(--painel); color: var(--texto); cursor: pointer; }
 body.page-home .menu-btn { display: none !important; }
@@ -176,4 +187,4 @@ a.footnote-ref { text-decoration: none; }
   #content th, #content td { min-width: 10rem; }
   #content td:first-child, #content th:first-child { min-width: 4rem; }
 }
-@media print { .site-header, .site-footer, .section-actions, #sidebar, .pager { display: none; } .col { padding: 0; } }
+@media print { .theme-btn, .site-header, .site-footer, .section-actions, #sidebar, .pager { display: none; } .col { padding: 0; } }

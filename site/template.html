@@ -26,6 +26,9 @@ $endfor$
 $if(math)$
   $math$
 $endif$
+<script>(function () {
+  try { var t = localStorage.getItem("tema"); if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t); } catch (e) {}
+})();</script>
 <link rel="stylesheet" href="site.css">
 <link href="pagefind/pagefind-ui.css" rel="stylesheet">
 </head>
@@ -35,6 +38,7 @@ $endif$
   <button class="menu-btn" type="button" aria-controls="sidebar" aria-expanded="false">Índice</button>
   <a class="site-title" href="index.html">Regulação da Cannabis em Portugal</a>
   <div id="search"></div>
+  <button class="theme-btn" type="button" aria-label="Mudar para o tema escuro"></button>
 </header>
 $for(include-before)$
 $include-before$
@@ -90,9 +94,29 @@ $endfor$
 </div>
 <footer class="site-footer">
   <p>Versão $version$ · construída em $builddate$ ·
-  <a href="https://github.com/bcamarneiro/cannabis-legalization">Código e histórico</a></p>
+  <a href="https://github.com/bcamarneiro/cannabis-legalization">Código e histórico</a> ·
+  <a href="sumário-executivo.html#como-foi-feito">Feito com apoio de IA</a></p>
 </footer>
 <script src="pagefind/pagefind-ui.js"></script>
+<script>(function () {
+  var root = document.documentElement, btn = document.querySelector(".theme-btn");
+  var escuro = window.matchMedia("(prefers-color-scheme: dark)");
+  function actual() { return root.getAttribute("data-theme") || (escuro.matches ? "dark" : "light"); }
+  function mostra() {
+    var e = actual() === "dark";
+    btn.textContent = e ? "\u2600" : "\u263E";
+    btn.setAttribute("aria-label", e ? "Mudar para o tema claro" : "Mudar para o tema escuro");
+    btn.title = btn.getAttribute("aria-label");
+  }
+  btn.addEventListener("click", function () {
+    var novo = actual() === "dark" ? "light" : "dark";
+    root.setAttribute("data-theme", novo);
+    try { localStorage.setItem("tema", novo); } catch (e) {}
+    mostra();
+  });
+  if (escuro.addEventListener) escuro.addEventListener("change", mostra);
+  mostra();
+})();</script>
 <script>(function () {
   var b = document.querySelector(".menu-btn");
   b.addEventListener("click", function () {
