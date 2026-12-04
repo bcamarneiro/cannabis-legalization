@@ -40,6 +40,8 @@ jobs:
           pandoc --version | head -1
 
       - name: Build site
+        env:
+          PUBLIC_POSTHOG_KEY: ${{ vars.PUBLIC_POSTHOG_KEY }}
         run: bash scripts/build.sh site
 
       - uses: actions/configure-pages@v6
