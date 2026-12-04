@@ -28,6 +28,7 @@ local function add_actions(h)
   end
   local links = {
     string.format('<a class="permalink" href="#%s">Ligação</a>', id),
+    '<button type="button" class="share-section" aria-label="Partilhar esta secção">Partilhar</button>',
     '<span class="issue-label">Levantar questão:</span>',
     issue("corrigir-erro-ou-fonte.yml", "Corrigir erro"),
     issue("propor-alteracao.yml", "Propor alteração"),

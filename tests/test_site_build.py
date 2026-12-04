@@ -44,6 +44,24 @@ class SiteBuildTest(unittest.TestCase):
             self.assertIn('href="site.css"', html, page.name)
         self.assertTrue((SITE / "site.css").exists())
 
+    def test_seo_files_and_head(self):
+        for f in ("sitemap.xml", "robots.txt", "favicon.svg", "apple-touch-icon.png", "og-image.png", "share.js"):
+            self.assertTrue((SITE / f).exists(), f)
+        for page in self.pages:
+            html = page.read_text(encoding="utf-8")
+            self.assertIn('rel="canonical"', html, page.name)
+            self.assertIn('property="og:description"', html, page.name)
+            self.assertIn('class="site-logo" href="index.html"', html, page.name)
+
+    def test_simple_pages_and_no_analytics_without_key(self):
+        for name in ("contribuir.html", "agradecimentos.html"):
+            html = (SITE / name).read_text(encoding="utf-8")
+            self.assertIn('id="content"', html, name)
+            self.assertNotIn('id="sidebar"', html, name)
+            self.assertNotIn("posthog.init", html, name)  # sem PUBLIC_POSTHOG_KEY não há script
+        self.assertIn("autorização", (SITE / "agradecimentos.html").read_text(encoding="utf-8"))
+        self.assertIn('href="contribuir.html"', (SITE / "index.html").read_text(encoding="utf-8"))
+
     def test_version_is_shown(self):
         version = (PROJECT / "VERSION").read_text().strip()
         self.assertIn(version, (SITE / "index.html").read_text(encoding="utf-8"))

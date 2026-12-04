@@ -22,6 +22,12 @@ concat_chapters | sed 's/#heading=/#/' > "$TEMP_MD"
 META_JSON="$OUTPUT_DIR/site-meta.json"
 python3 "$COMMON_SCRIPT_DIR/heading_ids.py" meta --repo "$REPO" --out "$META_JSON"
 
+# Chave pública do PostHog (EU), vinda do ambiente; sem ela não há contagem.
+POSTHOG_ARGS=()
+if [[ "${PUBLIC_POSTHOG_KEY:-}" =~ ^[A-Za-z0-9_]+$ ]]; then
+    POSTHOG_ARGS=(--variable posthogkey="$PUBLIC_POSTHOG_KEY")
+fi
+
 ZIP="$OUTPUT_DIR/site.zip"
 rm -f "$ZIP"
 pandoc "$TEMP_MD" \
@@ -36,6 +42,7 @@ pandoc "$TEMP_MD" \
     --variable lang=pt-PT \
     --variable version="$(tr -d '[:space:]' < "$PROJECT_DIR/VERSION")" \
     --variable builddate="$(date +%Y-%m-%d)" \
+    ${POSTHOG_ARGS[@]+"${POSTHOG_ARGS[@]}"} \
     --resource-path=".:assets/diagrams" \
     --number-sections \
     --toc \
@@ -52,7 +59,18 @@ pandoc "$TEMP_MD" \
 # Python em vez de unzip: o unzip do macOS estraga nomes de ficheiro com acentos (UTF-8).
 python3 -c 'import sys, zipfile; zipfile.ZipFile(sys.argv[1]).extractall(sys.argv[2])' "$ZIP" "$SITE_DIR"
 rm -f "$ZIP"
-cp "$SITE_SRC/site.css" "$SITE_DIR/site.css"
+# Páginas simples (não são capítulos): mesmo modelo, sem barra lateral nem hero
+for page in contribuir:"Como contribuir" agradecimentos:"Agradecimentos"; do
+    pandoc "$SITE_SRC/${page%%:*}.md" --from=markdown --to=html5 --standalone \
+        --template="$SITE_SRC/template.html" \
+        --metadata title="${page#*:}" --metadata pagetitle="${page#*:}" \
+        --variable pagina=1 --variable lang=pt-PT \
+        --variable version="$(tr -d '[:space:]' < "$PROJECT_DIR/VERSION")" \
+        --variable builddate="$(date +%Y-%m-%d)" ${POSTHOG_ARGS[@]+"${POSTHOG_ARGS[@]}"} \
+        --metadata description="Como corrigir, propor ou contestar uma parte da proposta de regulação da cannabis." \
+        --output="$SITE_DIR/${page%%:*}.html"
+done
+cp "$SITE_SRC/site.css" "$SITE_SRC/share.js" "$SITE_SRC/favicon.svg" "$SITE_SRC/apple-touch-icon.png" "$SITE_SRC/og-image.png" "$SITE_DIR/"
 python3 "$SITE_SRC/postprocess.py" "$SITE_DIR"
 
 if [[ -d "$PROJECT_DIR/assets/diagrams" ]]; then
