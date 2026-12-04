@@ -138,3 +138,7 @@ Marcos principais (calendário detalhado, cenários e contingências no capítul
 
 **Para decisão informada:** ler Parte I — Contexto e Diagnóstico
 **Para defesa pública:** consultar Anexo D (guia de argumentação)
+
+## Como foi feito {#como-foi-feito}
+
+A investigação, a recolha de dados e a redacção deste documento foram feitas com apoio de ferramentas de inteligência artificial: procurar e ler fontes, preparar os pedidos de dados às entidades, escrever rascunhos e procurar erros no texto. As propostas, as decisões e a revisão são do autor. Cada afirmação tem a fonte citada, e o estado da prova das afirmações centrais está publicado no [registo de afirmações](https://github.com/bcamarneiro/cannabis-legalization/blob/main/docs/registo-afirmacoes.md), incluindo o que ainda é pressuposto. Quem encontrar um erro pode apontá-lo, e a correcção fica pública e datada.
