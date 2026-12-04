@@ -1,4 +1,5 @@
-/* Partilha de passagens e de secções. Sem bibliotecas, sem rastreio. */
+/* Partilha de passagens e de secções. Sem bibliotecas. Conta, sem cookies, que secções se lêem
+   e que excertos se seleccionam ou partilham (PostHog, se estiver carregado). */
 (function () {
   var content = document.getElementById("content");
   if (!content) return;
@@ -36,6 +37,18 @@
     return "“" + t + "”";
   }
 
+  function track(ev, props) {
+    try { if (window.posthog && posthog.capture) posthog.capture(ev, props); } catch (e) {}
+  }
+  function excerpt(text) {
+    var t = text.replace(/\s+/g, " ").trim();
+    return t.length > 300 ? t.slice(0, 300) + "…" : t;
+  }
+  var lastSel = "", selTimer;
+  function trackShare(via) {
+    if (current) track("excerto_partilhado", { seccao: current.seccao, excerto: excerpt(current.text), via: via });
+  }
+
   function say(msg) {
     if (!toast) { toast = el("div", { "class": "share-toast", role: "status", "aria-live": "polite" }); document.body.appendChild(toast); }
     toast.textContent = msg; toast.classList.add("on");
@@ -68,8 +81,13 @@
     bar.addEventListener("click", function (e) {
       var b = e.target.closest("[data-act]");
       if (!b || !current) return;
+      trackShare(b.dataset.act === "copy" ? "copiar" : "partilhar");
       if (b.dataset.act === "copy") copy(current.url);
       else nativeShare({ title: document.title, text: quote(current.text), url: current.url });
+    });
+    bar.addEventListener("click", function (e) {
+      var a = e.target.closest("[data-net]");
+      if (a) trackShare(a.dataset.net);
     });
     document.body.appendChild(bar);
   }
@@ -97,7 +115,14 @@
     var range = sel.getRangeAt(0), text = sel.toString().trim();
     if (dismissed || text.length < 8 || !content.contains(range.commonAncestorContainer)) { hide(); return; }
     if (!bar) build();
-    current = { text: text, url: passageUrl(text, range.startContainer) };
+    current = { text: text, url: passageUrl(text, range.startContainer), seccao: sectionId(range.startContainer) };
+    clearTimeout(selTimer);
+    selTimer = setTimeout(function () {
+      if (current && current.text === text && text !== lastSel && words(text).length >= 3) {
+        lastSel = text;
+        track("excerto_seleccionado", { seccao: current.seccao, excerto: excerpt(text), palavras: words(text).length });
+      }
+    }, 1500);
     links(current);
     bar.hidden = false;
     // desktop: por cima; toque: por baixo, para não tapar a selecção nem o menu do sistema
@@ -128,6 +153,21 @@
     var b = e.target.closest(".share-section");
     if (!b) return;
     var h = b.parentNode.previousElementSibling;
+    track("seccao_partilhada", { seccao: h && h.id ? h.id : "" });
     shareSection(pageUrl() + (h && h.id ? "#" + encodeURIComponent(h.id) : ""), h ? h.textContent.trim() : document.title);
   });
+
+  // Secção lida: o título passou para a metade de cima do ecrã. Uma vez por secção e por página.
+  if ("IntersectionObserver" in window) {
+    var vistas = {};
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        var h = e.target;
+        if (!e.isIntersecting || vistas[h.id]) return;
+        vistas[h.id] = true;
+        track("seccao_vista", { seccao: h.id, titulo: h.textContent.replace(/\s+/g, " ").trim().slice(0, 120) });
+      });
+    }, { rootMargin: "0px 0px -50% 0px" });
+    Array.prototype.forEach.call(content.querySelectorAll("h2[id],h3[id]"), function (h) { io.observe(h); });
+  }
 })();

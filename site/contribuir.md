@@ -26,4 +26,4 @@ As correcções e as respostas são públicas e ficam datadas no histórico do p
 
 ## Privacidade {#privacidade}
 
-Este site conta visitas de forma anónima, sem cookies e sem guardar nada no seu navegador (PostHog, servidores na UE).
+Este site conta visitas de forma anónima, sem cookies e sem guardar nada no seu navegador (PostHog, servidores na UE). Conta também que secções são lidas e que excertos são seleccionados ou partilhados (o texto do excerto e a secção), para se saber o que interessa mais.
