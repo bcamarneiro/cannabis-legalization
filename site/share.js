@@ -157,7 +157,8 @@
     shareSection(pageUrl() + (h && h.id ? "#" + encodeURIComponent(h.id) : ""), h ? h.textContent.trim() : document.title);
   });
 
-  // Secção lida: o título passou para a metade de cima do ecrã. Uma vez por secção e por página.
+  // Secção lida: o título está na metade de cima do ecrã ou já passou acima dela (um scroll rápido
+  // salta a faixa). Uma vez por secção e por página.
   if ("IntersectionObserver" in window) {
     var vistas = {};
     var io = new IntersectionObserver(function (es) {
@@ -167,7 +168,7 @@
         vistas[h.id] = true;
         track("seccao_vista", { seccao: h.id, titulo: h.textContent.replace(/\s+/g, " ").trim().slice(0, 120) });
       });
-    }, { rootMargin: "0px 0px -50% 0px" });
+    }, { rootMargin: "100000px 0px -50% 0px" });
     Array.prototype.forEach.call(content.querySelectorAll("h2[id],h3[id]"), function (h) { io.observe(h); });
   }
 })();
