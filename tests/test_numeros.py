@@ -37,7 +37,7 @@ NUMEROS_CHAVE = [
         ("chapters/04-ciencia.md", "€2-48M/ano (valor central €13,6M)"),
         ("chapters/08-pilar-recreativa.md", "€2-48M/ano, valor central **~€13,6M/ano**"),
         ("chapters/16-anexo-d-argumentacao.md", "€2-48M (valor central €13,6M)"),
-        ("docs/base-custos-repressao.md", "€2-48M/ano, central ~€14M"),
+        ("docs/base-custos-repressao.md", "€2-48M/ano, central €13,6M"),
     ]),
     # base b: gasto actual com enforcement (intervalo e central)
     ("€30-98M", [
