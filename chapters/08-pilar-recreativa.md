@@ -557,7 +557,7 @@ Com a regulação do consumo recreativo, propõe-se clarificação legislativa:
 
 #### Responsabilidades parentais
 
-O uso legal de cannabis por um pai ou uma mãe não conta, por si, contra eles, como não conta o consumo de álcool. O critério da lei de protecção de crianças e jovens é o perigo concreto para a criança (Lei 147/99, art. 3.º), e a lei não faz do consumo dos pais uma situação de perigo por si (a lista do n.º 2 é exemplificativa) [@lei147_1999]; quando põe a criança em perigo, conta, como conta o álcool.
+O uso legal de cannabis por um pai ou uma mãe não conta, por si, contra eles, como não conta o consumo de álcool. O critério da lei de protecção de crianças e jovens é o perigo concreto para a criança (Lei 147/99, art. 3.º); as situações da lei não nomeiam o consumo dos pais, mas a lista do n.º 2 é exemplificativa e o consumo que afecte gravemente a criança pode caber na al. f) [@lei147_1999]; quando põe a criança em perigo, conta, como conta o álcool.
 
 ## Integração da Indústria Licenciada Existente {#integração-da-indústria-licenciada-existente}
 
