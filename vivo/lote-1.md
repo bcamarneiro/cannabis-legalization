@@ -1,6 +1,6 @@
 # Lote 1 — achados da revisão R1 verificados contra o main
 
-Nota: lote 1 da triagem dos achados da revisão adversarial R1 (2026-12-01), fonte `/hal/tarefas/cannabis-revisao-2026-12-01/documento/abertos-r1.md`; verificação feita a 05-12-2026 contra o texto do `main` (d15947e), a partir do ramo `vivo/lote-1`. A coluna «onde» cita o ficheiro e a linha indicados no achado; a justificação refere o texto actual, cujas linhas podem ter mudado com a refundição. Resultado: 16 com a correcção já no texto, 4 por resolver, 0 sem objecto.
+Nota: lote 1 da triagem dos achados da revisão adversarial R1 (2026-12-01), fonte `/hal/tarefas/cannabis-revisao-2026-12-01/documento/abertos-r1.md`; verificação feita a 05-12-2026 contra o texto do `main` (d15947e), a partir do ramo `vivo/lote-1`. A coluna «onde» cita o ficheiro e a linha indicados no achado; a justificação refere o texto actual, cujas linhas podem ter mudado com a refundição. Resultado: 16 com a correcção já no texto, 4 por resolver, 0 sem objecto. Passagem AFUNDA (05-12-2026, t_edfa543c): os quatro achados A1-A4 reconfirmados já corrigidos no texto do main (A1 sem «acórdão»/«progenitor» nem chaves trc/trp/dgsi; A2 sem «corretor» nem `@oeconomia2024`; A3 com o aviso da dívida de 38-88 meses em 11:209; A4 com o remete do art. 71.º para o cap. 10 em 08:14) — nada a aplicar; os «em aberto» (E5, E6, E8, P4) são dos lotes envergonha/picuinhas.
 
 | id | onde | o que se pede | estado | justificação |
 |----|------|---------------|--------|--------------|
