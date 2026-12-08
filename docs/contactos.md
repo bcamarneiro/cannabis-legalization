@@ -59,6 +59,6 @@ No mesmo dia o Expresso respondeu com perguntas: em que casos há comparticipaç
 
 A 3 de Dezembro de 2026 os 24 partidos inscritos no Tribunal Constitucional (10 com representação parlamentar e 14 sem) receberam o mesmo email, com as sete perguntas-padrão, a nota técnica da Fase 1 em anexo e prazo de 30 dias (até 2 de Janeiro de 2027). Os endereços dos grupos parlamentares são os da página de contactos da Assembleia da República; os dos restantes, os da lista da CNE ou do site do partido. As respostas são publicadas no [anexo E](../chapters/17-anexo-e-posicoes-oficiais.md).
 
-Dois destes emails não foram entregues. As caixas estavam cheias e o servidor de correio desistiu a 5/12: PCTP/MRPP (lutapopular@pctpmrpp.org) e R.I.R. (geral@partido-rir.pt). A lista da CNE dá um segundo endereço ao PCTP/MRPP (pctpmrpp1970@gmail.com). Para o R.I.R. só dá aquele endereço e um telefone.
+Dois destes emails não foram entregues. As caixas estavam cheias e o servidor de correio desistiu a 5/12: PCTP/MRPP (lutapopular@pctpmrpp.org) e R.I.R. (geral@partido-rir.pt). A lista da CNE dá um segundo endereço ao PCTP/MRPP (pctpmrpp1970@gmail.com). Para o R.I.R. só dá aquele endereço e um telefone. A 8/12 o email seguiu para o segundo endereço do PCTP/MRPP, com a nota em link em vez de anexo.
 
 Antes disso, em Fevereiro de 2026, ainda no contexto do LIVRE, foi pedido ao respectivo Grupo de Contacto que distribuísse uma sondagem interna. Não houve resposta por email.
