@@ -136,6 +136,10 @@ NUMEROS_CHAVE = [
         ("chapters/13-anexo-a-clubes.md", "| **Energia** | €17.951 / €23.935 / €60.192 |"),
         ("docs/base-custos-clube.md", "× €0,209 = €60.192"),
     ]),
+    # captura directa máxima dos clubes (23.000/180.000)
+    ("12,8%", [("chapters/08-pilar-recreativa.md", "a captura directa máxima dos clubes é 12,8%")]),
+    # prazo da dívida de arranque, em meses desde a primeira distribuição
+    ("38-88", [("chapters/11-cronograma.md", "A dívida paga-se em 38-88 meses contados da primeira distribuição")]),
 ]
 
 
