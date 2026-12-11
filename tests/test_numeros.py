@@ -73,12 +73,12 @@ NUMEROS_CHAVE = [
     ]),
     # balanço operacional Fase 2 e o mesmo só em caixa
     ("0,0 a +€2,7M", [
-        ("chapters/01-sumario-executivo.md", "balanço operacional de 0,0 a +€2,7M/ano (só em caixa, de −€0,7 a +€0,3M/ano)"),
+        ("chapters/01-sumario-executivo.md", "balanço operacional de 0,0 a +€2,7M/ano com as poupanças de enforcement (só em caixa, de −€0,7 a +€0,3M/ano)"),
         ("chapters/08-pilar-recreativa.md", "0,0 a +€2,7M/ano (só em caixa, de −€0,7 a +€0,3M/ano)"),
         ("chapters/12-conclusao.md", "vai de 0,0 a +€2,7M/ano (só em caixa, de −€0,7 a +€0,3M/ano)"),
     ]),
     ("−€0,7 a +€0,3M", [
-        ("chapters/01-sumario-executivo.md", "balanço operacional de 0,0 a +€2,7M/ano (só em caixa, de −€0,7 a +€0,3M/ano)"),
+        ("chapters/01-sumario-executivo.md", "balanço operacional de 0,0 a +€2,7M/ano com as poupanças de enforcement (só em caixa, de −€0,7 a +€0,3M/ano)"),
         ("chapters/08-pilar-recreativa.md", "0,0 a +€2,7M/ano (só em caixa, de −€0,7 a +€0,3M/ano)"),
         ("chapters/12-conclusao.md", "vai de 0,0 a +€2,7M/ano (só em caixa, de −€0,7 a +€0,3M/ano)"),
     ]),
