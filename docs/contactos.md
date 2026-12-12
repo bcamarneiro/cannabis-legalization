@@ -27,7 +27,7 @@ Pedidos enviados a 12-13/10/2026. Prazo de resposta: 10 dias úteis. Cada entida
 
 | Contactados | Quando | Sobre o quê | Estado |
 | :---- | :---- | :---- | :---- |
-| 6 investigadores, médicos e outros profissionais | 12/10/2026 (1) e 16/11/2026 (5 novos e o primeiro de novo) | Temas dos capítulos 8 e 9 e leitura da nota da Fase 1 | 1 respondeu a 16/11/2026 e a conversa continua; 5 sem resposta |
+| 6 investigadores, médicos e outros profissionais | 12/10/2026 (1) e 16/11/2026 (5 novos e o primeiro de novo) | Temas dos capítulos 8 e 9 e leitura da nota da Fase 1 | 3 responderam (16/11, 17/11 e 4/12/2026); os restantes sem resposta |
 
 ## Associações, ordens e instituições
 
