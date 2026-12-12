@@ -42,7 +42,7 @@ Duas contagens separadas: **citou** (usou o documento como fonte técnica) e **r
 - **Citaram: 0.**
 - **Responderam: 3 de 4**, a 16/11, 17/11 e 4/12 (caixa dele, 12/12; o registo também diz 3, com as mesmas datas, mas sobre 6 contactados).
 - **Não responderam: 1.** Reenviado a 3/12; sem canal alternativo na caixa.
-- **Autorizações pendentes: 2 professores**, com pedidos de autorização feitos e pendentes desde 12/12. Só se conta o estado. Não entram em nenhuma coluna acima: ainda não responderam, e não constam do registo nem da caixa auditada (a informação vem do bilhete desta tarefa).
+- **Autorizações pendentes: 2 professores**, dois dos 3 que responderam (os de 17/11 e 4/12). Contam nas colunas acima, entre os 3 que responderam. A 12/12 pediu-se-lhes autorização para referir neste documento o que escreveram em privado; a autorização está pendente. Só se conta o estado. Fonte do pedido de 12/12: a leitura do HAL de 12/12.
 
 ### Ordens e outras entidades {#ordens-e-outras-entidades}
 
@@ -95,8 +95,8 @@ Duas contagens separadas: **citou** (usou o documento como fonte técnica) e **r
 Lista para o Bruno; nada se envia. Por ordem do que mais aproxima o degrau 1. Cada pedido é uma **correcção**, não um apoio (plano, 4.4): quem corrige fica envolvido e conhece o texto. Académicos antes dos partidos, como o plano manda.
 
 1. **Um investigador** que respondeu a 4/12.
-   - **Pede-se:** que aponte o que estiver errado no texto dos capítulos 8 e 9 ou na nota da Fase 1, que lhe foram enviados a 16/11.
-   - **Porquê:** a caixa não mostra resposta nossa a esta resposta; é a revisão de um académico, que o plano põe antes dos partidos.
+   - **Pede-se:** que aponte o que estiver errado no texto dos capítulos 8 e 9 ou na nota da Fase 1, que lhe foram enviados a 16/11, mas só depois de ele responder ao pedido de autorização de 12/12.
+   - **Porquê:** a resposta nossa de 12/12 (agradecimento e pedido de autorização) já foi enviada; é a revisão de um académico, que o plano põe antes dos partidos.
    - **Canal:** o endereço institucional de onde respondeu, que não é o do primeiro envio (caixa dele, 12/12).
 
 2. **OPCM** (Observatório Português da Canábis Medicinal).
@@ -119,4 +119,4 @@ Lista para o Bruno; nada se envia. Por ordem do que mais aproxima o degrau 1. Ca
    - **Porquê:** é a única redacção que respondeu. A caixa diz «esperar o artigo; sem pedido pendente dele», por isso só vale a pena se ele voltar a escrever.
    - **Canal:** email, na thread de 4/12.
 
-**Ficam de fora:** os partidos, até acabar o prazo de 2/1/2027; os dois professores com autorização pendente, até haver resposta; a SPMS, até 28/12; e a DGAV e a DGRSP, que o registo dá como sem resposta e sem próximo passo.
+**Ficam de fora:** os partidos, até acabar o prazo de 2/1/2027; os dois professores com autorização pendente, até responderem ao pedido de autorização de 12/12; a SPMS, até 28/12; e a DGAV e a DGRSP, que o registo dá como sem resposta e sem próximo passo.
