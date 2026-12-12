@@ -5,8 +5,8 @@ Nota de trabalho para a issue #64. Diz o que as fontes publicadas permitem estim
 ## Resumo
 
 - **Base b, o que o Estado gasta hoje com a canábis na polícia, tribunais, prisões e laboratório: €30-98M/ano, central ~€56M.** Os €40-80M sobrevivem como ordem de grandeza, mas as prisões pesam mais e os tribunais menos do que o assumido.
-- **Base c, a parte que a captura pelos clubes pode deslocar: €2-48M/ano, central ~€14M.** A Lei n.º 55/2023 já tirou o consumo dos tribunais (26 condenações em 2025). O resto é sobretudo tráfico, e os clubes não o eliminam.
-- **Recomendação:** na fórmula «captura × base» do capítulo 8, substituir o €60M por ~€14M, com sensibilidade de €2-48M. Os €40-80M ficam só para descrever o gasto actual.
+- **Base c, a parte que a captura pelos clubes pode deslocar: €2-48M/ano, central €13,6M.** A Lei n.º 55/2023 já tirou o consumo dos tribunais (26 condenações em 2025). O resto é sobretudo tráfico, e os clubes não o eliminam.
+- **Recomendação:** na fórmula «captura × base» do capítulo 8, substituir o €60M por €13,6M, com sensibilidade de €2-48M. Os €40-80M ficam só para descrever o gasto actual.
 - **Efeito:** as poupanças caem para €0,7-2,4M/ano e o balanço a 10 anos, com os custos regulatórios antigos (€15-20M/ano), para −€139 a −€166M (−€135 a −€151M com o IVA das entregas de então, €0,5-1,9M/ano). Com os custos regulatórios de baixo para cima (`docs/base-custos-regulatorios.md`), o capítulo 8 dá hoje, a 10 anos, −€9M a +€3M com captura gradual e −€5M a +€17M com captura plena (só em caixa, −€12M a −€8M e −€11M a −€2M), sem a dotação de prevenção. A justificação dos clubes não é fiscal, e esta base reforça essa leitura.
 
 ## Fontes abertas
@@ -81,7 +81,7 @@ Cada componente leva duas fracções:
 | Laboratório | 50 / 65 / 80% (**pressuposto**) | 1 | 0,2 / 0,8 / 2,0 |
 | **Total c** | | | **2,2 / 13,6 / 47,5** |
 
-Os extremos põem todos os parâmetros do mesmo lado, pelo que são pouco prováveis. Usa-se o central (~€14M) como base e o intervalo de €2-48M como sensibilidade.
+Os extremos põem todos os parâmetros do mesmo lado, pelo que são pouco prováveis. Usa-se o central (€13,6M) como base e o intervalo de €2-48M como sensibilidade.
 
 **O que não entra em nenhuma base:**
 

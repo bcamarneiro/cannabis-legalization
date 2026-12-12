@@ -57,7 +57,7 @@ As contas estão em `docs/base-financiamento-clubes.py`, que passou a ter as lin
 | Análises | 18.000-43.200 | 18.240 / 26.196 / 56.060 | fonte (preços) + pressuposto (lotes, Salmonella) |
 | Auditoria | 3.000-5.000 | 3.000 / 4.000 / 5.000 | pressuposto |
 | Software e rastreabilidade | 2.000-4.000 | 2.400 / 4.800 / 6.000 | fonte para o software de gestão; o seed-to-sale não tem preço; 6.000 é pressuposto |
-| Seguros | 4.000-6.000 | 4.000 / 5.000 / 6.000 | pressuposto (só RC e D&O têm preço: ~€430) |
+| Seguros | 4.000-6.000 | 4.000 / 5.000 / 6.000 | pressuposto (na Markel, a RC não tem preço publicado e a D&O parte de €680/ano líquidos para €100.000; referência de mercado, oeconomia: RC €161 + D&O €268) |
 | **Conformidade** | 27.000-58.200 | **27.640 / 39.996 / 73.060** | |
 | Renda | 12.000-18.000 | 10.080 / 16.050 / 23.400 | fonte (€/m²) + pressuposto (área) |
 | Licenças, contabilidade, IT | 7.000-11.000 | 7.000 / 9.000 / 11.000 | contabilidade com fonte fraca; resto pressuposto |
@@ -177,7 +177,7 @@ Leitura:
 - **A tabela anterior** tinha €150-300 por lote e 120-144 lotes. O número de lotes era plausível. O preço pagava só potência e microbiologia, e não o painel inteiro que o capítulo 8 pedia.
 - **Acreditação e preços em Portugal.** Nenhum dos dois laboratórios declara ISO 17025 em todo o painel, e não há preços de laboratórios portugueses.
 - **Renda.** A 200-300 m², com €4,2 / 5,35 / 6,5 por m² e por mês, dá €10.080 / 16.050 / 23.400. Em Lisboa ou no Porto, a 300 m², seriam €27-30 mil. Os valores publicados são de grandes naves logísticas. Unidades de 200-300 m² costumam ser mais caras por m², mas para isso não há fonte.
-- **Seguros (€4-6 mil)** ficam como pressuposto. Só a responsabilidade civil e a dos dirigentes têm preço publicado (~€430/ano).
+- **Seguros (€4-6 mil)** ficam como pressuposto: na Markel, a RC não tem preço publicado e a D&O parte de €680/ano líquidos para €100.000; como referência de mercado, a oeconomia.de publica RC €161/ano e D&O €268/ano com IVA — da soma dos dois (€429) vinha o antigo valor do conjunto RC+D&O.
 
 ### Verificação de cima para baixo: clubes que já funcionam
 
