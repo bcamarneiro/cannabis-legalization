@@ -86,7 +86,7 @@ Os extremos põem todos os parâmetros do mesmo lado, pelo que são pouco prová
 **O que não entra em nenhuma base:**
 
 - **Poupanças «independentes da captura»** (fim dos processos por consumo e autocultivo): já aconteceram com a Lei n.º 55/2023. Em 2025 houve 20 condenações por consumo e 6 por cultivo [@dgpj2026consumocultivo]; em 2019 tinham sido 1.447.
-- **Processos de contra-ordenação nas CDT** (6.085 só de canábis em 2024): são custo do ICAD, cujo orçamento não está separado [@icad2026resposta]. Diminuiriam com a entrada de membros nos clubes, mas não há valor publicado.
+- **Processos de contra-ordenação nas CDT**: os custos das CDT estão publicados desde a resposta de 10-12-2026, por CDT e por ano (2019-2025): as 18 CDT custaram €2,2M em 2019, €3,1M em 2024 e €3,2M em 2025, em custos com pessoal e custos gerais; em 2019 o mapa tem duas colunas de pessoal, «Custos com Pessoal» (€2.009.769,25 no ano) e «pessoal gerfip» (€1.441.337,56), sem dizer qual usar, e aqui usa-se a primeira (com a gerfip, o total de 2019 seria €1,6M) [@icad2026resposta2]. A parte dos processos de contra-ordenação nesses custos não vem separada; diminuiriam com a entrada de membros nos clubes. Quanto aos processos de 2024: com a canábis como substância foram instaurados 7.711, num total de 10.848 (as polidrogas, 1.758, vêm à parte) [@icad2026resposta2]; o 6.085 só de canábis (81% dos 7.506 processos de contra-ordenação) vem do Anexo do ICAD [@icad2025anexo], universo diferente do dos 10.848 instaurados.
 
 ## O que muda se a base c (central €13,6M) for adoptada
 
@@ -160,7 +160,7 @@ A conclusão do capítulo não muda de sentido: o modelo de clubes é uma polít
 - **RASI 2025 e relatório TCD 2025 da PJ/UNCTE:** os PDF não foram abertos (o RASI tem mais de 10 MB), e há números só da imprensa. Os dados por substância usados aqui são os do ICAD (2023 e 2024), cuja fonte policial é a PJ/UNCTE.
 - **Despesa pública com drogas para Portugal (EUDA/EMCDDA):** as páginas devolveram 403. Um resumo de pesquisa indica ~0,03% do PIB, com 48% em redução da oferta e 52% em redução da procura (2013-16). Não está confirmado e não foi usado.
 - **Gonçalves et al. (2015):** as componentes em euros lêem-se num gráfico, não numa tabela. O relatório completo da FFMS («Avaliação legislativa: a lei da droga e das propinas») não foi aberto.
-- **CDT:** os custos dos processos de contra-ordenação dependem da resposta do ICAD ao ponto 2, prorrogada até 11-12-2026, e de um orçamento das CDT que o ICAD diz não existir na forma pedida.
+- **CDT:** a resposta de 10-12-2026 publicou os custos por CDT de 2019-2025, de €2,2M (2019) a €3,2M (2025) por ano nas 18 CDT, com a ressalva das duas colunas de pessoal de 2019 [@icad2026resposta2]; a parte dos processos de contra-ordenação nesses custos continua sem vir separada. Até 31-12-2023 as despesas das CDT estavam nos orçamentos do SICAD e das ARS [@icad2026resposta].
 
 ## Cálculo
 
