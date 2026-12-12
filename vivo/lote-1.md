@@ -27,7 +27,7 @@ Nota: lote 1 da triagem dos achados da revisão adversarial R1 (2026-12-01), fon
 
 ## Simplificação de linguagem (sucesso 4): 3 parágrafos mais densos dos capítulos 1 e 8
 
-Nota: em cada parágrafo partiram-se frases, trocou-se a pontuação (`;` e travessões por pontos finais) e ajustaram-se palavras de ligação, sem mexer em números, chaves `@`, ligações nem posições. A medida é o comprimento da frase (palavras por frase, contado com `ferramentas/compara_numeros.py`), que desce de 45,1 / 72,5 / 24,8 para 16,1 / 20,0 / 16,7; a frase mais comprida desce de 141 / 100 / 51 para 57 / 44 / 32 palavras. Os números e as chaves `@` são os mesmos antes e depois (o script não encontra nenhum a sair nem a entrar). `tests/` passa igual (28 passed, 11 skipped).
+Nota: em cada parágrafo partiram-se frases, trocou-se a pontuação (`;` e travessões por pontos finais) e ajustaram-se palavras de ligação, sem mexer em números, chaves `@`, ligações nem posições. A medida é o comprimento da frase (palavras por frase, contado com `ferramentas/compara_numeros.py`), que desce de 45,1 / 72,5 / 24,8 para 16,1 / 20,0 / 16,7; a frase mais comprida desce de 141 / 100 / 51 para 57 / 44 / 32 palavras. Os números e as chaves `@` são os mesmos antes e depois (o script não encontra nenhum a sair nem a entrar). `tests/` passa igual (28 passed, 11 skipped; à data do passo de 05-12 — hoje o ramo corre Ran 34, OK/skipped=11).
 
 | id | onde | antes (palavras/frase) | depois (palavras/frase) |
 |----|------|------------------------|-------------------------|
@@ -36,6 +36,8 @@ Nota: em cada parágrafo partiram-se frases, trocou-se a pontuação (`;` e trav
 | S3 | chapters/08-pilar-recreativa.md:631 (O que as poupanças dependem de facto) | 149 palavras, 6 frases, média 24,8, maior 51 | 150 palavras, 9 frases, média 16,7, maior 32 |
 
 ### S1: 01:5 (TL;DR)
+
+Nota: o Depois e as contagens são o estado à data da simplificação (05-12); a 11/12 (REPARO 1, 834457a) repôs-se «com as poupanças de enforcement» no TL;DR (01:5).
 
 Antes:
 
