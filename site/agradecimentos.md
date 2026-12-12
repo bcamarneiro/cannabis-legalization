@@ -17,7 +17,6 @@ Para escrever esta proposta pediram-se dados e esclarecimentos a entidades públ
 ## Organizações
 
 - Liga Portuguesa Contra a Epilepsia
-- Observatório Português da Canábis Medicinal
 - Centro de Direito Biomédico (Universidade de Coimbra)
 
 ## Pessoas
