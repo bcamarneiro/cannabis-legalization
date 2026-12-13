@@ -88,7 +88,7 @@ Duas contagens separadas: **citou** (usou o documento como fonte técnica) e **r
 - A única página que menciona o documento é a dele próprio, <https://camarneiro.com/cannabis-legalization/> (consultada a 12-12-2026): é a fonte, não uma citação de terceiros.
 - Consultada e descartada a 13-12-2026: a petição pública <https://peticaopublica.com/pview.aspx?pi=PT134089>, «Regulação da Cannabis em Portugal: Teto de 15% de THC e Preço Competitivo no Uso Adulto, e Acesso Medicinal Alargado sem Limite de Potência» (criada a 1/12/2026, para a Assembleia da República) — não menciona camarneiro.com, o repositório nem o documento; não é citação.
 - Os resultados das pesquisas relidas ou refeitas tratam o tema em geral (por exemplo, o All Portugal Press de 12/11/2026 sobre o projecto do BE, a EUDA, a Acta Médica Portuguesa e o Expresso de 2022 sobre comparticipação) e nenhum terceiro menciona o documento, a página ou o repositório.
-- **Ressalva, por pesquisa:** as 1 a 6 foram recolhidas a 12-12-2026 e os resultados não se releram um a um (uma compactação de contexto cortou o meio da sessão); as 7 e 8 foram refeitas a 13-12-2026, sem menção ao documento; o veredicto de 12-12-2026 assentava sobretudo nas 9 a 12, lidas nessa data.
+- **Ressalva, por pesquisa:** as 1 a 6 foram recolhidas a 12-12-2026 e os resultados não se releram um a um (a sessão de pesquisa foi interrompida e o meio não ficou registado); as 7 e 8 foram refeitas a 13-12-2026, sem menção ao documento; o veredicto de 12-12-2026 assentava sobretudo nas 9 a 12, lidas nessa data.
 - A resposta do Expresso por email não conta como citação. O registo não menciona nenhum artigo, e nenhum apareceu nas pesquisas.
 
 ## Parte 3 — Próximos contactos {#parte-3-próximos-contactos}
