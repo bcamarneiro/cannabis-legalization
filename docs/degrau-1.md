@@ -52,7 +52,7 @@ Duas contagens separadas: **citou** (usou o documento como fonte técnica) e **r
 - **Responderam com substância: 3.** LPCE (19/11 e 9/12), OPCM (22/11 e 11/12) e CNECV (4/12). Responder não é apoiar: o OPCM não é apoiante nem revisor, e o registo guarda o seu pedido sobre o uso do nome.
 - **Responderam sem tratar a pergunta: 1.** Centro de Direito Biomédico (Coimbra), a 16/11.
 - **Não responderam: 9.** SPEM, APED, Dravet Portugal (só resposta automática a 16/11 e 3/12), Ordem dos Farmacêuticos, ANF, APES, CAP, AJAP e Cânhamor. Todas com lembrete a 3/12: 26 dias desde o primeiro envio, 9 desde o lembrete. O registo diz «aguarda», o que não quer dizer falta de colaboração.
-- A **Ordem dos Médicos**, que o plano (4.4) nomeia, não tem linha no registo nem envio na caixa desde 1/10: **não foi contactada**.
+- A **Ordem dos Médicos**, que o plano (4.4) nomeia, não tinha sido contactada a 12/12. **Foi contactada a 13/12/2026**, com uma pergunta sobre a prescrição (registo, secção «Associações, ordens e instituições»); não entra nas 13 desta contagem, que é de 12/12.
 
 **Entidades públicas, pedidos de dados** (registo, secção «Entidades públicas (Lei n.º 26/2016)»; pedidos de 12/10 a 15/10; a SPMS a 4/12 e 11/12; prazo de 10 dias úteis). Caixa dele, 12/12: bate com o registo (a do INMLCF tem duas respostas anteriores, a 19/11 e 23/11, que contactos.md não cita; estão registadas em [pedidos de dados](pedidos-de-dados.md), secção «Seguimento»).
 
@@ -110,10 +110,10 @@ Lista para o Bruno; nada se envia. Por ordem do que mais aproxima o degrau 1. Ca
    - **Porquê:** é o único ponto aberto de um pedido de dados que sustenta números do documento (as 159 embalagens comparticipadas).
    - **Canal:** depois do fim de Dezembro, telefone ao CIMI ou novo lembrete no ticket NL2Q6WQL (caixa dele, 12/12).
 
-4. **Ordem dos Médicos.**
-   - **Pede-se:** Correcções técnicas ao capítulo medicinal e à nota da Fase 1; posição só se a quiserem dar (plano, 4.4).
-   - **Porquê:** o plano nomeia-a e nunca foi contactada; a Ordem dos Farmacêuticos não respondeu desde 16/11.
-   - **Canal:** email para o endereço geral publicado no site da Ordem, a confirmar; não há endereço na caixa.
+4. **Ordem dos Médicos** (feito a 13/12/2026).
+   - **Pediu-se:** que diga que passos da prescrição protegem o doente e não deviam ser simplificados; posição só se a quiserem dar (plano, 4.4).
+   - **Porquê:** o plano nomeia-a e nunca tinha sido contactada; a Ordem dos Farmacêuticos não respondeu desde 16/11.
+   - **Canal:** email para o endereço geral publicado no site da Ordem.
 
 5. **Expresso**, o jornalista que respondeu a 4/12 (só se ele voltar a escrever).
    - **Pede-se:** verificação independente dos números de comparticipação e do registo de afirmações (o que o plano, 4.4, oferece à imprensa).
