@@ -54,13 +54,13 @@ Duas contagens separadas: **citou** (usou o documento como fonte técnica) e **r
 - **Não responderam: 9.** SPEM, APED, Dravet Portugal (só resposta automática a 16/11 e 3/12), Ordem dos Farmacêuticos, ANF, APES, CAP, AJAP e Cânhamor. Todas com lembrete a 3/12: 26 dias desde o primeiro envio, 9 desde o lembrete. O registo diz «aguarda», o que não quer dizer falta de colaboração.
 - A **Ordem dos Médicos**, que o plano (4.4) nomeia, não tem linha no registo nem envio na caixa desde 1/10: **não foi contactada**.
 
-**Entidades públicas, pedidos de dados** (registo, secção «Entidades públicas (Lei n.º 26/2016)»; pedidos de 12-13/10, prazo de 10 dias úteis). Caixa dele, 12/12: bate com o registo (a do INMLCF tem duas respostas anteriores, a 19/11 e 23/11, que o registo não cita).
+**Entidades públicas, pedidos de dados** (registo, secção «Entidades públicas (Lei n.º 26/2016)»; pedidos de 12/10 a 15/10; a SPMS a 4/12 e 11/12; prazo de 10 dias úteis). Caixa dele, 12/12: bate com o registo (a do INMLCF tem duas respostas anteriores, a 19/11 e 23/11, que o registo não cita).
 
 - **Contactadas: 10.** Citaram: **0.**
 - **Responderam com substância: 6.** DGPJ (20/10), ICAD (10/12), PSP (12/11), PJ/LPC (25/11), INMLCF (2/12) e Infarmed (parcial, 20/11: faltam as linhas de CBD e de flor, perguntadas a 11/11 e 3/12).
 - **Responderam sem dados próprios: 1.** GNR (6/11): remete para relatórios públicos.
 - **Não responderam: 2.** DGRSP e DGAV, sem resposta de fundo até 26/11 (registo); a DGAV tinha prometido esclarecimentos a 12/11, para a semana seguinte (caixa dele, 12/12).
-- **Em prazo: 1.** SPMS: ofício enviado a 11/12; os 10 dias úteis acabam a 28/12/2026.
+- **Em prazo: 1.** SPMS: ofício enviado a 11/12; os 10 dias úteis acabam a 29/12/2026 (o 24/12 tem tolerância de ponto, Despacho n.º 14950-A/2026, de 10/12).
 
 ### O que fica «não contado» {#o-que-fica-não-contado}
 
@@ -70,7 +70,7 @@ Duas contagens separadas: **citou** (usou o documento como fonte técnica) e **r
 
 ## Parte 2 — Citações públicas {#parte-2-citações-públicas}
 
-**Nenhuma encontrada.** Consulta de 12-12-2026, 12 pesquisas web:
+**Nenhuma encontrada.** Consulta de 12-12-2026, 12 pesquisas web (as 7 e 8 refeitas a 13-12-2026):
 
 1. «Regulação da Cannabis em Portugal», com aspas
 2. Regulação da Cannabis em Portugal, sem aspas
@@ -86,8 +86,9 @@ Duas contagens separadas: **citou** (usou o documento como fonte técnica) e **r
 12. «cannabis-legalization» camarneiro Portugal proposta clubes sociais 46 clubes
 
 - A única página que menciona o documento é a dele próprio, <https://camarneiro.com/cannabis-legalization/> (consultada a 12-12-2026): é a fonte, não uma citação de terceiros.
-- Os resultados das últimas quatro pesquisas tratam o tema em geral (por exemplo, o All Portugal Press de 12/11/2026 sobre o projecto do BE, a EUDA, a Acta Médica Portuguesa e o Expresso de 2022 sobre comparticipação) e nenhum menciona o documento, a página ou o repositório.
-- **Ressalva:** os resultados das seis primeiras pesquisas foram recolhidos mas não se releram um a um; «nenhuma encontrada» assenta sobretudo nas quatro últimas.
+- Consultada e descartada a 13-12-2026: a petição pública <https://peticaopublica.com/pview.aspx?pi=PT134089>, «Regulação da Cannabis em Portugal: Teto de 15% de THC e Preço Competitivo no Uso Adulto, e Acesso Medicinal Alargado sem Limite de Potência» (criada a 1/12/2026, para a Assembleia da República) — não menciona camarneiro.com, o repositório nem o documento; não é citação.
+- Os resultados das pesquisas relidas ou refeitas tratam o tema em geral (por exemplo, o All Portugal Press de 12/11/2026 sobre o projecto do BE, a EUDA, a Acta Médica Portuguesa e o Expresso de 2022 sobre comparticipação) e nenhum terceiro menciona o documento, a página ou o repositório.
+- **Ressalva, por pesquisa:** as 1 a 6 foram recolhidas a 12-12-2026 e os resultados não se releram um a um (uma compactação de contexto cortou o meio da sessão); as 7 e 8 foram refeitas a 13-12-2026, sem menção ao documento; o veredicto de 12-12-2026 assentava sobretudo nas 9 a 12, lidas nessa data.
 - A resposta do Expresso por email não conta como citação. O registo não menciona nenhum artigo, e nenhum apareceu nas pesquisas.
 
 ## Parte 3 — Próximos contactos {#parte-3-próximos-contactos}
@@ -107,7 +108,7 @@ Lista para o Bruno; nada se envia. Por ordem do que mais aproxima o degrau 1. Ca
 3. **Infarmed** (CIMI).
    - **Pede-se:** que corrija ou esclareça a que produtos correspondem as linhas de CBD e de flor comparticipadas em 2025: a resposta de 20/11 diz que a lei não prevê essa comparticipação.
    - **Porquê:** é o único ponto aberto de um pedido de dados que sustenta números do documento (as 159 embalagens comparticipadas).
-   - **Canal:** o ticket NL2Q6WQL do CIMI; depois do fim de Dezembro, telefone ao CIMI (caixa dele, 12/12).
+   - **Canal:** depois do fim de Dezembro, telefone ao CIMI ou novo lembrete no ticket NL2Q6WQL (caixa dele, 12/12).
 
 4. **Ordem dos Médicos.**
    - **Pede-se:** comentários técnicos ao capítulo medicinal e à nota da Fase 1; posição só se a quiserem dar (plano, 4.4).
@@ -119,4 +120,4 @@ Lista para o Bruno; nada se envia. Por ordem do que mais aproxima o degrau 1. Ca
    - **Porquê:** é a única redacção que respondeu. A caixa diz «esperar o artigo; sem pedido pendente dele», por isso só vale a pena se ele voltar a escrever.
    - **Canal:** email, na thread de 4/12.
 
-**Ficam de fora:** os partidos, até acabar o prazo de 2/1/2027; os dois professores com autorização pendente, até responderem ao pedido de autorização de 12/12; a SPMS, até 28/12; e a DGAV e a DGRSP, que o registo dá como sem resposta e sem próximo passo.
+**Ficam de fora:** os partidos, até acabar o prazo de 2/1/2027; o professor que respondeu a 17/11, até responder ao pedido de autorização de 12/12 — o de 4/12 está no ponto 1, condicionado à mesma autorização; a SPMS, até 29/12; e a DGAV e a DGRSP, que o registo dá como sem resposta e sem próximo passo.
