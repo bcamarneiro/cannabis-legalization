@@ -12,13 +12,13 @@ Duas contagens separadas: **citou** (usou o documento como fonte técnica) e **r
 
 ### Contagem por grupo {#contagem-por-grupo}
 
-| Grupo | Contactados | Citaram | Responderam com substância | Não responderam |
-| :---- | :---- | :---- | :---- | :---- |
-| Partidos | 24, a 3/12 | 0 | 0 | 24, dentro do prazo (até 2/1/2027) |
-| Imprensa | 6 redacções, a 4/12 | 0 | 0 (1 resposta com perguntas) | 5 |
-| Académicos | 4 na caixa (6 no registo) | 0 | 3 | 1 |
-| Ordens e outras entidades: associações, ordens e instituições | 13, a 16/11 | 0 | 3 | 9 (mais 1 resposta que não trata a pergunta) |
-| Ordens e outras entidades: entidades públicas (Lei n.º 26/2016) | 10, a partir de 12/10 | 0 | 6 | 2 (mais 1 em prazo e 1 que remete sem dados próprios) |
+| Grupo | Contactados | Citaram | Responderam com substância | Respondeu a pedidos de dados | Não responderam |
+| :---- | :---- | :---- | :---- | :---- | :---- |
+| Partidos | 24, a 3/12 | 0 | 0 | 0 | 24, dentro do prazo (até 2/1/2027): 23 entregues, 1 sem entrega (R.I.R.) |
+| Imprensa | 6 redacções, a 4/12 | 0 | 0 (1 resposta com perguntas) | 0 | 5 |
+| Académicos | 4 na caixa (6 no registo) | 0 | 3 | 0 | 1 |
+| Ordens e outras entidades: associações, ordens e instituições | 13, a 16/11 | 0 | 3 | 0 | 9 (mais 1 resposta que não trata a pergunta) |
+| Ordens e outras entidades: entidades públicas (Lei n.º 26/2016) | 10, a partir de 12/10 | 0 | 6 | 6 | 2 (mais 1 em prazo e 1 que remete sem dados próprios) |
 
 ### Partidos {#partidos}
 
@@ -54,7 +54,7 @@ Duas contagens separadas: **citou** (usou o documento como fonte técnica) e **r
 - **Não responderam: 9.** SPEM, APED, Dravet Portugal (só resposta automática a 16/11 e 3/12), Ordem dos Farmacêuticos, ANF, APES, CAP, AJAP e Cânhamor. Todas com lembrete a 3/12: 26 dias desde o primeiro envio, 9 desde o lembrete. O registo diz «aguarda», o que não quer dizer falta de colaboração.
 - A **Ordem dos Médicos**, que o plano (4.4) nomeia, não tem linha no registo nem envio na caixa desde 1/10: **não foi contactada**.
 
-**Entidades públicas, pedidos de dados** (registo, secção «Entidades públicas (Lei n.º 26/2016)»; pedidos de 12/10 a 15/10; a SPMS a 4/12 e 11/12; prazo de 10 dias úteis). Caixa dele, 12/12: bate com o registo (a do INMLCF tem duas respostas anteriores, a 19/11 e 23/11, que o registo não cita).
+**Entidades públicas, pedidos de dados** (registo, secção «Entidades públicas (Lei n.º 26/2016)»; pedidos de 12/10 a 15/10; a SPMS a 4/12 e 11/12; prazo de 10 dias úteis). Caixa dele, 12/12: bate com o registo (a do INMLCF tem duas respostas anteriores, a 19/11 e 23/11, que contactos.md não cita; estão registadas em [pedidos de dados](pedidos-de-dados.md), secção «Seguimento»).
 
 - **Contactadas: 10.** Citaram: **0.**
 - **Responderam com substância: 6.** DGPJ (20/10), ICAD (10/12), PSP (12/11), PJ/LPC (25/11), INMLCF (2/12) e Infarmed (parcial, 20/11: faltam as linhas de CBD e de flor, perguntadas a 11/11 e 3/12).
@@ -111,11 +111,11 @@ Lista para o Bruno; nada se envia. Por ordem do que mais aproxima o degrau 1. Ca
    - **Canal:** depois do fim de Dezembro, telefone ao CIMI ou novo lembrete no ticket NL2Q6WQL (caixa dele, 12/12).
 
 4. **Ordem dos Médicos.**
-   - **Pede-se:** comentários técnicos ao capítulo medicinal e à nota da Fase 1; posição só se a quiserem dar (plano, 4.4).
+   - **Pede-se:** Correcções técnicas ao capítulo medicinal e à nota da Fase 1; posição só se a quiserem dar (plano, 4.4).
    - **Porquê:** o plano nomeia-a e nunca foi contactada; a Ordem dos Farmacêuticos não respondeu desde 16/11.
    - **Canal:** email para o endereço geral publicado no site da Ordem, a confirmar; não há endereço na caixa.
 
-5. **Expresso** (o jornalista que respondeu a 4/12).
+5. **Expresso**, o jornalista que respondeu a 4/12 (só se ele voltar a escrever).
    - **Pede-se:** verificação independente dos números de comparticipação e do registo de afirmações (o que o plano, 4.4, oferece à imprensa).
    - **Porquê:** é a única redacção que respondeu. A caixa diz «esperar o artigo; sem pedido pendente dele», por isso só vale a pena se ele voltar a escrever.
    - **Canal:** email, na thread de 4/12.
