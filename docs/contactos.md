@@ -1,6 +1,6 @@
 # Registo de contactos
 
-Quem foi contactado, quando, o que respondeu, o que deu e o que falta. **Última actualização: 12-12-2026.**
+Quem foi contactado, quando, o que respondeu, o que deu e o que falta. **Última actualização: 13-12-2026.**
 
 As regras são as do resto do documento: contam os factos e as datas, a falta de resposta também se regista, e cada linha muda no mesmo dia em que o contacto muda. Só entra aqui quem já foi contactado. O texto integral de cada pedido e o detalhe de cada resposta estão em [pedidos-de-dados.md](pedidos-de-dados.md), e os ficheiros recebidos em [dados/](dados/).
 
@@ -41,6 +41,7 @@ Contactadas a 16/11/2026, por email, com a nota da Fase 1 e uma pergunta a cada 
 | Associação Síndrome de Dravet Portugal | Que produtos são as embalagens de CBD comparticipadas em 2025 | Enviado a 16/11; lembrete a 3/12; aguarda |
 | Observatório Português da Canábis Medicinal (OPCM) | Que produtos são as embalagens de CBD e de flor comparticipadas em 2025 | **Respondido** a 22/11/2026: nos doentes que acompanha, nenhum teve comparticipação de canábis medicinal pelo SNS, salvo os tratados com o extracto de THC e CBD (Sativex). Pediu a nota num formato editável para a apreciar; enviada em Word a 03/12/2026, revista. **Respondido** a 11/12/2026: o OPCM só se pronuncia sobre a canábis usada como medicamento e não comenta as partes sobre o uso por adultos; pede que o seu nome não seja usado como revisor nem como apoiante sem autorização expressa; as preparações à base da planta (Lei n.º 33/2018 e Decreto-Lei n.º 8/2019) não são comparticipadas, só os medicamentos com autorização de introdução no mercado, pelo que embalagens prescritas e comparticipadas são realidades diferentes e a nota deve distingui-las; as embalagens de CBD e de flor de 2025 têm de ser esclarecidas pelo Infarmed e pela SPMS |
 | Ordem dos Farmacêuticos | Onde há ganho de segurança no circuito de dispensa | Enviado a 16/11; lembrete a 3/12; aguarda |
+| Ordem dos Médicos | Que passos da prescrição protegem o doente e não deviam ser simplificados | Enviado a 13/12; aguarda |
 | Associação Nacional das Farmácias (ANF) | Que produtos são as 13 embalagens comparticipadas em 2025 | Enviado a 16/11; lembrete a 3/12; aguarda |
 | Associação Portuguesa de Economia da Saúde (APES) | Como estimar o número de doentes elegíveis | Enviado a 16/11; lembrete a 3/12; aguarda |
 | Conselho Nacional de Ética para as Ciências da Vida (CNECV) | Se há trabalho posterior ao Parecer 103/CNECV/2018 | **Respondido** a 4/12/2026: além do Parecer 103/CNECV/2018, o Conselho não emitiu outro documento sobre o tema |
