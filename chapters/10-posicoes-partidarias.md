@@ -35,6 +35,15 @@ A posição do PS sobre a regulação da cannabis é internamente diversa, com d
 
 - **Cannabis medicinal:** O PS votou com PSD, BE, PCP, PEV e PAN a favor da regulação da cannabis medicinal em 2018; o CDS absteve-se [@publico2018b]. É a única matéria em que existe votação alargada registada.
 
+#### Perguntas ao Governo sobre cannabis medicinal (2026)
+
+Na pesquisa de iniciativas do site do Parlamento não consta, a 26-12-2026, nenhuma iniciativa da XVII Legislatura com «canábis», «cannabis» ou «cânhamo» no título, em nenhuma das duas sessões legislativas [@ar2026iniciativas]. Nos dados abertos constam duas perguntas escritas à Ministra da Saúde sobre a cannabis medicinal [@ar2026dadosabertos]:
+
+- **BE, 30-6-2026 (Pergunta n.º 2047/XVII/1.ª):** sobre a falta de comparticipação das preparações e substâncias à base da planta. Pergunta quantos pedidos de comparticipação deram entrada no Infarmed desde a Lei n.º 33/2018 e qual o desfecho de cada um, e se o Governo está disponível para que o Estado possa iniciar a avaliação da comparticipação sem requerimento das empresas. A 26-12-2026 não tinha resposta registada [@ar2026perg2047].
+- **IL, 7-8-2026 (Pergunta n.º 2432/XVII/1.ª):** sobre os prazos de decisão dos pedidos de manutenção das autorizações, a revisão da lista de indicações terapêuticas em vigor desde 2019 e a formação dos profissionais de saúde [@ar2026perg2432]. A resposta do gabinete da Ministra da Saúde, registada a 22-12-2026, diz que não se encontra «atualmente em curso um estudo especificamente dedicado à revisão do enquadramento regulatório da canábis para fins medicinais», que foram «revogadas 9 autorizações, suspensas 4, encontrando-se outras 20 em procedimento de suspensão ou revogação», e que o Infarmed «não dispõe de informação sobre o número de profissionais participantes em ações de formação desde 2019» [@ms2026resp2432].
+
+As duas perguntas tratam matérias da Fase 1: a avaliação do regime de 2018, a comparticipação e a formação. Não são posições sobre o uso adulto e não alteram o mapa acima.
+
 ## ESTRATÉGIAS PARA CONSTRUIR PONTES {#estratégias-para-construir-pontes}
 
 ## Estratégia de Negociação em 3 Níveis {#5.5-estratégia-de-negociação-em-3-níveis}
@@ -47,7 +56,7 @@ A posição do PS sobre a regulação da cannabis é internamente diversa, com d
 
 **Sequência:** começar pelo Nível 1 (matérias com votação alargada registada), negociar o Nível 2 (implementação realista) e manter o Nível 3 como objectivo condicional, dependente dos dados da Fase 2.
 
-**Aritmética parlamentar (XVII Legislatura, eleita em Maio de 2025):** PSD 89, Chega 60, PS 58, IL 9, LIVRE 6, PCP 3, CDS-PP 2, BE 1, PAN 1 e JPP 1, num total de 230 deputados [@ar2026grupos]. Uma lei ordinária aprova-se à pluralidade de votos, sem contar as abstenções, com a presença da maioria dos deputados (art. 116.º, n.os 2 e 3, da Constituição [@crp1976]). Os partidos com posição favorável documentada ao uso adulto (BE, IL, LIVRE e PAN) somam 17 deputados; com o PS unido seriam 75. PSD, Chega e CDS-PP somam 151. Nesta legislatura, o Nível 2 só passa com o voto favorável ou a abstenção do PSD e com o PS quase todo a favor. Se o Presidente vetar, confirmar o decreto sem alterações exige a maioria absoluta dos deputados em funções, 116 (art. 136.º, n.º 2, da Constituição [@crp1976]): sem votos de PSD ou de Chega a favor, não se confirma; a Assembleia pode, em alternativa, aprovar um decreto alterado, como fez em 2000 com a Lei 30/2000 (capítulo 3). O mapa acima não tem fontes de 2025-2026 para PS, PSD e Chega.
+**Aritmética parlamentar (XVII Legislatura, eleita em Maio de 2025):** PSD 89, Chega 59, PS 58, IL 9, LIVRE 6, PCP 3, CDS-PP 2, BE 1, PAN 1, JPP 1 e um deputado não inscrito desde 11-12-2026, que até à véspera pertencia ao grupo parlamentar do Chega, num total de 230 deputados [@ar2026grupos; @ar2026dadosabertos]. Uma lei ordinária aprova-se à pluralidade de votos, sem contar as abstenções, com a presença da maioria dos deputados (art. 116.º, n.os 2 e 3, da Constituição [@crp1976]). Os partidos com posição favorável documentada ao uso adulto (BE, IL, LIVRE e PAN) somam 17 deputados; com o PS unido seriam 75. PSD, Chega e CDS-PP somam 150, e 151 com o deputado não inscrito. Nesta legislatura, o Nível 2 só passa com o voto favorável ou a abstenção do PSD e com o PS quase todo a favor. Se o Presidente vetar, confirmar o decreto sem alterações exige a maioria absoluta dos deputados em funções, 116 (art. 136.º, n.º 2, da Constituição [@crp1976]): sem votos de PSD ou de Chega a favor, não se confirma; a Assembleia pode, em alternativa, aprovar um decreto alterado, como fez em 2000 com a Lei 30/2000 (capítulo 3). O mapa acima não tem fontes de 2025-2026 para PS, PSD e Chega.
 
 ## Coordenação Europeia: Desafios Legais UE/Schengen e Estratégia Multilateral {#coordenação-europeia-desafios-legais-ueschengen-e-estratégia-multilateral}
 

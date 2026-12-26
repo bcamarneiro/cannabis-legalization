@@ -104,6 +104,7 @@ Lista para o Bruno; nada se envia. Por ordem do que mais aproxima o degrau 1. Ca
    - **Pede-se:** que corrija o que estiver errado na nota revista que recebeu em Word a 3/12. O nome do OPCM só se usa com autorização expressa.
    - **Porquê:** respondeu a 11/12 e a caixa não mostra resposta nossa; o registo ainda não fecha o que a nota tem de mudar.
    - **Canal:** resposta ao email de 11/12, para `info@opcm.pt` (caixa dele, 12/12).
+   - **Feito a 26/12/2026:** a secção 1 da nota foi revista e a nota seguiu em Word na resposta ao email de 11/12; aguarda.
 
 3. **Infarmed** (CIMI).
    - **Pede-se:** que corrija ou esclareça a que produtos correspondem as linhas de CBD e de flor comparticipadas em 2025: a resposta de 20/11 diz que a lei não prevê essa comparticipação.
@@ -120,4 +121,4 @@ Lista para o Bruno; nada se envia. Por ordem do que mais aproxima o degrau 1. Ca
    - **Porquê:** é a única redacção que respondeu. A caixa diz «esperar o artigo; sem pedido pendente dele», por isso só vale a pena se ele voltar a escrever.
    - **Canal:** email, na thread de 4/12.
 
-**Ficam de fora:** os partidos, até acabar o prazo de 2/1/2027; o professor que respondeu a 17/11, até responder ao pedido de autorização de 12/12 — o de 4/12 está no ponto 1, condicionado à mesma autorização; a SPMS, até 29/12; e a DGAV e a DGRSP, que o registo dá como sem resposta e sem próximo passo.
+**Ficam de fora:** os partidos, até acabar o prazo de 2/1/2027; o professor que respondeu a 17/11, que autorizou a 14/12 e a quem se respondeu a 26/12/2026 — o de 4/12 está no ponto 1, condicionado à autorização que lhe foi pedida a 12/12; a SPMS, até 29/12; e a DGAV e a DGRSP, que o registo dá como sem resposta e sem próximo passo.
