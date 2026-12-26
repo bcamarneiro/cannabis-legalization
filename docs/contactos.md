@@ -1,6 +1,6 @@
 # Registo de contactos
 
-Quem foi contactado, quando, o que respondeu, o que deu e o que falta. **Última actualização: 13-12-2026.**
+Quem foi contactado, quando, o que respondeu, o que deu e o que falta. **Última actualização: 26-12-2026.**
 
 As regras são as do resto do documento: contam os factos e as datas, a falta de resposta também se regista, e cada linha muda no mesmo dia em que o contacto muda. Só entra aqui quem já foi contactado. O texto integral de cada pedido e o detalhe de cada resposta estão em [pedidos-de-dados.md](pedidos-de-dados.md), e os ficheiros recebidos em [dados/](dados/).
 
@@ -27,7 +27,7 @@ Pedidos enviados a 12-13/10/2026. Prazo de resposta: 10 dias úteis. Cada entida
 
 | Contactados | Quando | Sobre o quê | Estado |
 | :---- | :---- | :---- | :---- |
-| 6 investigadores, médicos e outros profissionais | 12/10/2026 (1) e 16/11/2026 (5 novos e o primeiro de novo) | Temas dos capítulos 8 e 9 e leitura da nota da Fase 1 | 3 responderam (16/11, 17/11 e 4/12/2026); os restantes sem resposta |
+| 6 investigadores, médicos e outros profissionais | 12/10/2026 (1) e 16/11/2026 (5 novos e o primeiro de novo) | Temas dos capítulos 8 e 9 e leitura da nota da Fase 1 | 3 responderam (16/11, 17/11 e 4/12/2026); os restantes sem resposta. A 12/12 pediu-se a dois deles autorização para referir no documento o que responderam: um autorizou a 14/12/2026, o outro ainda não respondeu |
 
 ## Associações, ordens e instituições
 
@@ -41,7 +41,7 @@ Contactadas a 16/11/2026, por email, com a nota da Fase 1 e uma pergunta a cada 
 | Associação Síndrome de Dravet Portugal | Que produtos são as embalagens de CBD comparticipadas em 2025 | Enviado a 16/11; lembrete a 3/12; aguarda |
 | Observatório Português da Canábis Medicinal (OPCM) | Que produtos são as embalagens de CBD e de flor comparticipadas em 2025 | **Respondido** a 22/11/2026: nos doentes que acompanha, nenhum teve comparticipação de canábis medicinal pelo SNS, salvo os tratados com o extracto de THC e CBD (Sativex). Pediu a nota num formato editável para a apreciar; enviada em Word a 03/12/2026, revista. **Respondido** a 11/12/2026: o OPCM só se pronuncia sobre a canábis usada como medicamento e não comenta as partes sobre o uso por adultos; pede que o seu nome não seja usado como revisor nem como apoiante sem autorização expressa; as preparações à base da planta (Lei n.º 33/2018 e Decreto-Lei n.º 8/2019) não são comparticipadas, só os medicamentos com autorização de introdução no mercado, pelo que embalagens prescritas e comparticipadas são realidades diferentes e a nota deve distingui-las; as embalagens de CBD e de flor de 2025 têm de ser esclarecidas pelo Infarmed e pela SPMS |
 | Ordem dos Farmacêuticos | Onde há ganho de segurança no circuito de dispensa | Enviado a 16/11; lembrete a 3/12; aguarda |
-| Ordem dos Médicos | Que passos da prescrição protegem o doente e não deviam ser simplificados | Enviado a 13/12; aguarda |
+| Ordem dos Médicos | Que passos da prescrição protegem o doente e não deviam ser simplificados | Enviado a 13/12; acusou a recepção a 14/12; a 18/12/2026 informou que o pedido foi encaminhado para emissão de parecer (ref. ARO/S2026-51358cn/P66068cn); aguarda o parecer |
 | Associação Nacional das Farmácias (ANF) | Que produtos são as 13 embalagens comparticipadas em 2025 | Enviado a 16/11; lembrete a 3/12; aguarda |
 | Associação Portuguesa de Economia da Saúde (APES) | Como estimar o número de doentes elegíveis | Enviado a 16/11; lembrete a 3/12; aguarda |
 | Conselho Nacional de Ética para as Ciências da Vida (CNECV) | Se há trabalho posterior ao Parecer 103/CNECV/2018 | **Respondido** a 4/12/2026: além do Parecer 103/CNECV/2018, o Conselho não emitiu outro documento sobre o tema |
