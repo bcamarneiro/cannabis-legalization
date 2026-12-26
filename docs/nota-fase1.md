@@ -1,20 +1,21 @@
 # Canábis medicinal e cânhamo industrial: o que pode avançar já
 
-**Nota técnica para revisão externa · Novembro de 2026, revista a 3 de Dezembro.** Iniciativa independente de qualquer partido; começou em Janeiro de 2026 no contexto do LIVRE, de que o autor é militante. Investigação e redacção com apoio de ferramentas de inteligência artificial; as propostas e a revisão são dos autores. Bruno Camarneiro · documento completo, dados e fontes: [camarneiro.com/cannabis-legalization](https://camarneiro.com/cannabis-legalization/) · CC BY-SA 4.0
+**Nota técnica para revisão externa · Novembro de 2026, revista a 26 de Dezembro.** Iniciativa independente de qualquer partido; começou em Janeiro de 2026 no contexto do LIVRE, de que o autor é militante. Investigação e redacção com apoio de ferramentas de inteligência artificial; as propostas e a revisão são dos autores. Bruno Camarneiro · documento completo, dados e fontes: [camarneiro.com/cannabis-legalization](https://camarneiro.com/cannabis-legalization/) · CC BY-SA 4.0
 
 **Em resumo.** Portugal exporta canábis medicinal em grande escala, mas muito pouca chega aos doentes com apoio do Serviço Nacional de Saúde. O cânhamo industrial é uma cultura agrícola sujeita a autorização prévia. Esta nota propõe duas medidas que não dependem do debate sobre o uso recreativo: avaliar a aplicação da Lei n.º 33/2018 e rever o regime do cânhamo. A forma proposta é um projecto de resolução, com [minuta pública](https://github.com/bcamarneiro/cannabis-legalization/blob/main/docs/projeto-resolucao-fase1.md), que recomenda ao Governo e não cria despesa por si.
 
-## 1. Canábis medicinal: a prescrição sobe, a comparticipação desce
+## 1. Canábis medicinal: a prescrição cresce, sem comparticipação prevista
 
 | | 2023 | 2024 | 2025 |
 | :---- | ---: | ---: | ---: |
 | Exportação (kg) [1] | 11.973 | 31.188 | 79.883 |
-| Embalagens prescritas em Portugal [1] | 1.157 | 4.143 | 7.023 |
+| Embalagens prescritas de preparações e substâncias [1] | 1.157 | 4.143 | 7.023 |
 | Embalagens comparticipadas pelo SNS [2] | 289 | 236 | 159 |
 
-*As duas linhas de embalagens têm universos diferentes e não se dividem uma pela outra: a última conta só as farmácias comunitárias do continente e exclui o meio hospitalar.*
+*As duas linhas de embalagens referem-se a realidades diferentes, e a evolução de uma não se lê em função da outra. As prescritas são preparações e substâncias à base da planta, abrangidas pela Lei n.º 33/2018 e pelo Decreto-Lei n.º 8/2019, e não contam os medicamentos com autorização de introdução no mercado (AIM), como o Sativex. As comparticipadas contam só as farmácias comunitárias do continente, sem o meio hospitalar.*
 
-- **A prescrição cresceu, a comparticipação desceu.** As embalagens prescritas multiplicaram-se por seis em dois anos. As comparticipadas caíram 45%. Das 159 de 2025, 146 são do extracto de THC e CBD, a substância do Sativex, que em 2021 somava 336 [2].
+- **A prescrição das preparações cresceu.** As embalagens prescritas multiplicaram-se por seis em dois anos [1]. O quadro legal não prevê a comparticipação destas preparações e substâncias, respondeu o Infarmed a 20 de Novembro.
+- **A comparticipação que há é quase toda de um medicamento, e desceu.** As embalagens comparticipadas caíram 45% em dois anos. Das 159 de 2025, 146 são do extracto de THC e CBD, a substância do Sativex, um medicamento com AIM, que em 2021 somava 336 [2].
 - **O acesso interno não ganhou peso.** A prescrição cresceu a um ritmo semelhante ao das exportações, e continuou em 2026: 5.413 embalagens e 66.305 kg só no 1.º semestre [1].
 - **O doente paga quase tudo.** Uma caixa de 15 g de flor custava cerca de €150 em 2024 [3], e a flor só aparece comparticipada em 2025, em 7 embalagens [2].
 - **A oferta aumentou.** Havia 16 preparações e substâncias com autorização de colocação no mercado em 2025, contra uma em 2023 [1].
