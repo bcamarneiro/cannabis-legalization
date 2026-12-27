@@ -65,3 +65,5 @@ Dois destes emails não foram entregues. As caixas estavam cheias e o servidor d
 Antes disso, em Fevereiro de 2026, ainda no contexto do LIVRE, foi pedido ao respectivo Grupo de Contacto que distribuísse uma sondagem interna. Não houve resposta por email.
 
 A 27 de Dezembro de 2026 seguiu um email para o endereço do BE na Assembleia da República, a propósito da Pergunta n.º 2047/XVII/1.ª, sobre a comparticipação (capítulo 10). Levava o quadro do Infarmed de 19/10 e a resposta de 20/11, e perguntava se a questão que o Infarmed ainda não respondeu (a que produtos correspondem as embalagens de canabidiol e de flor comparticipadas desde 2025, e ao abrigo de que decisão) pode ser feita ao Governo. É um contacto à parte das sete perguntas-padrão. Aguarda.
+
+No mesmo dia seguiu um email para a sede nacional da Juventude Socialista, a propósito da moção global de estratégia de 2024-2026, que propõe a legalização da canábis recreativa (capítulo 10). Pedia a leitura da JS: o que mudaria no documento. Não levava as sete perguntas-padrão. Aguarda.
