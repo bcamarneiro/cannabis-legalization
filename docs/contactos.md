@@ -63,3 +63,5 @@ A 3 de Dezembro de 2026 os 24 partidos inscritos no Tribunal Constitucional (10 
 Dois destes emails não foram entregues. As caixas estavam cheias e o servidor de correio desistiu a 5/12: PCTP/MRPP (lutapopular@pctpmrpp.org) e R.I.R. (geral@partido-rir.pt). A lista da CNE dá um segundo endereço ao PCTP/MRPP (pctpmrpp1970@gmail.com). Para o R.I.R. só dá aquele endereço e um telefone. A 8/12 o email seguiu para o segundo endereço do PCTP/MRPP, com a nota em link em vez de anexo.
 
 Antes disso, em Fevereiro de 2026, ainda no contexto do LIVRE, foi pedido ao respectivo Grupo de Contacto que distribuísse uma sondagem interna. Não houve resposta por email.
+
+A 27 de Dezembro de 2026 seguiu um email para o endereço do BE na Assembleia da República, a propósito da Pergunta n.º 2047/XVII/1.ª, sobre a comparticipação (capítulo 10). Levava o quadro do Infarmed de 19/10 e a resposta de 20/11, e perguntava se a questão que o Infarmed ainda não respondeu (a que produtos correspondem as embalagens de canabidiol e de flor comparticipadas desde 2025, e ao abrigo de que decisão) pode ser feita ao Governo. É um contacto à parte das sete perguntas-padrão. Aguarda.
