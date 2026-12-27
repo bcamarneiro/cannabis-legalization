@@ -1,6 +1,7 @@
 local repo = ""
 local map = {}
 local revisores = {}
+local procura = {}
 
 local function urlencode(s)
   return (s:gsub("[^A-Za-z0-9%-%._~]", function(c)
@@ -26,6 +27,11 @@ local function read_meta(meta)
       table.insert(lista, escape(pandoc.utils.stringify(nome)))
     end
     revisores[id] = lista
+  end
+  -- Perfil de quem se procura para rever cada capítulo, enquanto ninguém o reviu.
+  procura = {}
+  for id, perfil in pairs(meta.procura or {}) do
+    procura[id] = escape(pandoc.utils.stringify(perfil))
   end
 end
 
@@ -58,6 +64,8 @@ local function add_actions(h)
     local quem = '<a href="contribuir.html#rever">ninguém ainda</a>'
     if #revisores[id] > 0 then
       quem = table.concat(revisores[id], "; ")
+    elseif procura[id] and procura[id] ~= "" then
+      quem = quem .. ". Procura-se: " .. procura[id] .. "."
     end
     table.insert(out, pandoc.RawBlock("html",
       '<p class="revisto" data-pagefind-ignore>Revisto por: ' .. quem .. "</p>"))

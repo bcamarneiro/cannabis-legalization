@@ -18,7 +18,7 @@ Seleccione uma passagem do texto. Aparece uma barra com **Copiar ligação** e, 
 
 ## Rever um capítulo {#rever}
 
-Debaixo do título de cada capítulo há uma linha «Revisto por». Hoje diz «ninguém ainda» em todos: ainda ninguém de fora reviu um capítulo inteiro com o seu nome.
+Debaixo do título de cada capítulo há uma linha «Revisto por». Hoje diz «ninguém ainda» em todos: ainda ninguém de fora reviu um capítulo inteiro com o seu nome. A seguir vem «Procura-se», com o perfil de quem melhor o poderia rever; é uma indicação, não uma condição.
 
 Rever é ler um capítulo da sua área e dizer o que está errado, o que falta e o que não se sustenta, pelos botões de cada secção ou por email. Rever não é apoiar a proposta, e pode discordar dela.
 
