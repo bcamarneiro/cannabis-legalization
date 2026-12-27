@@ -1,6 +1,6 @@
 # Registo de contactos
 
-Quem foi contactado, quando, o que respondeu, o que deu e o que falta. **Última actualização: 26-12-2026.**
+Quem foi contactado, quando, o que respondeu, o que deu e o que falta. **Última actualização: 27-12-2026.**
 
 As regras são as do resto do documento: contam os factos e as datas, a falta de resposta também se regista, e cada linha muda no mesmo dia em que o contacto muda. Só entra aqui quem já foi contactado. O texto integral de cada pedido e o detalhe de cada resposta estão em [pedidos-de-dados.md](pedidos-de-dados.md), e os ficheiros recebidos em [dados/](dados/).
 
@@ -55,6 +55,8 @@ Contactadas a 16/11/2026, por email, com a nota da Fase 1 e uma pergunta a cada 
 A 4/12/2026 foi enviado um email a seis redacções (Público, Expresso, Sábado, Jornal de Notícias, Observador e Renascença), dirigido aos jornalistas que tinham escrito sobre canábis medicinal ou sobre consumo, com os dados recebidos e a ligação para este documento.
 
 No mesmo dia o Expresso respondeu com perguntas: em que casos há comparticipação, a posição do LIVRE e o que quer dizer «positivo» a THC nos condutores mortos. A resposta, também a 4/12, corrigiu um erro do email inicial: as 7.023 embalagens receitadas e as 159 comparticipadas são contagens diferentes e não se comparam. Sobre o LIVRE, a resposta foi que o autor não fala pelo partido e que as mesmas perguntas foram enviadas a todos os partidos a 3/12.
+
+A 27/12/2026 seguiu um email para a redacção do Cannareporter, a propósito da resposta do Ministério da Saúde à Pergunta n.º 2432/XVII/1.ª, registada a 22 de Dezembro (capítulo 10). Citava três pontos da resposta (as autorizações revogadas e suspensas, os prazos de decisão dos pedidos de manutenção e a leitura das listas públicas) e perguntava se algum dos números não batia com o que o jornal tem acompanhado nas listas do Infarmed. Aguarda.
 
 ## Partidos
 
