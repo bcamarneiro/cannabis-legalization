@@ -78,7 +78,7 @@ A ordem importa: académicos antes dos partidos, para os partidos receberem um t
 ### 4.5 Via política (escolher depois da secção 4.1)
 - **Projecto de lei por grupo parlamentar:** o caminho mais rápido, exige proponente (secção 3).
 - **Iniciativa legislativa de cidadãos:** exige 20.000 assinaturas (Lei 17/2003; verificar). Mede apoio, mas só faz sentido com texto articulado e depois do degrau 1.
-- **Petição:** limiares de 1.000 e 4.000 assinaturas dão audição em comissão e debate em plenário (Lei 43/90; verificar). Barata e útil para forçar um debate.
+- **Petição:** mais de 1.000 assinaturas obrigam a comissão a ouvir os peticionários (art. 21.º), mais de 2.500 dão debate em comissão (art. 24.º-A) e mais de 7.500 levam a petição a plenário (art. 24.º), segundo a Lei n.º 43/90 na redacção da Lei n.º 63/2020 (texto consolidado no site do Parlamento, lido a 26-12-2026). Barata e útil para forçar um debate.
 - **Fase 1 primeiro.** Cânhamo e revisão medicinal têm consenso mais amplo (o Capítulo 11 cita votos conjuntos na lei de 2018). Aprovar a Fase 1 é, por si, resultado, e prova capacidade técnica antes do debate mais difícil.
 - **Calendário:** alinhar com o ciclo do Orçamento do Estado e com a composição parlamentar actual (verificar antes de planear datas).
 
