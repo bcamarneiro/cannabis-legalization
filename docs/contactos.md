@@ -60,6 +60,8 @@ A 27/12/2026 seguiu um email para a redacção do Cannareporter, a propósito da
 
 No mesmo dia seguiu um email para o Expresso, na conversa de 4/12, com três pontos da mesma resposta (as autorizações revogadas e suspensas, os prazos de decisão dos pedidos de manutenção e o facto de não estar em curso um estudo dedicado à revisão do enquadramento regulatório) e a ligação para a página do Parlamento. Não levava perguntas.
 
+Também a 27/12/2026 seguiu um email para quatro redacções da imprensa agrícola (Agroportal, Agricultura e Mar, Agrotec e Gazeta Rural), a propósito dos cinco anos da Portaria n.º 14/2022, que se cumprem a 5 de Janeiro de 2027. Dizia que o capítulo sobre o cânhamo industrial ainda não foi revisto por ninguém e perguntava se podiam dar nota do pedido de revisão aos seus leitores. Aguarda.
+
 ## Partidos
 
 A 3 de Dezembro de 2026 os 24 partidos inscritos no Tribunal Constitucional (10 com representação parlamentar e 14 sem) receberam o mesmo email, com as sete perguntas-padrão, a nota técnica da Fase 1 em anexo e prazo de 30 dias (até 2 de Janeiro de 2027). Os endereços dos grupos parlamentares são os da página de contactos da Assembleia da República; os dos restantes, os da lista da CNE ou do site do partido. As respostas são publicadas no [anexo E](../chapters/17-anexo-e-posicoes-oficiais.md).
