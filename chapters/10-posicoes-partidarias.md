@@ -8,7 +8,7 @@ O mapa segue a ordem alfabética e as regras do [anexo E](#anexo-e-registo-de-po
 
 | PARTIDO | POSIÇÃO | CONDIÇÃO OU LINHA VERMELHA DOCUMENTADA | PONTO DE CONVERGÊNCIA (fonte, data) |
 | :---- | :---- | :---- | :---- |
-| BE | A FAVOR | Sem fonte directa | Projecto de lei de Maio de 2024 segundo o modelo alemão: associações sem fins lucrativos (até 500 membros), autocultivo (até 3 plantas) e projectos-piloto municipais de venda [@observador2024] |
+| BE | A FAVOR | Sem fonte directa | "O Estado deve legalizar e regular o cultivo, aquisição e consumo de canábis", com "a possibilidade legal de autocultivo" (programa Legislativas 2024, p. 263) [@bloco2024programa]; projecto de lei de Maio de 2024 segundo o modelo alemão: associações sem fins lucrativos (até 500 membros), autocultivo (até 3 plantas) e projectos-piloto municipais de venda [@observador2024] |
 | CDS-PP | CONTRA | Sem fonte directa | Votou contra os projectos de BE e PAN em 18-1-2019 [@rtp2019chumbo; @cannareporter2024b] |
 | CHEGA | CONTRA — sem documento oficial encontrado; declaração do líder do partido (tweet de 26-6-2023: «O Chega é o único partido naquele Parlamento contra a liberalização das drogas»), citada pelo Polígrafo (5-7-2023), que regista também a oposição do Chega no debate de Junho de 2021 [@cannareporter2024b] | Sem fonte directa | Nenhum documentado |
 | IL | A FAVOR | Rejeita tabelamento de preços e exclusividade estatal na comercialização (ECO, 5-6-2021) [@eco2021] | Autocultivo até 6 plantas por habitação; venda em estabelecimentos licenciados a maiores de 18 anos [@eco2021] |
