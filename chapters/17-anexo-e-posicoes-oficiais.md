@@ -41,7 +41,7 @@ As colunas "Posição oficial" e "Posição documentada" resumem o que está cit
 | PS | Sem posição oficial; bancada dividida em 18-1-2019 (25-26 a favor, 8 contra, restantes abstenção) [@rtp2019chumbo]; grupo de trabalho anunciado em 2023 [@publico2023] | — | 3-12-2026 | — |
 | PSD | Contra o uso recreativo; votou contra em 18-1-2019 [@rtp2019chumbo]; a favor do medicinal: votou a favor da Lei 33/2018 [@publico2018b] | Presidente do partido contra o uso recreativo e a favor do medicinal, em declaração oral (Lusa, 21-4-2023) [@lusa2023montenegro] | 3-12-2026 | — |
 
-A JSD (organização de juventude do PSD) anunciou em 2019 um referendo interno sobre a legalização das drogas leves [@publico2018a]; não é posição do partido.
+A JSD (organização de juventude do PSD) anunciou em 2019 um referendo interno sobre a legalização das drogas leves [@publico2018a] e realizou-o em Fevereiro de 2020, com 57,8% dos militantes a favor da legalização para maiores de 21 anos [@observador2021jsd]; não é posição do partido.
 
 ### Partidos sem representação parlamentar {#partidos-sem-representação-parlamentar}
 
