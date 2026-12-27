@@ -16,6 +16,14 @@ Escreva para [bruno@camarneiro.com](mailto:bruno@camarneiro.com?subject=Contribu
 
 Seleccione uma passagem do texto. Aparece uma barra com **Copiar ligação** e, conforme o aparelho, **Partilhar** ou os botões para X, LinkedIn, WhatsApp, Bluesky e email. A ligação abre a página já na passagem seleccionada. É a maneira mais rápida de dizer «é aqui que está o erro» ou «isto devia ser lido por mais gente».
 
+## Rever um capítulo {#rever}
+
+Debaixo do título de cada capítulo há uma linha «Revisto por». Hoje diz «ninguém ainda» em todos: ainda ninguém de fora reviu um capítulo inteiro com o seu nome.
+
+Rever é ler um capítulo da sua área e dizer o que está errado, o que falta e o que não se sustenta, pelos botões de cada secção ou por email. Rever não é apoiar a proposta, e pode discordar dela.
+
+O seu nome só aparece nessa linha com a sua autorização escrita.
+
 ## Se está à vontade com o Git
 
 Há um guia completo, com a estrutura do repositório e as regras de contribuição, em [CONTRIBUTING.md](https://github.com/bcamarneiro/cannabis-legalization/blob/main/CONTRIBUTING.md). Pode abrir directamente um *pull request*.

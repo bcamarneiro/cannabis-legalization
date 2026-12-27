@@ -5,14 +5,19 @@ import tempfile
 import unittest
 from pathlib import Path
 
-LUA = Path(__file__).resolve().parent.parent / "site" / "section-actions.lua"
+ROOT = Path(__file__).resolve().parent.parent
+LUA = ROOT / "site" / "section-actions.lua"
+REVISORES = ROOT / "site" / "revisores.json"
 
 
 @unittest.skipUnless(shutil.which("pandoc"), "pandoc não instalado")
 class SectionActionsTest(unittest.TestCase):
-    def render(self, md, sectionmap):
+    def render(self, md, sectionmap, revisores=None):
         meta = Path(tempfile.mkdtemp()) / "meta.json"
-        meta.write_text(json.dumps({"repo": "dono/repo", "sectionmap": sectionmap}), encoding="utf-8")
+        dados = {"repo": "dono/repo", "sectionmap": sectionmap}
+        if revisores is not None:
+            dados["revisores"] = revisores
+        meta.write_text(json.dumps(dados), encoding="utf-8")
         return subprocess.run(
             ["pandoc", "--from", "markdown", "--to", "html", "--lua-filter", str(LUA), "--metadata-file", str(meta)],
             input=md, capture_output=True, text=True, check=True,
@@ -41,6 +46,39 @@ class SectionActionsTest(unittest.TestCase):
         self.assertNotIn("section-actions", html.split("Sem mapa")[0])
         self.assertIn("section=sem-mapa", html)
         self.assertNotIn("/edit/main/", html)
+
+    def test_chapter_without_reviewers_says_nobody_yet(self):
+        html = self.render("# Ciência {#ciência}\n\n## Riscos {#riscos}\n", {}, {"ciência": []})
+        self.assertEqual(html.count('class="revisto"'), 1)
+        self.assertIn('Revisto por: <a href="contribuir.html#rever">ninguém ainda</a>', html)
+        self.assertLess(html.index('class="revisto"'), html.index("Riscos"))
+
+    def test_chapter_with_reviewers_shows_their_names_escaped(self):
+        # O pandoc lê os nomes como Markdown: o HTML solto cai e o «&» sai escapado.
+        html = self.render("# Ciência {#ciência}\n", {}, {"ciência": ["Ana Silva (FMUP)", "B & C <script>"]})
+        self.assertIn("Revisto por: Ana Silva (FMUP); B &amp; C </p>", html)
+        self.assertNotIn("<script>", html)
+        self.assertNotIn("ninguém ainda", html)
+
+    def test_no_reviewer_line_outside_the_listed_chapters(self):
+        html = self.render("# Parte I {#parte-i}\n\n## Riscos {#riscos}\n", {}, {"riscos": [], "outro": []})
+        self.assertNotIn("revisto", html)
+        self.assertNotIn("revisto", self.render("# Ciência {#ciência}\n", {}))
+
+
+class ReviewersFileTest(unittest.TestCase):
+    def test_lists_every_chapter_except_part_dividers_and_references(self):
+        revisores = json.loads(REVISORES.read_text(encoding="utf-8"))["revisores"]
+        for nomes in revisores.values():
+            self.assertIsInstance(nomes, list)
+        titulos = [
+            linha.rsplit("{#", 1)[1].rstrip("} \n")
+            for ficheiro in sorted((ROOT / "chapters").glob("*.md"))
+            for linha in ficheiro.read_text(encoding="utf-8").splitlines()
+            if linha.startswith("# ") and "{#" in linha
+        ]
+        esperados = [t for t in titulos if not t.startswith("parte-") and t != "referências"]
+        self.assertEqual(sorted(revisores), sorted(esperados))
 
 
 if __name__ == "__main__":

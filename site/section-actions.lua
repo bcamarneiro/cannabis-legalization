@@ -1,5 +1,6 @@
 local repo = ""
 local map = {}
+local revisores = {}
 
 local function urlencode(s)
   return (s:gsub("[^A-Za-z0-9%-%._~]", function(c)
@@ -7,11 +8,24 @@ local function urlencode(s)
   end))
 end
 
+local function escape(s)
+  return (s:gsub("&", "&amp;"):gsub("<", "&lt;"):gsub(">", "&gt;"))
+end
+
 local function read_meta(meta)
   repo = pandoc.utils.stringify(meta.repo or "")
   map = {}
   for id, file in pairs(meta.sectionmap or {}) do
     map[id] = pandoc.utils.stringify(file)
+  end
+  -- Revisores por capítulo (site/revisores.json): lista vazia = ninguém ainda.
+  revisores = {}
+  for id, nomes in pairs(meta.revisores or {}) do
+    local lista = {}
+    for _, nome in ipairs(nomes) do
+      table.insert(lista, escape(pandoc.utils.stringify(nome)))
+    end
+    revisores[id] = lista
   end
 end
 
@@ -39,7 +53,16 @@ local function add_actions(h)
       '<a href="https://github.com/%s/edit/main/%s">Sugerir alteração</a>', repo, map[id]))
   end
   local block = pandoc.RawBlock("html", '<p class="section-actions">' .. table.concat(links, "") .. "</p>")
-  return { h, block }
+  local out = { h, block }
+  if h.level == 1 and revisores[id] then
+    local quem = '<a href="contribuir.html#rever">ninguém ainda</a>'
+    if #revisores[id] > 0 then
+      quem = table.concat(revisores[id], "; ")
+    end
+    table.insert(out, pandoc.RawBlock("html",
+      '<p class="revisto" data-pagefind-ignore>Revisto por: ' .. quem .. "</p>"))
+  end
+  return out
 end
 
 return { { Meta = read_meta }, { Header = add_actions } }
