@@ -4,7 +4,7 @@
 
 ## Como usar este guia {#como-usar-este-guia}
 
-Este manual organiza os principais contra-argumentos que enfrentarão em debate, agrupados por tema. Para cada ataque:
+Este manual organiza os principais contra-argumentos que enfrentarão em debate, agrupados por tema. Para cada objecção:
 
 1. **Reconhecer preocupações legítimas** (onde aplicável)
 2. **Responder com evidência científica e dados internacionais**
@@ -14,7 +14,7 @@ Este manual organiza os principais contra-argumentos que enfrentarão em debate,
 
 ## Táctica Geral de Debate {#táctica-geral-de-debate}
 
-Quando atacado, usa esta estrutura:
+Perante uma objecção, usa esta estrutura:
 
 1. **Reconhece a preocupação** (não descartes)
 2. **Apresenta dados** (sempre com fonte)
