@@ -30,7 +30,7 @@ As colunas "Posição oficial" e "Posição documentada" resumem o que está cit
 
 | Partido | Posição oficial (programa, projecto, votação, comunicado) | Posição documentada (outras fontes, identificadas) | Pedido enviado | Resposta (data, ligação) |
 | :---- | :---- | :---- | :---- | :---- |
-| BE | Não encontrada em fonte primária | A favor; projecto de lei de Maio de 2024 segundo o modelo alemão (associações de cultivo até 500 membros, autocultivo até 3 plantas, projectos-piloto municipais de venda), noticiado pelo Observador [@observador2024] | 3-12-2026 | — |
+| BE | A favor; programa Legislativas 2024 (p. 263): "O Estado deve legalizar e regular o cultivo, aquisição e consumo de canábis", com "a possibilidade legal de autocultivo" [@bloco2024programa]; o manifesto das Legislativas 2025 não refere o tema [@bloco2025manifesto] | Projecto de lei de Maio de 2024 segundo o modelo alemão (associações de cultivo até 500 membros, autocultivo até 3 plantas, projectos-piloto municipais de venda), noticiado pelo Observador [@observador2024] | 3-12-2026 | — |
 | CDS-PP | Contra; votou contra os projectos de BE e PAN em 18-1-2019 [@rtp2019chumbo; @cannareporter2024b] | — | 3-12-2026 | — |
 | CHEGA | Não encontrada (programa e votações por verificar) | Contra a liberalização das drogas: declaração do líder do partido (tweet de 26-6-2023), citada no fact-check do Polígrafo de 5-7-2023 [@cannareporter2024b] | 3-12-2026 | — |
 | IL | Não encontrada em fonte primária | A favor; proposta de Junho de 2021: autocultivo até 6 plantas, venda licenciada a maiores de 18 anos, sem controlo estatal de preços, noticiada pelo ECO (5-6-2021) [@eco2021] | 3-12-2026 | — |
