@@ -39,6 +39,7 @@ pandoc "$TEMP_MD" \
     --template="$SITE_SRC/template.html" \
     --lua-filter="$SITE_SRC/section-actions.lua" \
     --metadata-file="$META_JSON" \
+    --metadata-file="$SITE_SRC/revisores.json" \
     --variable lang=pt-PT \
     --variable version="$(tr -d '[:space:]' < "$PROJECT_DIR/VERSION")" \
     --variable builddate="$(date +%Y-%m-%d)" \
