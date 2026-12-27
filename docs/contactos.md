@@ -58,6 +58,8 @@ No mesmo dia o Expresso respondeu com perguntas: em que casos há comparticipaç
 
 A 27/12/2026 seguiu um email para a redacção do Cannareporter, a propósito da resposta do Ministério da Saúde à Pergunta n.º 2432/XVII/1.ª, registada a 22 de Dezembro (capítulo 10). Citava três pontos da resposta (as autorizações revogadas e suspensas, os prazos de decisão dos pedidos de manutenção e a leitura das listas públicas) e perguntava se algum dos números não batia com o que o jornal tem acompanhado nas listas do Infarmed. Aguarda.
 
+No mesmo dia seguiu um email para o Expresso, na conversa de 4/12, com três pontos da mesma resposta (as autorizações revogadas e suspensas, os prazos de decisão dos pedidos de manutenção e o facto de não estar em curso um estudo dedicado à revisão do enquadramento regulatório) e a ligação para a página do Parlamento. Não levava perguntas.
+
 ## Partidos
 
 A 3 de Dezembro de 2026 os 24 partidos inscritos no Tribunal Constitucional (10 com representação parlamentar e 14 sem) receberam o mesmo email, com as sete perguntas-padrão, a nota técnica da Fase 1 em anexo e prazo de 30 dias (até 2 de Janeiro de 2027). Os endereços dos grupos parlamentares são os da página de contactos da Assembleia da República; os dos restantes, os da lista da CNE ou do site do partido. As respostas são publicadas no [anexo E](../chapters/17-anexo-e-posicoes-oficiais.md).
@@ -71,3 +73,7 @@ A 27 de Dezembro de 2026 seguiu um email para o endereço do BE na Assembleia da
 Também a 27 de Dezembro seguiu um email para o endereço da IL na Assembleia da República, a propósito da Pergunta n.º 2432/XVII/1.ª, sobre o acesso à canábis para fins medicinais, e da resposta do Ministério da Saúde, registada a 22 de Dezembro (capítulo 10). Apontava a minuta de projecto de resolução da Fase 1 e a nota de duas páginas, e perguntava o que mudaria na minuta. É um contacto à parte das sete perguntas-padrão. Aguarda.
 
 No mesmo dia seguiram três emails para organizações de juventude partidária que já tomaram posição sobre o tema (capítulo 10): a Juventude Socialista (sede nacional), a propósito da moção global de estratégia de 2024-2026, que propõe a legalização da canábis recreativa; a JSD (endereço geral), a propósito do referendo interno de Fevereiro de 2020; e a Coordenadora Nacional de Jovens do Bloco de Esquerda (pelo endereço geral do partido), a propósito da moção mais votada na X Conferência Nacional de Jovens, de Abril de 2026. Cada um pedia a leitura da organização: o que mudaria no documento. Não levavam as sete perguntas-padrão. Aguardam.
+
+## Parlamento Europeu
+
+A 27 de Dezembro de 2026 seguiu um email para um eurodeputado português da Comissão da Agricultura e do Desenvolvimento Rural, a propósito da revisão do Regulamento (UE) n.º 1308/2013, para a qual a Comissão Europeia propõe regras sobre o cânhamo. Apontava três condições que a Portaria n.º 14/2022 impõe a quem cultiva cânhamo em Portugal (só ao ar livre, área mínima de 0,5 ha por exploração, e as sumidades floridas não podem sair da exploração) e perguntava se seria possível perguntar à Comissão como ficam essas condições com as regras propostas. Aguarda.
