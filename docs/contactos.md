@@ -50,6 +50,8 @@ Contactadas a 16/11/2026, por email, com a nota da Fase 1 e uma pergunta a cada 
 | Associação dos Jovens Agricultores de Portugal (AJAP) | Se a autorização da DGAV fez adiar ou desistir do cânhamo | Enviado a 16/11; lembrete a 3/12; aguarda |
 | Cânhamor | De onde vem o cânhamo que usa e se a autorização pesa nessa escolha | Enviado a 16/11; lembrete a 3/12; aguarda |
 
+A 27/12/2026 seguiu um email para um serviço público da área das dependências, com um convite a quem discorda: escrever, em cerca de 500 palavras, a objecção à legalização do uso recreativo, para ser publicada com o nome do autor. Não se pediu apoio ao documento. Aguarda.
+
 ## Comunicação social
 
 A 4/12/2026 foi enviado um email a seis redacções (Público, Expresso, Sábado, Jornal de Notícias, Observador e Renascença), dirigido aos jornalistas que tinham escrito sobre canábis medicinal ou sobre consumo, com os dados recebidos e a ligação para este documento.
