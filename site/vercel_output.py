@@ -1,7 +1,8 @@
 """Prepara o site já construído para o Vercel (Build Output API v3).
 
 Acrescenta o que o GitHub Pages não deixa configurar: o cabeçalho Link e a versão
-em Markdown para quem a pede com Accept: text/markdown.
+em Markdown para quem a pede com Accept: text/markdown. Com a contagem de visitas ligada,
+conta também os agentes de IA e motores de busca que se identificam (site/agentes.js).
 
 Uso: python3 site/vercel_output.py output/site output/vercel
 """
@@ -27,6 +28,15 @@ O endereço pedido não existe neste site. Pode continuar por aqui:
 CURTOS = {"about": "about.html", "privacy": "privacy.html"}
 LINK = ('</llms.txt>; rel="describedby"; type="text/markdown", '
         '</sitemap.xml>; rel="sitemap"; type="application/xml"')
+
+AGENTES_JS = Path(__file__).with_name("agentes.js")
+# Só estes pedidos passam pela função; quem lê o site não espera por ela
+NOMES = ("GPTBot|ClaudeBot|OAI-SearchBot|Claude-SearchBot|PerplexityBot|Googlebot|[Bb]ingbot"
+         "|ChatGPT-User|Claude-User|Perplexity-User")
+CONTA_AGENTES = {
+    "src": r"^/(?!.*\.(?:avif|gif|jpe?g|png|svg|webp|ico|woff2?|css|js|json)$).*$",
+    "has": [{"type": "header", "key": "user-agent", "value": f".*(?:{NOMES}).*"}],
+    "middlewarePath": "_middleware", "continue": True}
 
 
 def page_routes(src, file, md, url):
@@ -67,13 +77,29 @@ def routes(names):
     ]
 
 
+def funcao(pasta, chave, site):
+    """Escreve a função que conta os agentes, com a chave pública e a lista de páginas."""
+    paginas = sorted(p.name for p in site.iterdir() if p.suffix in (".html", ".md", ".txt", ".xml", ".pdf"))
+    js = AGENTES_JS.read_text(encoding="utf-8")
+    js = js.replace("__CHAVE__", chave).replace("__PAGINAS__", json.dumps(paginas, ensure_ascii=False))
+    pasta.mkdir(parents=True)
+    (pasta / "index.js").write_text(js, encoding="utf-8")
+    (pasta / ".vc-config.json").write_text(json.dumps(
+        {"runtime": "edge", "deploymentTarget": "v8-worker", "entrypoint": "index.js"}), encoding="utf-8")
+
+
 def main(site, out):
     site, out = Path(site), Path(out)
     shutil.rmtree(out, ignore_errors=True)
     shutil.copytree(site, out / "static")
+    chave = re.search(r'posthog\.init\("(\w+)"', (site / "index.html").read_text(encoding="utf-8"))
     (out / "static" / "404.md").write_text(SEM_PAGINA, encoding="utf-8")
     names = [p.name[:-3] for p in site.glob("*.html.md")]
-    config = {"version": 3, "routes": routes(names)}
+    regras = routes(names)
+    if chave:
+        funcao(out / "functions" / "_middleware.func", chave[1], site)
+        regras.insert(1, CONTA_AGENTES)  # a seguir ao www, que encaminha para o domínio
+    config = {"version": 3, "routes": regras}
     (out / "config.json").write_text(json.dumps(config, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
