@@ -4,6 +4,7 @@ import shutil
 import subprocess
 import unittest
 from pathlib import Path
+from urllib.parse import unquote
 
 PROJECT = Path(__file__).resolve().parent.parent
 SITE = PROJECT / "output" / "site"
@@ -54,13 +55,24 @@ class SiteBuildTest(unittest.TestCase):
             self.assertIn('class="site-logo" href="index.html"', html, page.name)
 
     def test_simple_pages_and_no_analytics_without_key(self):
-        for name in ("contribuir.html", "agradecimentos.html"):
+        for name in ("contribuir.html", "agradecimentos.html", "glossary.html"):
             html = (SITE / name).read_text(encoding="utf-8")
             self.assertIn('id="content"', html, name)
             self.assertNotIn('id="sidebar"', html, name)
             self.assertNotIn("posthog.init", html, name)  # sem PUBLIC_POSTHOG_KEY não há script
         self.assertIn("autorização", (SITE / "agradecimentos.html").read_text(encoding="utf-8"))
         self.assertIn('href="contribuir.html"', (SITE / "index.html").read_text(encoding="utf-8"))
+
+    def test_glossary_is_linked_everywhere_and_its_links_exist(self):
+        for page in self.pages:
+            self.assertIn('href="glossary.html" rel="glossary"', page.read_text(encoding="utf-8"), page.name)
+        html = (SITE / "glossary.html").read_text(encoding="utf-8")
+        for href in re.findall(r'<dd>.*?</dd>', html, flags=re.S):
+            for file, anchor in re.findall(r'href="([^":#]+)(?:#([^"]+))?"', href):
+                target = SITE / unquote(file)
+                self.assertTrue(target.exists(), file)
+                if anchor:
+                    self.assertIn(f'id="{unquote(anchor)}"', target.read_text(encoding="utf-8"), anchor)
 
     def test_version_is_shown(self):
         version = (PROJECT / "VERSION").read_text().strip()

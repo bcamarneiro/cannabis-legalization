@@ -32,7 +32,7 @@ def page_dates(project=PROJECT):
                               capture_output=True, text=True).stdout.strip()
     if git("rev-parse", "--is-shallow-repository") != "false":
         return {}
-    sources = {f"{n}.html": [f"site/{n}.md"] for n in ("contribuir", "agradecimentos")}
+    sources = {f"{n}.html": [f"site/{n}.md"] for n in ("contribuir", "agradecimentos", "glossary")}
     for f in sorted((project / "chapters").glob("[0-9]*.md")):
         for ident in re.findall(r"^# .*\{#([^}\s]+)[^}]*\}", f.read_text(encoding="utf-8"), re.M):
             sources[f"{ident}.html"] = [f"chapters/{f.name}"]
@@ -94,21 +94,29 @@ def sidebar(items, current):
             '<p class="sidebar-title">Índice</p><ul>' + "".join(rows) + "</ul></nav></aside>")
 
 
-def home_toc(index_html, items):
+def home_toc(index_html, items, pages=None):
+    """Índice da página inicial: as partes como títulos e, em cada capítulo, a descrição."""
     rows = []
     for href, link, sub in items:
         link = strip_ids(link)
+        if href.startswith("parte-"):
+            rows.append(f'<li class="part"><h3>{link}</h3></li>')
+            continue
+        desc = (pages or {}).get(href, ("", ""))[1]
+        about = f"<p>{htmllib.escape(desc, quote=False)}</p>" if desc else ""
         if sub:
             sub = strip_ids(sub)
             label = re.sub(r'<span\s+class="toc-section-number">.*?</span>', "", link, flags=re.S)
             label = re.sub(r"\s+", " ", htmllib.unescape(re.sub(r"<[^>]+>", "", label))).strip()
             label = htmllib.escape(f"Subcapítulos de {label}", quote=True)
-            rows.append(f'<li>{link}<details><summary aria-label="{label}"></summary>{sub}</details></li>')
+            rows.append(f'<li>{link}{about}<details><summary aria-label="{label}"></summary>{sub}</details></li>')
         else:
-            rows.append(f"<li>{link}</li>")
+            rows.append(f"<li>{link}{about}</li>")
     new = "<ul class=\"toc-compact\">" + "".join(rows) + "</ul>"
-    return re.sub(r'(<nav id="TOC"[^>]*>\s*<h2[^>]*>.*?</h2>).*?(</nav>)',
-                  lambda m: m.group(1) + new + m.group(2), index_html, count=1, flags=re.S)
+    # section e não nav: com as descrições é conteúdo, e os leitores automáticos saltam o nav
+    return re.sub(r'<nav id="TOC"[^>]*>(\s*<h2[^>]*>.*?</h2>).*?</nav>',
+                  lambda m: f'<section id="TOC" aria-labelledby="indice">{m.group(1)}{new}</section>',
+                  index_html, count=1, flags=re.S)
 
 
 def page_url(name, base=BASE_URL):
@@ -255,7 +263,7 @@ def main(site):
     pages = json.loads(PAGES_FILE.read_text(encoding="utf-8"))
     fallback = htmllib.unescape(fallback.group(1)) if fallback else SITE_NAME
     dates = page_dates()
-    index.write_text(add_seo("index.html", home_toc(html, items), fallback,
+    index.write_text(add_seo("index.html", home_toc(html, items, pages), fallback,
                              modified=dates.get("index.html")), encoding="utf-8")
     for page in site.glob("*.html"):
         if page.name == "index.html":

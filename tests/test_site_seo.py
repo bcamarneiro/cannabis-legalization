@@ -65,6 +65,15 @@ class UrlTest(unittest.TestCase):
         out = pp.home_toc(nav, pp.toc_items(nav))
         self.assertIn('</a><details><summary aria-label="Subcapítulos de Cap &amp; A"></summary>', out)
 
+    def test_home_toc_has_descriptions_and_part_headings(self):
+        nav = ('<nav id="TOC"><h2 id="indice">Índice</h2><ul><li><a href="parte-i.html">Parte I</a></li>'
+               '<li><a href="a.html">A</a></li></ul></nav>')
+        out = pp.home_toc(nav, pp.toc_items(nav), {"a.html": ["A", "Uma & outra"]})
+        self.assertIn('<section id="TOC" aria-labelledby="indice">', out)
+        self.assertIn('<h3><a href="parte-i.html">Parte I</a></h3>', out)
+        self.assertIn('A</a><p>Uma &amp; outra</p>', out)
+        self.assertNotIn("nav", out)
+
     def test_home_has_jsonld_and_keeps_title(self):
         out = pp.add_seo("index.html", PAGE.replace("CAPÍTULO", "Regulação da Cannabis em Portugal"), "fb")
         self.assertIn("<title>Regulação da Cannabis em Portugal</title>", out)
