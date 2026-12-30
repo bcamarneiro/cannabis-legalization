@@ -12,7 +12,7 @@ from urllib.parse import quote
 
 PLACEHOLDER = "<!--SIDEBAR-->"
 SEO_PLACEHOLDER = "<!--SEO-->"
-BASE_URL = "https://camarneiro.com/cannabis-legalization/"
+BASE_URL = "https://cannabisregulada.pt/"
 SITE_NAME = "Regulação da Cannabis em Portugal"
 OG_IMAGE = "og-image.png"
 
