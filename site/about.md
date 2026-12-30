@@ -10,7 +10,7 @@ O autor e responsável é [Bruno Camarneiro](https://camarneiro.com). Nenhum par
 
 - **Fontes.** As afirmações levam a fonte citada, e a [lista de referências](referências.html) está completa no site. O [registo de afirmações](https://github.com/bcamarneiro/cannabis-legalization/blob/main/docs/registo-afirmacoes.md) diz o estado da prova das afirmações centrais, incluindo o que ainda é pressuposto.
 - **Inteligência artificial.** A pesquisa, os rascunhos e a procura de erros tiveram apoio de ferramentas de IA. As propostas, as decisões e a revisão são dos autores. Está explicado em [Como foi feito](sumário-executivo.html#como-foi-feito).
-- **Revisão.** Cada capítulo diz quem o reviu. [Procuram-se revisores](contribuir.html#rever), incluindo quem discorde da proposta.
+- **Revisão.** Ainda ninguém de fora reviu um capítulo inteiro com o seu nome. [Procuram-se revisores](contribuir.html#rever), incluindo quem discorde da proposta.
 - **Histórico.** Todas as alterações ficam públicas e datadas no [repositório](https://github.com/bcamarneiro/cannabis-legalization).
 
 ## Contacto {#contacto}
