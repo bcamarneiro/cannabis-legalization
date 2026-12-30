@@ -61,7 +61,7 @@ pandoc "$TEMP_MD" \
 python3 -c 'import sys, zipfile; zipfile.ZipFile(sys.argv[1]).extractall(sys.argv[2])' "$ZIP" "$SITE_DIR"
 rm -f "$ZIP"
 # Páginas simples (não são capítulos): mesmo modelo, sem barra lateral nem hero
-for page in contribuir:"Como contribuir" agradecimentos:"Agradecimentos" 404:"Página não encontrada"; do
+for page in contribuir:"Como contribuir" agradecimentos:"Agradecimentos" glossario:"Glossário" 404:"Página não encontrada"; do
     EXTRA=()
     if [[ "${page%%:*}" == 404 ]]; then EXTRA=(--variable notfound=1); fi
     pandoc "$SITE_SRC/${page%%:*}.md" --from=markdown --to=html5 --standalone \

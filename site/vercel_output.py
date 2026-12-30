@@ -14,15 +14,19 @@ from urllib.parse import quote
 
 MARKDOWN = {"Content-Type": "text/markdown; charset=utf-8"}
 PEDE_MARKDOWN = {"type": "header", "key": "accept", "value": ".*text/markdown.*"}
+BASE_URL = "https://cannabisregulada.pt/"
 LINK = ('</llms.txt>; rel="describedby"; type="text/markdown", '
         '</sitemap.xml>; rel="sitemap"; type="application/xml"')
 
 
-def page_routes(src, md):
+def page_routes(src, file, md, url):
+    """src: padrão da página e file: do ficheiro, sem limites; md: o Markdown; url: o canónico."""
+    markdown = {**MARKDOWN, "Link": f'<{url}>; rel="canonical", {LINK}'}
     link = f'<{md}>; rel="alternate"; type="text/markdown", {LINK}'
     return [
-        {"src": src, "headers": {"Vary": "Accept", "Link": link}, "continue": True},
-        {"src": src, "has": [PEDE_MARKDOWN], "dest": md, "headers": MARKDOWN},
+        {"src": f"^/{src}$", "headers": {"Vary": "Accept", "Link": link}, "continue": True},
+        {"src": f"^/{src}$", "has": [PEDE_MARKDOWN], "dest": md, "headers": markdown},
+        {"src": f"^/{file}\\.md$", "headers": markdown, "continue": True},
     ]
 
 
@@ -30,15 +34,16 @@ def routes(names):
     """names: páginas .html que têm uma versão .html.md ao lado."""
     out = [{"src": "^/(.*)$",
             "has": [{"type": "host", "value": "www.cannabisregulada.pt"}],
-            "status": 308, "headers": {"Location": "https://cannabisregulada.pt/$1"}}]
+            "status": 308, "headers": {"Location": f"{BASE_URL}$1"}}]
     for name in sorted(names):
         if name == "index.html":
-            src = r"^/(?:index\.html)?$"
+            src, file, url = r"(?:index\.html)?", r"index\.html", BASE_URL
         else:
             # o caminho pode chegar codificado ou não
             forms = dict.fromkeys([re.escape(quote(name)), re.escape(name)])
-            src = f"^/(?:{'|'.join(forms)})$"
-        out += page_routes(src, f"/{quote(name)}.md")
+            src = file = f"(?:{'|'.join(forms)})"
+            url = BASE_URL + quote(name)
+        out += page_routes(src, file, f"/{quote(name)}.md", url)
     return out + [
         {"src": r"^/.*\.md$", "headers": MARKDOWN, "continue": True},
         {"handle": "filesystem"},

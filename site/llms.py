@@ -13,7 +13,7 @@ from urllib.parse import quote
 from postprocess import BASE_URL, LICENSE, PAGES_FILE, SITE_NAME, page_dates, page_url
 
 REFS = "referências.html"
-SIMPLE = ("contribuir.html", "agradecimentos.html")
+SIMPLE = ("glossario.html", "contribuir.html", "agradecimentos.html")
 DESCRIBED = '<link rel="describedby" type="text/markdown" href="llms.txt">\n'
 
 
@@ -29,7 +29,7 @@ def main_html(text):
 
 def chapters(index):
     """[(página, título)] pela ordem do índice da página inicial, sem repetir."""
-    nav = re.search(r'<nav id="TOC"[^>]*>(.*?)</nav>', index, re.S).group(1)
+    nav = re.search(r'<section id="TOC"[^>]*>(.*?)</section>', index, re.S).group(1)
     out = {}
     for name, label in re.findall(r'<a\b[^>]*?href="([^"#]+)[^"]*"[^>]*>(.*?)</a>', nav, re.S):
         out.setdefault(name, re.sub(r"\s+", " ", htmllib.unescape(re.sub(r"<[^>]+>", "", label))).strip())
@@ -183,6 +183,7 @@ Base URL: {BASE_URL}
 - [Documento completo num só ficheiro](llms-full.txt): todos os capítulos e a lista de fontes, em Markdown
 - [Mapa do site](sitemap.md): todas as páginas, com a data da última alteração
 - [Guia para agentes](AGENTS.md): como ler e citar este site
+- [Glossário](glossario.html.md): os termos e as siglas da proposta
 - [Como contribuir](contribuir.html.md): corrigir um erro, propor uma alteração ou contestar um argumento
 - [Código e histórico](https://github.com/bcamarneiro/cannabis-legalization): texto de origem e registo público das alterações
 """

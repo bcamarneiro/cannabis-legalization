@@ -23,7 +23,8 @@ class VercelOutputTest(unittest.TestCase):
         self.routes = json.loads((self.out / "config.json").read_text(encoding="utf-8"))["routes"]
 
     def matching(self, path):
-        return [r for r in self.routes if "Link" in r.get("headers", {}) and re.search(r["src"], path)]
+        return [r for r in self.routes
+                if "Link" in r.get("headers", {}) and "has" not in r and re.search(r["src"], path)]
 
     def test_each_page_gets_its_own_markdown_link(self):
         for path, md in (("/", "/index.html.md"), ("/index.html", "/index.html.md"),
@@ -33,6 +34,20 @@ class VercelOutputTest(unittest.TestCase):
             self.assertEqual(len(found), 1, path)
             self.assertTrue(found[0]["headers"]["Link"].startswith(f"<{md}>"))
             self.assertEqual(found[0]["headers"]["Vary"], "Accept")
+
+    def test_markdown_names_the_page_as_canonical(self):
+        for page, paths in ((vo.BASE_URL, ("/index.html.md",)),
+                            (vo.BASE_URL + "sum%C3%A1rio.html", ("/sum%C3%A1rio.html.md", "/sumário.html.md"))):
+            canonical = f'<{page}>; rel="canonical"'
+            for path in paths:
+                found = self.matching(path)
+                self.assertEqual(len(found), 1, path)
+                self.assertTrue(found[0]["headers"]["Link"].startswith(canonical))
+                self.assertTrue(found[0]["continue"])
+                self.assertLess(self.routes.index(found[0]), self.routes.index({"handle": "filesystem"}))
+            dest = paths[0]
+            negotiated = [r for r in self.routes if r.get("dest") == dest]
+            self.assertTrue(negotiated[0]["headers"]["Link"].startswith(canonical))
 
     def test_markdown_only_when_asked_and_before_the_files(self):
         rewrites = [r for r in self.routes if r.get("dest", "").endswith(".md")]

@@ -167,6 +167,10 @@ a.footnote-ref { text-decoration: none; }
 .toc-compact, .toc-compact ul { list-style: none; margin: 0; padding: 0; font-family: var(--sans); }
 .toc-compact > li { border-bottom: 1px solid var(--linha); position: relative; }
 .toc-compact > li > a { display: block; padding: 0.65rem 3rem 0.65rem 0.2rem; font-size: 1rem; font-weight: 600; color: var(--texto); text-decoration: none; }
+.toc-compact > li > a:has(+ p) { padding-bottom: 0.15rem; }
+.toc-compact > li > p { margin: 0; padding: 0 3rem 0.75rem 0.2rem; font-size: 0.92rem; line-height: 1.5; color: var(--suave); }
+.toc-compact .part h3 { margin: 0; padding: 1.8rem 0 0.5rem 0.2rem; font: 700 0.9rem var(--sans); }
+.toc-compact .part a { color: var(--acento-2); text-decoration: none; }
 /* O botão fica ao lado da ligação, não à volta dela */
 .toc-compact summary { cursor: pointer; list-style: none; position: absolute; right: 0; top: 0; width: 2.75rem; height: 2.75rem; display: flex; align-items: center; justify-content: center; }
 .toc-compact summary::-webkit-details-marker { display: none; }
@@ -177,6 +181,11 @@ a.footnote-ref { text-decoration: none; }
 .toc-compact details ul ul { padding-left: 1.2rem; }
 .toc-compact details li a { display: block; padding: 0.22rem 0; font-size: 0.92rem; color: var(--suave); text-decoration: none; }
 .toc-compact details li a:hover { color: var(--acento-2); }
+
+/* Glossário */
+#content dt { font: 700 1rem var(--sans); margin-top: 1.4rem; }
+#content dt span { scroll-margin-top: calc(var(--cabecalho) + 1rem); }
+#content dd { margin: 0.2rem 0 0; }
 
 /* Rodapé */
 .site-footer { margin-top: 2rem; padding: 1.5rem 1.25rem; border-top: 1px solid var(--linha); color: var(--suave); font: 0.8rem/1.5 var(--sans); text-align: center; }
