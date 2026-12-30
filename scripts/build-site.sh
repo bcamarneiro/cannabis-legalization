@@ -61,7 +61,7 @@ pandoc "$TEMP_MD" \
 python3 -c 'import sys, zipfile; zipfile.ZipFile(sys.argv[1]).extractall(sys.argv[2])' "$ZIP" "$SITE_DIR"
 rm -f "$ZIP"
 # Páginas simples (não são capítulos): mesmo modelo, sem barra lateral nem hero
-for page in contribuir:"Como contribuir" agradecimentos:"Agradecimentos" glossary:"Glossário" 404:"Página não encontrada"; do
+for page in contribuir:"Como contribuir" agradecimentos:"Agradecimentos" glossary:"Glossário" about:"Sobre" privacy:"Privacidade" 404:"Página não encontrada"; do
     EXTRA=()
     if [[ "${page%%:*}" == 404 ]]; then EXTRA=(--variable notfound=1); fi
     pandoc "$SITE_SRC/${page%%:*}.md" --from=markdown --to=html5 --standalone \
@@ -73,7 +73,7 @@ for page in contribuir:"Como contribuir" agradecimentos:"Agradecimentos" glossar
         --metadata description="Como corrigir, propor ou contestar uma parte da proposta de regulação da cannabis." \
         --output="$SITE_DIR/${page%%:*}.html"
 done
-cp "$SITE_SRC/site.css" "$SITE_SRC/share.js" "$SITE_SRC/favicon.svg" "$SITE_SRC/apple-touch-icon.png" "$SITE_SRC/og-image.png" "$SITE_DIR/"
+cp "$SITE_SRC/site.css" "$SITE_SRC/share.js" "$SITE_SRC/webmcp.js" "$SITE_SRC/favicon.svg" "$SITE_SRC/apple-touch-icon.png" "$SITE_SRC/og-image.png" "$SITE_DIR/"
 # Antes do postprocess.py, que lê o tamanho das imagens
 if [[ -d "$PROJECT_DIR/assets/diagrams" ]]; then
     mkdir -p "$SITE_DIR/assets/diagrams"
