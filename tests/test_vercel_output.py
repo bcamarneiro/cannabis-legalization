@@ -1,0 +1,52 @@
+import importlib.util
+import json
+import re
+import tempfile
+import unittest
+from pathlib import Path
+
+SPEC = importlib.util.spec_from_file_location(
+    "vercel_output", Path(__file__).resolve().parent.parent / "site" / "vercel_output.py")
+vo = importlib.util.module_from_spec(SPEC)
+SPEC.loader.exec_module(vo)
+
+
+class VercelOutputTest(unittest.TestCase):
+    def setUp(self):
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        site, self.out = Path(tmp.name, "site"), Path(tmp.name, "out")
+        site.mkdir()
+        for name in ("index.html", "index.html.md", "sumário.html", "sumário.html.md", "404.html"):
+            (site / name).write_text(name, encoding="utf-8")
+        vo.main(site, self.out)
+        self.routes = json.loads((self.out / "config.json").read_text(encoding="utf-8"))["routes"]
+
+    def matching(self, path):
+        return [r for r in self.routes if "Link" in r.get("headers", {}) and re.search(r["src"], path)]
+
+    def test_each_page_gets_its_own_markdown_link(self):
+        for path, md in (("/", "/index.html.md"), ("/index.html", "/index.html.md"),
+                         ("/sum%C3%A1rio.html", "/sum%C3%A1rio.html.md"),
+                         ("/sumário.html", "/sum%C3%A1rio.html.md")):
+            found = self.matching(path)
+            self.assertEqual(len(found), 1, path)
+            self.assertTrue(found[0]["headers"]["Link"].startswith(f"<{md}>"))
+            self.assertEqual(found[0]["headers"]["Vary"], "Accept")
+
+    def test_markdown_only_when_asked_and_before_the_files(self):
+        rewrites = [r for r in self.routes if r.get("dest", "").endswith(".md")]
+        self.assertEqual(len(rewrites), 2)
+        self.assertTrue(all(r["has"] == [vo.PEDE_MARKDOWN] for r in rewrites))
+        files = self.routes.index({"handle": "filesystem"})
+        self.assertTrue(all(self.routes.index(r) < files for r in rewrites))
+
+    def test_headers_are_ascii_and_files_are_copied(self):
+        for r in self.routes:
+            for value in r.get("headers", {}).values():
+                value.encode("ascii")
+        self.assertTrue((self.out / "static" / "sumário.html").is_file())
+
+
+if __name__ == "__main__":
+    unittest.main()

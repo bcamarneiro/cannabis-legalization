@@ -110,3 +110,5 @@ jobs:
     uses: ./.github/workflows/site.yml
     with:
       ref: main
+    secrets:
+      VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
