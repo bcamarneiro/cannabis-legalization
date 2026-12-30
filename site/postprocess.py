@@ -221,7 +221,7 @@ def main(site):
     # fora do sitemap: a página de erro e as três folhas de rosto das partes, só com o título
     names = [p.name for p in site.glob("*.html") if p.name != NOT_FOUND and not p.name.startswith("parte-")]
     (site / "sitemap.xml").write_text(sitemap_xml(names), encoding="utf-8")
-    (site / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {BASE_URL}sitemap.xml\n", encoding="utf-8")
+    (site / "robots.txt").write_text(f"User-agent: *\nContent-Signal: search=yes, ai-input=yes, ai-train=yes\nAllow: /\n\nSitemap: {BASE_URL}sitemap.xml\n", encoding="utf-8")
 
 
 if __name__ == "__main__":
