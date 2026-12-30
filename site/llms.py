@@ -10,10 +10,11 @@ import sys
 from pathlib import Path
 from urllib.parse import quote
 
-from postprocess import BASE_URL, PAGES_FILE, SITE_NAME, page_url
+from postprocess import BASE_URL, LICENSE, PAGES_FILE, SITE_NAME, page_dates, page_url
 
 REFS = "referências.html"
-LICENSE = "https://creativecommons.org/licenses/by-sa/4.0/"
+SIMPLE = ("contribuir.html", "agradecimentos.html")
+DESCRIBED = '<link rel="describedby" type="text/markdown" href="llms.txt">\n'
 
 
 def to_markdown(fragment):
@@ -61,6 +62,57 @@ def clean(fragment, name):
     return re.sub(r'\b(href|src)="([^"]*)"', absolute, fragment)
 
 
+def markdown_page(name, title, desc, body, version, modified=None):
+    """Cabeçalho YAML, texto e ligação ao mapa do site."""
+    fields = {"title": title, "description": desc, "url": page_url(name), "last_updated": modified,
+              "document": SITE_NAME, "version": version, "author": "Bruno Camarneiro",
+              "language": "pt-PT", "license": LICENSE}
+    # uma cadeia JSON é também YAML válido
+    head = "".join(f"{k}: {json.dumps(v, ensure_ascii=False)}\n" for k, v in fields.items() if v)
+    return (f"---\n{head}---\n\n{body}\n\n## Sitemap\n\n"
+            f"- [Mapa do site em Markdown]({BASE_URL}sitemap.md)\n- [llms.txt]({BASE_URL}llms.txt)\n")
+
+
+def agents_md(version):
+    example = page_url("sumário-executivo.html") + ".md"
+    return f"""# {SITE_NAME}: guia para agentes
+
+Este site publica um documento, não um programa: uma proposta independente de regulação da cannabis em Portugal, de Bruno Camarneiro. Não é a posição de um partido nem do Estado. Versão {version}, em português de Portugal.
+
+## Instalação
+
+Não há nada a instalar, nem conta, nem chave. O site não tem API: são ficheiros estáticos que se lêem por HTTP GET.
+
+## Configuração
+
+- [llms.txt]({BASE_URL}llms.txt): lista dos capítulos, com uma descrição de cada um. Comece aqui.
+- [sitemap.md]({BASE_URL}sitemap.md): todas as páginas, com a data da última alteração.
+- [llms-full.txt]({BASE_URL}llms-full.txt): o documento inteiro num só ficheiro.
+- Cada página tem uma versão em Markdown no mesmo endereço, com «.md» no fim. O campo `last_updated` do cabeçalho diz quando o texto mudou.
+
+## Exemplos de uso
+
+```bash
+# lista dos capítulos
+curl {BASE_URL}llms.txt
+
+# um capítulo em Markdown
+curl {example}
+```
+
+## Como citar
+
+- Cite a página para pessoas, sem «.md» no endereço, e o autor.
+- Os números entre parênteses rectos, como [12], são as fontes. Para um facto, cite também a fonte original.
+- Distinga a lei em vigor do que esta proposta defende.
+- Licença CC BY-SA 4.0: {LICENSE}
+
+## Corrigir um erro
+
+Veja [Como contribuir]({page_url("contribuir.html")}).
+"""
+
+
 def main(site):
     site = Path(site)
     index = (site / "index.html").read_text(encoding="utf-8")
@@ -71,16 +123,25 @@ def main(site):
     if not refs:
         sys.exit("❌ llms.py: nenhuma referência encontrada")
 
+    dates = page_dates()
+
+    def publish(name, body):
+        """Escreve <página>.html.md e aponta para ele no HTML."""
+        title, desc = pages[name]
+        (site / f"{name}.md").write_text(
+            markdown_page(name, title, desc, body, version, dates.get(name)), encoding="utf-8")
+        link = f'<link rel="alternate" type="text/markdown" href="{quote(name)}.md">\n'
+        path = site / name
+        path.write_text(path.read_text(encoding="utf-8").replace(
+            "</head>", link + DESCRIBED + "</head>", 1), encoding="utf-8")
+
+    pages["index.html"] = [SITE_NAME, summary]
     sections, full = [("Resumo", [])], []
     for name, label in chapters(index):
         if name.startswith("parte-"):
             sections.append((re.sub(r"^\d+\s+", "", label), []))
             continue
-        path = site / name
-        text = path.read_text(encoding="utf-8")
-        title, desc = pages[name]
-        head = (f"Página: {page_url(name)}\nDocumento: {SITE_NAME}, versão {version}, de Bruno Camarneiro\n"
-                f"Licença: CC BY-SA 4.0 ({LICENSE})\n")
+        text = (site / name).read_text(encoding="utf-8")
         if name == REFS:
             body = "# Referências\n\n" + "\n".join(f"- [{n}] {t}" for n, t in refs.values())
         else:
@@ -92,18 +153,13 @@ def main(site):
             cited = sorted({refs[k] for k in re.findall(r'href="[^"]*#ref-([^"]+)"', source)})
             if cited:
                 body += "\n\n## Fontes citadas nesta página\n\n" + "\n".join(f"- [{n}] {t}" for n, t in cited)
-        heading, _, rest = body.partition("\n")
-        (site / f"{name}.md").write_text(f"{heading}\n\n{head}{rest}\n", encoding="utf-8")
+        publish(name, body)
         if name == REFS:
             full.append(body)
             sections.append(("Fontes", []))
-        sections[-1][1].append(f"- [{title}]({quote(name)}.md): {desc}")
-        links = (f'<link rel="alternate" type="text/markdown" href="{quote(name)}.md">\n'
-                 '<link rel="describedby" type="text/markdown" href="llms.txt">\n</head>')
-        path.write_text(text.replace("</head>", links, 1), encoding="utf-8")
-
-    (site / "index.html").write_text(index.replace(
-        "</head>", '<link rel="describedby" type="text/markdown" href="llms.txt">\n</head>', 1), encoding="utf-8")
+        sections[-1][1].append(name)
+    for name in SIMPLE:
+        publish(name, to_markdown(clean(main_html((site / name).read_text(encoding="utf-8")), name)))
 
     about = f"""# {SITE_NAME}
 
@@ -117,15 +173,29 @@ Base URL: {BASE_URL}
 - Os números entre parênteses rectos, como [12], são as fontes; a lista está no fim de cada capítulo. Para um facto, cite também a fonte original.
 - Ao responder sobre a lei em vigor, distinga-a do que esta proposta defende.
 """
-    listing = "".join(f"\n## {t}\n\n" + "\n".join(rows) + "\n" for t, rows in sections if rows)
+    def entries(names):
+        return "\n".join(f"- [{pages[n][0]}]({quote(n)}.md): {pages[n][1]}" for n in names)
+
+    listing = "".join(f"\n## {t}\n\n{entries(names)}\n" for t, names in sections if names)
     extra = f"""
 ## Outros
 
 - [Documento completo num só ficheiro](llms-full.txt): todos os capítulos e a lista de fontes, em Markdown
-- [Como contribuir](contribuir.html): corrigir um erro, propor uma alteração ou contestar um argumento
+- [Mapa do site](sitemap.md): todas as páginas, com a data da última alteração
+- [Guia para agentes](AGENTS.md): como ler e citar este site
+- [Como contribuir](contribuir.html.md): corrigir um erro, propor uma alteração ou contestar um argumento
 - [Código e histórico](https://github.com/bcamarneiro/cannabis-legalization): texto de origem e registo público das alterações
 """
     (site / "llms.txt").write_text(about + listing + extra, encoding="utf-8")
+    publish("index.html", (about + listing + extra).strip())
+    (site / "AGENTS.md").write_text(agents_md(version), encoding="utf-8")
+
+    def row(name):
+        day = f", alterada em {dates[name]}" if name in dates else ""
+        return f"- [{pages[name][0]}]({page_url(name)}) ([Markdown]({page_url('') + quote(name)}.md)){day}"
+    groups = [("Início", ["index.html"]), *sections, ("Sobre o documento", SIMPLE)]
+    (site / "sitemap.md").write_text(f"# Mapa do site: {SITE_NAME}\n" + "".join(
+        f"\n## {t}\n\n" + "\n".join(map(row, names)) + "\n" for t, names in groups if names), encoding="utf-8")
     (site / "llms-full.txt").write_text(about + "\n---\n\n" + "\n\n---\n\n".join(full) + "\n", encoding="utf-8")
 
 

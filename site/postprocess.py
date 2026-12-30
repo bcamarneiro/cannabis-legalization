@@ -6,6 +6,7 @@ import html as htmllib
 import json
 import re
 import struct
+import subprocess
 import sys
 from pathlib import Path
 from urllib.parse import quote
@@ -19,6 +20,29 @@ REPO_URL = "https://github.com/bcamarneiro/cannabis-legalization"
 # Título e descrição por página, sem números: não acompanham as edições de chapters/.
 PAGES_FILE = Path(__file__).resolve().parent / "paginas.json"
 NOT_FOUND = "404.html"
+LICENSE = "https://creativecommons.org/licenses/by-sa/4.0/"
+PROJECT = Path(__file__).resolve().parent.parent
+
+
+def page_dates(project=PROJECT):
+    """{página: AAAA-MM-DD} do último commit que mexeu no texto dela.
+    Vazio sem o histórico completo: uma data errada é pior do que nenhuma."""
+    def git(*args):
+        return subprocess.run(["git", "-C", str(project), *args],
+                              capture_output=True, text=True).stdout.strip()
+    if git("rev-parse", "--is-shallow-repository") != "false":
+        return {}
+    sources = {f"{n}.html": [f"site/{n}.md"] for n in ("contribuir", "agradecimentos")}
+    for f in sorted((project / "chapters").glob("[0-9]*.md")):
+        for ident in re.findall(r"^# .*\{#([^}\s]+)[^}]*\}", f.read_text(encoding="utf-8"), re.M):
+            sources[f"{ident}.html"] = [f"chapters/{f.name}"]
+    if "referências.html" in sources:
+        sources["referências.html"].append("references.bib")
+    dates = {page: git("log", "-1", "--format=%cs", "--", *files) for page, files in sources.items()}
+    dates = {page: day for page, day in dates.items() if day}
+    if dates:
+        dates["index.html"] = max(dates.values())
+    return dates
 
 
 def split_top(ul_inner):
@@ -76,7 +100,10 @@ def home_toc(index_html, items):
         link = strip_ids(link)
         if sub:
             sub = strip_ids(sub)
-            rows.append(f"<li><details><summary>{link}</summary>{sub}</details></li>")
+            label = re.sub(r'<span\s+class="toc-section-number">.*?</span>', "", link, flags=re.S)
+            label = re.sub(r"\s+", " ", htmllib.unescape(re.sub(r"<[^>]+>", "", label))).strip()
+            label = htmllib.escape(f"Subcapítulos de {label}", quote=True)
+            rows.append(f'<li>{link}<details><summary aria-label="{label}"></summary>{sub}</details></li>')
         else:
             rows.append(f"<li>{link}</li>")
     new = "<ul class=\"toc-compact\">" + "".join(rows) + "</ul>"
@@ -104,7 +131,26 @@ def description_from(html, fallback, limit=155):
     return fallback
 
 
-def seo_head(name, title, description, base=BASE_URL):
+def json_ld(name, title, description, modified=None, base=BASE_URL):
+    """Dados estruturados: o documento no início; capítulo e caminho nas outras."""
+    url, home = page_url(name, base), name == "index.html"
+    short = title.removesuffix(f" – {SITE_NAME}")
+    doc = {"@context": "https://schema.org", "@type": "Report" if home else "Article",
+           "@id": url, "name": short, "headline": short, "description": description, "url": url,
+           "inLanguage": "pt-PT", "author": {"@type": "Person", "name": "Bruno Camarneiro"},
+           "license": LICENSE, "image": base + OG_IMAGE}
+    if modified:
+        doc["dateModified"] = modified
+    if home:
+        return [doc]
+    doc["isPartOf"] = {"@type": "Report", "@id": base, "name": SITE_NAME, "url": base}
+    trail = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": SITE_NAME, "item": base},
+        {"@type": "ListItem", "position": 2, "name": short, "item": url}]}
+    return [doc, trail]
+
+
+def seo_head(name, title, description, modified=None, base=BASE_URL):
     url = page_url(name, base)
     home = name == "index.html"
     e = lambda s: htmllib.escape(s, quote=True)
@@ -124,19 +170,16 @@ def seo_head(name, title, description, base=BASE_URL):
         f'<meta name="twitter:description" content="{e(description)}">',
         f'<meta name="twitter:image" content="{e(base + OG_IMAGE)}">',
     ]
-    if home:
-        ld = {"@context": "https://schema.org", "@type": "Report", "name": SITE_NAME,
-              "description": description, "url": url, "inLanguage": "pt-PT",
-              "author": {"@type": "Person", "name": "Bruno Camarneiro"},
-              "license": "https://creativecommons.org/licenses/by-sa/4.0/",
-              "image": base + OG_IMAGE}
+    if name != NOT_FOUND:
+        tags.append('<meta name="robots" content="max-snippet:-1, max-image-preview:large">')
         # "<" escapado para que o JSON nunca feche o <script>
-        tags.append('<script type="application/ld+json">'
-                    + json.dumps(ld, ensure_ascii=False).replace("<", "\\u003c") + "</script>")
+        tags += ['<script type="application/ld+json">'
+                 + json.dumps(ld, ensure_ascii=False).replace("<", "\\u003c") + "</script>"
+                 for ld in json_ld(name, title, description, modified, base)]
     return "\n".join(tags)
 
 
-def add_seo(name, text, fallback_desc, title=None, desc=None):
+def add_seo(name, text, fallback_desc, title=None, desc=None, modified=None):
     """Título «Capítulo – Site», descrição por página, canonical, OG/Twitter.
     `title` e `desc` (de paginas.json) ganham ao que se tira do texto."""
     m = re.search(r"<title>(.*?)</title>", text, re.S)
@@ -151,7 +194,7 @@ def add_seo(name, text, fallback_desc, title=None, desc=None):
     text, n = re.subn(r'<meta name="description"[^>]*/>', lambda _: tag, text, count=1)
     if not n:
         text = text.replace("</title>", "</title>\n" + tag, 1)
-    return text.replace(SEO_PLACEHOLDER, seo_head(name, title, desc), 1)
+    return text.replace(SEO_PLACEHOLDER, seo_head(name, title, desc, modified), 1)
 
 
 def plain_h1(text):
@@ -191,10 +234,13 @@ def image_sizes(text, site):
     return re.sub(r'<img\b[^>]*?\ssrc="([^":]+\.png)"[^>]*>', size, text)
 
 
-def sitemap_xml(names, lastmod=None, base=BASE_URL):
+def sitemap_xml(names, dates=None, base=BASE_URL):
     """Sem lastmod quando não se sabe a data verdadeira de cada página."""
-    mod = f"<lastmod>{lastmod}</lastmod>" if lastmod else ""
-    urls = "".join(f"<url><loc>{htmllib.escape(page_url(n, base))}</loc>{mod}</url>\n"
+    dates = dates or {}
+
+    def mod(name):
+        return f"<lastmod>{dates[name]}</lastmod>" if name in dates else ""
+    urls = "".join(f"<url><loc>{htmllib.escape(page_url(n, base))}</loc>{mod(n)}</url>\n"
                    for n in sorted(names))
     return ('<?xml version="1.0" encoding="UTF-8"?>\n'
             '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + urls + "</urlset>\n")
@@ -208,7 +254,9 @@ def main(site):
     fallback = re.search(r'<meta name="description" content="([^"]*)"', html)
     pages = json.loads(PAGES_FILE.read_text(encoding="utf-8"))
     fallback = htmllib.unescape(fallback.group(1)) if fallback else SITE_NAME
-    index.write_text(add_seo("index.html", home_toc(html, items), fallback), encoding="utf-8")
+    dates = page_dates()
+    index.write_text(add_seo("index.html", home_toc(html, items), fallback,
+                             modified=dates.get("index.html")), encoding="utf-8")
     for page in site.glob("*.html"):
         if page.name == "index.html":
             continue
@@ -217,10 +265,14 @@ def main(site):
         text = image_sizes(repo_links(plain_h1(text)), site)
         if page.name == "referências.html":
             text = link_titles(text)
-        page.write_text(add_seo(page.name, text, fallback, *pages.get(page.name, ())), encoding="utf-8")
+        text = text.replace("<pre><code>", '<pre><code class="language-text">')
+        # o pandoc esconde a legenda dos leitores de ecrã, mas ela tem ligações para as fontes
+        text = text.replace('<figcaption aria-hidden="true">', "<figcaption>")
+        title, desc = pages.get(page.name, (None, None))
+        page.write_text(add_seo(page.name, text, fallback, title, desc, dates.get(page.name)), encoding="utf-8")
     # fora do sitemap: a página de erro e as três folhas de rosto das partes, só com o título
     names = [p.name for p in site.glob("*.html") if p.name != NOT_FOUND and not p.name.startswith("parte-")]
-    (site / "sitemap.xml").write_text(sitemap_xml(names), encoding="utf-8")
+    (site / "sitemap.xml").write_text(sitemap_xml(names, dates), encoding="utf-8")
     (site / "robots.txt").write_text(f"User-agent: *\nContent-Signal: search=yes, ai-input=yes, ai-train=yes\nAllow: /\n\nSitemap: {BASE_URL}sitemap.xml\n", encoding="utf-8")
 
 
