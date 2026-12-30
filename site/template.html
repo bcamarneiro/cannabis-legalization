@@ -2,6 +2,10 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="$lang$" xml:lang="$lang$"$if(dir)$ dir="$dir$"$endif$>
 <head>
   <meta charset="utf-8" />
+$if(notfound)$
+  <base href="/">
+  <meta name="robots" content="noindex">
+$endif$
   <meta name="generator" content="pandoc" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
 $for(author-meta)$
@@ -36,7 +40,9 @@ $endif$
 <link href="pagefind/pagefind-ui.css" rel="stylesheet">
 </head>
 <body class="$if(top)$page-chapter$else$page-home$endif$">
+$if(notfound)$$else$
 <a class="skip" href="#content">Saltar para o conteúdo</a>
+$endif$
 <header class="site-header">
   <button class="menu-btn" type="button" aria-controls="sidebar" aria-expanded="false">Índice</button>
   <a class="site-logo" href="index.html" aria-label="Regulação da Cannabis em Portugal: página inicial">
@@ -112,7 +118,7 @@ $endfor$
   <a href="contribuir.html#privacidade">Privacidade</a> ·
   <a href="https://eu.posthog.com/shared/8YXAGZ4ANO02en0p56OehHPOdtZDBA">Visitas</a></p>
 </footer>
-<script src="pagefind/pagefind-ui.js"></script>
+<script src="pagefind/pagefind-ui.js" defer></script>
 <script src="share.js" defer></script>
 <script>(function () {
   var root = document.documentElement, btn = document.querySelector(".theme-btn");
@@ -151,6 +157,7 @@ posthog.init("$posthogkey$", {
   ui_host: "https://eu.posthog.com",
   persistence: "memory",
   disable_session_recording: true,
+  disable_surveys: true,
   autocapture: false,
   capture_pageview: true,
   person_profiles: "identified_only"

@@ -51,7 +51,7 @@ else
 fi
 
 echo "========================================="
-echo "Build Documento Cannabis - LIVRE"
+echo "Build Documento Cannabis"
 echo "========================================="
 echo ""
 
