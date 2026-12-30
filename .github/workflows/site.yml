@@ -32,6 +32,8 @@ jobs:
       - uses: actions/checkout@v7
         with:
           ref: ${{ inputs.ref || 'main' }}
+          # o histórico dá a data de alteração de cada página
+          fetch-depth: 0
 
       - name: Install Pandoc
         run: |

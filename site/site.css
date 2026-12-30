@@ -165,13 +165,13 @@ a.footnote-ref { text-decoration: none; }
 #TOC { margin: 3rem 0 3rem; }
 #TOC h2 { font: 700 0.78rem var(--sans); text-transform: uppercase; letter-spacing: 0.12em; color: var(--suave); border-bottom: 1px solid var(--linha); padding-bottom: 0.5rem; margin: 0 0 0.3rem; }
 .toc-compact, .toc-compact ul { list-style: none; margin: 0; padding: 0; font-family: var(--sans); }
-.toc-compact > li { border-bottom: 1px solid var(--linha); }
-.toc-compact > li > a, .toc-compact summary { display: block; padding: 0.65rem 0.2rem; font-size: 1rem; font-weight: 600; color: var(--texto); text-decoration: none; }
-.toc-compact summary { cursor: pointer; list-style: none; position: relative; padding-right: 2rem; }
+.toc-compact > li { border-bottom: 1px solid var(--linha); position: relative; }
+.toc-compact > li > a { display: block; padding: 0.65rem 3rem 0.65rem 0.2rem; font-size: 1rem; font-weight: 600; color: var(--texto); text-decoration: none; }
+/* O botão fica ao lado da ligação, não à volta dela */
+.toc-compact summary { cursor: pointer; list-style: none; position: absolute; right: 0; top: 0; width: 2.75rem; height: 2.75rem; display: flex; align-items: center; justify-content: center; }
 .toc-compact summary::-webkit-details-marker { display: none; }
-.toc-compact summary::after { content: "+"; position: absolute; right: 0.4rem; top: 0.55rem; color: var(--suave); font-weight: 400; font-size: 1.2rem; }
+.toc-compact summary::after { content: "+"; color: var(--suave); font-weight: 400; font-size: 1.2rem; }
 .toc-compact details[open] summary::after { content: "–"; }
-.toc-compact summary a { color: inherit; text-decoration: none; }
 .toc-compact a:hover { color: var(--acento-2); }
 .toc-compact details > ul { padding: 0 0 0.8rem 1.6rem; }
 .toc-compact details ul ul { padding-left: 1.2rem; }

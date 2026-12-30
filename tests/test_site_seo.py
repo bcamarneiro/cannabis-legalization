@@ -48,7 +48,22 @@ class UrlTest(unittest.TestCase):
                     'twitter:card" content="summary_large_image"'):
             self.assertIn(tag, out)
         self.assertNotIn("<!--SEO-->", out)
+        blocks = [json.loads(b.split("</script>")[0])
+                  for b in out.split('<script type="application/ld+json">')[1:]]
+        self.assertEqual([b["@type"] for b in blocks], ["Article", "BreadcrumbList"])
+        self.assertEqual(blocks[0]["headline"], "CAPÍTULO")
+        self.assertNotIn("dateModified", blocks[0])
+
+    def test_not_found_has_no_jsonld_and_no_robots(self):
+        out = pp.add_seo("404.html", PAGE % "Portugal exportou muita cannabis", "fb")
         self.assertNotIn("ld+json", out)
+        self.assertNotIn('name="robots"', out)
+
+    def test_home_toc_keeps_link_outside_the_button(self):
+        nav = ('<nav id="TOC"><h2 id="indice">Índice</h2><ul><li><a href="a.html"><span '
+               'class="toc-section-number">1</span> Cap &amp; A</a><ul><li><a href="a.html#b">B</a></li></ul></li></ul></nav>')
+        out = pp.home_toc(nav, pp.toc_items(nav))
+        self.assertIn('</a><details><summary aria-label="Subcapítulos de Cap &amp; A"></summary>', out)
 
     def test_home_has_jsonld_and_keeps_title(self):
         out = pp.add_seo("index.html", PAGE.replace("CAPÍTULO", "Regulação da Cannabis em Portugal"), "fb")
@@ -63,11 +78,11 @@ class UrlTest(unittest.TestCase):
 
 class SitemapTest(unittest.TestCase):
     def test_sitemap_is_valid_xml_with_encoded_urls(self):
-        xml = pp.sitemap_xml(["index.html", "sumário-executivo.html"], "2026-12-04")
+        xml = pp.sitemap_xml(["index.html", "sumário-executivo.html"], {"index.html": "2026-12-04"})
         ns = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9"}
         locs = [e.text for e in ET.fromstring(xml).findall("s:url/s:loc", ns)]
         self.assertEqual(locs, [pp.BASE_URL, pp.BASE_URL + "sum%C3%A1rio-executivo.html"])
-        self.assertIn("<lastmod>2026-12-04</lastmod>", xml)
+        self.assertEqual(xml.count("<lastmod>2026-12-04</lastmod>"), 1)
 
 
 if __name__ == "__main__":
