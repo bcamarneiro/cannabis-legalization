@@ -32,7 +32,7 @@ def page_dates(project=PROJECT):
                               capture_output=True, text=True).stdout.strip()
     if git("rev-parse", "--is-shallow-repository") != "false":
         return {}
-    sources = {f"{n}.html": [f"site/{n}.md"] for n in ("contribuir", "agradecimentos", "glossario")}
+    sources = {f"{n}.html": [f"site/{n}.md"] for n in ("contribuir", "agradecimentos", "glossary")}
     for f in sorted((project / "chapters").glob("[0-9]*.md")):
         for ident in re.findall(r"^# .*\{#([^}\s]+)[^}]*\}", f.read_text(encoding="utf-8"), re.M):
             sources[f"{ident}.html"] = [f"chapters/{f.name}"]

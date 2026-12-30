@@ -55,7 +55,7 @@ class SiteBuildTest(unittest.TestCase):
             self.assertIn('class="site-logo" href="index.html"', html, page.name)
 
     def test_simple_pages_and_no_analytics_without_key(self):
-        for name in ("contribuir.html", "agradecimentos.html", "glossario.html"):
+        for name in ("contribuir.html", "agradecimentos.html", "glossary.html"):
             html = (SITE / name).read_text(encoding="utf-8")
             self.assertIn('id="content"', html, name)
             self.assertNotIn('id="sidebar"', html, name)
@@ -65,8 +65,8 @@ class SiteBuildTest(unittest.TestCase):
 
     def test_glossary_is_linked_everywhere_and_its_links_exist(self):
         for page in self.pages:
-            self.assertIn('href="glossario.html" rel="glossary"', page.read_text(encoding="utf-8"), page.name)
-        html = (SITE / "glossario.html").read_text(encoding="utf-8")
+            self.assertIn('href="glossary.html" rel="glossary"', page.read_text(encoding="utf-8"), page.name)
+        html = (SITE / "glossary.html").read_text(encoding="utf-8")
         for href in re.findall(r'<dd>.*?</dd>', html, flags=re.S):
             for file, anchor in re.findall(r'href="([^":#]+)(?:#([^"]+))?"', href):
                 target = SITE / unquote(file)

@@ -13,7 +13,7 @@ from urllib.parse import quote
 from postprocess import BASE_URL, LICENSE, PAGES_FILE, SITE_NAME, page_dates, page_url
 
 REFS = "referências.html"
-SIMPLE = ("glossario.html", "contribuir.html", "agradecimentos.html")
+SIMPLE = ("glossary.html", "contribuir.html", "agradecimentos.html")
 DESCRIBED = '<link rel="describedby" type="text/markdown" href="llms.txt">\n'
 
 
@@ -183,7 +183,7 @@ Base URL: {BASE_URL}
 - [Documento completo num só ficheiro](llms-full.txt): todos os capítulos e a lista de fontes, em Markdown
 - [Mapa do site](sitemap.md): todas as páginas, com a data da última alteração
 - [Guia para agentes](AGENTS.md): como ler e citar este site
-- [Glossário](glossario.html.md): os termos e as siglas da proposta
+- [Glossário](glossary.html.md): os termos e as siglas da proposta
 - [Como contribuir](contribuir.html.md): corrigir um erro, propor uma alteração ou contestar um argumento
 - [Código e histórico](https://github.com/bcamarneiro/cannabis-legalization): texto de origem e registo público das alterações
 """

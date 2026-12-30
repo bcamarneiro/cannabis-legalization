@@ -1,4 +1,4 @@
-# Glossário {#glossario}
+# Glossário {#glossary}
 
 Os termos e as siglas que mais se repetem nesta proposta, em poucas palavras. Cada definição segue o texto do documento e termina com a ligação para o capítulo onde o assunto é tratado; quando a definição vem de fora, a ligação é para a fonte.
 
@@ -14,7 +14,7 @@ Os termos e as siglas que mais se repetem nesta proposta, em poucas palavras. Ca
 :   A ordem proposta no tempo. Fase 1: cânhamo industrial e revisão da cannabis medicinal. Fase 2: clubes sociais e autocultivo. Fase 3: venda comercial, que é condicional e pode nunca acontecer. Ver [As três fases](sumário-executivo.html#as-três-fases-quando).
 
 [**Oficial de prevenção**]{#oficial-de-prevencao}
-:   Pessoa que cada clube é obrigado a ter para informar os membros sobre os riscos, acompanhar as quantidades levantadas e encaminhar para o SNS quem precisar. Ver [Clubes sociais de cannabis](pilar-2-cannabis-recreativa-1.html#clubes-sociais-de-cannabis).
+:   Pessoa que cada clube é obrigado a ter para informar os membros sobre os riscos, acompanhar as quantidades levantadas e encaminhar para o SNS quem precisar. Ver [Oficial de Prevenção](pilar-2-cannabis-recreativa-1.html#oficial-de-prevenção-e-monitorização-de-saúde-mental).
 
 [**Pilares 1, 2 e 3**]{#pilares}
 :   Os três temas da proposta: cannabis medicinal, cannabis recreativa e cânhamo industrial. Ver [Os três pilares](sumário-executivo.html#os-três-pilares-o-que).
@@ -31,7 +31,7 @@ Os termos e as siglas que mais se repetem nesta proposta, em poucas palavras. Ca
 :   Autorização de Colocação no Mercado, para preparações e substâncias à base de cannabis com fins medicinais. Os medicamentos, como o Sativex, têm outra: a autorização de introdução no mercado (AIM). Ver [Análise da Lei 33/2018](pilar-1-cannabis-medicinal-1.html#análise-da-lei-332018-porque-falhou).
 
 [**CAAS**]{#caas}
-:   Convenção de Aplicação do Acordo de Schengen. O artigo 71.º, sobre o tráfico de droga, refere a cannabis pelo nome. Ver [Posições partidárias e estratégia de consenso](posições-partidárias-e-estratégia-de-consenso.html).
+:   Convenção de Aplicação do Acordo de Schengen. O artigo 71.º, sobre o tráfico de droga, refere a cannabis pelo nome. Ver [Desafios legais na UE e em Schengen](posições-partidárias-e-estratégia-de-consenso.html#coordenação-europeia-desafios-legais-ueschengen-e-estratégia-multilateral).
 
 [**CDT**]{#cdt}
 :   Comissões para a Dissuasão da Toxicodependência. Tratam os processos de consumo por via administrativa, sem registo criminal. Ver [A descriminalização de 2000](contexto-histórico.html#descriminalização-2000-portugal-desafia-o-consenso-internacional).
@@ -43,7 +43,7 @@ Os termos e as siglas que mais se repetem nesta proposta, em poucas palavras. Ca
 :   Instituto para os Comportamentos Aditivos e as Dependências. Sucedeu ao SICAD a 1 de Janeiro de 2024. Ver [Consumo problemático](o-panorama-português-em-números.html#consumo-problemático-novos-dados-icad-2024).
 
 [**INCB**]{#incb}
-:   Órgão Internacional de Controlo de Estupefacientes. É o órgão da ONU que vigia as convenções sobre drogas e considera a legalização para fins não médicos incompatível com elas. Ver [Posições partidárias e estratégia de consenso](posições-partidárias-e-estratégia-de-consenso.html).
+:   Órgão Internacional de Controlo de Estupefacientes. Declarou que a legalização do uso não médico no Canadá é incompatível com as obrigações dos Estados que assinaram as convenções da ONU sobre drogas. Ver [«Viola tratados internacionais»](anexo-d-guia-de-argumentação.html#viola-tratados-internacionais).
 
 [**KCanG**]{#kcang}
 :   Lei alemã da cannabis, em vigor desde 1 de Abril de 2024. Permite a posse, o autocultivo e os clubes, e é a base do modelo proposto para Portugal. Ver [Alemanha: o modelo de clubes sociais](modelos-internacionais.html#alemanha-2024-o-modelo-de-clubes-sociais).
