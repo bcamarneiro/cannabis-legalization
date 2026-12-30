@@ -80,6 +80,9 @@ if [[ -d "$PROJECT_DIR/assets/diagrams" ]]; then
     cp "$PROJECT_DIR"/assets/diagrams/*.png "$SITE_DIR/assets/diagrams/" 2>/dev/null || true
 fi
 python3 "$SITE_SRC/postprocess.py" "$SITE_DIR"
+python3 "$SITE_SRC/llms.py" "$SITE_DIR"
+# Chave pública do IndexNow, com que se avisa o Bing e outros motores de páginas novas
+cp "$SITE_SRC/indexnow.txt" "$SITE_DIR/$(cat "$SITE_SRC/indexnow.txt").txt"
 
 # A nota da Fase 1 fica também no site, num endereço curto que abre no navegador
 if [[ -f "$PROJECT_DIR/docs/nota-fase1.pdf" ]]; then

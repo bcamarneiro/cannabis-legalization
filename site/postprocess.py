@@ -15,6 +15,7 @@ SEO_PLACEHOLDER = "<!--SEO-->"
 BASE_URL = "https://cannabisregulada.pt/"
 SITE_NAME = "Regulação da Cannabis em Portugal"
 OG_IMAGE = "og-image.png"
+REPO_URL = "https://github.com/bcamarneiro/cannabis-legalization"
 # Título e descrição por página, sem números: não acompanham as edições de chapters/.
 PAGES_FILE = Path(__file__).resolve().parent / "paginas.json"
 NOT_FOUND = "404.html"
@@ -174,6 +175,11 @@ def link_titles(text):
     return re.sub(r'<div\s+class="csl-right-inline">.*?</div>', entry, text, flags=re.S)
 
 
+def repo_links(text):
+    """As ligações dos capítulos a ../docs/ só existem no repositório."""
+    return text.replace('href="../docs/', f'href="{REPO_URL}/blob/main/docs/')
+
+
 def image_sizes(text, site):
     """width/height dos PNG locais, para o espaço ficar reservado."""
     def size(m):
@@ -208,7 +214,7 @@ def main(site):
             continue
         text = page.read_text(encoding="utf-8")
         text = text.replace(PLACEHOLDER, sidebar(items, page.name))
-        text = image_sizes(plain_h1(text), site)
+        text = image_sizes(repo_links(plain_h1(text)), site)
         if page.name == "referências.html":
             text = link_titles(text)
         page.write_text(add_seo(page.name, text, fallback, *pages.get(page.name, ())), encoding="utf-8")
