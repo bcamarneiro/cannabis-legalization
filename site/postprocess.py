@@ -22,6 +22,8 @@ PAGES_FILE = Path(__file__).resolve().parent / "paginas.json"
 NOT_FOUND = "404.html"
 LICENSE = "https://creativecommons.org/licenses/by-sa/4.0/"
 PROJECT = Path(__file__).resolve().parent.parent
+AUTHOR = {"@type": "Person", "name": "Bruno Camarneiro", "url": "https://camarneiro.com",
+          "sameAs": ["https://camarneiro.com", "https://github.com/bcamarneiro"]}
 
 
 def page_dates(project=PROJECT):
@@ -32,7 +34,7 @@ def page_dates(project=PROJECT):
                               capture_output=True, text=True).stdout.strip()
     if git("rev-parse", "--is-shallow-repository") != "false":
         return {}
-    sources = {f"{n}.html": [f"site/{n}.md"] for n in ("contribuir", "agradecimentos", "glossary")}
+    sources = {f"{n}.html": [f"site/{n}.md"] for n in ("contribuir", "agradecimentos", "glossary", "about", "privacy")}
     for f in sorted((project / "chapters").glob("[0-9]*.md")):
         for ident in re.findall(r"^# .*\{#([^}\s]+)[^}]*\}", f.read_text(encoding="utf-8"), re.M):
             sources[f"{ident}.html"] = [f"chapters/{f.name}"]
@@ -145,7 +147,7 @@ def json_ld(name, title, description, modified=None, base=BASE_URL):
     short = title.removesuffix(f" – {SITE_NAME}")
     doc = {"@context": "https://schema.org", "@type": "Report" if home else "Article",
            "@id": url, "name": short, "headline": short, "description": description, "url": url,
-           "inLanguage": "pt-PT", "author": {"@type": "Person", "name": "Bruno Camarneiro"},
+           "inLanguage": "pt-PT", "author": AUTHOR,
            "license": LICENSE, "image": base + OG_IMAGE}
     if modified:
         doc["dateModified"] = modified

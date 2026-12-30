@@ -58,7 +58,7 @@ local function add_actions(h)
     table.insert(links, string.format(
       '<a href="https://github.com/%s/edit/main/%s">Sugerir alteração</a>', repo, map[id]))
   end
-  local block = pandoc.RawBlock("html", '<p class="section-actions">' .. table.concat(links, "") .. "</p>")
+  local block = pandoc.RawBlock("html", '<p class="section-actions" data-pagefind-ignore="all">' .. table.concat(links, "") .. "</p>")
   local out = { h, block }
   if h.level == 1 and revisores[id] then
     local quem = '<a href="contribuir.html#rever">ninguém ainda</a>'

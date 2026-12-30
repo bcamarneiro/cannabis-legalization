@@ -49,10 +49,20 @@ class VercelOutputTest(unittest.TestCase):
             negotiated = [r for r in self.routes if r.get("dest") == dest]
             self.assertTrue(negotiated[0]["headers"]["Link"].startswith(canonical))
 
+    def test_index_md_and_missing_pages_in_markdown(self):
+        files = self.routes.index({"handle": "filesystem"})
+        index = [r for r in self.routes if "src" in r and re.search(r["src"], "/index.md") and "has" not in r]
+        self.assertIn("/index.html.md", [r.get("dest") for r in index])
+        self.assertIn('rel="canonical"', index[0]["headers"]["Link"])
+        self.assertTrue(all(r["status"] == 404 for r in self.routes[files + 1:]))
+        self.assertEqual([r["dest"] for r in self.routes[files + 1:]], ["/404.md", "/404.md", "/404.html"])
+        self.assertIn("llms.txt", (self.out / "static" / "404.md").read_text(encoding="utf-8"))
+
     def test_markdown_only_when_asked_and_before_the_files(self):
-        rewrites = [r for r in self.routes if r.get("dest", "").endswith(".md")]
+        rewrites = [r for r in self.routes if r.get("dest", "").endswith(".html.md") and "has" in r]
         self.assertEqual(len(rewrites), 2)
         self.assertTrue(all(r["has"] == [vo.PEDE_MARKDOWN] for r in rewrites))
+        self.assertEqual(sum(r.get("dest") == "/index.html.md" for r in self.routes), 2)
         files = self.routes.index({"handle": "filesystem"})
         self.assertTrue(all(self.routes.index(r) < files for r in rewrites))
 
