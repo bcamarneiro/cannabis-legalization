@@ -4,8 +4,8 @@ de capítulo e índice da página inicial com subcapítulos recolhíveis.
 Uso: postprocess.py <pasta-do-site>"""
 import html as htmllib
 import json
-import datetime
 import re
+import struct
 import sys
 from pathlib import Path
 from urllib.parse import quote
@@ -15,6 +15,10 @@ SEO_PLACEHOLDER = "<!--SEO-->"
 BASE_URL = "https://cannabisregulada.pt/"
 SITE_NAME = "Regulação da Cannabis em Portugal"
 OG_IMAGE = "og-image.png"
+REPO_URL = "https://github.com/bcamarneiro/cannabis-legalization"
+# Título e descrição por página, sem números: não acompanham as edições de chapters/.
+PAGES_FILE = Path(__file__).resolve().parent / "paginas.json"
+NOT_FOUND = "404.html"
 
 
 def split_top(ul_inner):
@@ -132,14 +136,17 @@ def seo_head(name, title, description, base=BASE_URL):
     return "\n".join(tags)
 
 
-def add_seo(name, text, fallback_desc):
-    """Título «Capítulo – Site», descrição por página, canonical, OG/Twitter."""
+def add_seo(name, text, fallback_desc, title=None, desc=None):
+    """Título «Capítulo – Site», descrição por página, canonical, OG/Twitter.
+    `title` e `desc` (de paginas.json) ganham ao que se tira do texto."""
     m = re.search(r"<title>(.*?)</title>", text, re.S)
-    title = htmllib.unescape(m.group(1)).strip()
-    if name != "index.html" and SITE_NAME not in title:
-        title = f"{title} – {SITE_NAME}"
+    if not title:
+        title = re.sub(r"\s+", " ", htmllib.unescape(m.group(1))).strip()
+        if name != "index.html" and SITE_NAME not in title:
+            title = f"{title} – {SITE_NAME}"
+    if name != "index.html":
         text = text.replace(m.group(0), f"<title>{htmllib.escape(title, quote=False)}</title>", 1)
-    desc = description_from(text, fallback_desc) if name != "index.html" else fallback_desc
+    desc = desc or description_from(text, fallback_desc) if name != "index.html" else fallback_desc
     tag = f'<meta name="description" content="{htmllib.escape(desc, quote=True)}" />'
     text, n = re.subn(r'<meta name="description"[^>]*/>', lambda _: tag, text, count=1)
     if not n:
@@ -147,8 +154,47 @@ def add_seo(name, text, fallback_desc):
     return text.replace(SEO_PLACEHOLDER, seo_head(name, title, desc), 1)
 
 
-def sitemap_xml(names, lastmod, base=BASE_URL):
-    urls = "".join(f"<url><loc>{htmllib.escape(page_url(n, base))}</loc><lastmod>{lastmod}</lastmod></url>\n"
+def plain_h1(text):
+    """Tira o número colado ao título; o CSS mostra-o a partir de data-number."""
+    return re.sub(r'(<h1\b[^>]*>)\s*<span\s+class="header-section-number">[^<]*</span>\s*', r"\1", text)
+
+
+def link_titles(text):
+    """Nas referências, a ligação passa do URL escrito para o título da fonte;
+    o URL continua à vista. Uma entrada com outra forma fica como está."""
+    title = r'<span>«(?:(?!<a\b|»</span>).)*»</span>|<em>(?:(?!<a\b|</em>).)*</em>'
+    url = r'<a\s+href="([^"]*)">(https?://[^<]*)</a>'
+
+    def entry(m):
+        new, n = re.subn(rf'({title})((?:(?!<a\b).)*){url}', r'<a href="\3">\1</a>\2\4',
+                         m.group(0), count=1, flags=re.S)
+        if n:
+            return new
+        # sem título na bibliografia: a ligação fica no autor e no ano
+        return re.sub(rf'(inline">)([^<]+)(\.\s+){url}', r'\1<a href="\4">\2</a>\3\5', new, count=1)
+    return re.sub(r'<div\s+class="csl-right-inline">.*?</div>', entry, text, flags=re.S)
+
+
+def repo_links(text):
+    """As ligações dos capítulos a ../docs/ só existem no repositório."""
+    return text.replace('href="../docs/', f'href="{REPO_URL}/blob/main/docs/')
+
+
+def image_sizes(text, site):
+    """width/height dos PNG locais, para o espaço ficar reservado."""
+    def size(m):
+        f = site / m.group(1)
+        if "width=" in m.group(0) or not f.is_file():
+            return m.group(0)
+        w, h = struct.unpack(">II", f.read_bytes()[16:24])
+        return m.group(0).replace("<img", f'<img width="{w}" height="{h}"', 1)
+    return re.sub(r'<img\b[^>]*?\ssrc="([^":]+\.png)"[^>]*>', size, text)
+
+
+def sitemap_xml(names, lastmod=None, base=BASE_URL):
+    """Sem lastmod quando não se sabe a data verdadeira de cada página."""
+    mod = f"<lastmod>{lastmod}</lastmod>" if lastmod else ""
+    urls = "".join(f"<url><loc>{htmllib.escape(page_url(n, base))}</loc>{mod}</url>\n"
                    for n in sorted(names))
     return ('<?xml version="1.0" encoding="UTF-8"?>\n'
             '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + urls + "</urlset>\n")
@@ -160,6 +206,7 @@ def main(site):
     html = index.read_text(encoding="utf-8")
     items = toc_items(html)
     fallback = re.search(r'<meta name="description" content="([^"]*)"', html)
+    pages = json.loads(PAGES_FILE.read_text(encoding="utf-8"))
     fallback = htmllib.unescape(fallback.group(1)) if fallback else SITE_NAME
     index.write_text(add_seo("index.html", home_toc(html, items), fallback), encoding="utf-8")
     for page in site.glob("*.html"):
@@ -167,9 +214,13 @@ def main(site):
             continue
         text = page.read_text(encoding="utf-8")
         text = text.replace(PLACEHOLDER, sidebar(items, page.name))
-        page.write_text(add_seo(page.name, text, fallback), encoding="utf-8")
-    today = datetime.date.today().isoformat()
-    (site / "sitemap.xml").write_text(sitemap_xml([p.name for p in site.glob("*.html")], today), encoding="utf-8")
+        text = image_sizes(repo_links(plain_h1(text)), site)
+        if page.name == "referências.html":
+            text = link_titles(text)
+        page.write_text(add_seo(page.name, text, fallback, *pages.get(page.name, ())), encoding="utf-8")
+    # fora do sitemap: a página de erro e as três folhas de rosto das partes, só com o título
+    names = [p.name for p in site.glob("*.html") if p.name != NOT_FOUND and not p.name.startswith("parte-")]
+    (site / "sitemap.xml").write_text(sitemap_xml(names), encoding="utf-8")
     (site / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {BASE_URL}sitemap.xml\n", encoding="utf-8")
 
 
