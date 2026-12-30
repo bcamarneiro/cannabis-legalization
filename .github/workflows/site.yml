@@ -6,6 +6,9 @@ on:
       ref:
         type: string
         default: main
+    secrets:
+      VERCEL_TOKEN:
+        required: false
   workflow_dispatch:
   push:
     branches: [main]
@@ -50,6 +53,18 @@ jobs:
       - uses: actions/upload-pages-artifact@v5
         with:
           path: output/site
+
+      # Só corre depois de o projecto do Vercel estar configurado no repositório.
+      # O GitHub Pages continua a publicar: é ele que encaminha os endereços antigos.
+      - name: Publicar no Vercel
+        if: vars.VERCEL_PROJECT_ID != ''
+        env:
+          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+          VERCEL_ORG_ID: ${{ vars.VERCEL_ORG_ID }}
+          VERCEL_PROJECT_ID: ${{ vars.VERCEL_PROJECT_ID }}
+        run: |
+          python3 site/vercel_output.py output/site .vercel/output
+          npx -y vercel@50.26.1 deploy --prebuilt --prod --yes --token "$VERCEL_TOKEN"
 
   deploy:
     needs: build
